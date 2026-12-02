@@ -1,0 +1,35 @@
+name: photo-pipeline
+on:
+  push:
+    branches: [pipeline]
+    paths: ['pipeline/request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: pipeline, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: deps
+        run: |
+          pip install --quiet pillow requests numpy
+          if grep -q '"phase": *"select"' pipeline/request.json; then
+            pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
+            pip install --quiet easyocr opencv-python-headless
+          fi
+          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 || true
+      - name: run
+        run: python pipeline/run.py
+      - name: commit
+        run: |
+          git config user.name "photo-pipeline"
+          git config user.email "actions@users.noreply.github.com"
+          git add pipeline/out
+          git commit -q -m "pipeline results [skip ci]" || echo "nothing to commit"
+          git pull --rebase -q origin pipeline || true
+          git push -q origin HEAD:pipeline
