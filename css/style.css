@@ -102,16 +102,20 @@ a { color: inherit; }
 .g-combo.on { animation: bump .4s; }
 .stage-wrap { position: relative; flex: 1 1 auto; min-height: 150px; max-height: 56vh; }
 .stage { position: absolute; inset: 0; border-radius: var(--r); overflow: hidden; }
-.stage-wrap.ph { flex: 0 1 auto; align-self: center; width: min(100%, calc(var(--vh, 100vh) * .5 * var(--ar, 1.333))); aspect-ratio: var(--ar, 1.333); min-height: 120px; max-height: none; }
+.stage-wrap.ph { min-height: 120px; }
+.stage.photo { overflow: visible; }
+.stage.photo .frame { background: transparent; container-type: size; }
 .stage .frame { position: absolute; inset: 0; background: #17161A; overflow: hidden; border-radius: var(--r); display: flex; align-items: center; justify-content: center; }
-.pbox { position: relative; max-width: 100%; max-height: 100%; width: 100%; will-change: transform, filter; }
-@supports (aspect-ratio: 1) { .pbox { width: auto; height: 100%; } .stage .frame { container-type: size; } }
-@container (max-aspect-ratio: 4/3) { .pbox { width: 100%; height: auto; } }
-.pbox .pic { display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.pbox { position: relative; aspect-ratio: var(--ar, 1.333); width: 100%; max-width: 100%; max-height: 100%; border-radius: var(--r); overflow: hidden; background: #17161A; box-shadow: 0 4px 14px rgba(0,0,0,.16); }
+@supports (width: 1cqh) { .pbox { width: min(100cqw, calc(100cqh * var(--ar, 1.333))); } }
+.pbox .pin { position: absolute; inset: 0; will-change: transform, filter; }
+.pbox .pic { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.pbox .orig { opacity: 0; transition: opacity .8s ease .2s; }
+.frame.revealed .orig { opacity: 1; }
 .pbox .mask { position: absolute; border-radius: 3px; box-shadow: 0 0 3px 1px currentColor; transition: opacity .7s ease .15s; }
 .frame.revealed .mask { opacity: 0; }
-.pbox.under { visibility: hidden; }
-.stage .pix { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pin.under { visibility: hidden; }
+.pbox .pix { position: absolute; inset: 0; width: 100%; height: 100%; }
 .tiles { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 3px; padding: 0; }
 .tl { background: var(--c); display: grid; place-items: center; color: rgba(255,255,255,.75); font-weight: 900; font-size: 26px; transition: transform .45s cubic-bezier(.5,1.6,.4,1), opacity .4s; background-image: radial-gradient(rgba(255,255,255,.18) 2px, transparent 2px); background-size: 14px 14px; }
 .tl.open { transform: rotateY(90deg) scale(.7); opacity: 0; }
@@ -315,7 +319,6 @@ body.tv #s-game .g-form, body.tv #s-game .g-tools, body.tv #s-game .g-sugg { dis
   body.tv #s-game.active { display: grid; grid-template-columns: 1fr 340px; grid-template-rows: auto auto auto 1fr auto; column-gap: 20px; padding: 24px; }
   body.tv #s-game .g-top, body.tv #s-game .g-timer, body.tv #s-game .g-meta { grid-column: 1 / -1; }
   body.tv #s-game .stage-wrap { grid-column: 1; grid-row: 4 / 6; max-height: none; min-height: 0; }
-  body.tv #s-game .stage-wrap.ph { width: min(100%, calc(var(--vh, 100vh) * .72 * var(--ar, 1.333))); align-self: start; justify-self: center; }
   body.tv #s-game .g-feed { grid-column: 2; grid-row: 4; max-height: none; }
   body.tv #s-game .g-feed .fd { font-size: 19px; }
   body.tv .mp-mini { position: static; grid-column: 2; grid-row: 5; }

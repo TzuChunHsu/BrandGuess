@@ -18,10 +18,11 @@ export async function resolveQ(item, r, opt = {}) {
   if (PHOTO_TYPES.includes(item.want)) {
     const cands = shuffle(photosFor(b.id, rg), r).filter(p => !isBad(p) && !failed.has(p.u)).sort((x, y) => used.has(imgKey(x)) - used.has(imgKey(y)));
     for (const ph of cands.slice(0, 3)) {
-      const im = await preload(ph.u);
+      const im = await preload(ph.q || ph.u);
       if (!im) { failed.add(ph.u); continue; }
-      q = { b: b.id, t: item.want, ph: { u: ph.u, w: ph.w || im.naturalWidth, h: ph.h || im.naturalHeight, m: ph.m || [], a: ph.a || '', l: ph.l || '', d: ph.d || '' }, fx: ph.fx != null ? ph.fx : 0.5, fy: ph.fy != null ? ph.fy : 0.35 };
+      q = { b: b.id, t: item.want, ph: { u: ph.u, q: ph.q || '', w: ph.w || im.naturalWidth, h: ph.h || im.naturalHeight, m: ph.m || [], a: ph.a || '', l: ph.l || '', d: ph.d || '' }, fx: ph.fx != null ? ph.fx : 0.5, fy: ph.fy != null ? ph.fy : 0.35 };
       used.add(imgKey(ph));
+      if (ph.q) preload(ph.u);                      // 原圖先載好，揭曉時才不會等
       break;
     }
   }

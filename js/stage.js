@@ -2,7 +2,7 @@
    api.set(p)    p = 0～1，目前時間進度
    api.hint(n)   手動提示：1 = 字數，2 = 第一個字
    api.reveal()  公布答案：招牌上的字重新出現、畫面完整打開 */
-import { byId, rng, shuffle, letterBoxes, themeById, dispName, sloganFor } from './data.js';
+import { byId, rng, shuffle, letterBoxes, themeById, dispName, sloganFor, emojiFor } from './data.js';
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const isWhite = c => /^#?f{3}(f{3})?$/i.test(String(c).replace('#', '')) || /^#?(f[a-f0-9]){3}$/i.test(String(c).replace('#', ''));
@@ -24,21 +24,33 @@ function hintBar(el, b, rg) {
   };
 }
 
-/* 照片＋塗字遮罩（百分比定位，跟著照片一起縮放） */
+/* 房間同步（Firebase）會把空陣列變成 null 或 {}，統一成陣列 */
+const masksOf = ph => Array.isArray(ph && ph.m) ? ph.m : (ph && ph.m && typeof ph.m === 'object' ? Object.values(ph.m) : []);
+
+/* 照片：出題圖（招牌上的字已抹成招牌底色）＋原圖（揭曉時淡入）。
+   pbox 負責裁切和比例，pin 是放大／模糊的對象，所以放大時不會跑出照片範圍 */
 function photoBox(frame, ph) {
   const box = document.createElement('div'); box.className = 'pbox';
-  box.style.aspectRatio = `${ph.w || 4} / ${ph.h || 3}`;
+  box.style.setProperty('--ar', ((ph.w || 4) / (ph.h || 3)).toFixed(4));
+  const pin = document.createElement('div'); pin.className = 'pin';
   const img = document.createElement('img');
   img.className = 'pic'; img.alt = ''; img.draggable = false; img.decoding = 'async';
-  img.src = ph.u;
-  box.appendChild(img);
-  for (const [x0, y0, x1, y1, c] of ph.m || []) {
+  img.src = ph.q || ph.u;
+  pin.appendChild(img);
+  if (ph.q) {
+    const o = document.createElement('img');
+    o.className = 'pic orig'; o.alt = ''; o.draggable = false; o.decoding = 'async'; o.loading = 'eager';
+    o.src = ph.u;
+    pin.appendChild(o);
+  }
+  for (const [x0, y0, x1, y1, c] of masksOf(ph)) {       // 編輯器做的題目：用色塊遮字
     const m = document.createElement('i'); m.className = 'mask';
     Object.assign(m.style, { left: x0 * 100 + '%', top: y0 * 100 + '%', width: (x1 - x0) * 100 + '%', height: (y1 - y0) * 100 + '%', background: c, color: c });
-    box.appendChild(m);
+    pin.appendChild(m);
   }
+  box.appendChild(pin);
   frame.appendChild(box);
-  return { box, img };
+  return { box, pin, img };
 }
 
 export function makeStage(el, q, opts = {}) {
@@ -46,10 +58,7 @@ export function makeStage(el, q, opts = {}) {
   el.innerHTML = '';
   el.className = 'stage t-' + q.t + (q.ph ? ' photo' : ' txt');
   const wrap = el.parentElement;
-  if (wrap && wrap.classList.contains('stage-wrap')) {     // 照片題：舞台跟著照片比例，不留黑邊
-    wrap.classList.toggle('ph', !!q.ph);
-    if (q.ph) wrap.style.setProperty('--ar', ((q.ph.w || 4) / (q.ph.h || 3)).toFixed(4));
-  }
+  if (wrap && wrap.classList.contains('stage-wrap')) wrap.classList.toggle('ph', !!q.ph);
   const r = rng(q.seed || 1);
   const onFlip = opts.onFlip || (() => {});
   const tcol = (themeById.get((b.th || [])[0]) || {}).col || '#FF8A3D';
@@ -58,19 +67,19 @@ export function makeStage(el, q, opts = {}) {
   if (q.ph) {
     const frame = document.createElement('div'); frame.className = 'frame';
     el.appendChild(frame);
-    const { box, img } = photoBox(frame, q.ph);
+    const { box, pin, img } = photoBox(frame, q.ph);
     const H = hintBar(el, b, rg);
     const auto = p => { if (p > 0.55) H.cat(); if (p > 0.8) H.count(); };
-    box.style.transformOrigin = `${(q.fx != null ? q.fx : 0.5) * 100}% ${(q.fy != null ? q.fy : 0.4) * 100}%`;
+    pin.style.transformOrigin = `${(q.fx != null ? q.fx : 0.5) * 100}% ${(q.fy != null ? q.fy : 0.4) * 100}%`;
     if (q.t === 'sign') {
       api = {
         set(p) {
           const k = Math.min(1, p / 0.3);
-          box.style.transform = `scale(${(1.35 - 0.35 * k).toFixed(4)})`;
-          box.style.filter = k < 1 ? `blur(${((1 - k) * 14).toFixed(1)}px)` : '';
+          pin.style.transform = `scale(${(1.6 - 0.6 * k).toFixed(4)})`;
+          pin.style.filter = k < 1 ? `blur(${((1 - k) * 12).toFixed(1)}px)` : '';
           auto(p);
         },
-        reveal() { box.style.transition = 'transform .5s, filter .5s'; box.style.transform = ''; box.style.filter = ''; frame.classList.add('revealed'); }
+        reveal() { pin.style.transition = 'transform .5s, filter .5s'; pin.style.transform = ''; pin.style.filter = ''; frame.classList.add('revealed'); }
       };
     } else if (q.t === 'tiles') {
       const grid = document.createElement('div'); grid.className = 'tiles';
@@ -80,7 +89,7 @@ export function makeStage(el, q, opts = {}) {
         const t = document.createElement('div'); t.className = 'tl'; t.style.setProperty('--c', tcol);
         t.innerHTML = '<span>?</span>'; grid.appendChild(t); tiles.push(t);
       }
-      frame.appendChild(grid);
+      box.appendChild(grid);
       let opened = 0;
       api = {
         set(p) { const n = Math.min(8, 1 + Math.floor(p / 0.9 * 7.999)); while (opened < n) { tiles[order[opened]].classList.add('open'); opened++; onFlip(); } auto(p); },
@@ -88,13 +97,13 @@ export function makeStage(el, q, opts = {}) {
       };
     } else {                                           // pixel：先畫照片和遮罩，再縮小放大變馬賽克
       const cv = document.createElement('canvas'); cv.className = 'pix';
-      frame.appendChild(cv);
-      box.classList.add('under');
+      box.appendChild(cv);
+      pin.classList.add('under');
       const small = document.createElement('canvas');
       const LV = [5, 7, 10, 14, 20, 28, 40, 58, 84];
       let lv = -1;
       const draw = (blocks, masks) => {
-        const W = frame.clientWidth || 320, Hh = frame.clientHeight || 240;
+        const W = box.clientWidth || 320, Hh = box.clientHeight || 240;
         const dpr = Math.min(2, window.devicePixelRatio || 1);
         if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(Hh * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(Hh * dpr); }
         const ctx = cv.getContext('2d');
@@ -106,7 +115,7 @@ export function makeStage(el, q, opts = {}) {
         const oc = off.getContext('2d');
         try {
           oc.drawImage(img, 0, 0, off.width, off.height);
-          if (masks) for (const [x0, y0, x1, y1, c] of q.ph.m || []) { oc.fillStyle = c; oc.fillRect(x0 * off.width, y0 * off.height, (x1 - x0) * off.width, (y1 - y0) * off.height); }
+          if (masks) for (const [x0, y0, x1, y1, c] of masksOf(q.ph)) { oc.fillStyle = c; oc.fillRect(x0 * off.width, y0 * off.height, (x1 - x0) * off.width, (y1 - y0) * off.height); }
           if (!blocks) { ctx.drawImage(off, dx, dy); return; }
           const sw = blocks, sh = Math.max(1, Math.round(blocks * dh / dw));
           small.width = sw; small.height = sh;
@@ -118,7 +127,7 @@ export function makeStage(el, q, opts = {}) {
       if (!img.complete) img.addEventListener('load', redraw, { once: true });
       api = {
         set(p) { const n = Math.min(LV.length - 1, Math.floor(p / 0.9 * LV.length)); if (n !== lv) { lv = n; redraw(); if (n > 0) onFlip(); } auto(p); },
-        reveal() { lv = LV.length; cv.style.transition = 'opacity .5s'; cv.style.opacity = '0'; box.classList.remove('under'); frame.classList.add('revealed'); }
+        reveal() { lv = LV.length; cv.style.transition = 'opacity .5s'; cv.style.opacity = '0'; pin.classList.remove('under'); frame.classList.add('revealed'); }
       };
     }
     api.hint = n => { if (n >= 1) H.count(); if (n >= 2) H.first(); };

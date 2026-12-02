@@ -1,5 +1,5 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor } from './data.js';
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
 import { judge, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { resolveQ } from './questions.js';
@@ -403,10 +403,11 @@ export function fillReveal(q, head, headCls, before, correct) {
   $('#rv-en').textContent = subName(b, rg);
   $('#rv-rare').textContent = rarityText(q, correct, before);
   const sl = sloganFor(b, rg);
-  $('#rv-fact').textContent = b.f ? '💡 ' + b.f : (sl && q.t !== 'slogan' ? '📺 「' + sl.replace(/\{\}/g, dispName(b, rg)) + '」' : '');
+  const ex = q.t === 'emoji' ? emojiEx(b, rg) : '';
+  $('#rv-fact').textContent = ex ? '🧩 ' + emojiFor(b, rg) + ' ＝ ' + ex : b.f ? '💡 ' + b.f : (sl && q.t !== 'slogan' ? '📺 「' + sl.replace(/\{\}/g, dispName(b, rg)) + '」' : '');
   const cr = $('#rv-credit');
   if (q.ph && (q.ph.a || q.ph.l || q.ph.d)) {
-    cr.innerHTML = '📷 ' + esc(q.ph.a || '') + (q.ph.l ? '・' + esc(q.ph.l) : '') + (q.ph.d ? `・<a href="${esc(q.ph.d)}" target="_blank" rel="noopener">${/wikimedia/.test(q.ph.d) ? 'Wikimedia Commons' : '來源'}</a>` : '') + (q.ph.m && q.ph.m.length ? '（出題時遮蓋了招牌文字）' : '');
+    cr.innerHTML = '📷 ' + esc(q.ph.a || '') + (q.ph.l ? '・' + esc(q.ph.l) : '') + (q.ph.d ? `・<a href="${esc(q.ph.d)}" target="_blank" rel="noopener">${/wikimedia/.test(q.ph.d) ? 'Wikimedia Commons' : '來源'}</a>` : '') + (q.ph.q || (q.ph.m && Object.keys(q.ph.m).length) ? '（出題時抹掉了招牌上的字）' : '');
   } else cr.innerHTML = '';
   const bad = $('#rv-bad');
   bad.hidden = !q.ph; bad.disabled = false; bad.textContent = '🚩 照片怪怪的';

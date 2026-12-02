@@ -29,6 +29,9 @@ export function sloganFor(b, rg) {
   if (rg === 'us') return b.su || (b.s && !CJK.test(b.s) ? b.s : null);
   return b.s || null;
 }
+/* Emoji 題：美國區用 eu（沒有就用 e；eu 是空字串＝美國區不出）。ex 是揭曉時的拆字解說 */
+export function emojiFor(b, rg) { return rg === 'us' && 'eu' in b ? b.eu : (b.e || ''); }
+export function emojiEx(b, rg) { return rg === 'us' && 'eu' in b ? (b.exu || '') : (b.ex || ''); }
 export const regionBrands = rg => brands.filter(b => b.rg.includes(rg));
 export const regionThemes = rg => THEMES.filter(t => !t.rg || t.rg.includes(rg));
 export function photosFor(bid, rg) { return photos.filter(p => p.b === bid && (p.rg || 'tw') === rg); }
@@ -39,7 +42,7 @@ export function canType(b, t, rg) {
   if (PHOTO_TYPES.includes(t)) return photosFor(b.id, rg).length > 0;
   if (t === 'pal') return !!(b.pal && b.c && b.c.length >= 2);
   if (t === 'slogan') return !!sloganFor(b, rg);
-  if (t === 'emoji') return !!b.e;
+  if (t === 'emoji') return !!emojiFor(b, rg);
   if (t === 'clue') return true;
   return false;
 }

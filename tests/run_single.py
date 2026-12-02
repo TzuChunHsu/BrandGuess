@@ -1,8 +1,8 @@
-"""Single player: home with region switch and mode cards, every mode (masked storefront photos,
+"""Single player: home with region switch and mode cards, every mode (storefront photos with the sign text erased,
 tiles, pixel, palette, slogan, emoji, clue, mix), wrong / close / correct answers, hints, skip,
-reveal (text masks fade out) + credits, results with stars, collection, unlocks, daily challenge per
+reveal (original photo fades in) + credits, results with stars, collection, unlocks, daily challenge per
 region with share grid and leaderboard, survival, sprint, settings and easy-mode suggestions."""
-import os, sys, time
+import os, sys, time, re
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "harness.py"), encoding="utf-8").read())
 
 def dismiss(pg):
@@ -34,7 +34,9 @@ with sync_playwright() as p:
         q = pg.evaluate("__bg.G.q")
         if i == 0:
             check("sign question uses a local photo", q.get("ph") and q["ph"]["u"].startswith("img/tw/"), str(q.get("ph", {}).get("u")))
-            check("text masks drawn", pg.locator("#stage .mask").count() >= 1, str(pg.locator("#stage .mask").count()))
+            check("question shows the text-erased photo", (q["ph"].get("q") or "").endswith("-q.jpg") and pg.evaluate("document.querySelector('#stage .pic').getAttribute('src')") == q["ph"]["q"], str(q["ph"].get("q")))
+            box = pg.locator("#stage .pbox").bounding_box(); wrap = pg.locator("#stage-wrap").bounding_box()
+            check("photo fits its space (no letterbox bars)", abs(box["width"] / box["height"] - q["ph"]["w"] / q["ph"]["h"]) < 0.03 and box["width"] <= wrap["width"] + 1 and box["height"] <= wrap["height"] + 1, f'{box} {wrap}')
             time.sleep(0.2); shot(pg, "03-sign-start")
             time.sleep(6); shot(pg, "04-sign-6s")
         if i == 1:
@@ -48,7 +50,8 @@ with sync_playwright() as p:
         pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
         if i == 0:
             time.sleep(1.2); shot(pg, "05-sign-reveal")
-            check("masks fade on reveal", pg.locator("#stage .frame.revealed").count() == 1)
+            time.sleep(1.2)
+            check("original photo fades in on reveal", pg.evaluate("getComputedStyle(document.querySelector('#stage .orig')).opacity") == "1")
             check("photo credit shown", "Wikimedia Commons" in pg.inner_text("#rv-credit"), pg.inner_text("#rv-credit"))
         pg.click("#rv-next")
     pg.wait_for_selector("#s-result.active", timeout=8000); time.sleep(1.3)
@@ -66,9 +69,18 @@ with sync_playwright() as p:
         t = pg.evaluate("__bg.G.q.t")
         check(f"{mode} mode question type", t == mode or mode == "mix", t)
         guess(pg, answer_of(pg)); pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
+        if mode == "emoji": check("emoji reveal explains the pun", pg.inner_text("#rv-fact").startswith("🧩"), pg.inner_text("#rv-fact"))
         if mode == "tiles": time.sleep(0.8); shot(pg, "11-tiles-reveal")
         pg.evaluate("__bg.G && (__bg.G.items.length = __bg.G.i + 1)"); pg.click("#rv-next")
         pg.wait_for_selector("#s-result.active", timeout=8000)
+    # phone with the keyboard open: the photo shrinks to the space left, no black bars
+    pg.set_viewport_size({"width": 390, "height": 440}); pg.evaluate("window.dispatchEvent(new Event('resize'))")
+    pg.evaluate("__bg.startGame('theme', { mode: 'sign', theme: 'all' })"); wait_live(pg); time.sleep(1.5)
+    shot(pg, "12-keyboard-open")
+    box = pg.locator("#stage .pbox").bounding_box(); wrap = pg.locator("#stage-wrap").bounding_box(); ph = pg.evaluate("__bg.G.q.ph")
+    check("keyboard-open photo keeps its shape inside the stage", abs(box["width"] / box["height"] - ph["w"] / ph["h"]) < 0.03 and box["height"] <= wrap["height"] + 1 and box["height"] > 80, f'{box} {wrap}')
+    pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary"); time.sleep(0.4)
+    pg.set_viewport_size({"width": 390, "height": 844})
     # US region
     pg.click("#res-again") if False else None
     pg.goto(URL); pg.wait_for_function("window.__bg"); pg.click("#rg-switch [data-rg=us]"); time.sleep(0.3)
@@ -82,7 +94,9 @@ with sync_playwright() as p:
     en = pg.evaluate(f"__bg.byId.get('{bid}').en")
     guess(pg, en); pg.wait_for_selector("#reveal:not([hidden])")
     time.sleep(1); shot(pg, "13-us-reveal")
-    check("US reveal shows English name", pg.inner_text("#rv-name").strip().lower() == en.lower(), pg.inner_text("#rv-name"))
+    nm = pg.evaluate(f"__bg.byId.get('{bid}').n")
+    want = nm if not re.search(r"[\u4e00-\u9fff]", nm) else en
+    check("US reveal shows English name", pg.inner_text("#rv-name").strip().lower() == want.lower() and not re.search(r"[\u4e00-\u9fff]", pg.inner_text("#rv-name")), pg.inner_text("#rv-name"))
     pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary"); time.sleep(0.5)
     # daily US
     pg.evaluate("__bg.MP && 0"); pg.goto(URL); pg.wait_for_function("window.__bg")

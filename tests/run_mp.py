@@ -38,7 +38,7 @@ with sync_playwright() as p:
         ans = cur_answer(h)
         if i == 0:
             q0 = cur_q(h)
-            check("room plays masked storefront photos", q0["t"] == "sign" and q0["ph"]["u"].startswith("img/tw/") and len(q0["ph"]["m"]) >= 1, str(q0.get("ph", {}).get("u")))
+            check("room plays masked storefront photos", q0["t"] == "sign" and q0["ph"]["u"].startswith("img/tw/") and q0["ph"]["q"].endswith("-q.jpg"), str(q0.get("ph", {}).get("u")))
             time.sleep(3); shot(a, "21-mp-q")
         # host right fast; A wrong then close-ish then right; Z: wrong then nothing
         guess(h, ans); time.sleep(0.4)
