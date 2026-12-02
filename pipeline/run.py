@@ -43,16 +43,22 @@ def api(params):
     return {}
 
 
-def get(url):
-    for i in range(5):
+T0 = time.time()
+
+
+def get(url, tries=5):
+    for i in range(tries):
         try:
             r = requests.get(url, headers=UA, timeout=60)
             if r.status_code == 200:
                 return r.content
             print('get', r.status_code, url)
+            if r.status_code in (404, 403, 410):
+                return None
         except Exception as e:
             print('get error', e)
-        time.sleep(4 * (i + 1))
+        if i + 1 < tries:
+            time.sleep(4 * (i + 1))
     return None
 
 
@@ -75,7 +81,7 @@ def openverse(q, kws, seen, want):
             r = requests.get(OV, params={'q': q, 'license_type': 'commercial,modification', 'page_size': 40,
                                          'mature': 'false', 'size': 'large,medium'}, headers=UA, timeout=40)
             if r.status_code == 429:
-                print('openverse 429, wait'); time.sleep(30 * (i + 1)); continue
+                print('openverse 429, wait', flush=True); time.sleep(20 * (i + 1)); continue
             if r.status_code != 200:
                 print('openverse', r.status_code, q); return out
             res = r.json().get('results', [])
@@ -102,8 +108,13 @@ def openverse(q, kws, seen, want):
         lic = x.get('license', '')
         if lic not in ('by', 'by-sa', 'cc0', 'pdm'):
             continue
+        src = (x.get('source') or x.get('provider') or '').lower()
+        if 'wikimedia' in src:                # Commons 已經直接搜過了
+            continue
+        url = x.get('url') or ''
+        thumb = re.sub(r'_[a-z]\.jpg$', '.jpg', url).replace('.jpg', '_n.jpg') if 'staticflickr.com' in url else (x.get('thumbnail') or url)
         lname = {'cc0': 'CC0', 'pdm': 'Public domain'}.get(lic, f"CC {lic.upper()} {x.get('license_version') or ''}".strip())
-        out.append({'title': t[:120], 'src': 'ov', 'ovid': x['id'], 'thumb': x.get('thumbnail') or x.get('url'), 'url': x.get('url'),
+        out.append({'title': t[:120], 'src': 'ov', 'ovid': x['id'], 'thumb': thumb, 'url': url,
                     'w': w, 'h': h, 'artist': (x.get('creator') or '')[:100], 'license': lname,
                     'desc': x.get('foreign_landing_url') or '', 'provider': x.get('source') or x.get('provider') or ''})
         if len(out) >= want:
@@ -154,7 +165,7 @@ def candidates():
             if len(picked) >= per:
                 break
             time.sleep(0.4)
-        for q in b.get('ov', []):              # 再到 Openverse 找（Flickr 等）
+        for q in (b.get('ov', []) if time.time() - T0 < REQ.get('ovbudget', 80) * 60 else []):   # 再到 Openverse 找（Flickr 等）
             if len(picked) >= per + REQ.get('ovper', 4):
                 break
             picked += openverse(q, kws, seen, per + REQ.get('ovper', 4) - len(picked))
@@ -163,7 +174,7 @@ def candidates():
             c['i'] = i
         json.dump(picked, open(f"{OUT}/cand/{b['id']}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         rows.append((b, picked))
-        print(b['id'], len(picked))
+        print(b['id'], len(picked), sum(1 for c in picked if c.get('src') == 'ov'), int(time.time() - T0), flush=True)
     # contact sheets: N brands per sheet, one row each, numbered thumbnails
     TW, TH, LW = 220, 165, 150
     n = REQ.get('sheet', 5)
@@ -179,7 +190,9 @@ def candidates():
             d.text((6, y + 44), b.get('label', '')[:8], fill='#444', font=f1)
             d.text((6, y + 80), f"{len(picked)} 張", fill='#888', font=f1)
             for i, c in enumerate(picked):
-                raw = get(c['thumb'])
+                if time.time() - T0 > REQ.get('budget', 150) * 60:
+                    break
+                raw = get(c['thumb'], tries=2)
                 if not raw:
                     continue
                 try:

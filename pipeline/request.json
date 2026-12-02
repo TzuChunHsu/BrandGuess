@@ -1,7 +1,7 @@
 {
 "phase": "candidates",
 "per": 6,
-"ovper": 6,
+"ovper": 5,
 "sheet": 5,
 "exclude": [
 "File:Hi-Life Taipei Gangcheng Store 20140816.jpg",
@@ -162,8 +162,7 @@
 ],
 "ov": [
 "7-Eleven Taiwan",
-"7-ELEVEN",
-"7-Eleven Taipei"
+"7-ELEVEN"
 ],
 "have": 2
 },
@@ -194,8 +193,7 @@
 ],
 "ov": [
 "7-Eleven store",
-"7-Eleven storefront",
-"7-Eleven"
+"7-Eleven storefront"
 ],
 "have": 2
 },
@@ -221,8 +219,7 @@
 ],
 "ov": [
 "FamilyMart Taiwan",
-"全家",
-"FamilyMart Taipei"
+"全家"
 ],
 "have": 1
 },
@@ -247,8 +244,7 @@
 ],
 "ov": [
 "Hi-Life Taiwan",
-"萊爾富",
-"Hi-Life Taipei"
+"萊爾富"
 ],
 "have": 1
 },
@@ -275,8 +271,7 @@
 ],
 "ov": [
 "OK mart Taiwan",
-"OK 超商",
-"OK mart Taipei"
+"OK 超商"
 ],
 "have": 1
 },
@@ -301,8 +296,7 @@
 ],
 "ov": [
 "PX Mart Taiwan",
-"全聯",
-"PX Mart Taipei"
+"全聯"
 ],
 "have": 1
 },
@@ -324,8 +318,7 @@
 ],
 "ov": [
 "Carrefour Taiwan",
-"家樂福",
-"Carrefour Taipei"
+"家樂福"
 ],
 "have": 1
 },
@@ -350,8 +343,7 @@
 ],
 "ov": [
 "Costco Taiwan",
-"好市多",
-"Costco Taipei"
+"好市多"
 ],
 "have": 1
 },
@@ -376,8 +368,7 @@
 ],
 "ov": [
 "Costco store",
-"Costco storefront",
-"Costco"
+"Costco storefront"
 ],
 "have": 1
 },
@@ -401,8 +392,7 @@
 ],
 "ov": [
 "RT-Mart Taiwan",
-"大潤發",
-"RT-Mart Taipei"
+"大潤發"
 ],
 "have": 1
 },
@@ -425,8 +415,7 @@
 ],
 "ov": [
 "Simple Mart Taiwan",
-"美廉社",
-"Simple Mart Taipei"
+"美廉社"
 ],
 "have": 1
 },
@@ -448,8 +437,7 @@
 ],
 "ov": [
 "Xiaobei Taiwan",
-"小北百貨",
-"Xiaobei Taipei"
+"小北百貨"
 ],
 "have": 0
 },
@@ -473,8 +461,7 @@
 ],
 "ov": [
 "a.mart Taiwan",
-"愛買",
-"a.mart Taipei"
+"愛買"
 ],
 "have": 0
 },
@@ -499,8 +486,7 @@
 ],
 "ov": [
 "50 Lan Taiwan",
-"50嵐",
-"50 Lan Taipei"
+"50嵐"
 ],
 "have": 1
 },
@@ -524,8 +510,7 @@
 ],
 "ov": [
 "Ching Shin Taiwan",
-"清心福全",
-"Ching Shin Taipei"
+"清心福全"
 ],
 "have": 1
 },
@@ -548,8 +533,7 @@
 ],
 "ov": [
 "Milksha Taiwan",
-"迷客夏",
-"Milksha Taipei"
+"迷客夏"
 ],
 "have": 1
 },
@@ -574,8 +558,7 @@
 ],
 "ov": [
 "Kebuke Taiwan",
-"可不可熟成紅茶",
-"Kebuke Taipei"
+"可不可熟成紅茶"
 ],
 "have": 1
 },
@@ -601,8 +584,7 @@
 ],
 "ov": [
 "CoCo Taiwan",
-"CoCo都可",
-"CoCo Taipei"
+"CoCo都可"
 ],
 "have": 1
 },
@@ -625,8 +607,7 @@
 ],
 "ov": [
 "Dayungs Taiwan",
-"大苑子",
-"Dayungs Taipei"
+"大苑子"
 ],
 "have": 0
 },
@@ -649,8 +630,7 @@
 ],
 "ov": [
 "Truedan Taiwan",
-"珍煮丹",
-"Truedan Taipei"
+"珍煮丹"
 ],
 "have": 1
 },
@@ -673,8 +653,7 @@
 ],
 "ov": [
 "Oolong Tea Project Taiwan",
-"得正",
-"Oolong Tea Project Taipei"
+"得正"
 ],
 "have": 0
 },
@@ -697,8 +676,7 @@
 ],
 "ov": [
 "TP TEA Taiwan",
-"茶湯會",
-"TP TEA Taipei"
+"茶湯會"
 ],
 "have": 0
 },
@@ -722,8 +700,7 @@
 ],
 "ov": [
 "Chun Shui Tang Taiwan",
-"春水堂",
-"Chun Shui Tang Taipei"
+"春水堂"
 ],
 "have": 1
 },
@@ -746,8 +723,7 @@
 ],
 "ov": [
 "Gong Cha Taiwan",
-"貢茶",
-"Gong Cha Taipei"
+"貢茶"
 ],
 "have": 1
 },
@@ -770,8 +746,7 @@
 ],
 "ov": [
 "Chatime Taiwan",
-"日出茶太",
-"Chatime Taipei"
+"日出茶太"
 ],
 "have": 1
 },
@@ -796,8 +771,7 @@
 ],
 "ov": [
 "Yi Fang Taiwan",
-"一芳",
-"Yi Fang Taipei"
+"一芳"
 ],
 "have": 0
 },
@@ -821,8 +795,7 @@
 ],
 "ov": [
 "Macu Taiwan",
-"麻古茶坊",
-"Macu Taipei"
+"麻古茶坊"
 ],
 "have": 1
 },
@@ -845,8 +818,7 @@
 ],
 "ov": [
 "Guiji Taiwan",
-"龜記",
-"Guiji Taipei"
+"龜記"
 ],
 "have": 0
 },
@@ -870,8 +842,7 @@
 ],
 "ov": [
 "WooTea Taiwan",
-"五桐號",
-"WooTea Taipei"
+"五桐號"
 ],
 "have": 0
 },
@@ -896,8 +867,7 @@
 ],
 "ov": [
 "Ten Ren Taiwan",
-"天仁茗茶",
-"Ten Ren Taipei"
+"天仁茗茶"
 ],
 "have": 1
 },
@@ -920,8 +890,7 @@
 ],
 "ov": [
 "Nap 5 Minutes Taiwan",
-"再睡5分鐘",
-"Nap 5 Minutes Taipei"
+"再睡5分鐘"
 ],
 "have": 0
 },
@@ -943,8 +912,7 @@
 ],
 "ov": [
 "Tea Magic Hand Taiwan",
-"茶之魔手",
-"Tea Magic Hand Taipei"
+"茶之魔手"
 ],
 "have": 0
 },
@@ -966,8 +934,7 @@
 ],
 "ov": [
 "Presotea Taiwan",
-"鮮茶道",
-"Presotea Taipei"
+"鮮茶道"
 ],
 "have": 0
 },
@@ -992,8 +959,7 @@
 ],
 "ov": [
 "Don't Yell At Me Taiwan",
-"不要對我尖叫",
-"Don't Yell At Me Taipei"
+"不要對我尖叫"
 ],
 "have": 0
 },
@@ -1022,8 +988,7 @@
 ],
 "ov": [
 "McDonald's Taiwan",
-"麥當勞",
-"McDonald's Taipei"
+"麥當勞"
 ],
 "have": 2
 },
@@ -1052,8 +1017,7 @@
 ],
 "ov": [
 "McDonald's store",
-"McDonald's storefront",
-"McDonald's"
+"McDonald's storefront"
 ],
 "have": 2
 },
@@ -1078,8 +1042,7 @@
 ],
 "ov": [
 "KFC Taiwan",
-"肯德基",
-"KFC Taipei"
+"肯德基"
 ],
 "have": 2
 },
@@ -1104,8 +1067,7 @@
 ],
 "ov": [
 "KFC store",
-"KFC storefront",
-"KFC"
+"KFC storefront"
 ],
 "have": 2
 },
@@ -1131,8 +1093,7 @@
 ],
 "ov": [
 "MOS Burger Taiwan",
-"摩斯漢堡",
-"MOS Burger Taipei"
+"摩斯漢堡"
 ],
 "have": 1
 },
@@ -1156,8 +1117,7 @@
 ],
 "ov": [
 "Burger King Taiwan",
-"漢堡王",
-"Burger King Taipei"
+"漢堡王"
 ],
 "have": 2
 },
@@ -1181,8 +1141,7 @@
 ],
 "ov": [
 "Burger King store",
-"Burger King storefront",
-"Burger King"
+"Burger King storefront"
 ],
 "have": 2
 },
@@ -1205,8 +1164,7 @@
 ],
 "ov": [
 "TKK Fried Chicken Taiwan",
-"頂呱呱",
-"TKK Fried Chicken Taipei"
+"頂呱呱"
 ],
 "have": 0
 },
@@ -1229,8 +1187,7 @@
 ],
 "ov": [
 "Pizza Hut Taiwan",
-"必勝客",
-"Pizza Hut Taipei"
+"必勝客"
 ],
 "have": 1
 },
@@ -1253,8 +1210,7 @@
 ],
 "ov": [
 "Pizza Hut store",
-"Pizza Hut storefront",
-"Pizza Hut"
+"Pizza Hut storefront"
 ],
 "have": 1
 },
@@ -1278,8 +1234,7 @@
 ],
 "ov": [
 "Domino's Taiwan",
-"達美樂",
-"Domino's Taipei"
+"達美樂"
 ],
 "have": 2
 },
@@ -1303,8 +1258,7 @@
 ],
 "ov": [
 "Domino's store",
-"Domino's storefront",
-"Domino's"
+"Domino's storefront"
 ],
 "have": 2
 },
@@ -1328,8 +1282,7 @@
 ],
 "ov": [
 "Subway Taiwan",
-"Subway",
-"Subway Taipei"
+"Subway"
 ],
 "have": 1
 },
@@ -1353,8 +1306,7 @@
 ],
 "ov": [
 "Subway store",
-"Subway storefront",
-"Subway"
+"Subway storefront"
 ],
 "have": 1
 },
@@ -1377,8 +1329,7 @@
 ],
 "ov": [
 "Din Tai Fung Taiwan",
-"鼎泰豐",
-"Din Tai Fung Taipei"
+"鼎泰豐"
 ],
 "have": 0
 },
@@ -1402,8 +1353,7 @@
 ],
 "ov": [
 "Bafang Dumpling Taiwan",
-"八方雲集",
-"Bafang Dumpling Taipei"
+"八方雲集"
 ],
 "have": 0
 },
@@ -1426,8 +1376,7 @@
 ],
 "ov": [
 "Sihai Youlong Taiwan",
-"四海遊龍",
-"Sihai Youlong Taipei"
+"四海遊龍"
 ],
 "have": 0
 },
@@ -1450,8 +1399,7 @@
 ],
 "ov": [
 "Sushi Express Taiwan",
-"爭鮮",
-"Sushi Express Taipei"
+"爭鮮"
 ],
 "have": 1
 },
@@ -1475,8 +1423,7 @@
 ],
 "ov": [
 "Thai Town Taiwan",
-"瓦城",
-"Thai Town Taipei"
+"瓦城"
 ],
 "have": 0
 },
@@ -1500,8 +1447,7 @@
 ],
 "ov": [
 "Saizeriya Taiwan",
-"薩莉亞",
-"Saizeriya Taipei"
+"薩莉亞"
 ],
 "have": 0
 },
@@ -1523,8 +1469,7 @@
 ],
 "ov": [
 "Yoshinoya Taiwan",
-"吉野家",
-"Yoshinoya Taipei"
+"吉野家"
 ],
 "have": 1
 },
@@ -1549,8 +1494,7 @@
 ],
 "ov": [
 "Sukiya Taiwan",
-"すき家",
-"Sukiya Taipei"
+"すき家"
 ],
 "have": 1
 },
@@ -1574,8 +1518,7 @@
 ],
 "ov": [
 "Ichiran Taiwan",
-"一蘭拉麵",
-"Ichiran Taipei"
+"一蘭拉麵"
 ],
 "have": 0
 },
@@ -1598,8 +1541,7 @@
 ],
 "ov": [
 "Mei Er Mei Taiwan",
-"美而美",
-"Mei Er Mei Taipei"
+"美而美"
 ],
 "have": 0
 },
@@ -1622,8 +1564,7 @@
 ],
 "ov": [
 "MWD Taiwan",
-"麥味登",
-"MWD Taipei"
+"麥味登"
 ],
 "have": 0
 },
@@ -1647,8 +1588,7 @@
 ],
 "ov": [
 "Laya Burger Taiwan",
-"拉亞漢堡",
-"Laya Burger Taipei"
+"拉亞漢堡"
 ],
 "have": 1
 },
@@ -1672,8 +1612,7 @@
 ],
 "ov": [
 "Q Burger Taiwan",
-"Q Burger",
-"Q Burger Taipei"
+"Q Burger"
 ],
 "have": 1
 },
@@ -1695,8 +1634,7 @@
 ],
 "ov": [
 "Hong Ye Burger Taiwan",
-"弘爺漢堡",
-"Hong Ye Burger Taipei"
+"弘爺漢堡"
 ],
 "have": 0
 },
@@ -1720,8 +1658,7 @@
 ],
 "ov": [
 "Formosa Chang Taiwan",
-"鬍鬚張",
-"Formosa Chang Taipei"
+"鬍鬚張"
 ],
 "have": 1
 },
@@ -1743,8 +1680,7 @@
 ],
 "ov": [
 "Dan Dan Burger Taiwan",
-"丹丹漢堡",
-"Dan Dan Burger Taipei"
+"丹丹漢堡"
 ],
 "have": 0
 },
@@ -1767,8 +1703,7 @@
 ],
 "ov": [
 "Jiguang Taiwan",
-"繼光香香雞",
-"Jiguang Taipei"
+"繼光香香雞"
 ],
 "have": 0
 },
@@ -1791,8 +1726,7 @@
 ],
 "ov": [
 "Eatogether Taiwan",
-"饗食天堂",
-"Eatogether Taipei"
+"饗食天堂"
 ],
 "have": 0
 },
@@ -1816,8 +1750,7 @@
 ],
 "ov": [
 "Haidilao Taiwan",
-"海底撈",
-"Haidilao Taipei"
+"海底撈"
 ],
 "have": 0
 },
@@ -1840,8 +1773,7 @@
 ],
 "ov": [
 "Shi Er Guo Taiwan",
-"石二鍋",
-"Shi Er Guo Taipei"
+"石二鍋"
 ],
 "have": 0
 },
@@ -1866,8 +1798,7 @@
 ],
 "ov": [
 "Kura Sushi Taiwan",
-"藏壽司",
-"Kura Sushi Taipei"
+"藏壽司"
 ],
 "have": 0
 },
@@ -1890,8 +1821,7 @@
 ],
 "ov": [
 "Tim Ho Wan Taiwan",
-"添好運",
-"Tim Ho Wan Taipei"
+"添好運"
 ],
 "have": 0
 },
@@ -1916,8 +1846,7 @@
 ],
 "ov": [
 "Starbucks Taiwan",
-"星巴克",
-"Starbucks Taipei"
+"星巴克"
 ],
 "have": 2
 },
@@ -1942,8 +1871,7 @@
 ],
 "ov": [
 "Starbucks store",
-"Starbucks storefront",
-"Starbucks"
+"Starbucks storefront"
 ],
 "have": 2
 },
@@ -1967,8 +1895,7 @@
 ],
 "ov": [
 "Louisa Coffee Taiwan",
-"路易莎",
-"Louisa Coffee Taipei"
+"路易莎"
 ],
 "have": 1
 },
@@ -1993,8 +1920,7 @@
 ],
 "ov": [
 "cama cafe Taiwan",
-"cama café",
-"cama cafe Taipei"
+"cama café"
 ],
 "have": 1
 },
@@ -2021,8 +1947,7 @@
 ],
 "ov": [
 "85C Bakery Cafe Taiwan",
-"85度C",
-"85C Bakery Cafe Taipei"
+"85度C"
 ],
 "have": 1
 },
@@ -2047,8 +1972,7 @@
 ],
 "ov": [
 "Mr. Brown Coffee Taiwan",
-"伯朗咖啡",
-"Mr. Brown Coffee Taipei"
+"伯朗咖啡"
 ],
 "have": 1
 },
@@ -2072,8 +1996,7 @@
 ],
 "ov": [
 "Dante Coffee Taiwan",
-"丹堤咖啡",
-"Dante Coffee Taipei"
+"丹堤咖啡"
 ],
 "have": 1
 },
@@ -2098,8 +2021,7 @@
 ],
 "ov": [
 "Mister Donut Taiwan",
-"Mister Donut",
-"Mister Donut Taipei"
+"Mister Donut"
 ],
 "have": 1
 },
@@ -2123,8 +2045,7 @@
 ],
 "ov": [
 "City Cafe Taiwan",
-"CITY CAFE",
-"City Cafe Taipei"
+"CITY CAFE"
 ],
 "have": 0
 },
@@ -2149,8 +2070,7 @@
 ],
 "ov": [
 "Let's Cafe Taiwan",
-"Let's Café",
-"Let's Cafe Taipei"
+"Let's Café"
 ],
 "have": 0
 },
@@ -2174,8 +2094,7 @@
 ],
 "ov": [
 "Yannick Taiwan",
-"亞尼克",
-"Yannick Taipei"
+"亞尼克"
 ],
 "have": 0
 },
@@ -2198,8 +2117,7 @@
 ],
 "ov": [
 "Watsons Taiwan",
-"屈臣氏",
-"Watsons Taipei"
+"屈臣氏"
 ],
 "have": 1
 },
@@ -2221,8 +2139,7 @@
 ],
 "ov": [
 "Cosmed Taiwan",
-"康是美",
-"Cosmed Taipei"
+"康是美"
 ],
 "have": 1
 },
@@ -2245,8 +2162,7 @@
 ],
 "ov": [
 "POYA Taiwan",
-"寶雅",
-"POYA Taipei"
+"寶雅"
 ],
 "have": 1
 },
@@ -2269,8 +2185,7 @@
 ],
 "ov": [
 "DAISO Taiwan",
-"大創",
-"DAISO Taipei"
+"大創"
 ],
 "have": 1
 },
@@ -2293,8 +2208,7 @@
 ],
 "ov": [
 "DAISO store",
-"DAISO storefront",
-"DAISO"
+"DAISO storefront"
 ],
 "have": 1
 },
@@ -2317,8 +2231,7 @@
 ],
 "ov": [
 "MUJI Taiwan",
-"無印良品",
-"MUJI Taipei"
+"無印良品"
 ],
 "have": 0
 },
@@ -2341,8 +2254,7 @@
 ],
 "ov": [
 "MUJI store",
-"MUJI storefront",
-"MUJI"
+"MUJI storefront"
 ],
 "have": 0
 },
@@ -2366,8 +2278,7 @@
 ],
 "ov": [
 "Uniqlo Taiwan",
-"UNIQLO",
-"Uniqlo Taipei"
+"UNIQLO"
 ],
 "have": 1
 },
@@ -2391,8 +2302,7 @@
 ],
 "ov": [
 "Uniqlo store",
-"Uniqlo storefront",
-"Uniqlo"
+"Uniqlo storefront"
 ],
 "have": 1
 },
@@ -2416,8 +2326,7 @@
 ],
 "ov": [
 "IKEA Taiwan",
-"IKEA",
-"IKEA Taipei"
+"IKEA"
 ],
 "have": 2
 },
@@ -2441,8 +2350,7 @@
 ],
 "ov": [
 "IKEA store",
-"IKEA storefront",
-"IKEA"
+"IKEA storefront"
 ],
 "have": 2
 },
@@ -2465,8 +2373,7 @@
 ],
 "ov": [
 "NITORI Taiwan",
-"宜得利",
-"NITORI Taipei"
+"宜得利"
 ],
 "have": 1
 },
@@ -2490,8 +2397,7 @@
 ],
 "ov": [
 "Eslite Taiwan",
-"誠品",
-"Eslite Taipei"
+"誠品"
 ],
 "have": 1
 },
@@ -2514,8 +2420,7 @@
 ],
 "ov": [
 "Test Rite Taiwan",
-"特力屋",
-"Test Rite Taipei"
+"特力屋"
 ],
 "have": 1
 },
@@ -2537,8 +2442,7 @@
 ],
 "ov": [
 "Great Tree Pharmacy Taiwan",
-"大樹藥局",
-"Great Tree Pharmacy Taipei"
+"大樹藥局"
 ],
 "have": 0
 },
@@ -2561,8 +2465,7 @@
 ],
 "ov": [
 "Xing Yi Taiwan",
-"杏一",
-"Xing Yi Taipei"
+"杏一"
 ],
 "have": 0
 },
@@ -2585,8 +2488,7 @@
 ],
 "ov": [
 "Formosa Optical Taiwan",
-"寶島眼鏡",
-"Formosa Optical Taipei"
+"寶島眼鏡"
 ],
 "have": 0
 },
@@ -2615,8 +2517,7 @@
 ],
 "ov": [
 "Don Quijote Taiwan",
-"唐吉訶德",
-"Don Quijote Taipei"
+"唐吉訶德"
 ],
 "have": 0
 },
@@ -2639,8 +2540,7 @@
 ],
 "ov": [
 "Sephora Taiwan",
-"Sephora",
-"Sephora Taipei"
+"Sephora"
 ],
 "have": 1
 },
@@ -2663,8 +2563,7 @@
 ],
 "ov": [
 "Sephora store",
-"Sephora storefront",
-"Sephora"
+"Sephora storefront"
 ],
 "have": 1
 },
@@ -2687,8 +2586,7 @@
 ],
 "ov": [
 "Kobayashi Optical Taiwan",
-"小林眼鏡",
-"Kobayashi Optical Taipei"
+"小林眼鏡"
 ],
 "have": 0
 },
@@ -2712,8 +2610,7 @@
 ],
 "ov": [
 "Xiaomi Taiwan",
-"小米",
-"Xiaomi Taipei"
+"小米"
 ],
 "have": 0
 },
@@ -2737,8 +2634,7 @@
 ],
 "ov": [
 "Tsann Kuen Taiwan",
-"燦坤",
-"Tsann Kuen Taipei"
+"燦坤"
 ],
 "have": 1
 },
@@ -2762,8 +2658,7 @@
 ],
 "ov": [
 "E-Life Mall Taiwan",
-"全國電子",
-"E-Life Mall Taipei"
+"全國電子"
 ],
 "have": 1
 },
@@ -2789,8 +2684,7 @@
 ],
 "ov": [
 "Cathay United Bank Taiwan",
-"國泰世華",
-"Cathay United Bank Taipei"
+"國泰世華"
 ],
 "have": 1
 },
@@ -2816,8 +2710,7 @@
 ],
 "ov": [
 "CTBC Bank Taiwan",
-"中國信託",
-"CTBC Bank Taipei"
+"中國信託"
 ],
 "have": 1
 },
@@ -2842,8 +2735,7 @@
 ],
 "ov": [
 "E.SUN Bank Taiwan",
-"玉山銀行",
-"E.SUN Bank Taipei"
+"玉山銀行"
 ],
 "have": 1
 },
@@ -2866,8 +2758,7 @@
 ],
 "ov": [
 "Taishin Bank Taiwan",
-"台新銀行",
-"Taishin Bank Taipei"
+"台新銀行"
 ],
 "have": 0
 },
@@ -2893,8 +2784,7 @@
 ],
 "ov": [
 "Fubon Taiwan",
-"富邦",
-"Fubon Taipei"
+"富邦"
 ],
 "have": 1
 },
@@ -2919,8 +2809,7 @@
 ],
 "ov": [
 "Bank of Taiwan Taiwan",
-"臺灣銀行",
-"Bank of Taiwan Taipei"
+"臺灣銀行"
 ],
 "have": 1
 },
@@ -2945,8 +2834,7 @@
 ],
 "ov": [
 "Chunghwa Post Taiwan",
-"中華郵政",
-"Chunghwa Post Taipei"
+"中華郵政"
 ],
 "have": 1
 },
@@ -2970,8 +2858,7 @@
 ],
 "ov": [
 "Chunghwa Telecom Taiwan",
-"中華電信",
-"Chunghwa Telecom Taipei"
+"中華電信"
 ],
 "have": 0
 },
@@ -2997,8 +2884,7 @@
 ],
 "ov": [
 "Taiwan Mobile Taiwan",
-"台灣大哥大",
-"Taiwan Mobile Taipei"
+"台灣大哥大"
 ],
 "have": 1
 },
@@ -3023,8 +2909,7 @@
 ],
 "ov": [
 "FarEasTone Taiwan",
-"遠傳電信",
-"FarEasTone Taipei"
+"遠傳電信"
 ],
 "have": 1
 },
@@ -3049,8 +2934,7 @@
 ],
 "ov": [
 "Asia Pacific Telecom Taiwan",
-"亞太電信",
-"Asia Pacific Telecom Taipei"
+"亞太電信"
 ],
 "have": 0
 },
@@ -3074,8 +2958,7 @@
 ],
 "ov": [
 "Taiwan Cooperative Bank Taiwan",
-"合作金庫",
-"Taiwan Cooperative Bank Taipei"
+"合作金庫"
 ],
 "have": 0
 },
@@ -3098,8 +2981,7 @@
 ],
 "ov": [
 "Gogoro Taiwan",
-"Gogoro",
-"Gogoro Taipei"
+"Gogoro"
 ],
 "have": 1
 },
@@ -3124,8 +3006,7 @@
 ],
 "ov": [
 "CPC Corporation Taiwan",
-"台灣中油",
-"CPC Corporation Taipei"
+"台灣中油"
 ],
 "have": 1
 },
@@ -3149,8 +3030,7 @@
 ],
 "ov": [
 "Formosa Petrochemical Taiwan",
-"台塑石化",
-"Formosa Petrochemical Taipei"
+"台塑石化"
 ],
 "have": 0
 },
@@ -3174,8 +3054,7 @@
 ],
 "ov": [
 "Giant Taiwan",
-"捷安特",
-"Giant Taipei"
+"捷安特"
 ],
 "have": 1
 },
@@ -3199,8 +3078,7 @@
 ],
 "ov": [
 "Nike Taiwan",
-"Nike",
-"Nike Taipei"
+"Nike"
 ],
 "have": 0
 },
@@ -3224,8 +3102,7 @@
 ],
 "ov": [
 "Nike store",
-"Nike storefront",
-"Nike"
+"Nike storefront"
 ],
 "have": 0
 },
@@ -3249,8 +3126,7 @@
 ],
 "ov": [
 "Adidas Taiwan",
-"adidas",
-"Adidas Taipei"
+"adidas"
 ],
 "have": 0
 },
@@ -3274,8 +3150,7 @@
 ],
 "ov": [
 "Adidas store",
-"Adidas storefront",
-"Adidas"
+"Adidas storefront"
 ],
 "have": 0
 },
@@ -3298,8 +3173,7 @@
 ],
 "ov": [
 "Puma Taiwan",
-"PUMA",
-"Puma Taipei"
+"PUMA"
 ],
 "have": 0
 },
@@ -3322,8 +3196,7 @@
 ],
 "ov": [
 "Converse Taiwan",
-"Converse",
-"Converse Taipei"
+"Converse"
 ],
 "have": 0
 },
@@ -3348,8 +3221,7 @@
 ],
 "ov": [
 "New Balance Taiwan",
-"New Balance",
-"New Balance Taipei"
+"New Balance"
 ],
 "have": 0
 },
@@ -3372,8 +3244,7 @@
 ],
 "ov": [
 "Lacoste Taiwan",
-"Lacoste",
-"Lacoste Taipei"
+"Lacoste"
 ],
 "have": 0
 },
@@ -3396,8 +3267,7 @@
 ],
 "ov": [
 "Sasa Taiwan",
-"莎莎",
-"Sasa Taipei"
+"莎莎"
 ],
 "have": 0
 },
@@ -3419,8 +3289,7 @@
 ],
 "ov": [
 "Songqing Taiwan",
-"松青超市",
-"Songqing Taipei"
+"松青超市"
 ],
 "have": 0
 },
@@ -3445,8 +3314,7 @@
 ],
 "ov": [
 "Walmart store",
-"Walmart storefront",
-"Walmart"
+"Walmart storefront"
 ],
 "have": 0
 },
@@ -3470,8 +3338,7 @@
 ],
 "ov": [
 "Target store",
-"Target storefront",
-"Target"
+"Target storefront"
 ],
 "have": 1
 },
@@ -3496,8 +3363,7 @@
 ],
 "ov": [
 "Whole Foods Market store",
-"Whole Foods Market storefront",
-"Whole Foods Market"
+"Whole Foods Market storefront"
 ],
 "have": 0
 },
@@ -3523,8 +3389,7 @@
 ],
 "ov": [
 "Trader Joe's store",
-"Trader Joe's storefront",
-"Trader Joe's"
+"Trader Joe's storefront"
 ],
 "have": 1
 },
@@ -3547,8 +3412,7 @@
 ],
 "ov": [
 "Kroger store",
-"Kroger storefront",
-"Kroger"
+"Kroger storefront"
 ],
 "have": 0
 },
@@ -3571,8 +3435,7 @@
 ],
 "ov": [
 "Safeway store",
-"Safeway storefront",
-"Safeway"
+"Safeway storefront"
 ],
 "have": 1
 },
@@ -3596,8 +3459,7 @@
 ],
 "ov": [
 "Dollar Tree store",
-"Dollar Tree storefront",
-"Dollar Tree"
+"Dollar Tree storefront"
 ],
 "have": 1
 },
@@ -3621,8 +3483,7 @@
 ],
 "ov": [
 "Dollar General store",
-"Dollar General storefront",
-"Dollar General"
+"Dollar General storefront"
 ],
 "have": 1
 },
@@ -3647,8 +3508,7 @@
 ],
 "ov": [
 "Wendy's store",
-"Wendy's storefront",
-"Wendy's"
+"Wendy's storefront"
 ],
 "have": 1
 },
@@ -3672,8 +3532,7 @@
 ],
 "ov": [
 "Taco Bell store",
-"Taco Bell storefront",
-"Taco Bell"
+"Taco Bell storefront"
 ],
 "have": 1
 },
@@ -3698,8 +3557,7 @@
 ],
 "ov": [
 "Chick-fil-A store",
-"Chick-fil-A storefront",
-"Chick-fil-A"
+"Chick-fil-A storefront"
 ],
 "have": 1
 },
@@ -3722,8 +3580,7 @@
 ],
 "ov": [
 "Chipotle Mexican Grill store",
-"Chipotle Mexican Grill storefront",
-"Chipotle Mexican Grill"
+"Chipotle Mexican Grill storefront"
 ],
 "have": 0
 },
@@ -3746,8 +3603,7 @@
 ],
 "ov": [
 "Popeyes store",
-"Popeyes storefront",
-"Popeyes"
+"Popeyes storefront"
 ],
 "have": 1
 },
@@ -3772,8 +3628,7 @@
 ],
 "ov": [
 "Papa John's store",
-"Papa John's storefront",
-"Papa John's"
+"Papa John's storefront"
 ],
 "have": 1
 },
@@ -3798,8 +3653,7 @@
 ],
 "ov": [
 "In-N-Out Burger store",
-"In-N-Out Burger storefront",
-"In-N-Out Burger"
+"In-N-Out Burger storefront"
 ],
 "have": 1
 },
@@ -3822,8 +3676,7 @@
 ],
 "ov": [
 "Shake Shack store",
-"Shake Shack storefront",
-"Shake Shack"
+"Shake Shack storefront"
 ],
 "have": 1
 },
@@ -3847,8 +3700,7 @@
 ],
 "ov": [
 "Five Guys store",
-"Five Guys storefront",
-"Five Guys"
+"Five Guys storefront"
 ],
 "have": 1
 },
@@ -3871,8 +3723,7 @@
 ],
 "ov": [
 "Arby's store",
-"Arby's storefront",
-"Arby's"
+"Arby's storefront"
 ],
 "have": 1
 },
@@ -3896,8 +3747,7 @@
 ],
 "ov": [
 "Sonic Drive-In store",
-"Sonic Drive-In storefront",
-"Sonic Drive-In"
+"Sonic Drive-In storefront"
 ],
 "have": 1
 },
@@ -3922,8 +3772,7 @@
 ],
 "ov": [
 "Panda Express store",
-"Panda Express storefront",
-"Panda Express"
+"Panda Express storefront"
 ],
 "have": 1
 },
@@ -3947,8 +3796,7 @@
 ],
 "ov": [
 "Jack in the Box store",
-"Jack in the Box storefront",
-"Jack in the Box"
+"Jack in the Box storefront"
 ],
 "have": 1
 },
@@ -3971,8 +3819,7 @@
 ],
 "ov": [
 "IHOP store",
-"IHOP storefront",
-"IHOP"
+"IHOP storefront"
 ],
 "have": 1
 },
@@ -3996,8 +3843,7 @@
 ],
 "ov": [
 "Denny's store",
-"Denny's storefront",
-"Denny's"
+"Denny's storefront"
 ],
 "have": 1
 },
@@ -4020,8 +3866,7 @@
 ],
 "ov": [
 "Applebee's store",
-"Applebee's storefront",
-"Applebee's"
+"Applebee's storefront"
 ],
 "have": 0
 },
@@ -4045,8 +3890,7 @@
 ],
 "ov": [
 "Olive Garden store",
-"Olive Garden storefront",
-"Olive Garden"
+"Olive Garden storefront"
 ],
 "have": 1
 },
@@ -4071,8 +3915,7 @@
 ],
 "ov": [
 "Dunkin' store",
-"Dunkin' storefront",
-"Dunkin'"
+"Dunkin' storefront"
 ],
 "have": 1
 },
@@ -4095,8 +3938,7 @@
 ],
 "ov": [
 "Krispy Kreme store",
-"Krispy Kreme storefront",
-"Krispy Kreme"
+"Krispy Kreme storefront"
 ],
 "have": 1
 },
@@ -4119,8 +3961,7 @@
 ],
 "ov": [
 "Panera Bread store",
-"Panera Bread storefront",
-"Panera Bread"
+"Panera Bread storefront"
 ],
 "have": 1
 },
@@ -4144,8 +3985,7 @@
 ],
 "ov": [
 "Dairy Queen store",
-"Dairy Queen storefront",
-"Dairy Queen"
+"Dairy Queen storefront"
 ],
 "have": 1
 },
@@ -4169,8 +4009,7 @@
 ],
 "ov": [
 "CVS Pharmacy store",
-"CVS Pharmacy storefront",
-"CVS Pharmacy"
+"CVS Pharmacy storefront"
 ],
 "have": 0
 },
@@ -4193,8 +4032,7 @@
 ],
 "ov": [
 "Walgreens store",
-"Walgreens storefront",
-"Walgreens"
+"Walgreens storefront"
 ],
 "have": 1
 },
@@ -4219,8 +4057,7 @@
 ],
 "ov": [
 "Home Depot store",
-"Home Depot storefront",
-"Home Depot"
+"Home Depot storefront"
 ],
 "have": 1
 },
@@ -4244,8 +4081,7 @@
 ],
 "ov": [
 "Lowe's store",
-"Lowe's storefront",
-"Lowe's"
+"Lowe's storefront"
 ],
 "have": 1
 },
@@ -4270,8 +4106,7 @@
 ],
 "ov": [
 "Macy's store",
-"Macy's storefront",
-"Macy's"
+"Macy's storefront"
 ],
 "have": 1
 },
@@ -4296,8 +4131,7 @@
 ],
 "ov": [
 "TJ Maxx store",
-"TJ Maxx storefront",
-"TJ Maxx"
+"TJ Maxx storefront"
 ],
 "have": 1
 },
@@ -4323,8 +4157,7 @@
 ],
 "ov": [
 "Barnes & Noble store",
-"Barnes & Noble storefront",
-"Barnes & Noble"
+"Barnes & Noble storefront"
 ],
 "have": 1
 },
@@ -4347,8 +4180,7 @@
 ],
 "ov": [
 "Ulta Beauty store",
-"Ulta Beauty storefront",
-"Ulta Beauty"
+"Ulta Beauty storefront"
 ],
 "have": 1
 },
@@ -4371,8 +4203,7 @@
 ],
 "ov": [
 "Staples store",
-"Staples storefront",
-"Staples"
+"Staples storefront"
 ],
 "have": 0
 },
@@ -4396,8 +4227,7 @@
 ],
 "ov": [
 "Best Buy store",
-"Best Buy storefront",
-"Best Buy"
+"Best Buy storefront"
 ],
 "have": 1
 },
@@ -4420,8 +4250,7 @@
 ],
 "ov": [
 "GameStop store",
-"GameStop storefront",
-"GameStop"
+"GameStop storefront"
 ],
 "have": 1
 },
@@ -4447,8 +4276,7 @@
 ],
 "ov": [
 "Chase Bank store",
-"Chase Bank storefront",
-"Chase Bank"
+"Chase Bank storefront"
 ],
 "have": 1
 },
@@ -4474,8 +4302,7 @@
 ],
 "ov": [
 "Bank of America store",
-"Bank of America storefront",
-"Bank of America"
+"Bank of America storefront"
 ],
 "have": 1
 },
@@ -4499,8 +4326,7 @@
 ],
 "ov": [
 "Wells Fargo store",
-"Wells Fargo storefront",
-"Wells Fargo"
+"Wells Fargo storefront"
 ],
 "have": 1
 },
@@ -4525,8 +4351,7 @@
 ],
 "ov": [
 "Citibank store",
-"Citibank storefront",
-"Citibank"
+"Citibank storefront"
 ],
 "have": 0
 },
@@ -4552,8 +4377,7 @@
 ],
 "ov": [
 "United States Postal Service store",
-"United States Postal Service storefront",
-"United States Postal Service"
+"United States Postal Service storefront"
 ],
 "have": 1
 },
@@ -4577,8 +4401,7 @@
 ],
 "ov": [
 "UPS store",
-"UPS storefront",
-"UPS"
+"UPS storefront"
 ],
 "have": 1
 },
@@ -4603,8 +4426,7 @@
 ],
 "ov": [
 "FedEx store",
-"FedEx storefront",
-"FedEx"
+"FedEx storefront"
 ],
 "have": 0
 },
@@ -4627,8 +4449,7 @@
 ],
 "ov": [
 "Verizon store",
-"Verizon storefront",
-"Verizon"
+"Verizon storefront"
 ],
 "have": 1
 },
@@ -4652,8 +4473,7 @@
 ],
 "ov": [
 "AT&T store",
-"AT&T storefront",
-"AT&T"
+"AT&T storefront"
 ],
 "have": 0
 },
@@ -4677,8 +4497,7 @@
 ],
 "ov": [
 "T-Mobile store",
-"T-Mobile storefront",
-"T-Mobile"
+"T-Mobile storefront"
 ],
 "have": 1
 },
@@ -4701,8 +4520,7 @@
 ],
 "ov": [
 "Shell store",
-"Shell storefront",
-"Shell"
+"Shell storefront"
 ],
 "have": 1
 },
@@ -4727,8 +4545,7 @@
 ],
 "ov": [
 "Exxon store",
-"Exxon storefront",
-"Exxon"
+"Exxon storefront"
 ],
 "have": 1
 },
@@ -4751,10 +4568,11 @@
 ],
 "ov": [
 "Chevron store",
-"Chevron storefront",
-"Chevron"
+"Chevron storefront"
 ],
 "have": 1
 }
-]
+],
+"ovbudget": 75,
+"budget": 150
 }
