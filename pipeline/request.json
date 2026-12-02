@@ -1,420 +1,779 @@
 {
- "phase": "candidates",
- "per": 6,
- "sheet": 6,
- "brands": [
+ "phase": "select",
+ "picks": [
   {
-   "id": "711~2",
+   "key": "hilife",
+   "id": "hilife",
    "rg": "tw",
-   "label": "統一超商",
-   "queries": [
-    "intitle:\"7-ELEVEN\" intitle:門市",
-    "intitle:統一超商 intitle:門市",
-    "intitle:\"7-Eleven\" store Taiwan",
-    "intitle:\"7-Eleven\" Taipei"
-   ],
-   "kw": [
-    "7-Eleven",
-    "統一超商",
-    "7-11"
-   ]
+   "title": "File:Hi-Life Taipei Gangcheng Store 20140816.jpg"
   },
   {
-   "id": "fami~2",
+   "key": "okmart",
+   "id": "okmart",
    "rg": "tw",
-   "label": "全家便利商店",
-   "queries": [
-    "intitle:全家便利商店 intitle:店",
-    "intitle:\"FamilyMart\" store Taiwan",
-    "intitle:全家 intitle:門市",
-    "intitle:\"FamilyMart\" Taipei"
-   ],
-   "kw": [
-    "FamilyMart",
-    "全家便利商店",
-    "全家"
-   ]
+   "title": "File:OK Mart Keelung Chang-an Store 20150220.jpg"
   },
   {
-   "id": "carrefour~2",
+   "key": "px",
+   "id": "px",
    "rg": "tw",
-   "label": "家樂福",
-   "queries": [
-    "intitle:家樂福 intitle:店",
-    "intitle:\"Carrefour\" Taiwan store",
-    "intitle:家樂福"
-   ],
-   "kw": [
-    "Carrefour",
-    "家樂福"
-   ]
+   "title": "File:PX Mart Da'an Yangji Store and Foodpanda MKH-2732 20260516.jpg"
   },
   {
-   "id": "mcd~2",
+   "key": "costco",
+   "id": "costco",
    "rg": "tw",
-   "label": "麥當勞",
-   "queries": [
-    "intitle:麥當勞 intitle:餐廳",
-    "intitle:\"McDonald's\" Taipei restaurant",
-    "intitle:麥當勞 intitle:店",
-    "intitle:\"McDonald's\" Taiwan restaurant"
-   ],
-   "kw": [
-    "McDonald's",
-    "麥當勞"
-   ]
+   "title": "File:Costco - Kaohsiung, Taiwan (2013).JPG"
   },
   {
-   "id": "bk~2",
+   "key": "rtmart",
+   "id": "rtmart",
    "rg": "tw",
-   "label": "漢堡王",
-   "queries": [
-    "intitle:漢堡王 intitle:店",
-    "intitle:\"Burger King\" Taiwan restaurant",
-    "intitle:\"Burger King\" Taipei"
-   ],
-   "kw": [
-    "Burger King",
-    "漢堡王"
-   ]
+   "title": "File:RT-MART Tainan Store.jpg"
   },
   {
-   "id": "subway~2",
+   "key": "simple",
+   "id": "simple",
    "rg": "tw",
-   "label": "潛艇堡",
-   "queries": [
-    "intitle:\"Subway\" restaurant Taiwan",
-    "intitle:\"Subway\" 店",
-    "intitle:\"Subway\" Taipei restaurant"
-   ],
-   "kw": [
-    "Subway",
-    "潛艇堡"
-   ]
+   "title": "File:Simple Mart Keelung Bai 6th Store 20251011 night.jpg"
   },
   {
-   "id": "dtf~2",
+   "key": "50lan",
+   "id": "50lan",
    "rg": "tw",
-   "label": "鼎泰豐",
-   "queries": [
-    "intitle:\"Din Tai Fung\" restaurant",
-    "intitle:鼎泰豐 intitle:店",
-    "intitle:\"Din Tai Fung\" Taipei"
-   ],
-   "kw": [
-    "Din Tai Fung",
-    "鼎泰豐"
-   ]
+   "title": "File:50 Lan MRT Shandao Temple Store and Uber Eats scooter 20241019 night.jpg"
   },
   {
-   "id": "starbucks~2",
+   "key": "qingxin",
+   "id": "qingxin",
    "rg": "tw",
-   "label": "星巴克",
-   "queries": [
-    "intitle:星巴克 intitle:門市",
-    "intitle:\"Starbucks\" Taipei store",
-    "intitle:\"Starbucks\" Taiwan store"
-   ],
-   "kw": [
-    "Starbucks",
-    "星巴克"
-   ]
+   "title": "File:Ching-Shin Fu-Chuan No.1 Store.jpg"
   },
   {
-   "id": "watsons~2",
+   "key": "milksha",
+   "id": "milksha",
    "rg": "tw",
-   "label": "屈臣氏",
-   "queries": [
-    "intitle:屈臣氏 intitle:店",
-    "intitle:\"Watsons\" Taipei store",
-    "intitle:\"Watsons\" Taiwan store"
-   ],
-   "kw": [
-    "Watsons",
-    "屈臣氏"
-   ]
+   "title": "File:HK TW 荃灣 Tsuen Wan 楊屋道 Yeung Uk Road 如心廣場 Nina Tower Two Mall Milksha Milk Top Plus October 2021 SS2.jpg"
   },
   {
-   "id": "chunshui~2",
+   "key": "kebuke",
+   "id": "kebuke",
    "rg": "tw",
-   "label": "春水堂",
-   "queries": [
-    "intitle:春水堂 intitle:店",
-    "intitle:\"Chun Shui Tang\" restaurant"
-   ],
-   "kw": [
-    "Chun Shui Tang",
-    "春水堂"
-   ]
+   "title": "File:Kebuke Tea Keelung Xiao 1st Store and Chunghwa Telecom JY-5012 20231224.jpg"
   },
   {
-   "id": "taishin~2",
+   "key": "coco",
+   "id": "coco",
    "rg": "tw",
-   "label": "台新銀行",
-   "queries": [
-    "intitle:台新銀行 intitle:分行",
-    "intitle:\"Taishin\" Bank branch"
-   ],
-   "kw": [
-    "Taishin Bank",
-    "台新銀行"
-   ]
+   "title": "File:CoCo Fresh Tea & Juice in Akihabara, Tokyo.jpg"
   },
   {
-   "id": "cht~2",
+   "key": "truedan",
+   "id": "truedan",
    "rg": "tw",
-   "label": "中華電信",
-   "queries": [
-    "intitle:中華電信 intitle:門市",
-    "intitle:\"Chunghwa Telecom\" store"
-   ],
-   "kw": [
-    "Chunghwa Telecom",
-    "中華電信"
-   ]
+   "title": "File:Truedan in Brunswick Centre, London 2022.jpg"
   },
   {
-   "id": "twm~2",
+   "key": "gongcha",
+   "id": "gongcha",
    "rg": "tw",
-   "label": "台灣大哥大",
-   "queries": [
-    "intitle:台灣大哥大 intitle:門市",
-    "intitle:\"Taiwan Mobile\" store"
-   ],
-   "kw": [
-    "Taiwan Mobile",
-    "台灣大哥大"
-   ]
+   "title": "File:HK TW 荃灣 Tsuen Wan 荃錦中心 Tsuen Kam Centre mall shop Gong Cha tea store May 2020 SS2 17.jpg"
   },
   {
-   "id": "cpc~2",
+   "key": "chatime",
+   "id": "chatime",
    "rg": "tw",
-   "label": "中油",
-   "queries": [
-    "intitle:中油 intitle:加油站",
-    "intitle:\"CPC\" gas station Taiwan",
-    "intitle:中油 intitle:站"
-   ],
-   "kw": [
-    "CPC Corporation",
-    "中油",
-    "台灣中油"
-   ]
+   "title": "File:Chatime Keelung Baifu Store 20200129.jpg"
   },
   {
-   "id": "fpcc~2",
+   "key": "macu",
+   "id": "macu",
    "rg": "tw",
-   "label": "台塑石化",
-   "queries": [
-    "intitle:台塑 intitle:加油站",
-    "intitle:\"Formosa Petrochemical\" gas station"
-   ],
-   "kw": [
-    "Formosa Petrochemical",
-    "台塑石化"
-   ]
+   "title": "File:Macu, Wootea, iPhone and brown miniskirt on NongAn Street 20251206.jpg"
   },
   {
-   "id": "tkk~2",
+   "key": "tenren",
+   "id": "tenren",
    "rg": "tw",
-   "label": "頂呱呱",
-   "queries": [
-    "intitle:頂呱呱 intitle:店",
-    "intitle:\"TKK\" restaurant"
-   ],
-   "kw": [
-    "TKK Fried Chicken",
-    "頂呱呱"
-   ]
+   "title": "File:HK 港島北 Island North 東區 Eastern District 炮台山 Fortress Hill 英皇道 King's Road shop 天仁茗茶 TenRen Tea January 2021 SS2 01.jpg"
   },
   {
-   "id": "mrbrown~2",
+   "key": "kfc",
+   "id": "kfc",
    "rg": "tw",
-   "label": "伯朗咖啡",
-   "queries": [
-    "intitle:伯朗咖啡 intitle:館",
-    "intitle:\"Mr. Brown Coffee\" store"
-   ],
-   "kw": [
-    "Mr. Brown",
-    "伯朗咖啡"
-   ]
+   "title": "File:KFC Sanchong Sanhe 20130615.jpg"
   },
   {
-   "id": "tptea~2",
+   "key": "mos",
+   "id": "mos",
    "rg": "tw",
-   "label": "茶湯會",
-   "queries": [
-    "intitle:茶湯會",
-    "intitle:\"TP Tea\" store"
-   ],
-   "kw": [
-    "TP Tea",
-    "茶湯會"
-   ]
+   "title": "File:Mos Burger Zhonghua Store 20190813.jpg"
   },
   {
-   "id": "yifang~2",
+   "key": "pizzahut",
+   "id": "pizzahut",
    "rg": "tw",
-   "label": "一芳",
-   "queries": [
-    "intitle:一芳 intitle:店",
-    "intitle:\"Yi Fang\" tea shop"
-   ],
-   "kw": [
-    "Yi Fang",
-    "一芳"
-   ]
+   "title": "File:Pizza Hut Dunhua Restaurant main entrance 20250201.jpg"
   },
   {
-   "id": "bot~2",
+   "key": "dominos",
+   "id": "dominos",
    "rg": "tw",
-   "label": "臺灣銀行",
-   "queries": [
-    "intitle:臺灣銀行 intitle:分行",
-    "intitle:\"Bank of Taiwan\" branch"
-   ],
-   "kw": [
-    "Bank of Taiwan",
-    "臺灣銀行",
-    "台灣銀行"
-   ]
+   "title": "File:達美樂台中北屯店.JPG"
   },
   {
-   "id": "xiaobei~2",
+   "key": "bafang",
+   "id": "bafang",
    "rg": "tw",
-   "label": "小北百貨",
-   "queries": [
-    "intitle:小北百貨"
-   ],
-   "kw": [
-    "小北百貨"
-   ]
+   "title": "File:HK 港島東區 Eastern District 北角道 North Point Road 八方雲集 restaurant January 2021 SS2.jpg"
   },
   {
-   "id": "dayungs~2",
+   "key": "sushiexp",
+   "id": "sushiexp",
    "rg": "tw",
-   "label": "大苑子",
-   "queries": [
-    "intitle:大苑子 intitle:店"
-   ],
-   "kw": [
-    "Dayungs",
-    "大苑子"
-   ]
+   "title": "File:Sushi Express Xinpu Store 20171028.jpg"
   },
   {
-   "id": "xiaomi~2",
+   "key": "saizeriya",
+   "id": "saizeriya",
    "rg": "tw",
-   "label": "小米之家",
-   "queries": [
-    "intitle:小米之家",
-    "intitle:\"Xiaomi\" store Taipei"
-   ],
-   "kw": [
-    "Xiaomi",
-    "小米之家"
-   ]
+   "title": "File:HK TWD 荃灣 Tsuen Wan 德士古道 50 Texaco Road 荃華街 16 Tsuen Wah Street 荃薈 Smartland Shopping mall restaurant Saizeriya January 2022 Px3 02.jpg"
   },
   {
-   "id": "sephora~2",
+   "key": "yoshinoya",
+   "id": "yoshinoya",
    "rg": "tw",
-   "label": "絲芙蘭",
-   "queries": [
-    "intitle:\"Sephora\" Taipei",
-    "intitle:絲芙蘭"
-   ],
-   "kw": [
-    "Sephora",
-    "絲芙蘭"
-   ]
+   "title": "File:Yoshinoya Guanqian Restaurant 20160505.jpg"
   },
   {
-   "id": "subway@us~2",
+   "key": "sukiya",
+   "id": "sukiya",
+   "rg": "tw",
+   "title": "File:すき家, Sukiya, 廣島, Hiroshima (6238298982).jpg"
+  },
+  {
+   "key": "laya",
+   "id": "laya",
+   "rg": "tw",
+   "title": "File:Keelung Baifu Store, Laya Burger 20231008.jpg"
+  },
+  {
+   "key": "qburger",
+   "id": "qburger",
+   "rg": "tw",
+   "title": "File:Q Burger Datong Dalong Store 20250125.jpg"
+  },
+  {
+   "key": "huxuzhang",
+   "id": "huxuzhang",
+   "rg": "tw",
+   "title": "File:Formosa Chang Zhongxiao Xinsheng Store 20250830.jpg"
+  },
+  {
+   "key": "starbucks",
+   "id": "starbucks",
+   "rg": "tw",
+   "title": "File:Starbucks Caoshan Store, Taipei, Taiwan 2020.jpg"
+  },
+  {
+   "key": "louisa",
+   "id": "louisa",
+   "rg": "tw",
+   "title": "File:Keelung Qidu Store, Louisa Coffee 20251114 night.jpg"
+  },
+  {
+   "key": "cama",
+   "id": "cama",
+   "rg": "tw",
+   "title": "File:Cama Café Zhuangjing Songren Store 20240720.jpg"
+  },
+  {
+   "key": "85c",
+   "id": "85c",
+   "rg": "tw",
+   "title": "File:85C Bakery Cafe Qidu Baifu Store 20170304.jpg"
+  },
+  {
+   "key": "dante",
+   "id": "dante",
+   "rg": "tw",
+   "title": "File:丹堤寶慶店 Dante Coffee Baoqing Store - panoramio.jpg"
+  },
+  {
+   "key": "misterdonut",
+   "id": "misterdonut",
+   "rg": "tw",
+   "title": "File:TW 台北市 Taipei 松山區 SongShan District MRT 台北小巨蛋站 Taipei Arena Station shop Mister Donut March 2024 R12S.jpg"
+  },
+  {
+   "key": "watsons",
+   "id": "watsons",
+   "rg": "tw",
+   "title": "File:HK TW 荃灣 Tsuen Wan 楊屋道 1 Yeung Uk Road 荃新天地 CityWalk shopping mall One Watsons Store night December 2022 Px3.jpg"
+  },
+  {
+   "key": "cosmed",
+   "id": "cosmed",
+   "rg": "tw",
+   "title": "File:Cosmed Huabo Store 20221014.jpg"
+  },
+  {
+   "key": "poya",
+   "id": "poya",
+   "rg": "tw",
+   "title": "File:Poya light box and I Jy Sheng Xinyi Yongkang Store 20240311.jpg"
+  },
+  {
+   "key": "daiso",
+   "id": "daiso",
+   "rg": "tw",
+   "title": "File:Daiso Shulin Store 20160205.jpg"
+  },
+  {
+   "key": "muji",
+   "id": "muji",
+   "rg": "tw",
+   "title": "File:MUJI Nan Jing 20190813.jpg"
+  },
+  {
+   "key": "uniqlo",
+   "id": "uniqlo",
+   "rg": "tw",
+   "title": "File:UNIQLO ATT 4 FUN Xinyi Store 20220705.jpg"
+  },
+  {
+   "key": "ikea",
+   "id": "ikea",
+   "rg": "tw",
+   "title": "File:IKEA Taoyuan, Taiwan 20201002.jpg"
+  },
+  {
+   "key": "nitori",
+   "id": "nitori",
+   "rg": "tw",
+   "title": "File:GD 廣東 Guangdong 東莞 Dongguan 民盈 國貿城 DC Mall shop 宜得利家居 Nitori Household n Furniture Store December 2024 R12S 02.jpg"
+  },
+  {
+   "key": "eslite",
+   "id": "eslite",
+   "rg": "tw",
+   "title": "File:TW 台北 Taipei 信義區 Xinyi District 松智路 Songzhi Road 誠品店 Eslite Store name sign entrance Feb-2013.JPG"
+  },
+  {
+   "key": "testrite",
+   "id": "testrite",
+   "rg": "tw",
+   "title": "File:特力屋與HOLA北屯店.JPG"
+  },
+  {
+   "key": "tsannkuen",
+   "id": "tsannkuen",
+   "rg": "tw",
+   "title": "File:燦坤3C石牌店 20080724.jpg"
+  },
+  {
+   "key": "elife",
+   "id": "elife",
+   "rg": "tw",
+   "title": "File:E-Life Mall Keelung Qidu Store and 910-E7 20170107.jpg"
+  },
+  {
+   "key": "cathay",
+   "id": "cathay",
+   "rg": "tw",
+   "title": "File:TW 台灣 Taiwan 台北 Taipei 松山 SongShan 八德路 Bade Road Cathay United Bank 黃昏天氣 evening March 2024 R12S 21.jpg"
+  },
+  {
+   "key": "ctbc",
+   "id": "ctbc",
+   "rg": "tw",
+   "title": "File:CTBC Bank Sinyi Branch 20190713.jpg"
+  },
+  {
+   "key": "esun",
+   "id": "esun",
+   "rg": "tw",
+   "title": "File:Chungshan Branch, E.SUN Bank 20190814.jpg"
+  },
+  {
+   "key": "fubon",
+   "id": "fubon",
+   "rg": "tw",
+   "title": "File:Minsheng Branch, Taipei Fubon Bank 20210923.jpg"
+  },
+  {
+   "key": "post",
+   "id": "post",
+   "rg": "tw",
+   "title": "File:Chunghwa Post mailboxes in front of National Palace Museum 20070727.jpg"
+  },
+  {
+   "key": "fet",
+   "id": "fet",
+   "rg": "tw",
+   "title": "File:Shilin Wenlin Store, FarEasTone Telecom 20171111.jpg"
+  },
+  {
+   "key": "gogoro",
+   "id": "gogoro",
+   "rg": "tw",
+   "title": "File:TW 台灣 Taiwan 台北 Taipei 大安區 Da'An 和平東路二段 Heping East Road shop Gogoro Store March 2024 R12S 01.jpg"
+  },
+  {
+   "key": "giant",
+   "id": "giant",
+   "rg": "tw",
+   "title": "File:2011-10-13 高雄市區捷安特自行車店 (8432486126).jpg"
+  },
+  {
+   "key": "711-us",
+   "id": "711",
    "rg": "us",
-   "label": "Subway",
-   "queries": [
-    "intitle:\"Subway\" restaurant United States",
-    "intitle:\"Subway\" sandwich shop",
-    "intitle:\"Subway restaurant\""
-   ],
-   "kw": [
-    "Subway"
-   ]
+   "title": "File:7-Eleven store (West Los Angeles) Sept. 2024.JPG"
   },
   {
-   "id": "dominos@us~2",
+   "key": "starbucks-us",
+   "id": "starbucks",
    "rg": "us",
-   "label": "Domino's",
-   "queries": [
-    "intitle:\"Domino's Pizza\" store",
-    "intitle:\"Domino's\" location",
-    "intitle:\"Domino's Pizza\" United States"
-   ],
-   "kw": [
-    "Domino's"
-   ]
+   "title": "File:Starbucks Store Barton Creek Mall Austin Texas.jpg"
   },
   {
-   "id": "safeway~2",
+   "key": "costco-us",
+   "id": "costco",
    "rg": "us",
-   "label": "Safeway",
-   "queries": [
-    "intitle:\"Safeway\" store",
-    "intitle:\"Safeway\" supermarket"
-   ],
-   "kw": [
-    "Safeway"
-   ]
+   "title": "File:Costco Wholesale Store (34635636926).jpg"
   },
   {
-   "id": "boa~2",
+   "key": "kfc-us",
+   "id": "kfc",
    "rg": "us",
-   "label": "Bank of America",
-   "queries": [
-    "intitle:\"Bank of America\" branch",
-    "intitle:\"Bank of America\" financial center"
-   ],
-   "kw": [
-    "Bank of America"
-   ]
+   "title": "File:KFC 20230422 HOF00763 RAW-Export cens.png"
   },
   {
-   "id": "wellsfargo~2",
+   "key": "bk-us",
+   "id": "bk",
    "rg": "us",
-   "label": "Wells Fargo",
-   "queries": [
-    "intitle:\"Wells Fargo\" branch",
-    "intitle:\"Wells Fargo Bank\""
-   ],
-   "kw": [
-    "Wells Fargo"
-   ]
+   "title": "File:Burger King 200501-F-VX961-1001.jpg"
   },
   {
-   "id": "exxon~2",
+   "key": "pizzahut-us",
+   "id": "pizzahut",
    "rg": "us",
-   "label": "Exxon",
-   "queries": [
-    "intitle:\"Exxon\" station",
-    "intitle:\"Exxon\" gas station"
-   ],
-   "kw": [
-    "Exxon"
-   ]
+   "title": "File:Pizza Hut in Oklahoma City.jpg"
   },
   {
-   "id": "mcd@us~2",
+   "key": "ikea-us",
+   "id": "ikea",
    "rg": "us",
-   "label": "McDonald's",
-   "queries": [
-    "intitle:\"McDonald's\" restaurant United States",
-    "intitle:\"McDonald's\" drive-thru",
-    "intitle:\"McDonald's\" restaurant Illinois"
-   ],
-   "kw": [
-    "McDonald's"
-   ]
+   "title": "File:IKEA Home Furnishings Store in Bloomington Minnesota (53764455255).jpg"
+  },
+  {
+   "key": "sephora-us",
+   "id": "sephora",
+   "rg": "us",
+   "title": "File:Sephora Store (14606936859).jpg"
+  },
+  {
+   "key": "walmart",
+   "id": "walmart",
+   "rg": "us",
+   "title": "File:Walmart store exterior 5266815680.jpg"
+  },
+  {
+   "key": "target",
+   "id": "target",
+   "rg": "us",
+   "title": "File:Target Store Georgia and Eastern - Washington, DC.jpg"
+  },
+  {
+   "key": "cvs",
+   "id": "cvs",
+   "rg": "us",
+   "title": "File:CVS Pharmacy, Lexington MA.jpg"
+  },
+  {
+   "key": "walgreens",
+   "id": "walgreens",
+   "rg": "us",
+   "title": "File:Walgreens Downtown Miami 2007 Before The Fire (27633038245).jpg"
+  },
+  {
+   "key": "homedepot",
+   "id": "homedepot",
+   "rg": "us",
+   "title": "File:The Home Depot - Store (28026779519).jpg"
+  },
+  {
+   "key": "lowes",
+   "id": "lowes",
+   "rg": "us",
+   "title": "File:Lowe's Home Improvement Store (48614532991).jpg"
+  },
+  {
+   "key": "bestbuy",
+   "id": "bestbuy",
+   "rg": "us",
+   "title": "File:Best Buy.JPG"
+  },
+  {
+   "key": "wholefoods",
+   "id": "wholefoods",
+   "rg": "us",
+   "title": "File:Whole Foods Market - panoramio (1).jpg"
+  },
+  {
+   "key": "traderjoes",
+   "id": "traderjoes",
+   "rg": "us",
+   "title": "File:Waiting in line outside Trader Joe's during the COVID-19 pandemic.jpg"
+  },
+  {
+   "key": "kroger",
+   "id": "kroger",
+   "rg": "us",
+   "title": "File:Kroger Grocery Store.jpg"
+  },
+  {
+   "key": "dollartree",
+   "id": "dollartree",
+   "rg": "us",
+   "title": "File:Dollar Tree store in Orlando, Florida.jpg"
+  },
+  {
+   "key": "dollargeneral",
+   "id": "dollargeneral",
+   "rg": "us",
+   "title": "File:Dollar General Barre VT October 2016.jpg"
+  },
+  {
+   "key": "macys",
+   "id": "macys",
+   "rg": "us",
+   "title": "File:Macy's Retail Store at Ridgedale Mall - Minnetonka, Minnesota (32171833537).jpg"
+  },
+  {
+   "key": "tjmaxx",
+   "id": "tjmaxx",
+   "rg": "us",
+   "title": "File:TJ Maxx (13932751151).jpg"
+  },
+  {
+   "key": "barnesnoble",
+   "id": "barnesnoble",
+   "rg": "us",
+   "title": "File:Barnes & Noble (14370252093).jpg"
+  },
+  {
+   "key": "gamestop",
+   "id": "gamestop",
+   "rg": "us",
+   "title": "File:GameStop Retail Store - Vallejo - California (50906730711).jpg"
+  },
+  {
+   "key": "ulta",
+   "id": "ulta",
+   "rg": "us",
+   "title": "File:An Ulta Beauty retail store in Forestville, Maryland.jpg"
+  },
+  {
+   "key": "staples",
+   "id": "staples",
+   "rg": "us",
+   "title": "File:A typical Staples office supply store 01.jpg"
+  },
+  {
+   "key": "wendys",
+   "id": "wendys",
+   "rg": "us",
+   "title": "File:Wendy's (Waterbury, Connecticut) (25842971747).jpg"
+  },
+  {
+   "key": "tacobell",
+   "id": "tacobell",
+   "rg": "us",
+   "title": "File:New Taco Bell Miami (27866610076).jpg"
+  },
+  {
+   "key": "chickfila",
+   "id": "chickfila",
+   "rg": "us",
+   "title": "File:Chick-Fil-A Sicklerville, NJ (444282891).jpg"
+  },
+  {
+   "key": "chipotle",
+   "id": "chipotle",
+   "rg": "us",
+   "title": "File:Georgetown Square Chipotle Bethesda MD 20230-4-16 09-00-26.jpg"
+  },
+  {
+   "key": "popeyes",
+   "id": "popeyes",
+   "rg": "us",
+   "title": "File:Popeyes restaurant Lower Hutt 01.jpg"
+  },
+  {
+   "key": "papajohns",
+   "id": "papajohns",
+   "rg": "us",
+   "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 03.jpg"
+  },
+  {
+   "key": "innout",
+   "id": "innout",
+   "rg": "us",
+   "title": "File:In-n-Out Burger Store 1 original replica.jpg"
+  },
+  {
+   "key": "shakeshack",
+   "id": "shakeshack",
+   "rg": "us",
+   "title": "File:Lake Success Shopping Center td (2026-11-01) 03d - Shake Shack, Post Office.jpg"
+  },
+  {
+   "key": "fiveguys",
+   "id": "fiveguys",
+   "rg": "us",
+   "title": "File:AT&T-Five Guys, Lecanto, Florida.jpg"
+  },
+  {
+   "key": "panera",
+   "id": "panera",
+   "rg": "us",
+   "title": "File:Panera Bread Riverbank, California.jpg"
+  },
+  {
+   "key": "arbys",
+   "id": "arbys",
+   "rg": "us",
+   "title": "File:Arby's (45249698994).jpg"
+  },
+  {
+   "key": "sonic",
+   "id": "sonic",
+   "rg": "us",
+   "title": "File:Sonic Drive-In Ripon, California.jpg"
+  },
+  {
+   "key": "dq",
+   "id": "dq",
+   "rg": "us",
+   "title": "File:Dairy Queen, Kingsville, Ontario, 2025-06-29.jpg"
+  },
+  {
+   "key": "pandaexpress",
+   "id": "pandaexpress",
+   "rg": "us",
+   "title": "File:Panda Express 8172.jpg"
+  },
+  {
+   "key": "jackinthebox",
+   "id": "jackinthebox",
+   "rg": "us",
+   "title": "File:Jack in the Box on Capital Circle NE, Tallahassee, Florida.jpg"
+  },
+  {
+   "key": "dunkin",
+   "id": "dunkin",
+   "rg": "us",
+   "title": "File:Dunkin' Donuts in Green Island, New York.jpg"
+  },
+  {
+   "key": "krispy",
+   "id": "krispy",
+   "rg": "us",
+   "title": "File:Krispy Kreme Shady Grove MD 2021-12-04 08-11-42 1.jpg"
+  },
+  {
+   "key": "ihop",
+   "id": "ihop",
+   "rg": "us",
+   "title": "File:IHOP, Skiff Street (54539005929).jpg"
+  },
+  {
+   "key": "dennys",
+   "id": "dennys",
+   "rg": "us",
+   "title": "File:FL 52 Flying J-Denny's.JPG"
+  },
+  {
+   "key": "applebees",
+   "id": "applebees",
+   "rg": "us",
+   "title": "File:Applebee's (BL) 5876.jpg"
+  },
+  {
+   "key": "olivegarden",
+   "id": "olivegarden",
+   "rg": "us",
+   "title": "File:Olive Garden, Hattiesburg.jpg"
+  },
+  {
+   "key": "chase",
+   "id": "chase",
+   "rg": "us",
+   "title": "File:Chase Bank Cabin John Village MD 2023-04-18 07-45-58.jpg"
+  },
+  {
+   "key": "citi",
+   "id": "citi",
+   "rg": "us",
+   "title": "File:HK Central Pedder Street Wheelock House Citibank.JPG"
+  },
+  {
+   "key": "usps",
+   "id": "usps",
+   "rg": "us",
+   "title": "File:United States Postal Service in Benicia 2022-04-17 1742 2.jpg"
+  },
+  {
+   "key": "ups",
+   "id": "ups",
+   "rg": "us",
+   "title": "File:The UPS Store® - panoramio.jpg"
+  },
+  {
+   "key": "fedex",
+   "id": "fedex",
+   "rg": "us",
+   "title": "File:FedEx Office (15078948870).jpg"
+  },
+  {
+   "key": "verizon",
+   "id": "verizon",
+   "rg": "us",
+   "title": "File:Verizon store, Saratoga Shopping Center.jpg"
+  },
+  {
+   "key": "att",
+   "id": "att",
+   "rg": "us",
+   "title": "File:An AT&T wireless retail store in Asheville, North Carolina 01.jpg"
+  },
+  {
+   "key": "tmobile",
+   "id": "tmobile",
+   "rg": "us",
+   "title": "File:T-Mobile (14786276204).jpg"
+  },
+  {
+   "key": "shell-us",
+   "id": "shell",
+   "rg": "us",
+   "title": "File:Shell, S S Food Store, FL47, Lake City.JPG"
+  },
+  {
+   "key": "chevron",
+   "id": "chevron",
+   "rg": "us",
+   "title": "File:Chevron, Wright, Florida.jpg"
+  },
+  {
+   "key": "711",
+   "id": "711",
+   "rg": "tw",
+   "title": "File:7-Eleven長虹門市.jpg"
+  },
+  {
+   "key": "fami",
+   "id": "fami",
+   "rg": "tw",
+   "title": "File:全家便利商店 九份觀景店 20170223.jpg"
+  },
+  {
+   "key": "carrefour",
+   "id": "carrefour",
+   "rg": "tw",
+   "title": "File:湯城家樂福(已遷店).jpg"
+  },
+  {
+   "key": "mcd",
+   "id": "mcd",
+   "rg": "tw",
+   "title": "File:SZ 深圳 Shenzhen 鹽田區 Yantian 大梅沙 Dameisha hotel restaurant 麥當勞餐廳 McDonald's February 2025 R12S 01.jpg"
+  },
+  {
+   "key": "bk",
+   "id": "bk",
+   "rg": "tw",
+   "title": "File:漢堡王忠孝店 20150804.jpg"
+  },
+  {
+   "key": "subway",
+   "id": "subway",
+   "rg": "tw",
+   "title": "File:Union Tpke Lakeville Rd Langdale St td (2023-05-19) 01 - Subway.jpg"
+  },
+  {
+   "key": "chunshui",
+   "id": "chunshui",
+   "rg": "tw",
+   "title": "File:Chun Shui Tang in West Kowloon Station 2018.jpg"
+  },
+  {
+   "key": "twm",
+   "id": "twm",
+   "rg": "tw",
+   "title": "File:Taiwan Mobile Taipei Bade Store 20210321.jpg"
+  },
+  {
+   "key": "cpc",
+   "id": "cpc",
+   "rg": "tw",
+   "title": "File:台灣中油福林站 20080303.jpg"
+  },
+  {
+   "key": "mrbrown",
+   "id": "mrbrown",
+   "rg": "tw",
+   "title": "File:Zhongshan 2nd Store, Mr. Brown Café 20121110.jpg"
+  },
+  {
+   "key": "bot",
+   "id": "bot",
+   "rg": "tw",
+   "title": "File:臺灣銀行中興新村分行.JPG"
+  },
+  {
+   "key": "subway-us",
+   "id": "subway",
+   "rg": "us",
+   "title": "File:A Subway restaurant in a strip mall in Franklin, North Carolina, United States.jpg"
+  },
+  {
+   "key": "dominos-us",
+   "id": "dominos",
+   "rg": "us",
+   "title": "File:Domino's Pizza Keelung Fuxing Store 20240518.jpg"
+  },
+  {
+   "key": "safeway",
+   "id": "safeway",
+   "rg": "us",
+   "title": "File:Safeway grocery store in Albany, Oregon.jpg"
+  },
+  {
+   "key": "boa",
+   "id": "boa",
+   "rg": "us",
+   "title": "File:Bank of America Aspen Hill MD 2024-05-25 16-56-25.jpg"
+  },
+  {
+   "key": "wellsfargo",
+   "id": "wellsfargo",
+   "rg": "us",
+   "title": "File:Exterior of a modern Wells Fargo bank branch in Athens, Georgia 02.jpg"
+  },
+  {
+   "key": "exxon",
+   "id": "exxon",
+   "rg": "us",
+   "title": "File:Exxon Gas Station (14746346768).jpg"
+  },
+  {
+   "key": "mcd-us",
+   "id": "mcd",
+   "rg": "us",
+   "title": "File:McDonald's restaurant North La Brea (West Hollywood) July 2023.JPG"
   }
  ]
 }
