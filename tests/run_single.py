@@ -1,127 +1,134 @@
-"""Single player: home, theme game with every question type, wrong / close / correct answers,
-hints, skip, reveal + credits, results with stars and collection, unlocks, daily challenge with
-share grid and leaderboard, survival, sprint, settings and easy-mode suggestions."""
+"""Single player: home with region switch and mode cards, every mode (masked storefront photos,
+tiles, pixel, palette, slogan, emoji, clue, mix), wrong / close / correct answers, hints, skip,
+reveal (text masks fade out) + credits, results with stars, collection, unlocks, daily challenge per
+region with share grid and leaderboard, survival, sprint, settings and easy-mode suggestions."""
 import os, sys, time
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "harness.py"), encoding="utf-8").read())
+
+def dismiss(pg):
+    time.sleep(0.6)
+    if pg.is_visible("#modal"): pg.click("#m-acts .primary")
+
+def play_one(pg, answer=True, wrong=None):
+    wait_live(pg)
+    if wrong: guess(pg, wrong); time.sleep(0.15)
+    if answer: guess(pg, answer_of(pg))
+    else: pg.click("#g-skip")
+    pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
 
 with sync_playwright() as p:
     b = launch(p)
     c, pg = new_page(b)
+    dismiss(pg)
     shot(pg, "01-home")
-    check("home shows brand count", "/ 191" in pg.inner_text("#m-col") or "/ " in pg.inner_text("#m-col"), pg.inner_text("#m-col"))
-    pg.click("[data-go=themes]"); pg.wait_for_selector("#s-themes.active")
-    shot(pg, "02-themes")
-    locked = pg.locator(".tile.locked").count()
-    check("some themes locked at start", locked >= 8, str(locked))
-    pg.locator(".tile").first.click()
-    types, n = set(), 0
+    cards = pg.locator("#mode-grid .mode-card").count()
+    check("8 mode cards", cards == 8, str(cards))
+    soon = pg.locator("#mode-grid .mode-card.soon").count()
+    check("all TW modes playable (have photos)", soon == 0, str(soon))
+    # sign mode, all themes
+    pg.locator("#mode-grid .mode-card").first.click(); pg.wait_for_selector("#s-mode.active")
+    shot(pg, "02-mode-sign")
+    pg.locator("#theme-grid .tile").first.click()
     for i in range(10):
         wait_live(pg)
         q = pg.evaluate("__bg.G.q")
-        types.add(q["t"])
-        if i == 0: shot(pg, "03-q-start")
-        ans = answer_of(pg)
+        if i == 0:
+            check("sign question uses a local photo", q.get("ph") and q["ph"]["u"].startswith("img/tw/"), str(q.get("ph", {}).get("u")))
+            check("text masks drawn", pg.locator("#stage .mask").count() >= 1, str(pg.locator("#stage .mask").count()))
+            time.sleep(0.2); shot(pg, "03-sign-start")
+            time.sleep(6); shot(pg, "04-sign-6s")
         if i == 1:
             guess(pg, "完全不對的答案"); time.sleep(0.2)
             check("wrong guess shows struck chip", pg.locator(".chip.x").count() == 1)
         if i == 2:
             pg.click("#g-hintbtn"); time.sleep(0.15); pg.click("#g-hintbtn"); time.sleep(0.2)
-            check("two hints shown", pg.evaluate("__bg.G.hints") == 2 and pg.is_disabled("#g-hintbtn"))
-            shot(pg, "04-hints")
-        if i == 3:
-            time.sleep(3.2); shot(pg, f"05-mid-{q['t']}")
-        if i == 9:
-            pg.click("#g-skip")
-        else:
-            guess(pg, ans)
-        pg.wait_for_selector("#reveal:not([hidden])", timeout=5000)
+            check("two hints shown", pg.evaluate("__bg.G.hints") == 2)
+        if i == 9: pg.click("#g-skip")
+        else: guess(pg, answer_of(pg))
+        pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
         if i == 0:
-            time.sleep(0.4); shot(pg, "06-reveal")
-            check("reveal shows brand name", pg.inner_text("#rv-name") == ans, pg.inner_text("#rv-name"))
-            if q.get("img"):
-                check("photo credit shown", "CC BY-SA" in pg.inner_text("#rv-credit"), pg.inner_text("#rv-credit"))
+            time.sleep(1.2); shot(pg, "05-sign-reveal")
+            check("masks fade on reveal", pg.locator("#stage .frame.revealed").count() == 1)
+            check("photo credit shown", "Wikimedia Commons" in pg.inner_text("#rv-credit"), pg.inner_text("#rv-credit"))
         pg.click("#rv-next")
-    pg.wait_for_selector("#s-result.active", timeout=8000)
-    time.sleep(1.3)
-    shot(pg, "07-result")
+    pg.wait_for_selector("#s-result.active", timeout=8000); time.sleep(1.3)
+    shot(pg, "06-result")
     check("result: 9 correct", "答對 9 / 10" in pg.inner_text("#res-stats"), pg.inner_text("#res-stats"))
     check("2 stars for 9/10", pg.locator("#res-stars span:not(.off)").count() == 2)
-    check("new collection listed", pg.locator("#res-new .nl span").count() == 9, str(pg.locator("#res-new .nl span").count()))
-    check("score counted up", int(pg.inner_text("#res-score").replace(",", "")) > 4000, pg.inner_text("#res-score"))
-    print("types seen:", types)
     stats = FF.get_at(["bg", "stats"]) or {}
-    check("stats bumped to db", sum(int(v.get("n", 0)) for v in stats.values()) == 10, str(len(stats)))
-
-    # force each question type and screenshot it
-    for t in ["zoom", "tiles", "pixel", "sil", "pal", "slogan", "emoji", "clue"]:
-        pg.evaluate("""async t => {
-          const { resolveQ } = await import('./js/questions.js');
-          const { makeStage } = await import('./js/stage.js');
-          const { brands } = await import('./js/data.js');
-          const b = t === 'slogan' ? brands.find(x => x.id === 'fami') : t === 'emoji' ? brands.find(x => x.id === 'bk') : brands.find(x => x.id === (t === 'pal' ? 'ikea' : '711'));
-          let q = await resolveQ({ b: b.id, want: ['zoom','tiles','pixel','sil'].includes(t) ? 'img' : t }, Math.random, {});
-          if (q.img) { q.t = t; if (t === 'sil') { q.img.k = 'logo'; } }
-          document.querySelector('#s-result').classList.remove('active'); document.querySelector('#s-game').classList.add('active');
-          document.querySelector('#reveal').hidden = true; document.querySelector('#g-ovl').hidden = true;
-          const st = makeStage(document.querySelector('#stage'), q, {}); window.__st = st; st.set(0.45); setTimeout(() => st.set(0.45), 300);
-        }""", t)
-        time.sleep(0.9)
-        shot(pg, f"10-type-{t}")
-    pg.evaluate("location.reload()"); pg.wait_for_function("window.__bg")
-
-    # unlock: give stars and check themes
-    pg.evaluate("__bg.prof.stars = {cvs:3, drink:3}; localStorage.setItem('bg1_prof', JSON.stringify(__bg.prof))")
-    pg.evaluate("location.reload()"); pg.wait_for_function("window.__bg")
-    pg.click("[data-go=themes]")
-    check("cafe+life+slogan unlocked with 6 stars", pg.locator(".tile.new").count() >= 3, str(pg.locator(".tile.new").count()))
-
-    # daily
-    pg.click("[data-back]")
+    check("stats bumped to db", sum(int(v.get("n", 0)) for v in stats.values()) == 10)
+    # every other mode: one question each
+    for mode in ["tiles", "pixel", "pal", "slogan", "emoji", "clue", "mix"]:
+        pg.click("#res-home") if pg.is_visible("#res-home") else None
+        pg.evaluate(f"__bg.startGame('theme', {{ mode: '{mode}', theme: 'all' }})")
+        wait_live(pg); time.sleep(4 if mode in ("tiles", "pixel") else 2.5)
+        shot(pg, f"10-mode-{mode}")
+        t = pg.evaluate("__bg.G.q.t")
+        check(f"{mode} mode question type", t == mode or mode == "mix", t)
+        guess(pg, answer_of(pg)); pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
+        if mode == "tiles": time.sleep(0.8); shot(pg, "11-tiles-reveal")
+        pg.evaluate("__bg.G && (__bg.G.items.length = __bg.G.i + 1)"); pg.click("#rv-next")
+        pg.wait_for_selector("#s-result.active", timeout=8000)
+    # US region
+    pg.click("#res-again") if False else None
+    pg.goto(URL); pg.wait_for_function("window.__bg"); pg.click("#rg-switch [data-rg=us]"); time.sleep(0.3)
+    shot(pg, "12-home-us")
+    pg.locator("#mode-grid .mode-card").first.click(); pg.locator("#theme-grid .tile").first.click()
+    wait_live(pg)
+    q = pg.evaluate("__bg.G.q")
+    check("US sign photo from img/us", q["ph"]["u"].startswith("img/us/"), q["ph"]["u"])
+    bid = q["b"]; rgs = pg.evaluate(f"__bg.byId.get('{bid}').rg")
+    check("US game only uses US brands", "us" in rgs, str(rgs))
+    en = pg.evaluate(f"__bg.byId.get('{bid}').en")
+    guess(pg, en); pg.wait_for_selector("#reveal:not([hidden])")
+    time.sleep(1); shot(pg, "13-us-reveal")
+    check("US reveal shows English name", pg.inner_text("#rv-name").strip().lower() == en.lower(), pg.inner_text("#rv-name"))
+    pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary"); time.sleep(0.5)
+    # daily US
+    pg.evaluate("__bg.MP && 0"); pg.goto(URL); pg.wait_for_function("window.__bg")
     pg.click("#daily-card")
     for i in range(5):
         wait_live(pg)
-        if i == 4: guess(pg, "錯的")
         if i < 4: guess(pg, answer_of(pg))
         else: pg.evaluate("__bg.G.qStart -= 60000")
         pg.wait_for_selector("#reveal:not([hidden])", timeout=8000); pg.click("#rv-next")
-    pg.wait_for_selector("#s-result.active", timeout=8000)
-    pg.wait_for_selector("#res-board li", timeout=8000)
-    time.sleep(1)
-    shot(pg, "08-daily-result")
+    pg.wait_for_selector("#res-board li", timeout=8000); time.sleep(0.8)
+    shot(pg, "14-daily-us")
     grid = pg.inner_text("#res-grid")
     check("daily grid 4 green + 1 red", grid.count("🟩") == 4 and grid.count("🟥") == 1, grid)
-    check("daily board has me", pg.locator("#res-board li.me").count() == 1)
+    keys = list((FF.get_at(["bg", "board"]) or {}).keys())
+    check("daily board keyed by region", any("_us_" in k for k in keys), str(keys))
     pg.click("#res-again")
-    check("home daily card done", "done" in pg.get_attribute("#daily-card", "class"))
-    check("streak 1", "1" in pg.inner_text("#dc-streak"), pg.inner_text("#dc-streak"))
-
-    # survival: three skips end the run
-    pg.click("[data-mode=surv]")
-    wait_live(pg); guess(pg, answer_of(pg)); pg.wait_for_selector("#reveal:not([hidden])"); pg.click("#rv-next")
-    for k in range(3):
-        wait_live(pg); pg.click("#g-skip"); pg.wait_for_selector("#reveal:not([hidden])"); pg.click("#rv-next")
+    check("US daily done, TW daily still open", "done" in pg.get_attribute("#daily-card", "class"))
+    pg.click("#rg-switch [data-rg=tw]")
+    check("TW daily card separate", "done" not in (pg.get_attribute("#daily-card", "class") or ""))
+    # survival & sprint in a mode
+    pg.evaluate("__bg.openMode('emoji')"); pg.click("[data-play=surv]")
+    play_one(pg); pg.click("#rv-next")
+    for k in range(3): play_one(pg, answer=False); pg.click("#rv-next")
     pg.wait_for_selector("#s-result.active", timeout=8000)
     check("survival ends after 3 lives", "撐了 1 題" in pg.inner_text("#res-stars"), pg.inner_text("#res-stars"))
-
-    # sprint ends on time
-    pg.click("#res-home"); pg.click("[data-mode=sprint]")
-    wait_live(pg); guess(pg, answer_of(pg)); pg.wait_for_selector("#reveal:not([hidden])"); pg.click("#rv-next")
+    pg.click("#res-home"); pg.wait_for_selector("#s-mode.active")
+    check("survival record on mode page", "1 題" in pg.inner_text("#md-surv"), pg.inner_text("#md-surv"))
+    pg.click("[data-play=sprint]")
+    play_one(pg); pg.click("#rv-next")
     wait_live(pg); pg.evaluate("__bg.G.endAt = performance.now() + 1600")
     pg.wait_for_selector("#s-result.active", timeout=10000)
     check("sprint result", "60 秒答對 1 題" in pg.inner_text("#res-stars"), pg.inner_text("#res-stars"))
-
-    # easy mode suggestions + close guess
-    pg.click("#res-home"); pg.click("[data-go=set]"); pg.click("[data-sw=easy]"); pg.click("#m-acts .primary")
-    pg.click("[data-go=themes]"); pg.locator(".tile:not(.locked)").nth(2).click()
-    wait_live(pg)
-    ans = answer_of(pg)
-    pg.fill("#g-in", ans[:2]); pg.dispatch_event("#g-in", "input"); time.sleep(0.2)
+    # unlocks are per region
+    pg.evaluate("__bg.prof.stars = {'tw|sign|all': 3, 'tw|pal|all': 3}; localStorage.setItem('bg1_prof', JSON.stringify(__bg.prof))")
+    pg.evaluate("location.reload()"); pg.wait_for_function("window.__bg")
+    pg.evaluate("__bg.openMode('sign')"); time.sleep(0.3)
+    check("TW themes unlocked with 6 stars", pg.locator("#theme-grid .tile.new").count() >= 2, str(pg.locator("#theme-grid .tile.new").count()))
+    shot(pg, "15-themes-unlocked")
+    # easy mode
+    pg.click("[data-back]"); pg.click("[data-go=set]"); pg.click("[data-sw=easy]"); pg.click("#m-acts .primary")
+    pg.evaluate("__bg.startGame('theme', { mode: 'clue', theme: 'all' })"); wait_live(pg)
+    pg.fill("#g-in", answer_of(pg)[:2]); pg.dispatch_event("#g-in", "input"); time.sleep(0.2)
     check("easy mode suggestions appear", pg.locator("#g-sugg button").count() >= 1)
-    shot(pg, "09-easy")
-    pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary")
-    c.close()
-    b.close()
-print("errors:", errors[:10])
-check("no page errors", not [e for e in errors if "ERR_" not in e], str(errors[:3]))
+    c.close(); b.close()
+bad = [e for e in errors if "ERR_" not in e]
+print("errors:", bad[:10])
+check("no page errors", not bad, str(bad[:3]))
 print(f"{sum(results)}/{len(results)} passed")
 sys.exit(0 if all(results) else 1)

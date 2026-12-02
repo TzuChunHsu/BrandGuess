@@ -1,7 +1,7 @@
-/* 眼熟能詳：畫面切換、單人模式（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, themeById, themeBrands, planGame, chooseWant, rng, shuffle, aliasIndex, TYPE_NAME, diffOf } from './data.js';
+/* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor } from './data.js';
 import { judge, suggest } from './match.js';
-import { prof, saveProf, resetProf, totalStars, twDate, pid, store } from './store.js';
+import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { resolveQ } from './questions.js';
 import { makeStage } from './stage.js';
 import { sfx, vib, confetti, pop, shake, audioUnlock } from './fx.js';
@@ -14,12 +14,11 @@ export const $$ = s => [...document.querySelectorAll(s)];
 export const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const AVATARS = ['🐶', '🐱', '🦊', '🐻', '🐼', '🐨', '🐯', '🦁', '🐸', '🐵', '🐧', '🐰'];
 const fmt = n => Math.round(n).toLocaleString('en-US');
+const RG = () => prof.rg === 'us' ? 'us' : 'tw';
+const regionOf = id => regions.find(r => r.id === id);
 
 /* ───────── 版面 ───────── */
-function setVh() {
-  const h = window.visualViewport ? window.visualViewport.height : innerHeight;
-  document.documentElement.style.setProperty('--vh', h + 'px');
-}
+function setVh() { document.documentElement.style.setProperty('--vh', (window.visualViewport ? window.visualViewport.height : innerHeight) + 'px'); }
 setVh();
 (window.visualViewport || window).addEventListener('resize', setVh);
 document.addEventListener('pointerdown', audioUnlock, { passive: true });
@@ -36,7 +35,7 @@ export function show(id, push = true) {
   if (id === 's-home') { backStack.length = 0; renderHome(); }
 }
 export const curScreen = () => cur;
-function goBack() { show(backStack.pop() || 's-home', false); if (cur === 's-home') renderHome(); if (cur === 's-themes') renderThemes(); }
+function goBack() { const to = backStack.pop() || 's-home'; show(to, false); if (to === 's-mode') renderMode(); }
 $$('[data-back]').forEach(b => b.addEventListener('click', goBack));
 
 let toastT = 0;
@@ -62,63 +61,100 @@ export function modal(title, html, acts = [{ label: '好' }], opts = {}) {
 export function closeModal() { $('#modal').hidden = true; }
 $('#modal').addEventListener('click', e => { if (e.target.id === 'modal' && !modalOpts.sticky) closeModal(); });
 
+/* ───────── 進度存檔（依地區、模式分開） ───────── */
+if (typeof prof.surv !== 'object' || prof.surv === null) prof.surv = {};
+if (typeof prof.sprint !== 'object' || prof.sprint === null) prof.sprint = {};
+if (!prof.streak || prof.streak.last !== undefined) prof.streak = {};
+const key3 = (mode, theme, rg = RG()) => `${rg}|${mode}|${theme}`;
+const starsOf = (mode, theme, rg = RG()) => +prof.stars[key3(mode, theme, rg)] || 0;
+const regionStars = (rg = RG()) => Object.entries(prof.stars).filter(([k]) => k.startsWith(rg + '|')).reduce((s, [, v]) => s + (+v || 0), 0);
+const modeStars = (mode, rg = RG()) => Object.entries(prof.stars).filter(([k]) => k.startsWith(`${rg}|${mode}|`)).reduce((s, [, v]) => s + (+v || 0), 0);
+const isUnlocked = (t, rg = RG()) => regionStars(rg) >= (t.u || 0);
+const dailyKey = (rg = RG()) => rg + ':' + twDate();
+const streakOf = rg => prof.streak[rg] || { last: '', n: 0 };
+
 /* ───────── 首頁 ───────── */
-const regularThemes = () => themes;
-const isUnlocked = t => totalStars() >= (t.u || 0);
+function renderRegionSwitch(box, val, onPick) {
+  box.innerHTML = regions.map(r => `<button data-rg="${r.id}" class="${r.id === val ? 'on' : ''}" role="tab"><span class="fl">${r.flag}</span>${esc(r.n)}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.onclick = () => onPick(b.dataset.rg));
+}
 function renderHome() {
-  const d = prof.daily[twDate()];
+  const rg = RG(), R = regionOf(rg);
+  renderRegionSwitch($('#rg-switch'), rg, v => { if (v !== prof.rg) { prof.rg = v; saveProf(); sfx.pop(); renderHome(); } });
+  document.body.dataset.rg = rg;
+  const d = prof.daily[dailyKey()];
   $('#daily-card').classList.toggle('done', !!d);
-  $('#dc-sub').textContent = d ? `今天 ${d.c}/5 題・${fmt(d.s)} 分・${d.g}` : '今天的 5 題，全台同一份';
+  $('#dc-sub').textContent = d ? `今天 ${d.c}/5 題・${fmt(d.s)} 分・${d.g}` : `${R.flag} ${R.n}版：今天的 5 題，大家都一樣`;
   $('#dc-go').textContent = d ? '看結果' : '挑戰 ▶';
-  const st = prof.streak, alive = st.last === twDate() || st.last === twDate(-1);
+  const st = streakOf(rg), alive = st.last === twDate() || st.last === twDate(-1);
   $('#dc-streak').textContent = '🔥 ' + (alive ? st.n : 0);
-  const ts = totalStars(), mx = themes.length * 3;
-  $('#m-stars').textContent = `⭐ ${ts} / ${mx}・集星星解鎖新主題`;
-  $('#m-surv').textContent = prof.surv ? `最佳 ${prof.surv} 題` : '3 條命，撐越久越好';
-  $('#m-sprint').textContent = prof.sprint ? `最佳 ${fmt(prof.sprint)} 分` : '60 秒能答幾題？';
-  $('#m-col').textContent = `${Object.keys(prof.col).filter(id => byId.has(id)).length} / ${brands.length}`;
+  $('#m-stars').textContent = `⭐ ${regionStars()}`;
+  const g = $('#mode-grid'); g.innerHTML = '';
+  for (const m of modes) {
+    const n = poolFor(rg, m.id).length;
+    const c = document.createElement('button');
+    c.className = 'mode-card' + (n < 4 ? ' soon' : '') + (m.id === 'mix' ? ' wide' : '');
+    c.style.setProperty('--mc', m.col);
+    const s = modeStars(m.id);
+    c.innerHTML = `<span class="mi">${m.i}</span><span class="mt"><b>${esc(m.n)}</b><small>${esc(m.d)}</small></span>` +
+      `<span class="mn">${n < 4 ? '準備中' : n + ' 題'}${s ? '・⭐' + s : ''}</span>`;
+    c.onclick = () => { if (n < 4) { shake(c); toast('這個地區的題目還在準備中'); return; } openMode(m.id); };
+    g.appendChild(c);
+  }
+  $('#m-col').textContent = `${brands.filter(b => b.rg.includes(rg) && prof.col[b.id]).length} / ${brands.filter(b => b.rg.includes(rg)).length}`;
 }
 $$('[data-go]').forEach(b => b.addEventListener('click', () => {
   const g = b.dataset.go;
-  if (g === 'themes') { renderThemes(); show('s-themes'); }
-  else if (g === 'col') { renderCol(); show('s-col'); }
+  if (g === 'col') { colRg = RG(); renderCol(); show('s-col'); }
   else if (g === 'set') openSettings();
   else if (g === 'mp') MP.openEntry();
 }));
-$$('[data-mode]').forEach(b => b.addEventListener('click', () => startGame(b.dataset.mode)));
-$('#daily-card').addEventListener('click', () => {
-  const d = prof.daily[twDate()];
-  if (d) showDailyDone(d); else startGame('daily');
-});
+$('#daily-card').addEventListener('click', () => { const d = prof.daily[dailyKey()]; if (d) showDailyDone(d); else startGame('daily', { mode: 'mix' }); });
 $('#about-link').addEventListener('click', e => { e.preventDefault(); openAbout(); });
+$('#howto-link').addEventListener('click', e => { e.preventDefault(); openHowto(); });
 
-/* ───────── 主題格 ───────── */
-function renderThemes() {
-  const ts = totalStars();
-  $('#t-stars').textContent = '⭐ ' + ts;
-  const seenU = new Set(store.get('seenUnlock', []));
+/* ───────── 模式頁 ───────── */
+let curMode = 'sign';
+function openMode(id) { curMode = id; renderMode(); show('s-mode'); }
+function renderMode() {
+  const m = modeById.get(curMode), rg = RG(), R = regionOf(rg);
+  $('#md-title').textContent = m.i + ' ' + m.n;
+  $('#md-rg').textContent = R.flag + ' ' + R.n;
+  const total = poolFor(rg, m.id).length;
+  $('#md-hero').style.setProperty('--mc', m.col);
+  $('#md-hero').innerHTML = `<span class="mi">${m.i}</span><div><b>${esc(m.n)}</b><p>${esc(m.d)}</p><small>${R.flag} ${R.n}・${total} 個品牌</small></div>`;
+  const k = rg + '|' + m.id;
+  $('#md-surv').textContent = prof.surv[k] ? `最佳 ${prof.surv[k]} 題` : '3 條命，撐越久越好';
+  $('#md-sprint').textContent = prof.sprint[k] ? `最佳 ${fmt(prof.sprint[k])} 分` : '60 秒能答對幾題？';
+  $('#md-stars').textContent = `⭐ ${modeStars(m.id)}`;
   const g = $('#theme-grid'); g.innerHTML = '';
-  for (const t of regularThemes()) {
+  const seenU = new Set(store.get('seenUnlock', []));
+  const list = [{ id: 'all', n: '全部主題', i: '🎲', col: m.col, u: 0 }, ...regionThemes(rg)];
+  for (const t of list) {
+    const pool = poolFor(rg, m.id, t.id);
+    if (t.id !== 'all' && pool.length < 5) continue;
     const tile = document.createElement('button');
     tile.className = 'tile'; tile.style.setProperty('--tc', t.col);
-    const pool = themeBrands(t.id);
     const got = pool.filter(b => prof.col[b.id]).length;
+    const name = t.id === 'all' ? t.n : themeName(t, rg);
     if (!isUnlocked(t)) {
       tile.classList.add('locked');
-      tile.innerHTML = `<div class="ti">${t.hidden ? '❓' : t.i}</div><div class="tn">${t.hidden ? '？？？' : esc(t.n)}</div><div class="lock">🔒 需要 ⭐ ${t.u}</div>`;
-      tile.onclick = () => { shake(tile); toast(`再拿 ${t.u - ts} 顆星就能解鎖！`); };
+      tile.innerHTML = `<div class="ti">${t.hidden ? '❓' : t.i}</div><div class="tn">${t.hidden ? '？？？' : esc(name)}</div><div class="lock">🔒 ${R.n}累積 ⭐ ${t.u} 解鎖</div>`;
+      tile.onclick = () => { shake(tile); toast(`在${R.n}再拿 ${t.u - regionStars()} 顆星就能解鎖！`); };
     } else {
-      const s = +prof.stars[t.id] || 0;
+      const s = starsOf(m.id, t.id);
       const pct = pool.length ? Math.round(100 * got / pool.length) : 0;
-      tile.innerHTML = `<div class="ring" style="--p:${pct}%" data-t="${pct}%"></div><div class="ti">${t.i}</div><div class="tn">${esc(t.n)}</div>` +
-        `<div class="tcol">圖鑑 ${got}/${pool.length}${prof.best[t.id] ? '・最高 ' + fmt(prof.best[t.id]) : ''}</div>` +
+      tile.innerHTML = `<div class="ring" style="--p:${pct}%" data-t="${pct}%"></div><div class="ti">${t.i}</div><div class="tn">${esc(name)}</div>` +
+        `<div class="tcol">${pool.length} 個品牌・收集 ${got}</div>` +
         `<div class="tst">${[0, 1, 2].map(i => `<span class="${i < s ? '' : 'off'}">⭐</span>`).join('')}</div>`;
-      if ((t.u || 0) > 0 && !seenU.has(t.id)) tile.classList.add('new');
-      tile.onclick = () => { seenU.add(t.id); store.set('seenUnlock', [...seenU]); startGame('theme', { theme: t.id }); };
+      const uk = rg + ':' + t.id;
+      if ((t.u || 0) > 0 && !seenU.has(uk)) tile.classList.add('new');
+      tile.onclick = () => { seenU.add(uk); store.set('seenUnlock', [...seenU]); startGame('theme', { mode: m.id, theme: t.id }); };
     }
     g.appendChild(tile);
   }
 }
+$$('[data-play]').forEach(b => b.addEventListener('click', () => startGame(b.dataset.play, { mode: curMode })));
 
 /* ───────── 單人遊戲 ───────── */
 const UI = {
@@ -128,14 +164,15 @@ const UI = {
 };
 export { UI };
 let G = null;
-export const singleActive = () => !!G;
 
-const MODE = {
-  theme: { n: 10, rv: 3000, name: t => themeById.get(t).n },
-  daily: { n: 5, rv: 3600, name: () => '每日一招' },
-  surv: { n: Infinity, rv: 2400, name: () => '生存模式', dur: 18 },
-  sprint: { n: Infinity, rv: 900, name: () => '60 秒衝刺', maxDur: 12, total: 60 }
+const PLAY = {
+  theme: { n: 10, rv: 3000 },
+  daily: { n: 5, rv: 3600 },
+  surv: { n: Infinity, rv: 2400, dur: 18 },
+  sprint: { n: Infinity, rv: 900, maxDur: 12, total: 60 }
 };
+const playName = g => g.play === 'daily' ? `${regionOf(g.rg).flag} 每日一招` : g.play === 'surv' ? `${modeById.get(g.mode).n}・生存模式` : g.play === 'sprint' ? `${modeById.get(g.mode).n}・60 秒衝刺` :
+  `${modeById.get(g.mode).n}・${g.theme === 'all' ? '全部主題' : themeName(themeById.get(g.theme), g.rg)}`;
 
 export function comboMult(k) { return k >= 8 ? 2 : k >= 5 ? 1.5 : k >= 3 ? 1.2 : 1; }
 export function calcPoints(el, dur, combo, gold, hints, easy) {
@@ -143,94 +180,76 @@ export function calcPoints(el, dur, combo, gold, hints, easy) {
   return Math.round(base * comboMult(combo) * (gold ? 2 : 1) * Math.max(0.4, 1 - 0.2 * hints) * (easy ? 0.8 : 1));
 }
 
-function unlockedPool() {
-  const ok = themes.filter(t => isUnlocked(t) && !t.only).map(t => t.id);
-  return brands.filter(b => b.th.some(x => ok.includes(x)));
-}
-
-function startGame(mode, opt = {}) {
+function startGame(play, opt = {}) {
   audioUnlock();
   if (MP.active()) return;
-  const M = MODE[mode];
-  const seed = mode === 'daily' ? 'daily-' + twDate() : null;
-  const r = rng(seed);
+  const rg = RG(), P = PLAY[play];
+  const r = rng(play === 'daily' ? `daily-${rg}-${twDate()}` : null);
   G = {
-    mode, theme: opt.theme, M, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0, done: 0,
-    lives: mode === 'surv' ? 3 : 0, items: [], qs: [], res: [], newCol: [], used: new Set(),
-    goldLeft: mode === 'daily' ? 0 : 2, live: false, token: {}, times: [], unlockBefore: totalStars()
+    play, rg, mode: opt.mode || 'mix', theme: opt.theme || 'all', P, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0,
+    lives: play === 'surv' ? 3 : 0, items: [], qs: [], res: [], newCol: [], used: new Set(),
+    goldLeft: play === 'daily' ? 0 : 2, live: false, token: {}, times: [], starsBefore: regionStars(rg)
   };
-  if (mode === 'theme') {
-    const t = themeById.get(opt.theme);
-    G.items = planGame(themeBrands(t.id), M.n, r, { only: t.only });
-  } else if (mode === 'daily') {
-    const pool = brands.filter(b => (b.d || 3) <= 3 && b.th.some(x => ['cvs', 'drink', 'food', 'cafe', 'life', 'tech', 'bank', 'move', 'world'].includes(x)));
-    const tiers = [[1], [1, 2], [2], [2, 3], [3]];
+  if (play === 'theme') {
+    const pool = poolFor(rg, G.mode, G.theme);
+    G.items = planGame(pool, Math.min(P.n, pool.length), r, { mode: G.mode, rg });
+  } else if (play === 'daily') {
+    const pool = poolFor(rg, 'mix').filter(b => (b.d || 3) <= 3);
     const usedB = new Set();
-    for (const tier of tiers) {
+    for (const tier of [[1], [1, 2], [2], [2, 3], [3]]) {
       const cands = shuffle(pool.filter(b => tier.includes(b.d || 3) && !usedB.has(b.id)), r);
-      const b = cands[0]; usedB.add(b.id);
-      G.items.push({ b: b.id, want: chooseWant(b, r) });
+      const photo = cands.filter(b => poolFor(rg, 'sign').includes(b));
+      const b = (G.items.length % 2 === 0 && photo.length ? photo : cands)[0] || shuffle(pool.filter(x => !usedB.has(x.id)), r)[0];
+      usedB.add(b.id);
+      G.items.push({ b: b.id, want: chooseType(b, 'mix', rg, r) });
     }
   }
-  if (mode === 'sprint') G.endAt = performance.now() + M.total * 1000 + 1500;
+  if (play === 'sprint') G.endAt = performance.now() + P.total * 1000 + 1500;
   prof.plays++; saveProf();
-  UI.score.textContent = '0';
-  UI.combo.textContent = '';
+  UI.score.textContent = '0'; UI.combo.textContent = '';
   UI.feed.className = 'g-feed'; UI.feed.innerHTML = '';
   $('#mp-mini').hidden = true;
   UI.hintBtn.hidden = false; UI.skip.hidden = false;
+  document.body.classList.remove('tv');
   renderLives();
   show('s-game');
   nextQ();
 }
 
-function genItem() {                               // 生存、衝刺：邊玩邊出題
-  const pool = unlockedPool();
-  const k = G.items.length;
-  const askedB = new Set(G.items.map(x => x.b));
-  let want = G.mode === 'surv' ? Math.min(5, 1 + Math.floor(k / 4)) : 2;
-  let cands = pool.filter(b => !askedB.has(b.id) && Math.abs(diffOf(b) - want) <= 1.2);
-  if (cands.length < 3) cands = pool.filter(b => !askedB.has(b.id));
+function genItem() {                                  // 生存、衝刺：邊玩邊出題，越後面越難
+  const pool = poolFor(G.rg, G.mode);
+  const k = G.items.length, asked = new Set(G.items.map(x => x.b));
+  const want = G.play === 'surv' ? Math.min(5, 1 + Math.floor(k / 4)) : 2;
+  let cands = pool.filter(b => !asked.has(b.id) && Math.abs(diffOf(b) - want) <= 1.2);
+  if (cands.length < 3) cands = pool.filter(b => !asked.has(b.id));
   if (!cands.length) cands = pool;
   const b = cands[Math.floor(G.r() * cands.length)];
-  return { b: b.id, want: chooseWant(b, G.r) };
+  return { b: b.id, want: chooseType(b, G.mode, G.rg, G.r) };
 }
 function prep(i) {
   if (G.qs[i]) return G.qs[i];
-  if (!G.items[i]) {
-    if (G.M.n !== Infinity) return null;
-    while (G.items.length <= i) G.items.push(genItem());
-  }
+  if (!G.items[i]) { if (G.P.n !== Infinity) return null; while (G.items.length <= i) G.items.push(genItem()); }
   const gold = G.goldLeft > 0 && i > 0 && G.r() < 0.13;
   if (gold) G.goldLeft--;
-  G.qs[i] = resolveQ(G.items[i], G.r, { used: G.used, gold, dur: G.M.dur, maxDur: G.M.maxDur });
+  G.qs[i] = resolveQ(G.items[i], G.r, { rg: G.rg, used: G.used, gold, dur: G.P.dur, maxDur: G.P.maxDur });
   return G.qs[i];
 }
-
-function renderLives() {
-  UI.lives.textContent = G && G.mode === 'surv' ? '❤️'.repeat(G.lives) + '🤍'.repeat(Math.max(0, 3 - G.lives)) : '';
-}
+function renderLives() { UI.lives.textContent = G && G.play === 'surv' ? '❤️'.repeat(G.lives) + '🤍'.repeat(Math.max(0, 3 - G.lives)) : ''; }
 function setProg() {
-  if (G.mode === 'sprint') { const left = Math.max(0, Math.ceil((G.endAt - performance.now() - 1500) / 1000)); UI.prog.textContent = `⏱ ${Math.min(60, left)} 秒・${G.correct} 題`; }
-  else if (G.mode === 'surv') UI.prog.textContent = `第 ${G.i + 1} 題`;
+  if (G.play === 'sprint') { const left = Math.max(0, Math.ceil((G.endAt - performance.now() - 1500) / 1000)); UI.prog.textContent = `⏱ ${Math.min(60, left)} 秒・${G.correct} 題`; }
+  else if (G.play === 'surv') UI.prog.textContent = `第 ${G.i + 1} 題`;
   else UI.prog.textContent = `${G.i + 1} / ${G.items.length}`;
 }
-
-export function overlay(html, ms) {
-  UI.ovl.innerHTML = html; UI.ovl.hidden = false;
-  if (ms) setTimeout(() => { UI.ovl.hidden = true; }, ms);
-}
+export function overlay(html, ms) { UI.ovl.innerHTML = html; UI.ovl.hidden = false; if (ms) setTimeout(() => { UI.ovl.hidden = true; }, ms); }
 
 async function nextQ() {
   if (!G) return;
   G.i++;
-  if (G.M.n !== Infinity && G.i >= G.items.length) return endGame();
-  if (G.mode === 'sprint' && performance.now() >= G.endAt - 1500 && G.i > 0) return endGame();
+  if (G.P.n !== Infinity && G.i >= G.items.length) return endGame();
+  if (G.play === 'sprint' && performance.now() >= G.endAt - 1500 && G.i > 0) return endGame();
   const tok = G.token = {};
-  UI.reveal.hidden = true;
-  UI.feed.innerHTML = ''; UI.sugg.innerHTML = '';
-  UI.input.value = ''; UI.input.disabled = true;
-  UI.form.classList.remove('ok');
+  UI.reveal.hidden = true; UI.feed.innerHTML = ''; UI.sugg.innerHTML = '';
+  UI.input.value = ''; UI.input.disabled = true; UI.form.classList.remove('ok');
   setProg();
   UI.bar.style.transform = 'scaleX(1)'; UI.bar.className = '';
   const p = prep(G.i);
@@ -257,8 +276,7 @@ async function nextQ() {
     await new Promise(r => setTimeout(r, Math.max(0, 650 - (performance.now() - t0))));
     if (!G || G.token !== tok) return;
   }
-  UI.ovl.hidden = true;
-  UI.input.disabled = false;
+  UI.ovl.hidden = true; UI.input.disabled = false;
   if (!matchMedia('(pointer:coarse)').matches || G.i > 0 || document.activeElement === UI.input) UI.input.focus({ preventScroll: true });
   G.qStart = performance.now(); G.live = true; G.lastTick = -1;
   requestAnimationFrame(loop);
@@ -266,23 +284,19 @@ async function nextQ() {
 
 function loop() {
   if (!G || !G.live) return;
-  const now = performance.now();
-  const el = (now - G.qStart) / 1000, q = G.q;
+  const now = performance.now(), el = (now - G.qStart) / 1000, q = G.q;
   const p = Math.min(1, el / q.dur);
   G.stage.set(p);
   UI.bar.style.transform = `scaleX(${1 - p})`;
   UI.bar.className = p > 0.8 ? 'low' : p > 0.55 ? 'mid' : '';
   const left = Math.ceil(q.dur - el);
   if (left <= 5 && left !== G.lastTick && left > 0) { G.lastTick = left; sfx.tick(); }
-  if (G.mode === 'sprint') {
-    setProg();
-    if (now >= G.endAt - 1500) return finishQ({ ok: false, timeout: true, sprintOver: true });
-  }
+  if (G.play === 'sprint') { setProg(); if (now >= G.endAt - 1500) return finishQ({ ok: false, timeout: true, sprintOver: true }); }
   if (el >= q.dur) return finishQ({ ok: false, timeout: true });
   requestAnimationFrame(loop);
 }
 
-/* 送出答案（單人與對戰共用輸入框） */
+/* 送出答案（單人與對戰共用輸入框）。中文輸入法選字時按 Enter 不會誤送 */
 let composing = false, compEnd = 0;
 UI.input.addEventListener('compositionstart', () => { composing = true; });
 UI.input.addEventListener('compositionend', () => { composing = false; compEnd = Date.now(); });
@@ -298,11 +312,10 @@ UI.form.addEventListener('submit', e => {
 });
 UI.input.addEventListener('input', () => {
   if (MP.active() || !G || !prof.set.easy) { UI.sugg.innerHTML = ''; return; }
-  const list = suggest(UI.input.value, brands, 5);
   UI.sugg.innerHTML = '';
-  list.forEach(b => {
-    const s = document.createElement('button'); s.type = 'button'; s.textContent = b.n;
-    s.onclick = () => { UI.input.value = b.n; UI.sugg.innerHTML = ''; onGuess(b.n); };
+  suggest(UI.input.value, brands.filter(b => b.rg.includes(G.rg)), 5).forEach(b => {
+    const s = document.createElement('button'); s.type = 'button'; s.textContent = dispName(b, G.rg);
+    s.onclick = () => { UI.input.value = s.textContent; UI.sugg.innerHTML = ''; onGuess(s.textContent); };
     UI.sugg.appendChild(s);
   });
 });
@@ -311,23 +324,16 @@ export function addChip(text, cls) {
   const c = document.createElement('span'); c.className = 'chip ' + cls; c.textContent = text;
   UI.feed.appendChild(c); UI.feed.scrollTop = UI.feed.scrollHeight;
 }
-
 function onGuess(text) {
   if (!G || !G.live) return;
-  const b = byId.get(G.q.b);
-  const r = judge(text, b, aliasIndex);
+  const r = judge(text, byId.get(G.q.b), aliasIndex);
   UI.input.value = ''; UI.sugg.innerHTML = '';
   if (r.empty) return;
   if (r.ok) return finishQ({ ok: true });
   G.wrong.push(text);
-  if (r.close) {
-    addChip(text + '・差一點！', 'close'); sfx.close(); vib(20);
-    pop('差一點！', UI.input, 'close');
-  } else {
-    addChip(text, 'x'); sfx.wrong(); vib(40); shake(UI.form);
-  }
+  if (r.close) { addChip(text + '・差一點！', 'close'); sfx.close(); vib(20); pop('差一點！', UI.input, 'close'); }
+  else { addChip(text, 'x'); sfx.wrong(); vib(40); shake(UI.form); }
 }
-
 UI.hintBtn.addEventListener('click', () => {
   if (MP.active()) { MP.hint(); return; }
   if (!G || !G.live || G.hints >= 2) return;
@@ -335,11 +341,7 @@ UI.hintBtn.addEventListener('click', () => {
   if (G.hints >= 2) UI.hintBtn.disabled = true;
   UI.input.focus({ preventScroll: true });
 });
-UI.skip.addEventListener('click', () => {
-  if (MP.active()) return;
-  if (!G || !G.live) return;
-  finishQ({ ok: false, skip: true });
-});
+UI.skip.addEventListener('click', () => { if (!MP.active() && G && G.live) finishQ({ ok: false, skip: true }); });
 $('#g-quit').addEventListener('click', () => {
   if (MP.active()) { MP.confirmLeave(); return; }
   if (!G) return show('s-home');
@@ -350,10 +352,10 @@ $('#g-quit').addEventListener('click', () => {
     if (wasLive) { const d = performance.now() - pausedAt; G.qStart += d; if (G.endAt) G.endAt += d; G.live = true; requestAnimationFrame(loop); }
     else if (wasReveal) $('#rv-next').click();
   };
-  const canEnd = G.res.length && G.mode !== 'daily';
-  modal('要離開這局嗎？', G.mode === 'daily' ? '<p>每日一招中途離開，今天就不能再挑戰了喔。</p>' : '<p>這局還沒結束。</p>', [
+  const canEnd = G.res.length && G.play !== 'daily';
+  modal('要離開這局嗎？', G.play === 'daily' ? '<p>每日一招中途離開，今天就不能再挑戰了喔。</p>' : '<p>這局還沒結束。</p>', [
     { label: '繼續玩', fn: resume },
-    { label: canEnd ? '結算這局' : '離開', primary: true, fn: () => { if (!G) return; if (canEnd) endGame(); else { if (G.mode === 'daily') { G.live = false; endGame(); return; } G = null; show('s-home'); } } }
+    { label: canEnd ? '結算這局' : '離開', primary: true, fn: () => { if (!G) return; if (canEnd || G.play === 'daily') endGame(); else { G = null; goBack(); } } }
   ], { sticky: true });
 });
 
@@ -382,36 +384,33 @@ function finishQ(res) {
     G.combo = 0; UI.combo.textContent = '';
     if (res.timeout) sfx.timeup(); else sfx.wrong();
     vib(60);
-    if (G.mode === 'surv' && !res.sprintOver) { G.lives--; renderLives(); shake(UI.lives); }
+    if (G.play === 'surv' && !res.sprintOver) { G.lives--; renderLives(); shake(UI.lives); }
   }
   prof.seen[b.id] = (prof.seen[b.id] || 0) + 1; saveProf();
-  G.done++;
   G.res.push({ ok: res.ok, pts, el, dur: q.dur, hints: G.hints, b: b.id, t: q.t });
   bump(q, res.ok);
   G.stage.reveal();
   UI.bar.style.transform = 'scaleX(0)';
-  const over = res.sprintOver || (G.mode === 'surv' && G.lives <= 0);
+  const over = res.sprintOver || (G.play === 'surv' && G.lives <= 0);
   setTimeout(() => showReveal(q, res, pts, before, over), res.ok ? 450 : 250);
 }
 
 export function fillReveal(q, head, headCls, before, correct) {
-  const b = byId.get(q.b);
+  const b = byId.get(q.b), rg = q.rg || 'tw';
   $('#rv-head').textContent = head;
   $('#rv-head').className = 'rv-head ' + headCls;
-  $('#rv-name').textContent = b.n;
-  $('#rv-en').textContent = b.en && b.en.toLowerCase() !== b.n.toLowerCase() ? b.en : '';
+  $('#rv-name').textContent = dispName(b, rg);
+  $('#rv-en').textContent = subName(b, rg);
   $('#rv-rare').textContent = rarityText(q, correct, before);
-  $('#rv-fact').textContent = b.f ? '💡 ' + b.f : (b.s && q.t !== 'slogan' ? '📺 廣告詞：「' + b.s.replace(/\{\}/g, b.n) + '」' : '');
+  const sl = sloganFor(b, rg);
+  $('#rv-fact').textContent = b.f ? '💡 ' + b.f : (sl && q.t !== 'slogan' ? '📺 「' + sl.replace(/\{\}/g, dispName(b, rg)) + '」' : '');
   const cr = $('#rv-credit');
-  if (q.img && (q.img.a || q.img.l || q.img.d)) {
-    cr.innerHTML = '📷 ' + esc(q.img.a || '') + (q.img.l ? '・' + esc(q.img.l) : '') + (q.img.d ? `・<a href="${esc(q.img.d)}" target="_blank" rel="noopener">${/wikimedia/.test(q.img.d) ? 'Wikimedia Commons' : '來源'}</a>` : '');
+  if (q.ph && (q.ph.a || q.ph.l || q.ph.d)) {
+    cr.innerHTML = '📷 ' + esc(q.ph.a || '') + (q.ph.l ? '・' + esc(q.ph.l) : '') + (q.ph.d ? `・<a href="${esc(q.ph.d)}" target="_blank" rel="noopener">${/wikimedia/.test(q.ph.d) ? 'Wikimedia Commons' : '來源'}</a>` : '') + (q.ph.m && q.ph.m.length ? '（出題時遮蓋了招牌文字）' : '');
   } else cr.innerHTML = '';
   const bad = $('#rv-bad');
-  bad.hidden = !q.img; bad.disabled = false; bad.textContent = '🚩 圖片怪怪的';
-  bad.onclick = () => {
-    const k = markBad(q.img); reportBad(k);
-    bad.disabled = true; bad.textContent = '已回報，謝謝！';
-  };
+  bad.hidden = !q.ph; bad.disabled = false; bad.textContent = '🚩 照片怪怪的';
+  bad.onclick = () => { reportBad(markBad(q.ph)); bad.disabled = true; bad.textContent = '已回報，謝謝！'; };
   $('#rv-board').innerHTML = '';
 }
 
@@ -423,9 +422,9 @@ function showReveal(q, res, pts, before, over) {
   if (!res.ok && G.wrong.length) $('#rv-head').textContent += `（猜了 ${G.wrong.length} 次）`;
   UI.reveal.hidden = false;
   const nextBtn = $('#rv-next');
-  const last = over || (G.M.n !== Infinity && G.i + 1 >= G.items.length);
+  const last = over || (G.P.n !== Infinity && G.i + 1 >= G.items.length);
   nextBtn.firstChild.textContent = last ? '看結果 ▶' : '下一題 ▶';
-  const ms = G.M.rv + ($('#rv-fact').textContent.length > 26 ? 900 : 0) + (over ? 600 : 0);
+  const ms = G.P.rv + ($('#rv-fact').textContent.length > 26 ? 900 : 0) + (q.ph ? 700 : 0) + (over ? 600 : 0);
   const bar = $('#rv-auto');
   bar.style.transition = 'none'; bar.style.width = '0'; void bar.offsetWidth;
   bar.style.transition = `width ${ms}ms linear`; bar.style.width = '100%';
@@ -437,93 +436,88 @@ function showReveal(q, res, pts, before, over) {
 
 function stars(correct, n) { return correct >= n ? 3 : correct >= Math.ceil(n * 0.8) ? 2 : correct >= Math.ceil(n * 0.5) ? 1 : 0; }
 
-async function endGame() {
+function endGame() {
   if (!G) return;
   clearTimeout(autoT);
   const g = G; G = null;
   UI.reveal.hidden = true;
   const n = g.res.length;
-  $('#res-title').textContent = g.M.name(g.theme) + ' 結算';
+  $('#res-title').textContent = playName(g);
   $('#res-score').textContent = '0';
   $('#res-stars').innerHTML = ''; $('#res-grid').textContent = ''; $('#res-board').innerHTML = ''; $('#res-new').innerHTML = '';
   $('#res-share').hidden = true; $('#res-next').hidden = true;
   const avg = g.times.length ? (g.times.reduce((a, b) => a + b, 0) / g.times.length).toFixed(1) : '-';
-  const statBits = [`✅ 答對 ${g.correct} / ${n}`, `🔥 最多連對 ${g.bestCombo}`, `⚡ 平均 ${avg} 秒`];
+  const bits = [`✅ 答對 ${g.correct} / ${n}`, `🔥 最多連對 ${g.bestCombo}`, `⚡ 平均 ${avg} 秒`];
   let celebrate = g.correct >= Math.max(1, n * 0.7);
-  if (g.mode === 'theme') {
-    const s = stars(g.correct, n);
-    const prev = +prof.stars[g.theme] || 0;
-    if (s > prev) prof.stars[g.theme] = s;
-    const prevBest = prof.best[g.theme] || 0;
-    if (g.score > prevBest) { prof.best[g.theme] = g.score; if (prevBest) statBits.push('🏅 新紀錄！'); }
+  const mk = g.rg + '|' + g.mode;
+  if (g.play === 'theme') {
+    const s = stars(g.correct, n), k = key3(g.mode, g.theme, g.rg);
+    if (s > (+prof.stars[k] || 0)) prof.stars[k] = s;
+    const prevBest = prof.best[k] || 0;
+    if (g.score > prevBest) { prof.best[k] = g.score; if (prevBest) bits.push('🏅 新紀錄！'); }
     $('#res-stars').innerHTML = [0, 1, 2].map(i => `<span class="${i < s ? '' : 'off'}" style="animation-delay:${0.3 + i * 0.25}s">⭐</span>`).join('');
     if (s > 0) setTimeout(() => sfx.pop(), 300);
-    const after = totalStars();
-    const newly = themes.filter(t => (t.u || 0) > g.unlockBefore && (t.u || 0) <= after);
-    if (newly.length) { statBits.push('🔓 解鎖：' + newly.map(t => t.n).join('、')); celebrate = true; }
-    const next = themes.filter(t => isUnlocked(t) && t.id !== g.theme).sort((a, b) => (+prof.stars[a.id] || 0) - (+prof.stars[b.id] || 0) || (newly.includes(b) - newly.includes(a)))[0];
-    if (next) { const nb = $('#res-next'); nb.hidden = false; nb.textContent = `下一個主題：${next.i} ${next.n}`; nb.onclick = () => startGame('theme', { theme: next.id }); }
-  } else if (g.mode === 'daily') {
+    const after = regionStars(g.rg);
+    const newly = regionThemes(g.rg).filter(t => (t.u || 0) > g.starsBefore && (t.u || 0) <= after);
+    if (newly.length) { bits.push('🔓 解鎖：' + newly.map(t => themeName(t, g.rg)).join('、')); celebrate = true; }
+    const next = regionThemes(g.rg).filter(t => isUnlocked(t, g.rg) && t.id !== g.theme && poolFor(g.rg, g.mode, t.id).length >= 5)
+      .sort((a, b) => starsOf(g.mode, a.id, g.rg) - starsOf(g.mode, b.id, g.rg))[0];
+    if (next) { const nb = $('#res-next'); nb.hidden = false; nb.textContent = `下一關：${next.i} ${themeName(next, g.rg)}`; nb.onclick = () => startGame('theme', { mode: g.mode, theme: next.id }); }
+  } else if (g.play === 'daily') {
     const grid = g.res.map(r => r.ok ? (r.el <= r.dur / 2 ? '🟩' : '🟨') : '🟥').join('');
     $('#res-grid').textContent = grid;
-    prof.daily[twDate()] = { s: g.score, c: g.correct, g: grid };
-    const st = prof.streak;
+    prof.daily[dailyKey(g.rg)] = { s: g.score, c: g.correct, g: grid };
+    const st = streakOf(g.rg);
     if (st.last !== twDate()) { st.n = st.last === twDate(-1) ? st.n + 1 : 1; st.last = twDate(); }
-    statBits.push(`🔥 連續 ${st.n} 天`);
-    const sh = $('#res-share'); sh.hidden = false; sh.onclick = () => shareDaily(prof.daily[twDate()]);
-    postDaily(pid(), prof.name || '玩家', g.score, grid).then(() => showBoard());
-  } else if (g.mode === 'surv') {
-    if (g.correct > prof.surv) { if (prof.surv) statBits.push('🏅 新紀錄！'); prof.surv = g.correct; celebrate = true; }
+    prof.streak[g.rg] = st;
+    bits.push(`🔥 連續 ${st.n} 天`);
+    const sh = $('#res-share'); sh.hidden = false; sh.onclick = () => shareDaily(prof.daily[dailyKey(g.rg)], g.rg);
+    postDaily(pid(), g.rg, prof.name || '玩家', g.score, grid).then(() => showBoard(g.rg));
+  } else if (g.play === 'surv') {
+    if (g.correct > (prof.surv[mk] || 0)) { if (prof.surv[mk]) bits.push('🏅 新紀錄！'); prof.surv[mk] = g.correct; celebrate = true; }
     $('#res-stars').textContent = '❤️ 撐了 ' + g.correct + ' 題';
-  } else if (g.mode === 'sprint') {
-    if (g.score > prof.sprint) { if (prof.sprint) statBits.push('🏅 新紀錄！'); prof.sprint = g.score; celebrate = true; }
+  } else if (g.play === 'sprint') {
+    if (g.score > (prof.sprint[mk] || 0)) { if (prof.sprint[mk]) bits.push('🏅 新紀錄！'); prof.sprint[mk] = g.score; celebrate = true; }
     $('#res-stars').textContent = '⏱️ 60 秒答對 ' + g.correct + ' 題';
   }
   saveProf();
-  $('#res-stats').innerHTML = statBits.map(s => `<span>${esc(s)}</span>`).join('');
-  if (g.newCol.length) {
-    $('#res-new').innerHTML = `<div class="nt">📖 新收錄 ${g.newCol.length} 個品牌！</div><div class="nl">${g.newCol.map((id, i) => `<span style="animation-delay:${0.6 + i * 0.08}s">${esc(byId.get(id).n)}</span>`).join('')}</div>`;
-  }
-  $('#res-again').onclick = () => { if (g.mode === 'daily') { renderHome(); show('s-home'); } else startGame(g.mode, { theme: g.theme }); };
-  $('#res-again').textContent = g.mode === 'daily' ? '回首頁' : '再來一局 🔁';
-  $('#res-home').hidden = g.mode === 'daily';
+  $('#res-stats').innerHTML = bits.map(s => `<span>${esc(s)}</span>`).join('');
+  if (g.newCol.length) $('#res-new').innerHTML = `<div class="nt">📖 新收錄 ${g.newCol.length} 個品牌！</div><div class="nl">${g.newCol.map((id, i) => `<span style="animation-delay:${0.6 + i * 0.08}s">${esc(dispName(byId.get(id), g.rg))}</span>`).join('')}</div>`;
+  $('#res-again').onclick = () => { if (g.play === 'daily') show('s-home'); else startGame(g.play, { mode: g.mode, theme: g.theme }); };
+  $('#res-again').textContent = g.play === 'daily' ? '回首頁' : '再來一局 🔁';
+  $('#res-home').hidden = g.play === 'daily';
+  $('#res-home').textContent = '回到「' + modeById.get(g.mode).n + '」';
+  $('#res-home').onclick = () => { curMode = g.mode; renderMode(); backStack.length = 0; backStack.push('s-home'); show('s-mode', false); };
   show('s-result', false);
   countUp($('#res-score'), g.score, 900);
-  if (celebrate) { setTimeout(() => { sfx.fanfare(); confetti(160, 0.5, 0.3, 1.3); }, 350); }
+  if (celebrate) setTimeout(() => { sfx.fanfare(); confetti(160, 0.5, 0.3, 1.3); }, 350);
 }
-$('#res-home').addEventListener('click', () => show('s-home'));
-
 function countUp(el, to, ms) {
   const t0 = performance.now();
   const f = () => { const k = Math.min(1, (performance.now() - t0) / ms); el.textContent = fmt(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); };
   requestAnimationFrame(f);
 }
-
-async function showBoard() {
+async function showBoard(rg) {
   try {
-    const list = await dailyBoard();
+    const list = await dailyBoard(rg);
     if (!list.length) return;
-    const me = pid();
-    const myRank = list.findIndex(x => x.pid === me);
-    const top = list.slice(0, 10);
+    const me = pid(), myRank = list.findIndex(x => x.pid === me);
     $('#res-board').innerHTML = `<div class="bt">🏆 今日排行（${list.length} 人挑戰）${myRank >= 0 ? `・你是第 ${myRank + 1} 名` : ''}</div><ol>` +
-      top.map((x, i) => `<li class="${x.pid === me ? 'me' : ''}"><span>${i + 1}. ${esc(x.n)} ${esc(x.g || '')}</span><b>${fmt(x.s)}</b></li>`).join('') + '</ol>';
+      list.slice(0, 10).map((x, i) => `<li class="${x.pid === me ? 'me' : ''}"><span>${i + 1}. ${esc(x.n)} ${esc(x.g || '')}</span><b>${fmt(x.s)}</b></li>`).join('') + '</ol>';
   } catch (e) {}
 }
-function shareText(d) {
-  const st = prof.streak;
-  return `眼熟能詳 每日一招 ${twDate()}\n${d.g} ${d.c}/5・${fmt(d.s)} 分\n🔥 連續 ${st.n} 天\n${location.origin + location.pathname}`;
-}
-async function shareDaily(d) {
-  const text = shareText(d);
+async function shareDaily(d, rg) {
+  const R = regionOf(rg), st = streakOf(rg);
+  const text = `眼熟能詳 每日一招 ${R.flag} ${twDate()}\n${d.g} ${d.c}/5・${fmt(d.s)} 分\n🔥 連續 ${st.n} 天\n${location.origin + location.pathname}`;
   try { if (navigator.share) { await navigator.share({ text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(text); toast('已複製，貼給朋友吧！'); } catch (e) { modal('分享成績', `<textarea style="width:100%;height:110px">${esc(text)}</textarea>`); }
 }
 function showDailyDone(d) {
-  modal('今天已經挑戰過了', `<p style="font-size:28px;letter-spacing:3px;margin:4px 0">${esc(d.g)}</p><p>答對 ${d.c}/5・<b>${fmt(d.s)}</b> 分</p><p>明天台灣時間 0 點會有新的 5 題。</p><div id="m-board"></div>`, [
-    { label: '分享', fn: () => shareDaily(d) }, { label: '好', primary: true }
+  const rg = RG();
+  modal('今天已經挑戰過了', `<p style="font-size:28px;letter-spacing:3px;margin:4px 0">${esc(d.g)}</p><p>答對 ${d.c}/5・<b>${fmt(d.s)}</b> 分</p><p>台灣時間午夜 12 點換新題目。也可以切換地區，玩另一份。</p><div id="m-board"></div>`, [
+    { label: '分享', fn: () => shareDaily(d, rg) }, { label: '好', primary: true }
   ]);
-  dailyBoard().then(list => {
+  dailyBoard(rg).then(list => {
     const box = $('#m-board'); if (!box || !list.length) return;
     const me = pid();
     box.innerHTML = `<p><b>🏆 今日排行（${list.length} 人）</b></p>` + list.slice(0, 8).map((x, i) => `<div class="set-row" style="padding:5px 0"><span>${i + 1}. ${esc(x.n)} ${esc(x.g || '')}${x.pid === me ? ' 👈' : ''}</span><b>${fmt(x.s)}</b></div>`).join('');
@@ -531,26 +525,28 @@ function showDailyDone(d) {
 }
 
 /* ───────── 圖鑑 ───────── */
+let colRg = 'tw';
 function renderCol() {
+  renderRegionSwitch($('#col-tabs'), colRg, v => { colRg = v; renderCol(); });
   const body = $('#col-body'); body.innerHTML = '';
-  const have = Object.keys(prof.col).filter(id => byId.has(id)).length;
-  $('#col-count').textContent = `${have} / ${brands.length}`;
+  const all = brands.filter(b => b.rg.includes(colRg));
+  $('#col-count').textContent = `${all.filter(b => prof.col[b.id]).length} / ${all.length}`;
   const shown = new Set();
-  for (const t of themes.filter(t => !t.only)) {
-    const list = themeBrands(t.id).filter(b => !shown.has(b.id));
+  for (const t of regionThemes(colRg)) {
+    const list = all.filter(b => b.th.includes(t.id) && !shown.has(b.id));
     list.forEach(b => shown.add(b.id));
     if (!list.length) continue;
+    const hidden = t.hidden && !isUnlocked(t, colRg);
     const sec = document.createElement('div'); sec.className = 'col-sec';
-    const hidden = t.hidden && !isUnlocked(t);
-    const got = list.filter(b => prof.col[b.id]).length;
-    sec.innerHTML = `<h3><span>${hidden ? '❓ ？？？' : t.i + ' ' + esc(t.n)}</span><span>${got} / ${list.length}</span></h3>`;
+    sec.innerHTML = `<h3><span>${hidden ? '❓ ？？？' : t.i + ' ' + esc(themeName(t, colRg))}</span><span>${list.filter(b => prof.col[b.id]).length} / ${list.length}</span></h3>`;
     const grid = document.createElement('div'); grid.className = 'col-grid';
     for (const b of list) {
       const c = document.createElement('button');
       if (prof.col[b.id]) {
         c.className = 'cb';
-        c.innerHTML = `<span>${esc(b.n)}</span>` + (b.c ? `<span class="cc">${b.c.map(([x]) => `<i style="background:${esc(x)}"></i>`).join('')}</span>` : '');
-        c.onclick = () => modal(b.n, `<p><b>${esc(b.en || '')}</b>・${esc(b.cat || '')}・${esc(b.cty || '')}</p>` + (b.k ? `<p>✨ ${esc(b.k)}</p>` : '') + (b.s ? `<p>📺 「${esc(b.s.replace(/\{\}/g, b.n))}」</p>` : '') + (b.f ? `<p>💡 ${esc(b.f)}</p>` : '') + `<p style="color:#9A8F84;font-size:13px">收錄於 ${new Date(prof.col[b.id]).toLocaleDateString('zh-TW')}</p>`);
+        c.innerHTML = `<span>${esc(dispName(b, colRg))}</span>` + (b.c ? `<span class="cc">${b.c.map(([x]) => `<i style="background:${esc(x)}"></i>`).join('')}</span>` : '');
+        const sl = sloganFor(b, colRg);
+        c.onclick = () => modal(dispName(b, colRg), `<p><b>${esc(subName(b, colRg))}</b> ${esc(b.cat || '')}・${esc(b.cty || '')}</p>` + (b.k ? `<p>✨ ${esc(b.k)}</p>` : '') + (sl ? `<p>📺 「${esc(sl.replace(/\{\}/g, dispName(b, colRg)))}」</p>` : '') + (b.f ? `<p>💡 ${esc(b.f)}</p>` : '') + `<p style="color:#9A8F84;font-size:13px">收錄於 ${new Date(prof.col[b.id]).toLocaleDateString('zh-TW')}</p>`);
       } else {
         c.className = 'cb no';
         c.innerHTML = `<span>？？？</span><span style="font-size:11px">${hidden ? '' : esc(b.cat || '')}</span>`;
@@ -561,15 +557,15 @@ function renderCol() {
   }
 }
 $('#btn-submit').addEventListener('click', () => {
-  modal('📸 投稿題目', `<p>拍到很有代表性的招牌或店面？投稿給我們，審核後會加進題庫。</p>
+  modal('📸 投稿招牌照片', `<p>拍到很有代表性的店面招牌？投稿給我們，審核後會加進題庫。</p>
     <label class="lab">品牌</label><input id="sb-b" list="sb-list" placeholder="例如：50嵐"><datalist id="sb-list">${brands.map(b => `<option value="${esc(b.n)}">`).join('')}</datalist>
-    <label class="lab">圖片網址</label><input id="sb-u" placeholder="https://…（可先上傳到 imgur）">
+    <label class="lab">照片網址</label><input id="sb-u" placeholder="https://…（可先上傳到 imgur）">
     <label class="lab">你的暱稱（選填）</label><input id="sb-n" maxlength="20" value="${esc(prof.name)}">
-    <p style="font-size:12px;color:#9A8F84;margin-top:8px">請投稿自己拍的照片，或確定可以公開使用的圖片。</p>`, [
+    <p style="font-size:12px;color:#9A8F84;margin-top:8px">請投稿自己拍的照片：整個店面＋招牌，最好不要拍到路人的臉。</p>`, [
     { label: '取消', ghost: true },
     { label: '送出', primary: true, keep: true, fn: async () => {
       const bn = $('#sb-b').value.trim(), u = $('#sb-u').value.trim();
-      if (!bn || !/^https?:\/\/\S+$/i.test(u)) { toast('請填品牌和圖片網址'); return; }
+      if (!bn || !/^https?:\/\/\S+$/i.test(u)) { toast('請填品牌和照片網址'); return; }
       const hit = brands.find(b => b.n === bn) || brands.find(b => judge(bn, b, aliasIndex).ok);
       try { await submitPhoto({ b: hit ? hit.id : bn, u, n: $('#sb-n').value.trim() }); closeModal(); toast('收到了，謝謝投稿！'); }
       catch (e) { toast('送出失敗，稍後再試'); }
@@ -587,19 +583,27 @@ function openSettings() {
   ]);
   $$('[data-sw]').forEach(b => b.onclick = () => { const k = b.dataset.sw; prof.set[k] = !prof.set[k]; b.classList.toggle('on', prof.set[k]); saveProf(); if (k === 'sound' && prof.set.sound) { audioUnlock(); sfx.correct(1); } });
   $('#st-reset').onclick = () => modal('確定要清除？', '<p>星星、圖鑑、最佳紀錄和每日連續天數都會歸零。</p>', [
-    { label: '取消' }, { label: '清除', primary: true, fn: () => { resetProf(); renderHome(); toast('已清除'); } }
+    { label: '取消' }, { label: '清除', primary: true, fn: () => { resetProf(); prof.surv = {}; prof.sprint = {}; prof.streak = {}; prof.rg = 'tw'; saveProf(); renderHome(); toast('已清除'); } }
   ]);
 }
 function openAbout() {
-  modal('圖片來源', `<p>題目裡的店面照片和 logo，來自 <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> 自由授權圖庫，每題揭曉時會標出作者和授權條款。</p>
+  modal('照片來源', `<p>招牌照片來自 <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> 自由授權圖庫，每題揭曉時會標出作者和授權條款。出題時把招牌上的文字塗成招牌底色，揭曉時才顯示原本的照片。</p>
     <p>商標屬於各品牌所有，本遊戲只用來辨認品牌，和這些品牌沒有合作或贊助關係。</p>
-    <p>看到不適合的圖片，請在揭曉時按「🚩 圖片怪怪的」；權利人如需下架，請來信 <a href="mailto:hello@codegi.org">hello@codegi.org</a>，我們會立即處理。</p>`);
+    <p>看到不適合的照片，請在揭曉時按「🚩 照片怪怪的」；權利人如需下架，請來信 <a href="mailto:hello@codegi.org">hello@codegi.org</a>，我們會立即處理。</p>`);
+}
+function openHowto() {
+  modal('👀 怎麼玩', `<p><b>1. 先選地區</b>：🇹🇼 台灣或 🇺🇸 美國，兩邊的品牌完全分開。</p>
+    <p><b>2. 再選模式</b>：招牌猜猜（招牌上的字被塗掉了）、九宮格翻牌、馬賽克招牌、品牌配色、廣告台詞、Emoji 謎題、線索推理，或全部混在一起的綜合挑戰。</p>
+    <p><b>3. 打字作答</b>：中文、英文、簡稱都可以，打錯一兩個字或同音字也算對。越快答對分數越高，連續答對還有加成。</p>
+    <p>每個模式都有主題闖關（集星星解鎖新主題）、生存模式、60 秒衝刺。每天還有一份「每日一招」，也能開房間跟朋友對戰。</p>`, [{ label: '開始玩！', primary: true, fn: () => store.set('howto', 1) }]);
 }
 
 /* ───────── 啟動 ───────── */
-MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen });
+MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen, RG });
+if (!prof.rg) { prof.rg = 'tw'; saveProf(); }
 renderHome();
 loadStats();
 const roomParam = new URLSearchParams(location.search).get('room');
 if (roomParam) MP.openEntry(roomParam.toUpperCase());
-window.__bg = { get G() { return G; }, MP, prof, byId };
+else if (!store.get('howto', 0)) setTimeout(openHowto, 400);
+window.__bg = { get G() { return G; }, MP, prof, byId, openMode, startGame };

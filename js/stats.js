@@ -6,7 +6,7 @@ import { setGlobalBad } from './img.js';
 
 let stats = store.get('stats', { ts: 0, v: {} });
 setStats(stats.v);
-export const statKey = q => q.b + '_' + (q.img ? 'img' : q.t);
+export const statKey = q => q.b + '_' + q.t;
 
 export async function loadStats(force) {
   if (!FB) return;
@@ -53,16 +53,16 @@ export async function submitPhoto(o) {
   return fb.post('sub', { b: String(o.b).slice(0, 40), u: String(o.u).slice(0, 480), n: String(o.n || '').slice(0, 20), note: String(o.note || '').slice(0, 120), ts: SV_TS });
 }
 
-/* 每日排行 */
-export async function postDaily(pid, name, score, grid) {
+/* 每日排行（台灣、美國各一份） */
+export async function postDaily(pid, rg, name, score, grid) {
   if (!FB) return;
-  const k = twDate() + '_' + pid;
+  const k = twDate() + '_' + rg + '_' + pid;
   try { await fb.put('board/' + k, { n: String(name || '玩家').slice(0, 20), s: score, g: grid, ts: SV_TS }); } catch (e) {}
 }
-export async function dailyBoard() {
+export async function dailyBoard(rg) {
   if (!FB) return [];
-  const d = twDate();
-  const qs = '?orderBy=' + encodeURIComponent('"$key"') + '&startAt=' + encodeURIComponent(JSON.stringify(d + '_')) + '&endAt=' + encodeURIComponent(JSON.stringify(d + '_'));
+  const pre = twDate() + '_' + rg + '_';
+  const qs = '?orderBy=' + encodeURIComponent('"$key"') + '&startAt=' + encodeURIComponent(JSON.stringify(pre)) + '&endAt=' + encodeURIComponent(JSON.stringify(pre + '\uf8ff'));
   const v = await fb.get('board', qs);
-  return Object.entries(v || {}).map(([k, x]) => ({ pid: k.slice(11), n: x.n, s: +x.s || 0, g: x.g || '', ts: x.ts })).sort((a, b) => b.s - a.s || a.ts - b.ts);
+  return Object.entries(v || {}).map(([k, x]) => ({ pid: k.slice(pre.length), n: x.n, s: +x.s || 0, g: x.g || '', ts: x.ts })).sort((a, b) => b.s - a.s || a.ts - b.ts);
 }

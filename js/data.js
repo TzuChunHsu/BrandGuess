@@ -1,6 +1,7 @@
-/* 題庫：品牌、主題、出題規劃 */
+/* 題庫：品牌、地區、主題、模式、招牌照片、出題規劃 */
 import { BRANDS } from '../data/brands.js';
-import { THEMES } from '../data/themes.js';
+import { THEMES, REGIONS, MODES } from '../data/themes.js';
+import { PHOTOS } from '../data/photos.js';
 import { CUSTOM } from '../data/custom.js';
 import { prepBrand } from './match.js';
 import { prof } from './store.js';
@@ -10,20 +11,45 @@ export const byId = new Map();
 export const aliasIndex = new Map();
 for (const b of [...BRANDS, ...((CUSTOM && CUSTOM.brands) || [])]) {
   if (!b || !b.id || byId.has(b.id)) continue;
-  b.th = b.th || [];
+  b.th = b.th || []; b.rg = b.rg || ['tw'];
   prepBrand(b); brands.push(b); byId.set(b.id, b);
 }
 for (const b of brands) for (const a of b._al) if (!aliasIndex.has(a)) aliasIndex.set(a, b.id);
-export const themes = THEMES;
+export { THEMES as themes, REGIONS as regions, MODES as modes };
 export const themeById = new Map(THEMES.map(t => [t.id, t]));
-export const customQs = ((CUSTOM && CUSTOM.questions) || []).filter(q => q && byId.has(q.b) && q.u);
+export const modeById = new Map(MODES.map(m => [m.id, m]));
+export const photos = [...PHOTOS, ...((CUSTOM && CUSTOM.photos) || [])].filter(p => p && byId.has(p.b) && p.u);
 
-export function themeBrands(tid) {
-  const t = themeById.get(tid);
-  if (!t) return [];
-  if (t.only === 'slogan') return brands.filter(b => b.s);
-  if (t.only === 'emoji') return brands.filter(b => b.e);
-  return brands.filter(b => b.th.includes(tid));
+const CJK = /[㐀-鿿]/;
+/* 顯示名稱：美國模式用英文名當主名 */
+export function dispName(b, rg) { return rg === 'us' && CJK.test(b.n) && b.en ? b.en : b.n; }
+export function subName(b, rg) { const m = dispName(b, rg); const o = m === b.n ? b.en : b.n; return o && o.toLowerCase() !== m.toLowerCase() ? o : ''; }
+export function themeName(t, rg) { return typeof t.n === 'string' ? t.n : (t.n[rg] || t.n.tw || Object.values(t.n)[0]); }
+export function sloganFor(b, rg) {
+  if (rg === 'us') return b.su || (b.s && !CJK.test(b.s) ? b.s : null);
+  return b.s || null;
+}
+export const regionBrands = rg => brands.filter(b => b.rg.includes(rg));
+export const regionThemes = rg => THEMES.filter(t => !t.rg || t.rg.includes(rg));
+export function photosFor(bid, rg) { return photos.filter(p => p.b === bid && (p.rg || 'tw') === rg); }
+
+/* 這個品牌在這個模式能不能出題 */
+export const PHOTO_TYPES = ['sign', 'tiles', 'pixel'];
+export function canType(b, t, rg) {
+  if (PHOTO_TYPES.includes(t)) return photosFor(b.id, rg).length > 0;
+  if (t === 'pal') return !!(b.pal && b.c && b.c.length >= 2);
+  if (t === 'slogan') return !!sloganFor(b, rg);
+  if (t === 'emoji') return !!b.e;
+  if (t === 'clue') return true;
+  return false;
+}
+export function canMode(b, mode, rg) {
+  if (!b.rg.includes(rg)) return false;
+  if (mode === 'mix') return true;
+  return canType(b, mode, rg);
+}
+export function poolFor(rg, mode, theme) {
+  return brands.filter(b => canMode(b, mode, rg) && (!theme || theme === 'all' || b.th.includes(theme)));
 }
 
 /* 亂數：可以給種子（每日挑戰、多人同步） */
@@ -46,23 +72,11 @@ function pickW(items, r) {
   return items[items.length - 1][0];
 }
 
-export const TEXT_TYPES = ['pal', 'slogan', 'emoji', 'clue'];
-export const IMG_TYPES = ['zoom', 'tiles', 'pixel', 'sil'];
-export const TYPE_NAME = { zoom: '特寫拉遠', tiles: '九宮格翻牌', pixel: '馬賽克', sil: 'Logo 剪影', pal: '色票', slogan: '廣告詞', emoji: 'Emoji 謎題', clue: '線索' };
-
-export function canText(b, t) {
-  if (t === 'pal') return !!(b.pal && b.c && b.c.length >= 2);
-  if (t === 'slogan') return !!b.s;
-  if (t === 'emoji') return !!b.e;
-  if (t === 'clue') return true;
-  return false;
-}
-export const canImg = b => !b.noimg || customQs.some(q => q.b === b.id);
+export const TYPE_NAME = { sign: '招牌猜猜', tiles: '九宮格翻牌', pixel: '馬賽克招牌', pal: '品牌配色', slogan: '廣告台詞', emoji: 'Emoji 謎題', clue: '線索推理' };
 
 /* 依據全站答對率修正難度（有足夠資料時） */
 let STATS = {};
 export function setStats(s) { STATS = s || {}; }
-export function statOf(key) { return STATS[key] || null; }
 export function diffOf(b) {
   let n = 0, c = 0;
   for (const k in STATS) if (k.startsWith(b.id + '_')) { n += +STATS[k].n || 0; c += +STATS[k].c || 0; }
@@ -70,26 +84,24 @@ export function diffOf(b) {
   return b.d || 3;
 }
 
-/* 決定這題要出什麼題型（圖片題的實際樣式等找到圖再決定） */
-export function chooseWant(b, r, { only, mix = 'mix' } = {}) {
-  if (only) return only;
-  const texts = ['pal', 'slogan', 'emoji'].filter(t => canText(b, t));
+/* 決定這題的題型 */
+export function chooseType(b, mode, rg, r) {
+  if (mode !== 'mix') return mode;
   const opts = [];
-  if (mix !== 'text' && canImg(b)) opts.push(['img', mix === 'img' ? 10 : 6]);
-  if (mix !== 'img') { texts.forEach(t => opts.push([t, 1.5])); opts.push(['clue', texts.length ? 0.6 : 1.2]); }
-  if (!opts.length) opts.push(['clue', 1]);
+  if (canType(b, 'sign', rg)) opts.push(['sign', 3], ['tiles', 2], ['pixel', 2]);
+  for (const t of ['pal', 'slogan', 'emoji']) if (canType(b, t, rg)) opts.push([t, 1.6]);
+  opts.push(['clue', opts.length ? 0.5 : 1]);
   return pickW(opts, r);
 }
 
-/* 出一局題目：挑品牌（優先還沒收進圖鑑的）→ 由簡單到難排好 */
-export function planGame(pool, n, r, opt = {}) {
+/* 出一局題目：挑品牌（優先還沒收進圖鑑的）→ 由簡單到難排好，中間插一題簡單的喘口氣 */
+export function planGame(pool, n, r, { mode = 'mix', rg = 'tw', daily = false } = {}) {
   const scored = pool.map(b => {
     const seen = prof.seen[b.id] || 0, got = prof.col[b.id] ? 1 : 0;
-    const w = (opt.daily ? 1 : (1 + (got ? 0 : 1.2)) / (1 + seen * 0.35)) * (0.6 + r());
+    const w = (daily ? 1 : (1 + (got ? 0 : 1.2)) / (1 + seen * 0.35)) * (0.6 + r());
     return [b, w];
   });
-  const chosen = [];
-  const left = scored.slice();
+  const chosen = [], left = scored.slice();
   while (chosen.length < n && left.length) {
     const tot = left.reduce((s, x) => s + x[1], 0);
     let v = r() * tot, i = 0;
@@ -97,12 +109,8 @@ export function planGame(pool, n, r, opt = {}) {
     chosen.push(left[i][0]); left.splice(i, 1);
   }
   chosen.sort((a, b) => diffOf(a) - diffOf(b) + (r() - 0.5) * 0.8);
-  if (chosen.length >= 6) {                         // 難題之間插一題簡單的喘口氣
-    const k = Math.floor(chosen.length * 0.6);
-    const easy = chosen.splice(1, 1)[0];
-    chosen.splice(k, 0, easy);
-  }
-  return chosen.map(b => ({ b: b.id, want: chooseWant(b, r, opt) }));
+  if (chosen.length >= 6) { const easy = chosen.splice(1, 1)[0]; chosen.splice(Math.floor(chosen.length * 0.6), 0, easy); }
+  return chosen.map(b => ({ b: b.id, want: chooseType(b, mode, rg, r) }));
 }
 
 export function letterBoxes(name) {

@@ -26,10 +26,15 @@
   .th div { padding: 5px 7px; word-break: break-all; }
   .th button { width: 100%; padding: 6px; font-weight: 800; background: var(--lime); }
   .th .bad { color: var(--red); font-weight: 800; }
-  .focus { position: relative; background: #222; border-radius: 12px; overflow: hidden; cursor: crosshair; max-width: 520px; }
+  .focus { position: relative; background: #222; border-radius: 12px; overflow: hidden; cursor: crosshair; max-width: 760px; user-select: none; touch-action: none; }
+  #focus { touch-action: none; user-select: none; -webkit-user-select: none; }
+  #focus img { -webkit-user-drag: none; }
+  #mlayer i { position: absolute; outline: 2px dashed #A8E01B; }
+  #drag { position: absolute; border: 2px solid #FF4D8D; display: none; pointer-events: none; }
+  .sw2 { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; border: 1px solid #0003; }
   .focus img { width: 100%; display: block; }
   .focus i { position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; border: 3px solid #A8E01B; border-radius: 50%; box-shadow: 0 0 0 2px #000; pointer-events: none; }
-  .pv { position: relative; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; }
+  .pv { position: relative; width: 100%; max-width: 560px; aspect-ratio: 4 / 3; }
   .qrow { display: flex; gap: 10px; align-items: center; border-bottom: 1px solid var(--line); padding: 6px 0; font-size: 14px; }
   .qrow img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; background: #222; }
   .qrow span { flex: 1; word-break: break-all; }
@@ -45,7 +50,7 @@
 </head>
 <body>
 <div class="ed">
-  <h1>🛠️ 題目編輯器 <small class="note">— 挑圖片、設定特寫焦點、新增品牌，最後匯出 data/custom.js</small></h1>
+  <h1>🛠️ 題目編輯器 <small class="note">— 挑店面照片、塗掉招牌上的字、新增品牌，最後匯出 data/custom.js</small></h1>
   <aside class="panel">
     <input id="bq" placeholder="搜尋品牌…">
     <div id="blist" class="blist"></div>
@@ -54,7 +59,7 @@
   <main>
     <div class="tabs">
       <button data-tab="pick" class="on">挑圖片</button>
-      <button data-tab="list">自訂題目 <span id="qn"></span></button>
+      <button data-tab="list">自訂照片 <span id="qn"></span></button>
       <button data-tab="sub">玩家投稿</button>
       <button data-tab="out">匯出</button>
     </div>
@@ -63,30 +68,31 @@
       <h2 id="bt">先在左邊選一個品牌</h2>
       <p class="note" id="binfo"></p>
       <div class="row" style="margin-bottom:10px">
-        <button id="srch-photo" class="secondary small">🔍 Commons 店面照片</button>
-        <button id="srch-logo" class="secondary small">🔍 Commons logo</button>
+        <select id="rg"><option value="tw">🇹🇼 台灣的照片</option><option value="us">🇺🇸 美國的照片</option></select>
+        <button id="srch" class="secondary small">🔍 搜尋 Wikimedia Commons 店面照片</button>
       </div>
       <div id="thumbs" class="thumbs"></div>
-      <h2>或自己加一張圖</h2>
+      <h2>或自己加一張照片</h2>
       <div class="row">
-        <input id="mu" placeholder="圖片網址，或 img/檔名.jpg（放在 repo 的 img 資料夾）">
-        <select id="mk"><option value="photo">店面照片</option><option value="logo">透明背景 logo</option></select>
+        <input id="mu" placeholder="照片網址，或 img/檔名.jpg（放在 repo 的 img 資料夾）">
+        <button id="mload" class="secondary small">載入這張照片</button>
       </div>
       <div class="row3" style="margin-top:8px">
         <input id="ma" placeholder="作者（自己拍就寫自己）">
         <input id="ml" placeholder="授權（例如 CC BY-SA 4.0）">
         <input id="md" placeholder="來源網址（選填）">
       </div>
-      <button id="mload" class="secondary small" style="margin-top:8px">載入這張圖</button>
       <div id="edit" hidden>
-        <h2>點圖片設定「特寫拉遠」的焦點（建議點在招牌上）</h2>
-        <div id="focus" class="focus"><img id="fimg" alt=""><i id="fdot"></i></div>
-        <div class="row" style="margin-top:10px;max-width:520px">
-          <select id="mt"><option value="">題型：隨機</option><option value="zoom">特寫拉遠</option><option value="tiles">九宮格翻牌</option><option value="pixel">馬賽克</option><option value="sil">Logo 剪影（透明 logo 才適合）</option></select>
+        <h2>在照片上拖曳，框住招牌上的字（會自動塗成旁邊的底色）</h2>
+        <div class="tabs" id="tool"><button data-t="mask" class="on">⬛ 塗字</button><button data-t="focus">🎯 焦點（模糊題的起點）</button><button id="undo" class="ghost">↶ 復原</button><button id="clear" class="ghost">清除全部</button></div>
+        <div id="focus" class="focus"><img id="fimg" alt="" crossorigin="anonymous" draggable="false"><div id="mlayer"></div><i id="fdot"></i><b id="drag"></b></div>
+        <div id="mlist" class="note" style="margin-top:6px"></div>
+        <div class="row" style="margin-top:10px;max-width:560px">
+          <select id="mt"><option value="sign">預覽：招牌猜猜</option><option value="tiles">預覽：九宮格</option><option value="pixel">預覽：馬賽克</option></select>
           <button id="prev" class="secondary small">▶ 預覽 4 秒</button>
         </div>
         <div class="pv" style="margin-top:10px"><div id="pvs" class="stage"></div></div>
-        <button id="addq" class="primary" style="margin-top:12px">＋ 加入題目</button>
+        <button id="addq" class="primary" style="margin-top:12px">＋ 加入題庫</button>
       </div>
     </section>
 

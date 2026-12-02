@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>眼熟能詳 · 看招牌猜品牌</title>
-<meta name="description" content="看招牌、店面、logo 和廣告詞，一眼猜出品牌！主題闖關、每日挑戰、生存模式，還能開房間跟朋友對戰。">
+<meta name="description" content="看招牌、配色、廣告詞，一眼猜出品牌！台灣、美國兩種地區，8 種模式，還能開房間跟朋友對戰。">
 <meta name="theme-color" content="#FFF6EA">
 <meta property="og:title" content="眼熟能詳 · 看招牌猜品牌">
 <meta property="og:description" content="看招牌、logo、廣告詞，一眼猜出品牌！開房間跟朋友比誰眼力好。">
@@ -20,34 +20,36 @@
   <section id="s-home" class="screen active">
     <header class="home-hd">
       <div class="logo-row"><span class="eyes">👀</span><h1>眼熟能詳</h1></div>
-      <p class="tag">看招牌、認 logo，一眼猜出品牌</p>
+      <p class="tag">看招牌、認配色，一眼猜出品牌</p>
     </header>
+    <div id="rg-switch" class="rg-switch" role="tablist"></div>
     <button id="daily-card" class="daily-card">
-      <div class="dc-l"><b>📅 每日一招</b><small id="dc-sub">今天的 5 題，全台同一份</small></div>
+      <div class="dc-l"><b>📅 每日一招</b><small id="dc-sub">今天的 5 題，大家都一樣</small></div>
       <div class="dc-r"><span id="dc-streak" class="streak">🔥 0</span><span id="dc-go" class="dc-go">挑戰 ▶</span></div>
     </button>
-    <div class="menu">
-      <button class="big b-theme" data-go="themes"><span class="ic">🧩</span><span><b>主題闖關</b><small id="m-stars">集星星解鎖新主題</small></span></button>
-      <button class="big b-mp" data-go="mp"><span class="ic">⚔️</span><span><b>好友對戰</b><small>開房間・輸入房號加入</small></span></button>
-      <div class="row2">
-        <button class="mid" data-mode="surv"><span class="ic">❤️</span><b>生存模式</b><small id="m-surv">3 條命</small></button>
-        <button class="mid" data-mode="sprint"><span class="ic">⏱️</span><b>60 秒衝刺</b><small id="m-sprint">能答幾題？</small></button>
-      </div>
-      <div class="row2">
-        <button class="mid" data-go="col"><span class="ic">📖</span><b>品牌圖鑑</b><small id="m-col">0 / 0</small></button>
-        <button class="mid" data-go="set"><span class="ic">⚙️</span><b>設定</b><small>音效・輕鬆模式</small></button>
-      </div>
+    <div class="sec-t"><span>選一個模式</span><small id="m-stars"></small></div>
+    <div id="mode-grid" class="mode-grid"></div>
+    <div class="row3b">
+      <button class="mid b-mpbtn" data-go="mp"><span class="ic">⚔️</span><b>好友對戰</b><small>開房間一起玩</small></button>
+      <button class="mid" data-go="col"><span class="ic">📖</span><b>品牌圖鑑</b><small id="m-col">0 / 0</small></button>
+      <button class="mid" data-go="set"><span class="ic">⚙️</span><b>設定</b><small>音效・輕鬆模式</small></button>
     </div>
     <footer class="foot">
       <a href="https://codegi.org/" target="_blank" rel="noopener" class="cg"><img src="brand/codegi-logo.png" alt="">codegi · small games, big fun.</a>
-      <div class="links"><a href="https://portaly.cc/codegi/support" target="_blank" rel="noopener">☕ 贊助支持</a> · <a href="mailto:hello@codegi.org">hello@codegi.org</a> · <a href="#" id="about-link">圖片來源</a></div>
+      <div class="links"><a href="#" id="howto-link">怎麼玩</a> · <a href="https://portaly.cc/codegi/support" target="_blank" rel="noopener">☕ 贊助支持</a> · <a href="mailto:hello@codegi.org">hello@codegi.org</a> · <a href="#" id="about-link">照片來源</a></div>
     </footer>
   </section>
 
-  <!-- ───── 主題格 ───── -->
-  <section id="s-themes" class="screen">
-    <div class="topbar"><button class="back" data-back>←</button><h2>主題闖關</h2><span class="pill" id="t-stars">⭐ 0</span></div>
-    <p class="sub-note">每個主題 10 題：答對 5 題 ⭐、8 題 ⭐⭐、全對 ⭐⭐⭐</p>
+  <!-- ───── 模式頁：選玩法和主題 ───── -->
+  <section id="s-mode" class="screen">
+    <div class="topbar"><button class="back" data-back>←</button><h2 id="md-title">模式</h2><span class="pill" id="md-rg"></span></div>
+    <div id="md-hero" class="md-hero"></div>
+    <div class="play-row">
+      <button class="play-card" data-play="surv"><span class="ic">❤️</span><b>生存模式</b><small id="md-surv">3 條命</small></button>
+      <button class="play-card" data-play="sprint"><span class="ic">⏱️</span><b>60 秒衝刺</b><small id="md-sprint">能答幾題？</small></button>
+    </div>
+    <div class="sec-t"><span>🧩 主題闖關</span><small id="md-stars"></small></div>
+    <p class="sub-note">每關 10 題：答對一半 ⭐、八成 ⭐⭐、全對 ⭐⭐⭐</p>
     <div id="theme-grid" class="theme-grid"></div>
   </section>
 
@@ -113,6 +115,7 @@
   <!-- ───── 圖鑑 ───── -->
   <section id="s-col" class="screen">
     <div class="topbar"><button class="back" data-back>←</button><h2>品牌圖鑑</h2><span class="pill" id="col-count">0</span></div>
+    <div id="col-tabs" class="rg-switch small"></div>
     <div id="col-body" class="col-body"></div>
     <div class="col-foot"><button id="btn-submit" class="secondary">📸 投稿題目</button></div>
   </section>
