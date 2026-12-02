@@ -1,0 +1,37 @@
+{
+ "key": "pandaexpress",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Panda Express 8172.jpg",
+ "w": 960,
+ "h": 640,
+ "artist": "Chris Light",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_8172.jpg",
+ "boxes": [
+  [
+   63,
+   263,
+   101,
+   279,
+   "QA ExP",
+   0.38
+  ],
+  [
+   49,
+   345,
+   117,
+   361,
+   "Drive Thru",
+   0.53
+  ],
+  [
+   456,
+   115,
+   508,
+   162,
+   "&PRES,",
+   0.24
+  ]
+ ]
+}

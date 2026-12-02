@@ -1,0 +1,29 @@
+{
+ "key": "subway-us",
+ "id": "subway",
+ "rg": "us",
+ "title": "File:A Subway restaurant in a strip mall in Franklin, North Carolina, United States.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Subway_restaurant_in_a_strip_mall_in_Franklin,_North_Carolina,_United_States.jpg",
+ "boxes": [
+  [
+   488,
+   396,
+   530,
+   424,
+   "Cpen",
+   0.65
+  ],
+  [
+   367,
+   207,
+   568,
+   309,
+   "SUBIY",
+   0.68
+  ]
+ ]
+}

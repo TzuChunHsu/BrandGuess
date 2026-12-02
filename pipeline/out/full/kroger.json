@@ -1,0 +1,21 @@
+{
+ "key": "kroger",
+ "id": "kroger",
+ "rg": "us",
+ "title": "File:Kroger Grocery Store.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "JBTHEMILKER",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kroger_Grocery_Store.jpg",
+ "boxes": [
+  [
+   318,
+   202,
+   618,
+   388,
+   "Kroger",
+   0.79
+  ]
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "key": "innout",
+ "id": "innout",
+ "rg": "us",
+ "title": "File:In-n-Out Burger Store 1 original replica.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "RightCowLeftCoast",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:In-n-Out_Burger_Store_1_original_replica.jpg",
+ "boxes": [
+  [
+   610,
+   192,
+   708,
+   224,
+   "No delav",
+   0.51
+  ],
+  [
+   543,
+   111,
+   696,
+   172,
+   "IN-N-OUT",
+   0.63
+  ],
+  [
+   541,
+   140,
+   732,
+   211,
+   "HAMBURGERS",
+   1.0
+  ]
+ ]
+}

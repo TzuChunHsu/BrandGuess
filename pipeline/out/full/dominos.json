@@ -1,0 +1,37 @@
+{
+ "key": "dominos",
+ "id": "dominos",
+ "rg": "tw",
+ "title": "File:達美樂台中北屯店.JPG",
+ "w": 960,
+ "h": 720,
+ "artist": "龍本",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E9%81%94%E7%BE%8E%E6%A8%82%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%E5%BA%97.JPG",
+ "boxes": [
+  [
+   333,
+   211,
+   667,
+   303,
+   "Domino's",
+   0.99
+  ],
+  [
+   935,
+   403,
+   959,
+   423,
+   "23",
+   1.0
+  ],
+  [
+   435,
+   449,
+   481,
+   467,
+   "s499",
+   0.35
+  ]
+ ]
+}

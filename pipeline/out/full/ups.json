@@ -1,0 +1,93 @@
+{
+ "key": "ups",
+ "id": "ups",
+ "rg": "us",
+ "title": "File:The UPS Store® - panoramio.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:The_UPS_Store%C2%AE_-_panoramio.jpg",
+ "boxes": [
+  [
+   368,
+   231,
+   624,
+   297,
+   "Te UPS Store",
+   0.59
+  ],
+  [
+   99,
+   308,
+   260,
+   336,
+   "(PARKING IN BAGK",
+   0.79
+  ],
+  [
+   611,
+   323,
+   661,
+   335,
+   "PARHING]",
+   0.41
+  ],
+  [
+   521,
+   331,
+   553,
+   343,
+   "Z",
+   0.24
+  ],
+  [
+   105,
+   357,
+   137,
+   377,
+   "@open",
+   0.3
+  ],
+  [
+   519,
+   369,
+   559,
+   383,
+   "We Pint",
+   0.7
+  ],
+  [
+   667,
+   371,
+   707,
+   407,
+   "Prient",
+   0.27
+  ],
+  [
+   285,
+   433,
+   313,
+   453,
+   "We",
+   0.36
+  ],
+  [
+   281,
+   467,
+   317,
+   487,
+   "SELL",
+   0.94
+  ],
+  [
+   274,
+   501,
+   323,
+   528,
+   "BoxEs",
+   0.24
+  ]
+ ]
+}

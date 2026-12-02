@@ -1,0 +1,45 @@
+{
+ "key": "coco",
+ "id": "coco",
+ "rg": "tw",
+ "title": "File:CoCo Fresh Tea & Juice in Akihabara, Tokyo.jpg",
+ "w": 960,
+ "h": 640,
+ "artist": "迷惘的人生",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Fresh_Tea_%26_Juice_in_Akihabara,_Tokyo.jpg",
+ "boxes": [
+  [
+   503,
+   119,
+   640,
+   193,
+   "CoCo(",
+   0.38
+  ],
+  [
+   584,
+   174,
+   626,
+   200,
+   "都0",
+   0.28
+  ],
+  [
+   157,
+   379,
+   199,
+   431,
+   "咄",
+   0.36
+  ],
+  [
+   744,
+   446,
+   776,
+   454,
+   "[1",
+   0.28
+  ]
+ ]
+}

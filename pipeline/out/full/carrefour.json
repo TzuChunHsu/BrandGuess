@@ -1,0 +1,29 @@
+{
+ "key": "carrefour",
+ "id": "carrefour",
+ "rg": "tw",
+ "title": "File:湯城家樂福(已遷店).jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Zsfi",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E5%9F%8E%E5%AE%B6%E6%A8%82%E7%A6%8F(%E5%B7%B2%E9%81%B7%E5%BA%97).jpg",
+ "boxes": [
+  [
+   153,
+   189,
+   265,
+   257,
+   "Ca",
+   1.0
+  ],
+  [
+   312,
+   199,
+   476,
+   267,
+   "Lfour",
+   0.97
+  ]
+ ]
+}

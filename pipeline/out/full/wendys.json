@@ -1,0 +1,37 @@
+{
+ "key": "wendys",
+ "id": "wendys",
+ "rg": "us",
+ "title": "File:Wendy's (Waterbury, Connecticut) (25842971747).jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wendy%27s_(Waterbury,_Connecticut)_(25842971747).jpg",
+ "boxes": [
+  [
+   348,
+   280,
+   418,
+   328,
+   "Iads",
+   0.53
+  ],
+  [
+   582,
+   364,
+   670,
+   412,
+   "Wendys -",
+   0.56
+  ],
+  [
+   611,
+   409,
+   749,
+   427,
+   "QuaLITY IS OUR RECIPE",
+   0.45
+  ]
+ ]
+}

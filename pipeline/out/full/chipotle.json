@@ -1,0 +1,29 @@
+{
+ "key": "chipotle",
+ "id": "chipotle",
+ "rg": "us",
+ "title": "File:Georgetown Square Chipotle Bethesda MD 20230-4-16 09-00-26.jpg",
+ "w": 960,
+ "h": 540,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Georgetown_Square_Chipotle_Bethesda_MD_20230-4-16_09-00-26.jpg",
+ "boxes": [
+  [
+   432,
+   306,
+   454,
+   314,
+   "Id",
+   0.31
+  ],
+  [
+   478,
+   139,
+   736,
+   230,
+   "CHIPOTLE",
+   0.66
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "key": "cvs",
+ "id": "cvs",
+ "rg": "us",
+ "title": "File:CVS Pharmacy, Lexington MA.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "John Phelan",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy,_Lexington_MA.jpg",
+ "boxes": [
+  [
+   300,
+   64,
+   572,
+   217,
+   "CvShphamaty",
+   0.36
+  ]
+ ]
+}

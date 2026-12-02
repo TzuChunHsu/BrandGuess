@@ -1,0 +1,53 @@
+{
+ "key": "att",
+ "id": "att",
+ "rg": "us",
+ "title": "File:An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:An_AT%26T_wireless_retail_store_in_Asheville,_North_Carolina_01.jpg",
+ "boxes": [
+  [
+   123,
+   391,
+   161,
+   405,
+   "BINETS",
+   0.83
+  ],
+  [
+   372,
+   444,
+   400,
+   474,
+   "209",
+   0.3
+  ],
+  [
+   461,
+   240,
+   537,
+   278,
+   "Authorized",
+   0.99
+  ],
+  [
+   352,
+   235,
+   459,
+   324,
+   "atxt",
+   0.72
+  ],
+  [
+   463,
+   271,
+   513,
+   299,
+   "Retailer",
+   0.9
+  ]
+ ]
+}

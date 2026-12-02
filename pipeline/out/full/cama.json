@@ -1,0 +1,53 @@
+{
+ "key": "cama",
+ "id": "cama",
+ "rg": "tw",
+ "title": "File:Cama Café Zhuangjing Songren Store 20240720.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Heeheemalu",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cama_Caf%C3%A9_Zhuangjing_Songren_Store_20240720.jpg",
+ "boxes": [
+  [
+   673,
+   155,
+   799,
+   175,
+   "(02)2758-1010",
+   0.77
+  ],
+  [
+   308,
+   178,
+   355,
+   197,
+   "cama",
+   1.0
+  ],
+  [
+   311,
+   193,
+   349,
+   209,
+   "cafe",
+   0.99
+  ],
+  [
+   327,
+   217,
+   679,
+   259,
+   "cama現煤咖啡專門店",
+   0.38
+  ],
+  [
+   109,
+   467,
+   167,
+   481,
+   "2758-1010",
+   0.95
+  ]
+ ]
+}

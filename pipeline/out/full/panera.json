@@ -1,0 +1,61 @@
+{
+ "key": "panera",
+ "id": "panera",
+ "rg": "us",
+ "title": "File:Panera Bread Riverbank, California.jpg",
+ "w": 960,
+ "h": 608,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panera_Bread_Riverbank,_California.jpg",
+ "boxes": [
+  [
+   124,
+   225,
+   305,
+   288,
+   "Panera",
+   1.0
+  ],
+  [
+   173,
+   269,
+   260,
+   293,
+   "BREAD",
+   0.5
+  ],
+  [
+   805,
+   315,
+   893,
+   333,
+   "Drive Thru",
+   0.22
+  ],
+  [
+   383,
+   443,
+   415,
+   455,
+   "Poncra",
+   0.23
+  ],
+  [
+   249,
+   567,
+   311,
+   581,
+   "Fike LAnE",
+   0.18
+  ],
+  [
+   329,
+   565,
+   395,
+   579,
+   "Nu FakaING",
+   0.24
+  ]
+ ]
+}

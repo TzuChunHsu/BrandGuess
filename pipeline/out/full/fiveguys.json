@@ -1,0 +1,37 @@
+{
+ "key": "fiveguys",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:AT&T-Five Guys, Lecanto, Florida.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:AT%26T-Five_Guys,_Lecanto,_Florida.jpg",
+ "boxes": [
+  [
+   213,
+   245,
+   339,
+   307,
+   "Atet",
+   0.15
+  ],
+  [
+   184,
+   396,
+   230,
+   420,
+   "1836",
+   1.0
+  ],
+  [
+   183,
+   505,
+   209,
+   519,
+   "Us",
+   0.61
+  ]
+ ]
+}

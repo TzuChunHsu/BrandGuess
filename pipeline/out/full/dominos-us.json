@@ -1,0 +1,85 @@
+{
+ "key": "dominos-us",
+ "id": "dominos",
+ "rg": "us",
+ "title": "File:Domino's Pizza Keelung Fuxing Store 20240518.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Domino%27s_Pizza_Keelung_Fuxing_Store_20240518.jpg",
+ "boxes": [
+  [
+   299,
+   173,
+   847,
+   307,
+   "Dominos",
+   1.0
+  ],
+  [
+   54,
+   390,
+   98,
+   418,
+   "F9szid",
+   0.29
+  ],
+  [
+   63,
+   405,
+   99,
+   421,
+   "95210/",
+   0.37
+  ],
+  [
+   129,
+   405,
+   159,
+   421,
+   "95215",
+   0.36
+  ],
+  [
+   202,
+   452,
+   296,
+   500,
+   "(OPEN ",
+   0.76
+  ],
+  [
+   678,
+   468,
+   728,
+   492,
+   "WSW",
+   0.82
+  ],
+  [
+   682,
+   496,
+   742,
+   520,
+   "1i9g",
+   0.18
+  ],
+  [
+   655,
+   517,
+   677,
+   531,
+   "Ste",
+   0.37
+  ],
+  [
+   504,
+   570,
+   551,
+   586,
+   "conlion",
+   0.32
+  ]
+ ]
+}

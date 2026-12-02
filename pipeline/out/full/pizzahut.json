@@ -1,0 +1,37 @@
+{
+ "key": "pizzahut",
+ "id": "pizzahut",
+ "rg": "tw",
+ "title": "File:Pizza Hut Dunhua Restaurant main entrance 20250201.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Dunhua_Restaurant_main_entrance_20250201.jpg",
+ "boxes": [
+  [
+   570,
+   344,
+   610,
+   352,
+   "1",
+   0.62
+  ],
+  [
+   620,
+   346,
+   668,
+   352,
+   "1#",
+   0.24
+  ],
+  [
+   773,
+   201,
+   836,
+   239,
+   "PIZZA",
+   0.95
+  ]
+ ]
+}

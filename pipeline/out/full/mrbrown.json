@@ -1,0 +1,45 @@
+{
+ "key": "mrbrown",
+ "id": "mrbrown",
+ "rg": "tw",
+ "title": "File:Zhongshan 2nd Store, Mr. Brown Café 20121110.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "lienyuan lee",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Zhongshan_2nd_Store,_Mr._Brown_Caf%C3%A9_20121110.jpg",
+ "boxes": [
+  [
+   127,
+   315,
+   181,
+   335,
+   "展售中心",
+   0.43
+  ],
+  [
+   895,
+   473,
+   955,
+   517,
+   "106",
+   0.82
+  ],
+  [
+   299,
+   218,
+   424,
+   328,
+   "伯朗[",
+   0.17
+  ],
+  [
+   600,
+   646,
+   633,
+   668,
+   "5)'^1",
+   0.33
+  ]
+ ]
+}

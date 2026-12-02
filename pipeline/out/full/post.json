@@ -1,0 +1,53 @@
+{
+ "key": "post",
+ "id": "post",
+ "rg": "tw",
+ "title": "File:Chunghwa Post mailboxes in front of National Palace Museum 20070727.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "CARPKAZU",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Post_mailboxes_in_front_of_National_Palace_Museum_20070727.jpg",
+ "boxes": [
+  [
+   364,
+   214,
+   390,
+   222,
+   "山口:",
+   0.19
+  ],
+  [
+   259,
+   287,
+   295,
+   307,
+   "土林",
+   0.57
+  ],
+  [
+   293,
+   277,
+   414,
+   308,
+   "區郵遞區號111",
+   0.99
+  ],
+  [
+   532,
+   267,
+   684,
+   296,
+   "士林區郵遞區號1",
+   0.64
+  ],
+  [
+   576,
+   335,
+   621,
+   351,
+   "5",
+   0.29
+  ]
+ ]
+}

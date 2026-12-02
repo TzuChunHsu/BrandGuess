@@ -1,0 +1,29 @@
+{
+ "key": "arbys",
+ "id": "arbys",
+ "rg": "us",
+ "title": "File:Arby's (45249698994).jpg",
+ "w": 960,
+ "h": 540,
+ "artist": "Mr. Blue MauMau from USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Arby%27s_(45249698994).jpg",
+ "boxes": [
+  [
+   486,
+   217,
+   531,
+   245,
+   "Avbys",
+   0.54
+  ],
+  [
+   626,
+   244,
+   722,
+   300,
+   "Hubys-",
+   0.2
+  ]
+ ]
+}

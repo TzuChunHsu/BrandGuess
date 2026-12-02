@@ -1,0 +1,37 @@
+{
+ "key": "chase",
+ "id": "chase",
+ "rg": "us",
+ "title": "File:Chase Bank Cabin John Village MD 2023-04-18 07-45-58.jpg",
+ "w": 960,
+ "h": 540,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chase_Bank_Cabin_John_Village_MD_2023-04-18_07-45-58.jpg",
+ "boxes": [
+  [
+   510,
+   332,
+   558,
+   356,
+   "Nolw",
+   0.77
+  ],
+  [
+   513,
+   357,
+   561,
+   377,
+   "Oplen",
+   1.0
+  ],
+  [
+   283,
+   211,
+   401,
+   277,
+   "CHASE",
+   0.58
+  ]
+ ]
+}

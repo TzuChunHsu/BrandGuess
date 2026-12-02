@@ -1,0 +1,29 @@
+{
+ "key": "bestbuy",
+ "id": "bestbuy",
+ "rg": "us",
+ "title": "File:Best Buy.JPG",
+ "w": 800,
+ "h": 586,
+ "artist": "Miosotis Jade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Best_Buy.JPG",
+ "boxes": [
+  [
+   464,
+   191,
+   636,
+   282,
+   "BESL",
+   0.8
+  ],
+  [
+   472,
+   240,
+   622,
+   321,
+   "BTY",
+   0.25
+  ]
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "key": "wellsfargo",
+ "id": "wellsfargo",
+ "rg": "us",
+ "title": "File:Exterior of a modern Wells Fargo bank branch in Athens, Georgia 02.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Exterior_of_a_modern_Wells_Fargo_bank_branch_in_Athens,_Georgia_02.jpg",
+ "boxes": [
+  [
+   505,
+   373,
+   539,
+   391,
+   "1059",
+   0.99
+  ],
+  [
+   152,
+   442,
+   190,
+   466,
+   "ISTOp]",
+   0.59
+  ],
+  [
+   410,
+   108,
+   595,
+   205,
+   "WELLS",
+   0.95
+  ],
+  [
+   414,
+   159,
+   590,
+   248,
+   "FARGO",
+   1.0
+  ]
+ ]
+}

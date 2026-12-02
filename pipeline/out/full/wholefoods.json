@@ -1,0 +1,53 @@
+{
+ "key": "wholefoods",
+ "id": "wholefoods",
+ "rg": "us",
+ "title": "File:Whole Foods Market - panoramio (1).jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Market_-_panoramio_(1).jpg",
+ "boxes": [
+  [
+   296,
+   190,
+   592,
+   306,
+   "WHOLE",
+   1.0
+  ],
+  [
+   840,
+   298,
+   896,
+   324,
+   "33",
+   0.48
+  ],
+  [
+   302,
+   275,
+   577,
+   372,
+   "FOODS",
+   0.67
+  ],
+  [
+   319,
+   363,
+   347,
+   383,
+   "M",
+   1.0
+  ],
+  [
+   357,
+   355,
+   570,
+   384,
+   "4 R K E T",
+   0.6
+  ]
+ ]
+}

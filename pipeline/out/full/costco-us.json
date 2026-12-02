@@ -1,0 +1,29 @@
+{
+ "key": "costco-us",
+ "id": "costco",
+ "rg": "us",
+ "title": "File:Costco Wholesale Store (34635636926).jpg",
+ "w": 960,
+ "h": 624,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Store_(34635636926).jpg",
+ "boxes": [
+  [
+   787,
+   271,
+   869,
+   307,
+   "5301",
+   0.83
+  ],
+  [
+   498,
+   406,
+   522,
+   430,
+   "E",
+   0.34
+  ]
+ ]
+}

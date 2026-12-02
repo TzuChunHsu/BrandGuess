@@ -1,0 +1,21 @@
+{
+ "key": "dunkin",
+ "id": "dunkin",
+ "rg": "us",
+ "title": "File:Dunkin' Donuts in Green Island, New York.jpg",
+ "w": 960,
+ "h": 640,
+ "artist": "Tyler A. McNeil",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dunkin%27_Donuts_in_Green_Island,_New_York.jpg",
+ "boxes": [
+  [
+   0,
+   200,
+   64,
+   226,
+   "Services",
+   1.0
+  ]
+ ]
+}

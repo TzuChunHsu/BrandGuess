@@ -1,0 +1,37 @@
+{
+ "key": "kfc",
+ "id": "kfc",
+ "rg": "tw",
+ "title": "File:KFC Sanchong Sanhe 20130615.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_Sanchong_Sanhe_20130615.jpg",
+ "boxes": [
+  [
+   74,
+   210,
+   92,
+   277,
+   "3",
+   0.26
+  ],
+  [
+   440,
+   199,
+   589,
+   268,
+   "肯德基",
+   0.91
+  ],
+  [
+   455,
+   527,
+   569,
+   571,
+   "KFC",
+   0.95
+  ]
+ ]
+}

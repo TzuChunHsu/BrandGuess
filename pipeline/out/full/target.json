@@ -1,0 +1,29 @@
+{
+ "key": "target",
+ "id": "target",
+ "rg": "us",
+ "title": "File:Target Store Georgia and Eastern - Washington, DC.jpg",
+ "w": 960,
+ "h": 631,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Target_Store_Georgia_and_Eastern_-_Washington,_DC.jpg",
+ "boxes": [
+  [
+   342,
+   332,
+   426,
+   381,
+   "taget",
+   0.23
+  ],
+  [
+   547,
+   327,
+   658,
+   377,
+   "target",
+   0.95
+  ]
+ ]
+}

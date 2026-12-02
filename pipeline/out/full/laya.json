@@ -1,0 +1,61 @@
+{
+ "key": "laya",
+ "id": "laya",
+ "rg": "tw",
+ "title": "File:Keelung Baifu Store, Laya Burger 20231008.jpg",
+ "w": 960,
+ "h": 960,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Baifu_Store,_Laya_Burger_20231008.jpg",
+ "boxes": [
+  [
+   191,
+   365,
+   285,
+   407,
+   "W",
+   0.19
+  ],
+  [
+   189,
+   392,
+   290,
+   432,
+   "BURCER",
+   0.61
+  ],
+  [
+   303,
+   358,
+   604,
+   460,
+   "拉亞漢堡",
+   0.92
+  ],
+  [
+   128,
+   484,
+   296,
+   525,
+   "LAYABURGER",
+   0.84
+  ],
+  [
+   197,
+   593,
+   239,
+   611,
+   "RCER",
+   0.72
+  ],
+  [
+   145,
+   635,
+   177,
+   649,
+   "Frush",
+   0.84
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "key": "popeyes",
+ "id": "popeyes",
+ "rg": "us",
+ "title": "File:Popeyes restaurant Lower Hutt 01.jpg",
+ "w": 960,
+ "h": 776,
+ "artist": "Panamitsu",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Popeyes_restaurant_Lower_Hutt_01.jpg",
+ "boxes": [
+  [
+   112,
+   241,
+   367,
+   321,
+   "popeles",
+   0.48
+  ]
+ ]
+}

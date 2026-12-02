@@ -1,0 +1,37 @@
+{
+ "key": "chatime",
+ "id": "chatime",
+ "rg": "tw",
+ "title": "File:Chatime Keelung Baifu Store 20200129.jpg",
+ "w": 960,
+ "h": 540,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_20200129.jpg",
+ "boxes": [
+  [
+   22,
+   232,
+   83,
+   253,
+   "O Chatimg",
+   0.16
+  ],
+  [
+   435,
+   258,
+   586,
+   307,
+   "第2杯半價",
+   0.97
+  ],
+  [
+   850,
+   278,
+   926,
+   310,
+   "飲厚荼",
+   0.37
+  ]
+ ]
+}

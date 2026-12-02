@@ -1,0 +1,29 @@
+{
+ "key": "muji",
+ "id": "muji",
+ "rg": "tw",
+ "title": "File:MUJI Nan Jing 20190813.jpg",
+ "w": 960,
+ "h": 640,
+ "artist": "Hangz Leundra Rumma",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MUJI_Nan_Jing_20190813.jpg",
+ "boxes": [
+  [
+   229,
+   1,
+   449,
+   116,
+   "無印良品",
+   0.88
+  ],
+  [
+   528,
+   68,
+   871,
+   187,
+   "Breeie",
+   0.44
+  ]
+ ]
+}

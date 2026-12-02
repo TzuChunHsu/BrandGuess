@@ -1,0 +1,21 @@
+{
+ "key": "cpc",
+ "id": "cpc",
+ "rg": "tw",
+ "title": "File:台灣中油福林站 20080303.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E4%B8%AD%E6%B2%B9%E7%A6%8F%E6%9E%97%E7%AB%99_20080303.jpg",
+ "boxes": [
+  [
+   379,
+   189,
+   515,
+   279,
+   "CPC",
+   1.0
+  ]
+ ]
+}

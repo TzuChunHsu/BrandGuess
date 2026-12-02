@@ -1,0 +1,29 @@
+{
+ "key": "dennys",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:FL 52 Flying J-Denny's.JPG",
+ "w": 960,
+ "h": 720,
+ "artist": "DanTD",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FL_52_Flying_J-Denny%27s.JPG",
+ "boxes": [
+  [
+   350,
+   406,
+   422,
+   432,
+   "pennys",
+   0.75
+  ],
+  [
+   653,
+   433,
+   719,
+   453,
+   "STORE",
+   1.0
+  ]
+ ]
+}

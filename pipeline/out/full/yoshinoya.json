@@ -1,0 +1,53 @@
+{
+ "key": "yoshinoya",
+ "id": "yoshinoya",
+ "rg": "tw",
+ "title": "File:Yoshinoya Guanqian Restaurant 20160505.jpg",
+ "w": 960,
+ "h": 636,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Yoshinoya_Guanqian_Restaurant_20160505.jpg",
+ "boxes": [
+  [
+   326,
+   72,
+   450,
+   124,
+   "吉騎家",
+   0.16
+  ],
+  [
+   76,
+   316,
+   122,
+   342,
+   "信陽街",
+   0.19
+  ],
+  [
+   327,
+   303,
+   447,
+   329,
+   "yoSHlnoyA",
+   0.55
+  ],
+  [
+   357,
+   341,
+   401,
+   353,
+   "DaIKIN",
+   0.19
+  ],
+  [
+   877,
+   367,
+   905,
+   379,
+   "24H",
+   0.61
+  ]
+ ]
+}

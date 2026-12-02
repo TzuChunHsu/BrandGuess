@@ -1,0 +1,45 @@
+{
+ "key": "gongcha",
+ "id": "gongcha",
+ "rg": "tw",
+ "title": "File:HK TW 荃灣 Tsuen Wan 荃錦中心 Tsuen Kam Centre mall shop Gong Cha tea store May 2020 SS2 17.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Shaihoga Hsum",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%8D%83%E9%8C%A6%E4%B8%AD%E5%BF%83_Tsuen_Kam_Centre_mall_shop_Gong_Cha_tea_store_May_2020_SS2_17.jpg",
+ "boxes": [
+  [
+   77,
+   205,
+   101,
+   219,
+   "=;",
+   0.66
+  ],
+  [
+   190,
+   217,
+   245,
+   231,
+   "D",
+   0.2
+  ],
+  [
+   262,
+   39,
+   470,
+   153,
+   "GONG",
+   0.99
+  ],
+  [
+   451,
+   92,
+   567,
+   173,
+   "CH",
+   0.47
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "key": "lowes",
+ "id": "lowes",
+ "rg": "us",
+ "title": "File:Lowe's Home Improvement Store (48614532991).jpg",
+ "w": 960,
+ "h": 633,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lowe%27s_Home_Improvement_Store_(48614532991).jpg",
+ "boxes": [
+  [
+   293,
+   255,
+   657,
+   367,
+   "LowElS",
+   0.43
+  ],
+  [
+   439,
+   485,
+   465,
+   497,
+   "D",
+   0.36
+  ]
+ ]
+}

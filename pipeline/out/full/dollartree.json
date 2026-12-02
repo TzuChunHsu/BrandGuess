@@ -1,0 +1,53 @@
+{
+ "key": "dollartree",
+ "id": "dollartree",
+ "rg": "us",
+ "title": "File:Dollar Tree store in Orlando, Florida.jpg",
+ "w": 960,
+ "h": 640,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_store_in_Orlando,_Florida.jpg",
+ "boxes": [
+  [
+   932,
+   216,
+   960,
+   256,
+   "J",
+   0.92
+  ],
+  [
+   517,
+   101,
+   674,
+   193,
+   "tree",
+   0.81
+  ],
+  [
+   348,
+   141,
+   530,
+   232,
+   "DOLLAR",
+   0.88
+  ],
+  [
+   204,
+   255,
+   280,
+   300,
+   "'dickek",
+   0.18
+  ],
+  [
+   142,
+   274,
+   202,
+   308,
+   "SALY",
+   0.98
+  ]
+ ]
+}

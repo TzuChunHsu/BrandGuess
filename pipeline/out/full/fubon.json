@@ -1,0 +1,37 @@
+{
+ "key": "fubon",
+ "id": "fubon",
+ "rg": "tw",
+ "title": "File:Minsheng Branch, Taipei Fubon Bank 20210923.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Minsheng_Branch,_Taipei_Fubon_Bank_20210923.jpg",
+ "boxes": [
+  [
+   477,
+   83,
+   736,
+   168,
+   "台北富邦銀行",
+   0.99
+  ],
+  [
+   911,
+   671,
+   960,
+   707,
+   "ADI-",
+   0.29
+  ],
+  [
+   758,
+   107,
+   820,
+   133,
+   "民生分行",
+   0.98
+  ]
+ ]
+}

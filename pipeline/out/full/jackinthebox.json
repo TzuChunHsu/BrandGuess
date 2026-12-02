@@ -1,0 +1,45 @@
+{
+ "key": "jackinthebox",
+ "id": "jackinthebox",
+ "rg": "us",
+ "title": "File:Jack in the Box on Capital Circle NE, Tallahassee, Florida.jpg",
+ "w": 960,
+ "h": 663,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_on_Capital_Circle_NE,_Tallahassee,_Florida.jpg",
+ "boxes": [
+  [
+   111,
+   161,
+   209,
+   227,
+   "Ilck",
+   0.24
+  ],
+  [
+   119,
+   245,
+   177,
+   265,
+   "Iin the",
+   0.6
+  ],
+  [
+   600,
+   278,
+   634,
+   302,
+   "Uck",
+   0.84
+  ],
+  [
+   172,
+   244,
+   216,
+   270,
+   "boxj",
+   0.41
+  ]
+ ]
+}

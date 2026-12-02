@@ -1,0 +1,37 @@
+{
+ "key": "hilife",
+ "id": "hilife",
+ "rg": "tw",
+ "title": "File:Hi-Life Taipei Gangcheng Store 20140816.jpg",
+ "w": 960,
+ "h": 636,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Gangcheng_Store_20140816.jpg",
+ "boxes": [
+  [
+   327,
+   313,
+   365,
+   333,
+   "Lirid",
+   0.18
+  ],
+  [
+   544,
+   420,
+   598,
+   446,
+   " Cafe",
+   0.61
+  ],
+  [
+   433,
+   193,
+   509,
+   241,
+   "Mule",
+   0.2
+  ]
+ ]
+}

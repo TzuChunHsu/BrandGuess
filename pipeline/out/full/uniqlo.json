@@ -1,0 +1,53 @@
+{
+ "key": "uniqlo",
+ "id": "uniqlo",
+ "rg": "tw",
+ "title": "File:UNIQLO ATT 4 FUN Xinyi Store 20220705.jpg",
+ "w": 960,
+ "h": 720,
+ "artist": "Heeheemalu",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:UNIQLO_ATT_4_FUN_Xinyi_Store_20220705.jpg",
+ "boxes": [
+  [
+   461,
+   67,
+   531,
+   109,
+   "UNI",
+   0.99
+  ],
+  [
+   460,
+   100,
+   538,
+   150,
+   "QL0",
+   0.37
+  ],
+  [
+   434,
+   394,
+   476,
+   420,
+   "UI",
+   0.87
+  ],
+  [
+   434,
+   414,
+   480,
+   444,
+   "QLo",
+   0.76
+  ],
+  [
+   757,
+   217,
+   794,
+   242,
+   "ildiih",
+   0.34
+  ]
+ ]
+}

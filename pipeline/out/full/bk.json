@@ -1,0 +1,37 @@
+{
+ "key": "bk",
+ "id": "bk",
+ "rg": "tw",
+ "title": "File:漢堡王忠孝店 20150804.jpg",
+ "w": 960,
+ "h": 539,
+ "artist": "Rockhsp",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%BC%A2%E5%A0%A1%E7%8E%8B%E5%BF%A0%E5%AD%9D%E5%BA%97_20150804.jpg",
+ "boxes": [
+  [
+   166,
+   0,
+   960,
+   171,
+   "BURGER KING",
+   0.65
+  ],
+  [
+   152,
+   298,
+   182,
+   324,
+   "潟",
+   0.3
+  ],
+  [
+   102,
+   336,
+   152,
+   364,
+   "333",
+   1.0
+  ]
+ ]
+}
