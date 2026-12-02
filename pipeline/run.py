@@ -64,14 +64,62 @@ def strip(s):
 BAD = re.compile(r'發票|收據|證明聯|禮券|商品券|便當|飯糰|飲料|機器人|價格|標籤|冰箱|廁所|貼紙|菜單|receipt|voucher|sticker|price|toilet|robot|logo|wordmark|\bmap\b|地圖|diagram|chart|receipt|發票|收據|ticket|coupon|screenshot|icon|stamp|郵票|banknote|\bflag\b|menu|菜單|interior|inside|店內|product|packag|bottle|\bcups?\b|\bbags?\b|uniform|\bcards?\b|truck|lorry|\bvan\b|\bbus\b|\btrains?\b|aircraft|airplane|\bcars?\b|vehicle|crowd|people|protest|parade|festival|concert|selfie|portrait|meeting|ceremony|press conference', re.I)
 
 
+OV = 'https://api.openverse.org/v1/images/'
+
+
+def openverse(q, kws, seen, want):
+    """Openverse：CC 授權照片的搜尋引擎（Flickr 等）。只要可商用、可改作的授權（CC0／PDM／BY／BY-SA）"""
+    out = []
+    for i in range(4):
+        try:
+            r = requests.get(OV, params={'q': q, 'license_type': 'commercial,modification', 'page_size': 40,
+                                         'mature': 'false', 'size': 'large,medium'}, headers=UA, timeout=40)
+            if r.status_code == 429:
+                print('openverse 429, wait'); time.sleep(30 * (i + 1)); continue
+            if r.status_code != 200:
+                print('openverse', r.status_code, q); return out
+            res = r.json().get('results', [])
+            break
+        except Exception as e:
+            print('openverse error', e); time.sleep(5)
+    else:
+        return out
+    for x in res:
+        t = x.get('title') or ''
+        key = 'ov:' + x['id']
+        if key in seen or (x.get('foreign_landing_url') or '') in seen:
+            continue
+        seen.add(key)
+        tags = ' '.join(tg.get('name', '') for tg in (x.get('tags') or []))
+        if BAD.search(t) or BAD.search(tags):
+            continue
+        hay = norm(t) + ' ' + norm(tags)
+        if not any(k in hay for k in kws):
+            continue
+        w, h = x.get('width') or 0, x.get('height') or 0
+        if w and h and (w < 800 or not (0.65 <= w / max(h, 1) <= 2.1)):
+            continue
+        lic = x.get('license', '')
+        if lic not in ('by', 'by-sa', 'cc0', 'pdm'):
+            continue
+        lname = {'cc0': 'CC0', 'pdm': 'Public domain'}.get(lic, f"CC {lic.upper()} {x.get('license_version') or ''}".strip())
+        out.append({'title': t[:120], 'src': 'ov', 'ovid': x['id'], 'thumb': x.get('thumbnail') or x.get('url'), 'url': x.get('url'),
+                    'w': w, 'h': h, 'artist': (x.get('creator') or '')[:100], 'license': lname,
+                    'desc': x.get('foreign_landing_url') or '', 'provider': x.get('source') or x.get('provider') or ''})
+        if len(out) >= want:
+            break
+    return out
+
+
 def candidates():
     os.makedirs(OUT + '/cand', exist_ok=True)
     os.makedirs(OUT + '/sheets', exist_ok=True)
     per = REQ.get('per', 6)
+    tot = per + REQ.get('ovper', 0)
     rows = []
     for b in REQ['brands']:
         kws = [norm(k) for k in b['kw'] if len(norm(k)) >= 2]
-        seen, picked = set(), []
+        seen, picked = set(REQ.get('exclude', [])), []
         for q in b['queries']:
             j = api({'generator': 'search', 'gsrnamespace': '6', 'gsrlimit': '50', 'gsrsearch': q + ' filetype:bitmap',
                      'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '330',
@@ -106,6 +154,11 @@ def candidates():
             if len(picked) >= per:
                 break
             time.sleep(0.4)
+        for q in b.get('ov', []):              # 再到 Openverse 找（Flickr 等）
+            if len(picked) >= per + REQ.get('ovper', 4):
+                break
+            picked += openverse(q, kws, seen, per + REQ.get('ovper', 4) - len(picked))
+            time.sleep(1.2)
         for i, c in enumerate(picked):
             c['i'] = i
         json.dump(picked, open(f"{OUT}/cand/{b['id']}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -118,7 +171,7 @@ def candidates():
     index = {}
     for s in range(0, len(rows), n):
         chunk = rows[s:s + n]
-        sheet = Image.new('RGB', (LW + per * (TW + 6), len(chunk) * (TH + 10)), '#FFFFFF')
+        sheet = Image.new('RGB', (LW + tot * (TW + 6), len(chunk) * (TH + 10)), '#FFFFFF')
         d = ImageDraw.Draw(sheet)
         for r, (b, picked) in enumerate(chunk):
             y = r * (TH + 10)
@@ -137,7 +190,7 @@ def candidates():
                 x = LW + i * (TW + 6)
                 d.rectangle([x, y, x + TW, y + TH], fill='#222')
                 sheet.paste(im, (x + (TW - im.width) // 2, y + (TH - im.height) // 2))
-                d.rectangle([x, y, x + 34, y + 36], fill='#FFD400')
+                d.rectangle([x, y, x + 34, y + 36], fill='#FFD400' if c.get('src') != 'ov' else '#7CFFB0')
                 d.text((x + 8, y + 1), str(i), fill='#000', font=f2)
                 time.sleep(0.15)
         name = f"sheet_{s // n:02d}.jpg"
@@ -174,39 +227,78 @@ def select():
         return readers[k]
 
     done = []
-    for p in REQ['picks']:
-        key = p['key']
-        j = api({'titles': p['title'], 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '960',
+    MAXW = REQ.get('maxw', 1600)
+
+    def fetch(p):
+        """回傳 (圖, 作者, 授權, 來源頁)。Commons 拿 1920 寬的縮圖，Openverse 拿原圖"""
+        if p.get('src') == 'ov':
+            raw = get(p['url'])
+            return (Image.open(io.BytesIO(raw)).convert('RGB') if raw else None), p.get('artist', ''), p.get('license', ''), p.get('desc', '')
+        j = api({'titles': p['title'], 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '1920',
                  'iiextmetadatafilter': 'Artist|LicenseShortName|LicenseUrl'})
         pg = (j.get('query', {}).get('pages') or [{}])[0]
         ii = (pg.get('imageinfo') or [{}])[0]
         url = ii.get('thumburl') or ii.get('url')
         raw = get(url) if url else None
-        if not raw:
+        em = ii.get('extmetadata', {})
+        return ((Image.open(io.BytesIO(raw)).convert('RGB') if raw else None),
+                strip((em.get('Artist') or {}).get('value'))[:100], strip((em.get('LicenseShortName') or {}).get('value')), ii.get('descriptionurl', ''))
+
+    for p in REQ.get('picks', []):
+        key = p['key']
+        try:
+            im, artist, lic, desc = fetch(p)
+        except Exception as e:
+            print('fetch fail', key, e); im = None
+        if im is None:
             print('MISSING', key, p['title'])
             continue
-        im = Image.open(io.BytesIO(raw)).convert('RGB')
-        if im.width > 960:
-            im = im.resize((960, round(im.height * 960 / im.width)), Image.LANCZOS)
+        if im.width > MAXW:
+            im = im.resize((MAXW, round(im.height * MAXW / im.width)), Image.LANCZOS)
         path = f"{OUT}/full/{key}.jpg"
-        im.save(path, quality=86)
-        em = ii.get('extmetadata', {})
+        im.save(path, quality=90)
+        sm = im.resize((960, round(im.height * 960 / im.width)), Image.LANCZOS) if im.width > 960 else im
+        sc = im.width / sm.width
+        sm.save('/tmp/ocr.jpg', quality=90)
         boxes = []
         try:
-            res = reader(['ch_tra', 'en'] if p.get('rg') == 'tw' else ['en']).readtext(path, text_threshold=0.6, low_text=0.35)
+            res = reader(['ch_tra', 'en'] if p.get('rg') == 'tw' else ['en']).readtext('/tmp/ocr.jpg', text_threshold=0.6, low_text=0.35)
             for pts, text, conf in res:
-                xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+                xs, ys = [q[0] * sc for q in pts], [q[1] * sc for q in pts]
                 if conf < 0.15:
                     continue
                 boxes.append([int(min(xs)), int(min(ys)), int(max(xs)), int(max(ys)), text, round(float(conf), 2)])
         except Exception as e:
             print('ocr fail', key, e)
         meta = {'key': key, 'id': p['id'], 'rg': p.get('rg'), 'title': p['title'], 'w': im.width, 'h': im.height,
-                'artist': strip((em.get('Artist') or {}).get('value'))[:100], 'license': strip((em.get('LicenseShortName') or {}).get('value')),
-                'desc': ii.get('descriptionurl', ''), 'boxes': boxes}
+                'artist': artist, 'license': lic, 'desc': desc, 'boxes': boxes, 'src': p.get('src', 'commons')}
         json.dump(meta, open(f"{OUT}/full/{key}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         done.append(meta)
         print(key, len(boxes))
+    for key in REQ.get('hires', []):
+        mp = f"{OUT}/full/{key}.json"
+        if not os.path.exists(mp):
+            print('no meta', key); continue
+        m = json.load(open(mp, encoding='utf-8'))
+        if m.get('hires'):
+            continue
+        try:
+            im, *_ = fetch({'title': m['title']})
+        except Exception as e:
+            print('hires fail', key, e); continue
+        if im is None:
+            print('hires missing', key); continue
+        if im.width > MAXW:
+            im = im.resize((MAXW, round(im.height * MAXW / im.width)), Image.LANCZOS)
+        if abs(im.height / im.width - m['h'] / m['w']) > 0.01:
+            print('aspect changed, skip', key); continue
+        sc = im.width / m['w']
+        m['boxes'] = [[round(b[0] * sc), round(b[1] * sc), round(b[2] * sc), round(b[3] * sc)] + b[4:] for b in m['boxes']]
+        m['w'], m['h'], m['hires'] = im.width, im.height, 1
+        im.save(f"{OUT}/full/{key}.jpg", quality=90)
+        json.dump(m, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('hires', key, im.width)
+        time.sleep(0.3)
     # review composites: 4 per image, OCR boxes painted with the surrounding colour + numbered outlines + 10% grid
     fnt, fsm = font(26), font(16)
     for s in range(0, len(done), 4):
