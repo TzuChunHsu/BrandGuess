@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>眼熟能詳 · 看招牌猜品牌</title>
+<meta name="description" content="看招牌、店面、logo 和廣告詞，一眼猜出品牌！主題闖關、每日挑戰、生存模式，還能開房間跟朋友對戰。">
+<meta name="theme-color" content="#FFF6EA">
+<meta property="og:title" content="眼熟能詳 · 看招牌猜品牌">
+<meta property="og:description" content="看招牌、logo、廣告詞，一眼猜出品牌！開房間跟朋友比誰眼力好。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👀</text></svg>">
+<link rel="apple-touch-icon" href="brand/codegi-logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ───── 首頁 ───── -->
+  <section id="s-home" class="screen active">
+    <header class="home-hd">
+      <div class="logo-row"><span class="eyes">👀</span><h1>眼熟能詳</h1></div>
+      <p class="tag">看招牌、認 logo，一眼猜出品牌</p>
+    </header>
+    <button id="daily-card" class="daily-card">
+      <div class="dc-l"><b>📅 每日一招</b><small id="dc-sub">今天的 5 題，全台同一份</small></div>
+      <div class="dc-r"><span id="dc-streak" class="streak">🔥 0</span><span id="dc-go" class="dc-go">挑戰 ▶</span></div>
+    </button>
+    <div class="menu">
+      <button class="big b-theme" data-go="themes"><span class="ic">🧩</span><span><b>主題闖關</b><small id="m-stars">集星星解鎖新主題</small></span></button>
+      <button class="big b-mp" data-go="mp"><span class="ic">⚔️</span><span><b>好友對戰</b><small>開房間・輸入房號加入</small></span></button>
+      <div class="row2">
+        <button class="mid" data-mode="surv"><span class="ic">❤️</span><b>生存模式</b><small id="m-surv">3 條命</small></button>
+        <button class="mid" data-mode="sprint"><span class="ic">⏱️</span><b>60 秒衝刺</b><small id="m-sprint">能答幾題？</small></button>
+      </div>
+      <div class="row2">
+        <button class="mid" data-go="col"><span class="ic">📖</span><b>品牌圖鑑</b><small id="m-col">0 / 0</small></button>
+        <button class="mid" data-go="set"><span class="ic">⚙️</span><b>設定</b><small>音效・輕鬆模式</small></button>
+      </div>
+    </div>
+    <footer class="foot">
+      <a href="https://codegi.org/" target="_blank" rel="noopener" class="cg"><img src="brand/codegi-logo.png" alt="">codegi · small games, big fun.</a>
+      <div class="links"><a href="https://portaly.cc/codegi/support" target="_blank" rel="noopener">☕ 贊助支持</a> · <a href="mailto:hello@codegi.org">hello@codegi.org</a> · <a href="#" id="about-link">圖片來源</a></div>
+    </footer>
+  </section>
+
+  <!-- ───── 主題格 ───── -->
+  <section id="s-themes" class="screen">
+    <div class="topbar"><button class="back" data-back>←</button><h2>主題闖關</h2><span class="pill" id="t-stars">⭐ 0</span></div>
+    <p class="sub-note">每個主題 10 題：答對 5 題 ⭐、8 題 ⭐⭐、全對 ⭐⭐⭐</p>
+    <div id="theme-grid" class="theme-grid"></div>
+  </section>
+
+  <!-- ───── 遊戲中 ───── -->
+  <section id="s-game" class="screen">
+    <div class="g-top">
+      <button id="g-quit" class="icon-btn" aria-label="離開">✕</button>
+      <div id="g-prog" class="g-prog">1 / 10</div>
+      <div id="g-lives" class="g-lives"></div>
+      <div id="g-score" class="g-score">0</div>
+    </div>
+    <div class="g-timer"><i id="g-bar"></i></div>
+    <div class="g-meta"><span id="g-type" class="g-type"></span><span id="g-combo" class="g-combo"></span></div>
+    <div id="stage-wrap" class="stage-wrap"><div id="stage" class="stage"></div><div id="g-ovl" class="g-ovl" hidden></div></div>
+    <div id="g-feed" class="g-feed"></div>
+    <div id="g-sugg" class="g-sugg"></div>
+    <form id="g-form" class="g-form" autocomplete="off">
+      <input id="g-in" type="text" inputmode="text" enterkeyhint="send" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="打出品牌名稱…" maxlength="40">
+      <button type="submit" id="g-send">送出</button>
+    </form>
+    <div class="g-tools">
+      <button id="g-hintbtn" type="button">💡 提示 <small>(-20%)</small></button>
+      <button id="g-skip" type="button">跳過 ⏭</button>
+    </div>
+    <div id="mp-mini" class="mp-mini" hidden></div>
+
+    <div id="reveal" class="reveal" hidden>
+      <div class="rv-card">
+        <div id="rv-head" class="rv-head"></div>
+        <div id="rv-name" class="rv-name"></div>
+        <div id="rv-en" class="rv-en"></div>
+        <div id="rv-rare" class="rv-rare"></div>
+        <div id="rv-fact" class="rv-fact"></div>
+        <div id="rv-board" class="rv-board"></div>
+        <div id="rv-credit" class="rv-credit"></div>
+        <div class="rv-actions">
+          <button id="rv-bad" class="ghost small" type="button">🚩 圖片怪怪的</button>
+          <button id="rv-next" class="primary" type="button">下一題 ▶<i id="rv-auto"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── 結算 ───── -->
+  <section id="s-result" class="screen">
+    <div class="res">
+      <div id="res-title" class="res-title"></div>
+      <div id="res-stars" class="res-stars"></div>
+      <div id="res-score" class="res-score">0</div>
+      <div id="res-stats" class="res-stats"></div>
+      <div id="res-grid" class="res-grid"></div>
+      <div id="res-new" class="res-new"></div>
+      <div id="res-board" class="res-board"></div>
+      <div class="res-actions">
+        <button id="res-share" class="secondary" hidden>📤 分享成績</button>
+        <button id="res-again" class="primary big-btn">再來一局 🔁</button>
+        <button id="res-next" class="secondary" hidden></button>
+        <button id="res-home" class="ghost">回首頁</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── 圖鑑 ───── -->
+  <section id="s-col" class="screen">
+    <div class="topbar"><button class="back" data-back>←</button><h2>品牌圖鑑</h2><span class="pill" id="col-count">0</span></div>
+    <div id="col-body" class="col-body"></div>
+    <div class="col-foot"><button id="btn-submit" class="secondary">📸 投稿題目</button></div>
+  </section>
+
+  <!-- ───── 好友對戰：入口 ───── -->
+  <section id="s-mp" class="screen">
+    <div class="topbar"><button class="back" data-back>←</button><h2>好友對戰</h2><span></span></div>
+    <div class="mp-entry">
+      <label class="lab">你的暱稱</label>
+      <input id="mp-name" maxlength="12" placeholder="例如：招牌獵人">
+      <label class="lab">選個頭像</label>
+      <div id="mp-avs" class="avs"></div>
+      <button id="mp-create" class="primary big-btn">🏠 建立房間</button>
+      <div class="or">或是輸入房號加入</div>
+      <div class="join-row"><input id="mp-code" maxlength="4" placeholder="ABCD" autocapitalize="characters" autocomplete="off"><button id="mp-join" class="secondary">加入</button></div>
+      <p id="mp-msg" class="mp-msg"></p>
+    </div>
+  </section>
+
+  <!-- ───── 好友對戰：大廳 ───── -->
+  <section id="s-lobby" class="screen">
+    <div class="topbar"><button class="back" id="lb-leave">←</button><h2>房間 <span id="lb-code" class="code">----</span></h2><span id="lb-net" class="net"></span></div>
+    <div class="lobby">
+      <div class="lb-share">
+        <div id="lb-qr" class="qr"></div>
+        <div class="lb-share-r">
+          <div class="big-code" id="lb-code2">----</div>
+          <button id="lb-copy" class="secondary small">🔗 複製邀請連結</button>
+        </div>
+      </div>
+      <div class="lab">玩家 <span id="lb-count"></span></div>
+      <div id="lb-players" class="players"></div>
+      <div id="lb-cfg" class="cfg"></div>
+      <button id="lb-start" class="primary big-btn">開始！</button>
+      <p id="lb-wait" class="mp-msg"></p>
+    </div>
+  </section>
+
+  <!-- ───── 好友對戰：結算 ───── -->
+  <section id="s-mpend" class="screen">
+    <div class="podium-wrap">
+      <h2 class="pd-title">🏆 最終排名</h2>
+      <div id="podium" class="podium"></div>
+      <div id="awards" class="awards"></div>
+      <div id="pd-rest" class="pd-rest"></div>
+      <div class="res-actions">
+        <button id="pd-again" class="primary big-btn">再來一局 🔁</button>
+        <button id="pd-leave" class="ghost">離開房間</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="modal" class="modal" hidden><div class="m-box"><h3 id="m-title"></h3><div id="m-body"></div><div id="m-acts" class="m-acts"></div></div></div>
+<div id="toast" class="toast"></div>
+<canvas id="fx"></canvas>
+
+<script src="vendor/qrcode.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

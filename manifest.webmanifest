@@ -1,0 +1,9 @@
+{
+  "name": "眼熟能詳 · 看招牌猜品牌",
+  "short_name": "眼熟能詳",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF6EA",
+  "theme_color": "#FFF6EA",
+  "icons": [{ "src": "brand/codegi-logo.png", "sizes": "512x512", "type": "image/png" }]
+}
