@@ -12,6 +12,30 @@
   "i": 0
  },
  {
+  "title": "File:SYM Duke of Pizza Hut in Taipei at night 20100201.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/SYM_Duke_of_Pizza_Hut_in_Taipei_at_night_20100201.jpg/330px-SYM_Duke_of_Pizza_Hut_in_Taipei_at_night_20100201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "mime": "image/jpeg",
+  "artist": "Lodick Family",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SYM_Duke_of_Pizza_Hut_in_Taipei_at_night_20100201.jpg",
+  "date": "2010-02-01 06:02:38",
+  "i": 1
+ },
+ {
+  "title": "File:Pizza Hut Minsheng Delivery Store 20150613.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pizza_Hut_Minsheng_Delivery_Store_20150613.jpg/330px-Pizza_Hut_Minsheng_Delivery_Store_20150613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4854,
+  "h": 3215,
+  "mime": "image/jpeg",
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Minsheng_Delivery_Store_20150613.jpg",
+  "date": "2015-06-13 10:23:31",
+  "i": 2
+ },
+ {
   "title": "File:TW Pizza Hut ketchup 10g 20150503.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/TW_Pizza_Hut_ketchup_10g_20150503.jpg/330px-TW_Pizza_Hut_ketchup_10g_20150503.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2592,
@@ -21,7 +45,7 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:TW_Pizza_Hut_ketchup_10g_20150503.jpg",
   "date": "2015-05-07 08:15:27",
-  "i": 1
+  "i": 3
  },
  {
   "title": "File:TW Pizza Hut 燻雞絲個人披薩 20131125.jpg",
@@ -33,7 +57,7 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:TW_Pizza_Hut_%E7%87%BB%E9%9B%9E%E7%B5%B2%E5%80%8B%E4%BA%BA%E6%8A%AB%E8%96%A9_20131125.jpg",
   "date": "2013-11-25 13:07:38",
-  "i": 2
+  "i": 4
  },
  {
   "title": "File:TW Pizza Hut 鐵板牛柳個人披薩 20131125.jpg",
@@ -45,30 +69,6 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:TW_Pizza_Hut_%E9%90%B5%E6%9D%BF%E7%89%9B%E6%9F%B3%E5%80%8B%E4%BA%BA%E6%8A%AB%E8%96%A9_20131125.jpg",
   "date": "2013-11-25 13:06:48",
-  "i": 3
- },
- {
-  "title": "File:Sticker of signs on glass door of a Pizza Hut store in Taiwan.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sticker_of_signs_on_glass_door_of_a_Pizza_Hut_store_in_Taiwan.jpg/330px-Sticker_of_signs_on_glass_door_of_a_Pizza_Hut_store_in_Taiwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2881,
-  "h": 3950,
-  "mime": "image/jpeg",
-  "artist": "Tbatb",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Sticker_of_signs_on_glass_door_of_a_Pizza_Hut_store_in_Taiwan.jpg",
-  "date": "2020-12-29 17:45:58",
-  "i": 4
- },
- {
-  "title": "File:Pizza Hut Dunhua Restaurant main entrance 20250201.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pizza_Hut_Dunhua_Restaurant_main_entrance_20250201.jpg/330px-Pizza_Hut_Dunhua_Restaurant_main_entrance_20250201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5336,
-  "h": 4002,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Dunhua_Restaurant_main_entrance_20250201.jpg",
-  "date": "2025-02-01 15:42:40",
   "i": 5
  }
 ]

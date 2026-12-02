@@ -1,15 +1,27 @@
 [
  {
-  "title": "File:Malfunctioning electronic sign in front of T-Mobile and Subway in Largo, Florida, United States, 5 February 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Malfunctioning_electronic_sign_in_front_of_T-Mobile_and_Subway_in_Largo%2C_Florida%2C_United_States%2C_5_February_2025.jpg/330px-Malfunctioning_electronic_sign_in_front_of_T-Mobile_and_Subway_in_Largo%2C_Florida%2C_United_States%2C_5_February_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 2592,
+  "title": "File:T-Mobile store exterior - Plaza Venezia - Orlando, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/T-Mobile_store_exterior_-_Plaza_Venezia_-_Orlando%2C_Florida.jpg/330px-T-Mobile_store_exterior_-_Plaza_Venezia_-_Orlando%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 6000,
   "mime": "image/jpeg",
-  "artist": "MatthewHoobin",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Malfunctioning_electronic_sign_in_front_of_T-Mobile_and_Subway_in_Largo,_Florida,_United_States,_5_February_2025.jpg",
-  "date": "2025-02-05 08:59:17",
+  "artist": "Nielsoncaetanosalmeron",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_store_exterior_-_Plaza_Venezia_-_Orlando,_Florida.jpg",
+  "date": "2026-09-26 18:24:14",
   "i": 0
+ },
+ {
+  "title": "File:T-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando%2C_Florida.jpg/330px-T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "mime": "image/jpeg",
+  "artist": "Nielsoncaetanosalmeron",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando,_Florida.jpg",
+  "date": "2026-09-26 18:25:06",
+  "i": 1
  },
  {
   "title": "File:T-Mobile store, Salmon Run Mall.png",
@@ -21,7 +33,7 @@
   "license": "CC0",
   "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_store,_Salmon_Run_Mall.png",
   "date": "2022-04-11",
-  "i": 1
+  "i": 2
  },
  {
   "title": "File:T-Mobile Store in Hartford, CT.jpg",
@@ -33,7 +45,19 @@
   "license": "CC BY 2.0",
   "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_Store_in_Hartford,_CT.jpg",
   "date": "2015-01-17 14:26:00",
-  "i": 2
+  "i": 3
+ },
+ {
+  "title": "File:T-Mobile store in Port Charlotte damaged by Hurricane Ian.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/T-Mobile_store_in_Port_Charlotte_damaged_by_Hurricane_Ian.jpg/330px-T-Mobile_store_in_Port_Charlotte_damaged_by_Hurricane_Ian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "mime": "image/jpeg",
+  "artist": "PCHS-NJROTC",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_store_in_Port_Charlotte_damaged_by_Hurricane_Ian.jpg",
+  "date": "2022-10-10",
+  "i": 4
  },
  {
   "title": "File:T-Mobile US Retail Store in Waterbury, CT.jpg",
@@ -45,30 +69,6 @@
   "license": "CC BY 2.0",
   "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_US_Retail_Store_in_Waterbury,_CT.jpg",
   "date": "2015-01-21 15:56:56",
-  "i": 3
- },
- {
-  "title": "File:Pollo Campero & T-Mobile.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pollo_Campero_%26_T-Mobile.jpg/330px-Pollo_Campero_%26_T-Mobile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5561,
-  "h": 3744,
-  "mime": "image/jpeg",
-  "artist": "Farragutful",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Pollo_Campero_%26_T-Mobile.jpg",
-  "date": "Taken on 25 August 2",
-  "i": 4
- },
- {
-  "title": "File:T-Mobile (14786276204).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/T-Mobile_%2814786276204%29.jpg/330px-T-Mobile_%2814786276204%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2514,
-  "h": 1588,
-  "mime": "image/jpeg",
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_(14786276204).jpg",
-  "date": "2014-07-30 08:22",
   "i": 5
  }
 ]

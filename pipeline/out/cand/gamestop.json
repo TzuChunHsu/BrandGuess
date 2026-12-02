@@ -12,6 +12,18 @@
   "i": 0
  },
  {
+  "title": "File:GameStop store in Glen Ellyn Illinois.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/GameStop_store_in_Glen_Ellyn_Illinois.jpg/330px-GameStop_store_in_Glen_Ellyn_Illinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1242,
+  "h": 1649,
+  "mime": "image/jpeg",
+  "artist": "Delicje",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:GameStop_store_in_Glen_Ellyn_Illinois.jpg",
+  "date": "2007-07-18",
+  "i": 1
+ },
+ {
   "title": "File:GameStop store Tower City Center Cleveland.JPG",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/GameStop_store_Tower_City_Center_Cleveland.JPG/330px-GameStop_store_Tower_City_Center_Cleveland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4752,
@@ -21,19 +33,19 @@
   "license": "CC BY 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:GameStop_store_Tower_City_Center_Cleveland.JPG",
   "date": "2010-12-03",
-  "i": 1
+  "i": 2
  },
  {
-  "title": "File:GameStop Retail Store - Vallejo - California (50906730711).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/GameStop_Retail_Store_-_Vallejo_-_California_%2850906730711%29.jpg/330px-GameStop_Retail_Store_-_Vallejo_-_California_%2850906730711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3934,
-  "h": 2951,
+  "title": "File:GameStop, Umeå.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/GameStop%2C_Ume%C3%A5.JPG/330px-GameStop%2C_Ume%C3%A5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
   "mime": "image/jpeg",
-  "artist": "Will Buckner",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:GameStop_Retail_Store_-_Vallejo_-_California_(50906730711).jpg",
-  "date": "2021-02-03 13:37",
-  "i": 2
+  "artist": "Oxiq",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:GameStop,_Ume%C3%A5.JPG",
+  "date": "2011-12-31",
+  "i": 3
  },
  {
   "title": "File:GameStop, formerly Babbage's, in Crossgates Mall, Albany, NY.jpg",
@@ -45,30 +57,18 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:GameStop,_formerly_Babbage%27s,_in_Crossgates_Mall,_Albany,_NY.jpg",
   "date": "2023-04-02",
-  "i": 3
- },
- {
-  "title": "File:GameStop (32858105194).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/GameStop_%2832858105194%29.jpg/330px-GameStop_%2832858105194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3443,
-  "h": 2584,
-  "mime": "image/jpeg",
-  "artist": "Phillip Pessar",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:GameStop_(32858105194).jpg",
-  "date": "2017-03-28 09:52",
   "i": 4
  },
  {
-  "title": "File:Fresh Meadows Place td (2022-09-13) 24 - GameStop.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fresh_Meadows_Place_td_%282022-09-13%29_24_-_GameStop.jpg/330px-Fresh_Meadows_Place_td_%282022-09-13%29_24_-_GameStop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5472,
-  "h": 3648,
+  "title": "File:Store at Elizabeth Premium Outlets 04.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Store_at_Elizabeth_Premium_Outlets_04.jpg/330px-Store_at_Elizabeth_Premium_Outlets_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
   "mime": "image/jpeg",
-  "artist": "Tdorante10",
+  "artist": "Curlyrnd",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fresh_Meadows_Place_td_(2022-09-13)_24_-_GameStop.jpg",
-  "date": "2022-09-13 16:06:13",
+  "desc": "https://commons.wikimedia.org/wiki/File:Store_at_Elizabeth_Premium_Outlets_04.jpg",
+  "date": "2021-11-26 11:57:09",
   "i": 5
  }
 ]

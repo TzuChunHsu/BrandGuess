@@ -24,51 +24,51 @@
   "i": 1
  },
  {
-  "title": "File:Former Walgreens Store - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Former_Walgreens_Store_-_panoramio.jpg/330px-Former_Walgreens_Store_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4896,
-  "h": 3672,
-  "mime": "image/jpeg",
-  "artist": "Corey Coyle",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Former_Walgreens_Store_-_panoramio.jpg",
-  "date": "Taken on 27 Septembe",
-  "i": 2
- },
- {
-  "title": "File:From the Q53 SBS td (2023-08-19) 219 - Howard Beach Walgreens.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/From_the_Q53_SBS_td_%282023-08-19%29_219_-_Howard_Beach_Walgreens.jpg/330px-From_the_Q53_SBS_td_%282023-08-19%29_219_-_Howard_Beach_Walgreens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5472,
-  "h": 3648,
-  "mime": "image/jpeg",
-  "artist": "Tdorante10",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:From_the_Q53_SBS_td_(2023-08-19)_219_-_Howard_Beach_Walgreens.jpg",
-  "date": "2023-08-19 13:39:53",
-  "i": 3
- },
- {
-  "title": "File:Walgreens Downtown Miami 2007 Before The Fire (27633038245).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Walgreens_Downtown_Miami_2007_Before_The_Fire_%2827633038245%29.jpg/330px-Walgreens_Downtown_Miami_2007_Before_The_Fire_%2827633038245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2491,
-  "h": 1869,
-  "mime": "image/jpeg",
-  "artist": "Phillip Pessar",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Walgreens_Downtown_Miami_2007_Before_The_Fire_(27633038245).jpg",
-  "date": "2007-04-19 13:23",
-  "i": 4
- },
- {
-  "title": "File:Former Walgreens Downtown Miami (16698557694).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Former_Walgreens_Downtown_Miami_%2816698557694%29.jpg/330px-Former_Walgreens_Downtown_Miami_%2816698557694%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1411,
-  "h": 935,
+  "title": "File:Former Walgreens Drug Store (27355311554).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Former_Walgreens_Drug_Store_%2827355311554%29.jpg/330px-Former_Walgreens_Drug_Store_%2827355311554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3921,
+  "h": 2943,
   "mime": "image/jpeg",
   "artist": "Phillip Pessar from Miami, USA",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Former_Walgreens_Downtown_Miami_(16698557694).jpg",
-  "date": "2015-04-30 09:14",
+  "desc": "https://commons.wikimedia.org/wiki/File:Former_Walgreens_Drug_Store_(27355311554).jpg",
+  "date": "2016-07-07 14:35",
+  "i": 2
+ },
+ {
+  "title": "File:Walgreens 900 Canal St, New Orleans, LA dllu.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Walgreens_900_Canal_St%2C_New_Orleans%2C_LA_dllu.jpg/330px-Walgreens_900_Canal_St%2C_New_Orleans%2C_LA_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7748,
+  "h": 5165,
+  "mime": "image/jpeg",
+  "artist": "Dllu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walgreens_900_Canal_St,_New_Orleans,_LA_dllu.jpg",
+  "date": "2022-06-23 23:41:40",
+  "i": 3
+ },
+ {
+  "title": "File:Walgreens (3383601187).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Walgreens_%283383601187%29.jpg/330px-Walgreens_%283383601187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4104,
+  "h": 2729,
+  "mime": "image/jpeg",
+  "artist": "Ludovic Bertron from New York City, Usa",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walgreens_(3383601187).jpg",
+  "date": "2009-03-20 07:17",
+  "i": 4
+ },
+ {
+  "title": "File:Walgreens in Laurens, SC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Walgreens_in_Laurens%2C_SC.jpg/330px-Walgreens_in_Laurens%2C_SC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "mime": "image/jpeg",
+  "artist": "Computermusic1999 (Nicholas Osorio)",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walgreens_in_Laurens,_SC.jpg",
+  "date": "2021-06-13",
   "i": 5
  }
 ]

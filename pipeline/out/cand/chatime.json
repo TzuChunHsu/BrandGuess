@@ -12,27 +12,27 @@
   "i": 0
  },
  {
-  "title": "File:Mitsubishi Delica BFR-5891 and Chatime Keelung Baifu Store 20240825.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mitsubishi_Delica_BFR-5891_and_Chatime_Keelung_Baifu_Store_20240825.jpg/330px-Mitsubishi_Delica_BFR-5891_and_Chatime_Keelung_Baifu_Store_20240825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4800,
-  "h": 2700,
+  "title": "File:Chatime AirAsia launch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chatime_AirAsia_launch.jpg/330px-Chatime_AirAsia_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2640,
+  "h": 1584,
   "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_BFR-5891_and_Chatime_Keelung_Baifu_Store_20240825.jpg",
-  "date": "2024-08-25 08:59:09",
+  "artist": "chatimemalaysia",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chatime_AirAsia_launch.jpg",
+  "date": "2011-07",
   "i": 1
  },
  {
-  "title": "File:Chatime Keelung Baifu Store 20200129.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chatime_Keelung_Baifu_Store_20200129.jpg/330px-Chatime_Keelung_Baifu_Store_20200129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 2592,
+  "title": "File:Chatime Keelung Baifu Store 20200604.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chatime_Keelung_Baifu_Store_20200604.jpg/330px-Chatime_Keelung_Baifu_Store_20200604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 2763,
   "mime": "image/jpeg",
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_20200129.jpg",
-  "date": "2020-01-29 11:20:46",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_20200604.jpg",
+  "date": "2020-06-04 17:17:21",
   "i": 2
  },
  {
@@ -48,18 +48,6 @@
   "i": 3
  },
  {
-  "title": "File:Chatime Keelung Baifu Store and Yamaha Cuxi MUQ-5308 20260117.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg/330px-Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3360,
-  "h": 1890,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg",
-  "date": "2026-01-17 09:26:28",
-  "i": 4
- },
- {
   "title": "File:Chatime Keelung Baifu Store closed 20251126 T1739.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chatime_Keelung_Baifu_Store_closed_20251126_T1739.jpg/330px-Chatime_Keelung_Baifu_Store_closed_20251126_T1739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3520,
@@ -69,6 +57,18 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_closed_20251126_T1739.jpg",
   "date": "2025-11-26 17:39:41",
+  "i": 4
+ },
+ {
+  "title": "File:Chatime Keelung Baifu Store and Yamaha Cuxi MUQ-5308 20260117.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg/330px-Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3360,
+  "h": 1890,
+  "mime": "image/jpeg",
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_and_Yamaha_Cuxi_MUQ-5308_20260117.jpg",
+  "date": "2026-01-17 09:26:28",
   "i": 5
  }
 ]

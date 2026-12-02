@@ -12,18 +12,6 @@
   "i": 0
  },
  {
-  "title": "File:Domino's Pizza Keelung Fuxing Store 20240518.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Domino%27s_Pizza_Keelung_Fuxing_Store_20240518.jpg/330px-Domino%27s_Pizza_Keelung_Fuxing_Store_20240518.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4400,
-  "h": 3300,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Domino%27s_Pizza_Keelung_Fuxing_Store_20240518.jpg",
-  "date": "2024-05-18 11:22:49",
-  "i": 1
- },
- {
   "title": "File:Domino's Pizza Longjian Store 20150901.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Domino%27s_Pizza_Longjian_Store_20150901.jpg/330px-Domino%27s_Pizza_Longjian_Store_20150901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4928,
@@ -33,19 +21,7 @@
   "license": "CC0",
   "desc": "https://commons.wikimedia.org/wiki/File:Domino%27s_Pizza_Longjian_Store_20150901.jpg",
   "date": "2015-09-01 13:52:52",
-  "i": 2
- },
- {
-  "title": "File:達美樂台中北屯店.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%E9%81%94%E7%BE%8E%E6%A8%82%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%E5%BA%97.JPG/330px-%E9%81%94%E7%BE%8E%E6%A8%82%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%E5%BA%97.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "mime": "image/jpeg",
-  "artist": "龍本",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E9%81%94%E7%BE%8E%E6%A8%82%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%E5%BA%97.JPG",
-  "date": "2010-01-20",
-  "i": 3
+  "i": 1
  },
  {
   "title": "File:At an Intersection of Hankou Rd., Taichung 03.jpg",
@@ -57,7 +33,19 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:At_an_Intersection_of_Hankou_Rd.,_Taichung_03.jpg",
   "date": "2021-02-14 13:58:38",
-  "i": 4
+  "i": 2
+ },
+ {
+  "title": "File:BYOC Stage and folding chairs 20251114.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BYOC_Stage_and_folding_chairs_20251114.jpg/330px-BYOC_Stage_and_folding_chairs_20251114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3360,
+  "h": 1890,
+  "mime": "image/jpeg",
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:BYOC_Stage_and_folding_chairs_20251114.jpg",
+  "date": "2025-11-14 15:24:05",
+  "i": 3
  },
  {
   "title": "File:Tukuyomi Maid Café QR codes and Bugcat Capoo backpack at BYOC Stage 20251115.jpg",
@@ -69,6 +57,18 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Tukuyomi_Maid_Caf%C3%A9_QR_codes_and_Bugcat_Capoo_backpack_at_BYOC_Stage_20251115.jpg",
   "date": "2025-11-15 12:15:33",
+  "i": 4
+ },
+ {
+  "title": "File:BYOC Stage closed 20251114.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/BYOC_Stage_closed_20251114.jpg/330px-BYOC_Stage_closed_20251114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3375,
+  "mime": "image/jpeg",
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:BYOC_Stage_closed_20251114.jpg",
+  "date": "2025-11-14 11:23:32",
   "i": 5
  }
 ]

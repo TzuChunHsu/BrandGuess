@@ -1,45 +1,260 @@
 {
  "sheet_00.jpg": [
-  "711~2",
-  "fami~2",
-  "carrefour~2",
-  "mcd~2",
-  "bk~2",
-  "subway~2"
+  "711",
+  "711-us",
+  "fami",
+  "hilife",
+  "okmart"
  ],
  "sheet_01.jpg": [
-  "dtf~2",
-  "starbucks~2",
-  "watsons~2",
-  "chunshui~2",
-  "taishin~2",
-  "cht~2"
+  "px",
+  "carrefour",
+  "costco",
+  "costco-us",
+  "rtmart"
  ],
  "sheet_02.jpg": [
-  "twm~2",
-  "cpc~2",
-  "fpcc~2",
-  "tkk~2",
-  "mrbrown~2",
-  "tptea~2"
+  "simple",
+  "xiaobei",
+  "aimai",
+  "50lan",
+  "qingxin"
  ],
  "sheet_03.jpg": [
-  "yifang~2",
-  "bot~2",
-  "xiaobei~2",
-  "dayungs~2",
-  "xiaomi~2",
-  "sephora~2"
+  "milksha",
+  "kebuke",
+  "coco",
+  "dayungs",
+  "truedan"
  ],
  "sheet_04.jpg": [
-  "subway@us~2",
-  "dominos@us~2",
-  "safeway~2",
-  "boa~2",
-  "wellsfargo~2",
-  "exxon~2"
+  "dezheng",
+  "tptea",
+  "chunshui",
+  "gongcha",
+  "chatime"
  ],
  "sheet_05.jpg": [
-  "mcd@us~2"
+  "yifang",
+  "macu",
+  "guiji",
+  "wootea",
+  "tenren"
+ ],
+ "sheet_06.jpg": [
+  "nap5",
+  "molam",
+  "xianchadao",
+  "dontyell",
+  "mcd"
+ ],
+ "sheet_07.jpg": [
+  "mcd-us",
+  "kfc",
+  "kfc-us",
+  "mos",
+  "bk"
+ ],
+ "sheet_08.jpg": [
+  "bk-us",
+  "tkk",
+  "pizzahut",
+  "pizzahut-us",
+  "dominos"
+ ],
+ "sheet_09.jpg": [
+  "dominos-us",
+  "subway",
+  "subway-us",
+  "dtf",
+  "bafang"
+ ],
+ "sheet_10.jpg": [
+  "sihai",
+  "sushiexp",
+  "thaitown",
+  "saizeriya",
+  "yoshinoya"
+ ],
+ "sheet_11.jpg": [
+  "sukiya",
+  "ichiran",
+  "meiermei",
+  "mwd",
+  "laya"
+ ],
+ "sheet_12.jpg": [
+  "qburger",
+  "hongye",
+  "huxuzhang",
+  "dandan",
+  "jiguang"
+ ],
+ "sheet_13.jpg": [
+  "eatogether",
+  "haidilao",
+  "shiergo",
+  "kurasushi",
+  "tenhoyun"
+ ],
+ "sheet_14.jpg": [
+  "starbucks",
+  "starbucks-us",
+  "louisa",
+  "cama",
+  "85c"
+ ],
+ "sheet_15.jpg": [
+  "mrbrown",
+  "dante",
+  "misterdonut",
+  "citycafe",
+  "letscafe"
+ ],
+ "sheet_16.jpg": [
+  "yannick",
+  "watsons",
+  "cosmed",
+  "poya",
+  "daiso"
+ ],
+ "sheet_17.jpg": [
+  "daiso-us",
+  "muji",
+  "muji-us",
+  "uniqlo",
+  "uniqlo-us"
+ ],
+ "sheet_18.jpg": [
+  "ikea",
+  "ikea-us",
+  "nitori",
+  "eslite",
+  "testrite"
+ ],
+ "sheet_19.jpg": [
+  "greattree",
+  "xingyi",
+  "formosaopt",
+  "donki",
+  "sephora"
+ ],
+ "sheet_20.jpg": [
+  "sephora-us",
+  "kobayashi",
+  "xiaomi",
+  "tsannkuen",
+  "elife"
+ ],
+ "sheet_21.jpg": [
+  "cathay",
+  "ctbc",
+  "esun",
+  "taishin",
+  "fubon"
+ ],
+ "sheet_22.jpg": [
+  "bot",
+  "post",
+  "cht",
+  "twm",
+  "fet"
+ ],
+ "sheet_23.jpg": [
+  "aptg",
+  "tcb",
+  "gogoro",
+  "cpc",
+  "fpcc"
+ ],
+ "sheet_24.jpg": [
+  "giant",
+  "nike",
+  "nike-us",
+  "adidas",
+  "adidas-us"
+ ],
+ "sheet_25.jpg": [
+  "puma",
+  "converse",
+  "nb",
+  "lacoste",
+  "sasa"
+ ],
+ "sheet_26.jpg": [
+  "songqing",
+  "walmart",
+  "target",
+  "wholefoods",
+  "traderjoes"
+ ],
+ "sheet_27.jpg": [
+  "kroger",
+  "safeway",
+  "dollartree",
+  "dollargeneral",
+  "wendys"
+ ],
+ "sheet_28.jpg": [
+  "tacobell",
+  "chickfila",
+  "chipotle",
+  "popeyes",
+  "papajohns"
+ ],
+ "sheet_29.jpg": [
+  "innout",
+  "shakeshack",
+  "fiveguys",
+  "arbys",
+  "sonic"
+ ],
+ "sheet_30.jpg": [
+  "pandaexpress",
+  "jackinthebox",
+  "ihop",
+  "dennys",
+  "applebees"
+ ],
+ "sheet_31.jpg": [
+  "olivegarden",
+  "dunkin",
+  "krispy",
+  "panera",
+  "dq"
+ ],
+ "sheet_32.jpg": [
+  "cvs",
+  "walgreens",
+  "homedepot",
+  "lowes",
+  "macys"
+ ],
+ "sheet_33.jpg": [
+  "tjmaxx",
+  "barnesnoble",
+  "ulta",
+  "staples",
+  "bestbuy"
+ ],
+ "sheet_34.jpg": [
+  "gamestop",
+  "chase",
+  "boa",
+  "wellsfargo",
+  "citi"
+ ],
+ "sheet_35.jpg": [
+  "usps",
+  "ups",
+  "fedex",
+  "verizon",
+  "att"
+ ],
+ "sheet_36.jpg": [
+  "tmobile",
+  "shell",
+  "exxon",
+  "chevron"
  ]
 }

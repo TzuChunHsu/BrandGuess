@@ -1,5 +1,41 @@
 [
  {
+  "title": "File:Bank of Taiwan Head Office.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bank_of_Taiwan_Head_Office.JPG/330px-Bank_of_Taiwan_Head_Office.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "mime": "image/jpeg",
+  "artist": "Taiwan Junior",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office.JPG",
+  "date": "Taken on 12 Septembe",
+  "i": 0
+ },
+ {
+  "title": "File:Bank of Taiwan Head Office Building 20220616.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bank_of_Taiwan_Head_Office_Building_20220616.jpg/330px-Bank_of_Taiwan_Head_Office_Building_20220616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3952,
+  "h": 2130,
+  "mime": "image/jpeg",
+  "artist": "Yu tptw",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office_Building_20220616.jpg",
+  "date": "2022-06-16 16:12:31",
+  "i": 1
+ },
+ {
+  "title": "File:Land Bank of Taiwan headquarters 20070514.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Land_Bank_of_Taiwan_headquarters_20070514.jpg/330px-Land_Bank_of_Taiwan_headquarters_20070514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1944,
+  "h": 2592,
+  "mime": "image/jpeg",
+  "artist": "Bigmorr",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Land_Bank_of_Taiwan_headquarters_20070514.jpg",
+  "date": "2007-05-14 17:24",
+  "i": 2
+ },
+ {
   "title": "File:Tainan Taiwan Bank-of-Taiwan-Tainan-Branch-02.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Tainan_Taiwan_Bank-of-Taiwan-Tainan-Branch-02.jpg/330px-Tainan_Taiwan_Bank-of-Taiwan-Tainan-Branch-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4922,
@@ -9,7 +45,7 @@
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Bank-of-Taiwan-Tainan-Branch-02.jpg",
   "date": "2015-12-28",
-  "i": 0
+  "i": 3
  },
  {
   "title": "File:Tainan Taiwan Bank-of-Taiwan-Tainan-Branch-01.jpg",
@@ -21,7 +57,7 @@
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Bank-of-Taiwan-Tainan-Branch-01.jpg",
   "date": "2015-12-28",
-  "i": 1
+  "i": 4
  },
  {
   "title": "File:Taipei Taiwan Bank-of-Taiwan-Head-Office-Building-02.jpg",
@@ -33,42 +69,6 @@
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg",
   "date": "2014-05-18",
-  "i": 2
- },
- {
-  "title": "File:Taipei Taiwan Bank-of-Taiwan-Head-Office-Building-01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-01.jpg/330px-Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5243,
-  "h": 2894,
-  "mime": "image/jpeg",
-  "artist": "CEphoto, Uwe Aranas",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-01.jpg",
-  "date": "2014-05-18",
-  "i": 3
- },
- {
-  "title": "File:Taipei Taiwan Bank-of-Taiwan-Head-Office-Building-03.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-03.jpg/330px-Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5285,
-  "h": 3523,
-  "mime": "image/jpeg",
-  "artist": "CEphoto, Uwe Aranas",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-03.jpg",
-  "date": "2015-12-22",
-  "i": 4
- },
- {
-  "title": "File:Museum of the Land Bank of Taiwan, National Taiwan Museum 20100618.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Museum_of_the_Land_Bank_of_Taiwan%2C_National_Taiwan_Museum_20100618.jpg/330px-Museum_of_the_Land_Bank_of_Taiwan%2C_National_Taiwan_Museum_20100618.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Land_Bank_of_Taiwan,_National_Taiwan_Museum_20100618.jpg",
-  "date": "2010-06-18 16:17",
   "i": 5
  }
 ]
