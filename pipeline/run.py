@@ -61,7 +61,7 @@ def strip(s):
     return re.sub(r'\s+', ' ', s.replace('&nbsp;', ' ').replace('&amp;', '&')).strip()
 
 
-BAD = re.compile(r'logo|wordmark|\bmap\b|地圖|diagram|chart|receipt|發票|收據|ticket|coupon|screenshot|icon|stamp|郵票|banknote|\bflag\b|menu|菜單|interior|inside|店內|product|packag|bottle|\bcups?\b|\bbags?\b|uniform|\bcards?\b|truck|lorry|\bvan\b|\bbus\b|\btrains?\b|aircraft|airplane|\bcars?\b|vehicle|crowd|people|protest|parade|festival|concert|selfie|portrait|meeting|ceremony|press conference', re.I)
+BAD = re.compile(r'發票|收據|證明聯|禮券|商品券|便當|飯糰|飲料|機器人|價格|標籤|冰箱|廁所|貼紙|菜單|receipt|voucher|sticker|price|toilet|robot|logo|wordmark|\bmap\b|地圖|diagram|chart|receipt|發票|收據|ticket|coupon|screenshot|icon|stamp|郵票|banknote|\bflag\b|menu|菜單|interior|inside|店內|product|packag|bottle|\bcups?\b|\bbags?\b|uniform|\bcards?\b|truck|lorry|\bvan\b|\bbus\b|\btrains?\b|aircraft|airplane|\bcars?\b|vehicle|crowd|people|protest|parade|festival|concert|selfie|portrait|meeting|ceremony|press conference', re.I)
 
 
 def candidates():

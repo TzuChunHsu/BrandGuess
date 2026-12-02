@@ -4,15 +4,14 @@
  "sheet": 6,
  "brands": [
   {
-   "id": "711",
+   "id": "711~2",
    "rg": "tw",
    "label": "統一超商",
    "queries": [
-    "intitle:\"7-Eleven\" Taiwan",
-    "intitle:\"7-Eleven\" Taipei",
-    "intitle:\"統一超商\"",
-    "intitle:\"7-11\"",
-    "\"7-Eleven\" Taiwan"
+    "intitle:\"7-ELEVEN\" intitle:門市",
+    "intitle:統一超商 intitle:門市",
+    "intitle:\"7-Eleven\" store Taiwan",
+    "intitle:\"7-Eleven\" Taipei"
    ],
    "kw": [
     "7-Eleven",
@@ -21,15 +20,14 @@
    ]
   },
   {
-   "id": "fami",
+   "id": "fami~2",
    "rg": "tw",
    "label": "全家便利商店",
    "queries": [
-    "intitle:\"FamilyMart\" Taiwan",
-    "intitle:\"FamilyMart\" Taipei",
-    "intitle:\"全家便利商店\"",
-    "intitle:\"全家\"",
-    "\"FamilyMart\" Taiwan"
+    "intitle:全家便利商店 intitle:店",
+    "intitle:\"FamilyMart\" store Taiwan",
+    "intitle:全家 intitle:門市",
+    "intitle:\"FamilyMart\" Taipei"
    ],
    "kw": [
     "FamilyMart",
@@ -38,63 +36,13 @@
    ]
   },
   {
-   "id": "hilife",
-   "rg": "tw",
-   "label": "萊爾富",
-   "queries": [
-    "intitle:\"Hi-Life\" Taiwan",
-    "intitle:\"Hi-Life\" Taipei",
-    "intitle:\"萊爾富\"",
-    "\"Hi-Life\" Taiwan"
-   ],
-   "kw": [
-    "Hi-Life",
-    "萊爾富"
-   ]
-  },
-  {
-   "id": "okmart",
-   "rg": "tw",
-   "label": "OK便利店",
-   "queries": [
-    "intitle:\"OK mart\" Taiwan",
-    "intitle:\"OK mart\" Taipei",
-    "intitle:\"OK便利店\"",
-    "intitle:\"OK超商\"",
-    "\"OK mart\" Taiwan"
-   ],
-   "kw": [
-    "OK mart",
-    "OK便利店",
-    "OK超商"
-   ]
-  },
-  {
-   "id": "px",
-   "rg": "tw",
-   "label": "全聯福利中心",
-   "queries": [
-    "intitle:\"PX Mart\" Taiwan",
-    "intitle:\"PX Mart\" Taipei",
-    "intitle:\"全聯福利中心\"",
-    "intitle:\"全聯\"",
-    "\"PX Mart\" Taiwan"
-   ],
-   "kw": [
-    "PX Mart",
-    "全聯福利中心",
-    "全聯"
-   ]
-  },
-  {
-   "id": "carrefour",
+   "id": "carrefour~2",
    "rg": "tw",
    "label": "家樂福",
    "queries": [
-    "intitle:\"Carrefour\" Taiwan",
-    "intitle:\"Carrefour\" Taipei",
-    "intitle:\"家樂福\"",
-    "\"Carrefour\" Taiwan"
+    "intitle:家樂福 intitle:店",
+    "intitle:\"Carrefour\" Taiwan store",
+    "intitle:家樂福"
    ],
    "kw": [
     "Carrefour",
@@ -102,284 +50,14 @@
    ]
   },
   {
-   "id": "costco",
-   "rg": "tw",
-   "label": "好市多",
-   "queries": [
-    "intitle:\"Costco\" Taiwan",
-    "intitle:\"Costco\" Taipei",
-    "intitle:\"好市多\"",
-    "\"Costco\" Taiwan"
-   ],
-   "kw": [
-    "Costco",
-    "好市多"
-   ]
-  },
-  {
-   "id": "rtmart",
-   "rg": "tw",
-   "label": "大潤發",
-   "queries": [
-    "intitle:\"RT-Mart\" Taiwan",
-    "intitle:\"RT-Mart\" Taipei",
-    "intitle:\"大潤發\"",
-    "\"RT-Mart\" Taiwan"
-   ],
-   "kw": [
-    "RT-Mart",
-    "大潤發"
-   ]
-  },
-  {
-   "id": "simple",
-   "rg": "tw",
-   "label": "美廉社",
-   "queries": [
-    "intitle:\"Simple Mart\" Taiwan",
-    "intitle:\"Simple Mart\" Taipei",
-    "intitle:\"美廉社\"",
-    "\"Simple Mart\" Taiwan"
-   ],
-   "kw": [
-    "Simple Mart",
-    "美廉社"
-   ]
-  },
-  {
-   "id": "xiaobei",
-   "rg": "tw",
-   "label": "小北百貨",
-   "queries": [
-    "intitle:\"小北百貨\""
-   ],
-   "kw": [
-    "小北百貨"
-   ]
-  },
-  {
-   "id": "50lan",
-   "rg": "tw",
-   "label": "50嵐",
-   "queries": [
-    "intitle:\"50 Lan\" Taiwan",
-    "intitle:\"50 Lan\" Taipei",
-    "intitle:\"50嵐\"",
-    "intitle:\"五十嵐\"",
-    "\"50 Lan\" Taiwan"
-   ],
-   "kw": [
-    "50 Lan",
-    "50嵐",
-    "五十嵐"
-   ]
-  },
-  {
-   "id": "qingxin",
-   "rg": "tw",
-   "label": "清心福全",
-   "queries": [
-    "intitle:\"Ching Shin\" Taiwan",
-    "intitle:\"Ching Shin\" Taipei",
-    "intitle:\"清心福全\"",
-    "\"Ching Shin\" Taiwan"
-   ],
-   "kw": [
-    "Ching Shin",
-    "清心福全"
-   ]
-  },
-  {
-   "id": "milksha",
-   "rg": "tw",
-   "label": "迷客夏",
-   "queries": [
-    "intitle:\"Milksha\" Taiwan",
-    "intitle:\"Milksha\" Taipei",
-    "intitle:\"迷客夏\"",
-    "\"Milksha\" Taiwan"
-   ],
-   "kw": [
-    "Milksha",
-    "迷客夏"
-   ]
-  },
-  {
-   "id": "kebuke",
-   "rg": "tw",
-   "label": "可不可熟成紅茶",
-   "queries": [
-    "intitle:\"Kebuke\" Taiwan",
-    "intitle:\"Kebuke\" Taipei",
-    "intitle:\"可不可熟成紅茶\"",
-    "intitle:\"可不可\"",
-    "\"Kebuke\" Taiwan"
-   ],
-   "kw": [
-    "Kebuke",
-    "可不可熟成紅茶",
-    "可不可"
-   ]
-  },
-  {
-   "id": "coco",
-   "rg": "tw",
-   "label": "CoCo都可",
-   "queries": [
-    "intitle:\"CoCo Fresh Tea\" Taiwan",
-    "intitle:\"CoCo Fresh Tea\" Taipei",
-    "intitle:\"CoCo都可\"",
-    "\"CoCo Fresh Tea\" Taiwan"
-   ],
-   "kw": [
-    "CoCo Fresh Tea",
-    "CoCo都可"
-   ]
-  },
-  {
-   "id": "dayungs",
-   "rg": "tw",
-   "label": "大苑子",
-   "queries": [
-    "intitle:\"Dayungs\" Taiwan",
-    "intitle:\"Dayungs\" Taipei",
-    "intitle:\"大苑子\"",
-    "\"Dayungs\" Taiwan"
-   ],
-   "kw": [
-    "Dayungs",
-    "大苑子"
-   ]
-  },
-  {
-   "id": "truedan",
-   "rg": "tw",
-   "label": "珍煮丹",
-   "queries": [
-    "intitle:\"Truedan\" Taiwan",
-    "intitle:\"Truedan\" Taipei",
-    "intitle:\"珍煮丹\"",
-    "\"Truedan\" Taiwan"
-   ],
-   "kw": [
-    "Truedan",
-    "珍煮丹"
-   ]
-  },
-  {
-   "id": "tptea",
-   "rg": "tw",
-   "label": "茶湯會",
-   "queries": [
-    "intitle:\"TP Tea\" Taiwan",
-    "intitle:\"TP Tea\" Taipei",
-    "intitle:\"茶湯會\"",
-    "\"TP Tea\" Taiwan"
-   ],
-   "kw": [
-    "TP Tea",
-    "茶湯會"
-   ]
-  },
-  {
-   "id": "chunshui",
-   "rg": "tw",
-   "label": "春水堂",
-   "queries": [
-    "intitle:\"Chun Shui Tang\" Taiwan",
-    "intitle:\"Chun Shui Tang\" Taipei",
-    "intitle:\"春水堂\"",
-    "\"Chun Shui Tang\" Taiwan"
-   ],
-   "kw": [
-    "Chun Shui Tang",
-    "春水堂"
-   ]
-  },
-  {
-   "id": "gongcha",
-   "rg": "tw",
-   "label": "貢茶",
-   "queries": [
-    "intitle:\"Gong Cha\" Taiwan",
-    "intitle:\"Gong Cha\" Taipei",
-    "intitle:\"貢茶\"",
-    "\"Gong Cha\" Taiwan"
-   ],
-   "kw": [
-    "Gong Cha",
-    "貢茶"
-   ]
-  },
-  {
-   "id": "chatime",
-   "rg": "tw",
-   "label": "日出茶太",
-   "queries": [
-    "intitle:\"Chatime\" Taiwan",
-    "intitle:\"Chatime\" Taipei",
-    "intitle:\"日出茶太\"",
-    "\"Chatime\" Taiwan"
-   ],
-   "kw": [
-    "Chatime",
-    "日出茶太"
-   ]
-  },
-  {
-   "id": "yifang",
-   "rg": "tw",
-   "label": "一芳",
-   "queries": [
-    "intitle:\"Yi Fang\" Taiwan",
-    "intitle:\"Yi Fang\" Taipei",
-    "intitle:\"一芳\"",
-    "\"Yi Fang\" Taiwan"
-   ],
-   "kw": [
-    "Yi Fang",
-    "一芳"
-   ]
-  },
-  {
-   "id": "macu",
-   "rg": "tw",
-   "label": "麻古茶坊",
-   "queries": [
-    "intitle:\"Macu\" Taiwan",
-    "intitle:\"Macu\" Taipei",
-    "intitle:\"麻古茶坊\"",
-    "\"Macu\" Taiwan"
-   ],
-   "kw": [
-    "Macu",
-    "麻古茶坊"
-   ]
-  },
-  {
-   "id": "tenren",
-   "rg": "tw",
-   "label": "天仁茗茶",
-   "queries": [
-    "intitle:\"Ten Ren\" Taiwan",
-    "intitle:\"Ten Ren\" Taipei",
-    "intitle:\"天仁茗茶\"",
-    "\"Ten Ren\" Taiwan"
-   ],
-   "kw": [
-    "Ten Ren",
-    "天仁茗茶"
-   ]
-  },
-  {
-   "id": "mcd",
+   "id": "mcd~2",
    "rg": "tw",
    "label": "麥當勞",
    "queries": [
-    "intitle:\"McDonald's\" Taiwan",
-    "intitle:\"McDonald's\" Taipei",
-    "intitle:\"麥當勞\"",
-    "\"McDonald's\" Taiwan"
+    "intitle:麥當勞 intitle:餐廳",
+    "intitle:\"McDonald's\" Taipei restaurant",
+    "intitle:麥當勞 intitle:店",
+    "intitle:\"McDonald's\" Taiwan restaurant"
    ],
    "kw": [
     "McDonald's",
@@ -387,44 +65,13 @@
    ]
   },
   {
-   "id": "kfc",
-   "rg": "tw",
-   "label": "肯德基",
-   "queries": [
-    "intitle:\"KFC\" Taiwan",
-    "intitle:\"KFC\" Taipei",
-    "intitle:\"肯德基\"",
-    "\"KFC\" Taiwan"
-   ],
-   "kw": [
-    "KFC",
-    "肯德基"
-   ]
-  },
-  {
-   "id": "mos",
-   "rg": "tw",
-   "label": "摩斯漢堡",
-   "queries": [
-    "intitle:\"MOS Burger\" Taiwan",
-    "intitle:\"MOS Burger\" Taipei",
-    "intitle:\"摩斯漢堡\"",
-    "\"MOS Burger\" Taiwan"
-   ],
-   "kw": [
-    "MOS Burger",
-    "摩斯漢堡"
-   ]
-  },
-  {
-   "id": "bk",
+   "id": "bk~2",
    "rg": "tw",
    "label": "漢堡王",
    "queries": [
-    "intitle:\"Burger King\" Taiwan",
-    "intitle:\"Burger King\" Taipei",
-    "intitle:\"漢堡王\"",
-    "\"Burger King\" Taiwan"
+    "intitle:漢堡王 intitle:店",
+    "intitle:\"Burger King\" Taiwan restaurant",
+    "intitle:\"Burger King\" Taipei"
    ],
    "kw": [
     "Burger King",
@@ -432,59 +79,13 @@
    ]
   },
   {
-   "id": "tkk",
-   "rg": "tw",
-   "label": "頂呱呱",
-   "queries": [
-    "intitle:\"TKK Fried Chicken\" Taiwan",
-    "intitle:\"TKK Fried Chicken\" Taipei",
-    "intitle:\"頂呱呱\"",
-    "\"TKK Fried Chicken\" Taiwan"
-   ],
-   "kw": [
-    "TKK Fried Chicken",
-    "頂呱呱"
-   ]
-  },
-  {
-   "id": "pizzahut",
-   "rg": "tw",
-   "label": "必勝客",
-   "queries": [
-    "intitle:\"Pizza Hut\" Taiwan",
-    "intitle:\"Pizza Hut\" Taipei",
-    "intitle:\"必勝客\"",
-    "\"Pizza Hut\" Taiwan"
-   ],
-   "kw": [
-    "Pizza Hut",
-    "必勝客"
-   ]
-  },
-  {
-   "id": "dominos",
-   "rg": "tw",
-   "label": "達美樂",
-   "queries": [
-    "intitle:\"Domino's\" Taiwan",
-    "intitle:\"Domino's\" Taipei",
-    "intitle:\"達美樂\"",
-    "\"Domino's\" Taiwan"
-   ],
-   "kw": [
-    "Domino's",
-    "達美樂"
-   ]
-  },
-  {
-   "id": "subway",
+   "id": "subway~2",
    "rg": "tw",
    "label": "潛艇堡",
    "queries": [
-    "intitle:\"Subway\" Taiwan",
-    "intitle:\"Subway\" Taipei",
-    "intitle:\"潛艇堡\"",
-    "\"Subway\" Taiwan"
+    "intitle:\"Subway\" restaurant Taiwan",
+    "intitle:\"Subway\" 店",
+    "intitle:\"Subway\" Taipei restaurant"
    ],
    "kw": [
     "Subway",
@@ -492,14 +93,13 @@
    ]
   },
   {
-   "id": "dtf",
+   "id": "dtf~2",
    "rg": "tw",
    "label": "鼎泰豐",
    "queries": [
-    "intitle:\"Din Tai Fung\" Taiwan",
-    "intitle:\"Din Tai Fung\" Taipei",
-    "intitle:\"鼎泰豐\"",
-    "\"Din Tai Fung\" Taiwan"
+    "intitle:\"Din Tai Fung\" restaurant",
+    "intitle:鼎泰豐 intitle:店",
+    "intitle:\"Din Tai Fung\" Taipei"
    ],
    "kw": [
     "Din Tai Fung",
@@ -507,169 +107,13 @@
    ]
   },
   {
-   "id": "bafang",
-   "rg": "tw",
-   "label": "八方雲集",
-   "queries": [
-    "intitle:\"Bafang Dumpling\" Taiwan",
-    "intitle:\"Bafang Dumpling\" Taipei",
-    "intitle:\"八方雲集\"",
-    "\"Bafang Dumpling\" Taiwan"
-   ],
-   "kw": [
-    "Bafang Dumpling",
-    "八方雲集"
-   ]
-  },
-  {
-   "id": "sushiexp",
-   "rg": "tw",
-   "label": "爭鮮",
-   "queries": [
-    "intitle:\"Sushi Express\" Taiwan",
-    "intitle:\"Sushi Express\" Taipei",
-    "intitle:\"爭鮮\"",
-    "\"Sushi Express\" Taiwan"
-   ],
-   "kw": [
-    "Sushi Express",
-    "爭鮮"
-   ]
-  },
-  {
-   "id": "saizeriya",
-   "rg": "tw",
-   "label": "薩莉亞",
-   "queries": [
-    "intitle:\"Saizeriya\" Taiwan",
-    "intitle:\"Saizeriya\" Taipei",
-    "intitle:\"薩莉亞\"",
-    "\"Saizeriya\" Taiwan"
-   ],
-   "kw": [
-    "Saizeriya",
-    "薩莉亞"
-   ]
-  },
-  {
-   "id": "yoshinoya",
-   "rg": "tw",
-   "label": "吉野家",
-   "queries": [
-    "intitle:\"Yoshinoya\" Taiwan",
-    "intitle:\"Yoshinoya\" Taipei",
-    "intitle:\"吉野家\"",
-    "\"Yoshinoya\" Taiwan"
-   ],
-   "kw": [
-    "Yoshinoya",
-    "吉野家"
-   ]
-  },
-  {
-   "id": "sukiya",
-   "rg": "tw",
-   "label": "すき家",
-   "queries": [
-    "intitle:\"Sukiya\" Taiwan",
-    "intitle:\"Sukiya\" Taipei",
-    "intitle:\"すき家\"",
-    "\"Sukiya\" Taiwan"
-   ],
-   "kw": [
-    "Sukiya",
-    "すき家"
-   ]
-  },
-  {
-   "id": "meiermei",
-   "rg": "tw",
-   "label": "美而美",
-   "queries": [
-    "intitle:\"美而美\""
-   ],
-   "kw": [
-    "美而美"
-   ]
-  },
-  {
-   "id": "mwd",
-   "rg": "tw",
-   "label": "麥味登",
-   "queries": [
-    "intitle:\"麥味登\""
-   ],
-   "kw": [
-    "麥味登"
-   ]
-  },
-  {
-   "id": "laya",
-   "rg": "tw",
-   "label": "拉亞漢堡",
-   "queries": [
-    "intitle:\"Laya Burger\" Taiwan",
-    "intitle:\"Laya Burger\" Taipei",
-    "intitle:\"拉亞漢堡\"",
-    "\"Laya Burger\" Taiwan"
-   ],
-   "kw": [
-    "Laya Burger",
-    "拉亞漢堡"
-   ]
-  },
-  {
-   "id": "qburger",
-   "rg": "tw",
-   "label": "Q Burger",
-   "queries": [
-    "intitle:\"Q Burger\" Taiwan",
-    "intitle:\"Q Burger\" Taipei",
-    "\"Q Burger\" Taiwan"
-   ],
-   "kw": [
-    "Q Burger"
-   ]
-  },
-  {
-   "id": "huxuzhang",
-   "rg": "tw",
-   "label": "鬍鬚張",
-   "queries": [
-    "intitle:\"Formosa Chang\" Taiwan",
-    "intitle:\"Formosa Chang\" Taipei",
-    "intitle:\"鬍鬚張\"",
-    "\"Formosa Chang\" Taiwan"
-   ],
-   "kw": [
-    "Formosa Chang",
-    "鬍鬚張"
-   ]
-  },
-  {
-   "id": "dandan",
-   "rg": "tw",
-   "label": "丹丹漢堡",
-   "queries": [
-    "intitle:\"Dan Dan Burger\" Taiwan",
-    "intitle:\"Dan Dan Burger\" Taipei",
-    "intitle:\"丹丹漢堡\"",
-    "\"Dan Dan Burger\" Taiwan"
-   ],
-   "kw": [
-    "Dan Dan Burger",
-    "丹丹漢堡"
-   ]
-  },
-  {
-   "id": "starbucks",
+   "id": "starbucks~2",
    "rg": "tw",
    "label": "星巴克",
    "queries": [
-    "intitle:\"Starbucks\" Taiwan",
-    "intitle:\"Starbucks\" Taipei",
-    "intitle:\"星巴克\"",
-    "\"Starbucks\" Taiwan"
+    "intitle:星巴克 intitle:門市",
+    "intitle:\"Starbucks\" Taipei store",
+    "intitle:\"Starbucks\" Taiwan store"
    ],
    "kw": [
     "Starbucks",
@@ -677,102 +121,13 @@
    ]
   },
   {
-   "id": "louisa",
-   "rg": "tw",
-   "label": "路易莎",
-   "queries": [
-    "intitle:\"Louisa Coffee\" Taiwan",
-    "intitle:\"Louisa Coffee\" Taipei",
-    "intitle:\"路易莎\"",
-    "\"Louisa Coffee\" Taiwan"
-   ],
-   "kw": [
-    "Louisa Coffee",
-    "路易莎"
-   ]
-  },
-  {
-   "id": "cama",
-   "rg": "tw",
-   "label": "cama café",
-   "queries": [
-    "intitle:\"cama cafe\" Taiwan",
-    "intitle:\"cama cafe\" Taipei",
-    "intitle:\"cama café\"",
-    "\"cama cafe\" Taiwan"
-   ],
-   "kw": [
-    "cama cafe",
-    "cama café"
-   ]
-  },
-  {
-   "id": "85c",
-   "rg": "tw",
-   "label": "85度C",
-   "queries": [
-    "intitle:\"85C\" Taiwan",
-    "intitle:\"85C\" Taipei",
-    "intitle:\"85度C\"",
-    "\"85C\" Taiwan"
-   ],
-   "kw": [
-    "85C",
-    "85度C"
-   ]
-  },
-  {
-   "id": "mrbrown",
-   "rg": "tw",
-   "label": "伯朗咖啡",
-   "queries": [
-    "intitle:\"Mr. Brown\" Taiwan",
-    "intitle:\"Mr. Brown\" Taipei",
-    "intitle:\"伯朗咖啡\"",
-    "\"Mr. Brown\" Taiwan"
-   ],
-   "kw": [
-    "Mr. Brown",
-    "伯朗咖啡"
-   ]
-  },
-  {
-   "id": "dante",
-   "rg": "tw",
-   "label": "丹堤咖啡",
-   "queries": [
-    "intitle:\"Dante Coffee\" Taiwan",
-    "intitle:\"Dante Coffee\" Taipei",
-    "intitle:\"丹堤咖啡\"",
-    "\"Dante Coffee\" Taiwan"
-   ],
-   "kw": [
-    "Dante Coffee",
-    "丹堤咖啡"
-   ]
-  },
-  {
-   "id": "misterdonut",
-   "rg": "tw",
-   "label": "Mister Donut",
-   "queries": [
-    "intitle:\"Mister Donut\" Taiwan",
-    "intitle:\"Mister Donut\" Taipei",
-    "\"Mister Donut\" Taiwan"
-   ],
-   "kw": [
-    "Mister Donut"
-   ]
-  },
-  {
-   "id": "watsons",
+   "id": "watsons~2",
    "rg": "tw",
    "label": "屈臣氏",
    "queries": [
-    "intitle:\"Watsons\" Taiwan",
-    "intitle:\"Watsons\" Taipei",
-    "intitle:\"屈臣氏\"",
-    "\"Watsons\" Taiwan"
+    "intitle:屈臣氏 intitle:店",
+    "intitle:\"Watsons\" Taipei store",
+    "intitle:\"Watsons\" Taiwan store"
    ],
    "kw": [
     "Watsons",
@@ -780,246 +135,25 @@
    ]
   },
   {
-   "id": "cosmed",
+   "id": "chunshui~2",
    "rg": "tw",
-   "label": "康是美",
+   "label": "春水堂",
    "queries": [
-    "intitle:\"Cosmed\" Taiwan",
-    "intitle:\"Cosmed\" Taipei",
-    "intitle:\"康是美\"",
-    "\"Cosmed\" Taiwan"
+    "intitle:春水堂 intitle:店",
+    "intitle:\"Chun Shui Tang\" restaurant"
    ],
    "kw": [
-    "Cosmed",
-    "康是美"
+    "Chun Shui Tang",
+    "春水堂"
    ]
   },
   {
-   "id": "poya",
-   "rg": "tw",
-   "label": "寶雅",
-   "queries": [
-    "intitle:\"Poya\" Taiwan",
-    "intitle:\"Poya\" Taipei",
-    "intitle:\"寶雅\"",
-    "\"Poya\" Taiwan"
-   ],
-   "kw": [
-    "Poya",
-    "寶雅"
-   ]
-  },
-  {
-   "id": "daiso",
-   "rg": "tw",
-   "label": "大創",
-   "queries": [
-    "intitle:\"Daiso\" Taiwan",
-    "intitle:\"Daiso\" Taipei",
-    "intitle:\"大創\"",
-    "\"Daiso\" Taiwan"
-   ],
-   "kw": [
-    "Daiso",
-    "大創"
-   ]
-  },
-  {
-   "id": "muji",
-   "rg": "tw",
-   "label": "無印良品",
-   "queries": [
-    "intitle:\"MUJI\" Taiwan",
-    "intitle:\"MUJI\" Taipei",
-    "intitle:\"無印良品\"",
-    "\"MUJI\" Taiwan"
-   ],
-   "kw": [
-    "MUJI",
-    "無印良品"
-   ]
-  },
-  {
-   "id": "uniqlo",
-   "rg": "tw",
-   "label": "Uniqlo",
-   "queries": [
-    "intitle:\"Uniqlo\" Taiwan",
-    "intitle:\"Uniqlo\" Taipei",
-    "\"Uniqlo\" Taiwan"
-   ],
-   "kw": [
-    "Uniqlo"
-   ]
-  },
-  {
-   "id": "ikea",
-   "rg": "tw",
-   "label": "IKEA",
-   "queries": [
-    "intitle:\"IKEA\" Taiwan",
-    "intitle:\"IKEA\" Taipei",
-    "\"IKEA\" Taiwan"
-   ],
-   "kw": [
-    "IKEA"
-   ]
-  },
-  {
-   "id": "nitori",
-   "rg": "tw",
-   "label": "宜得利",
-   "queries": [
-    "intitle:\"Nitori\" Taiwan",
-    "intitle:\"Nitori\" Taipei",
-    "intitle:\"宜得利\"",
-    "\"Nitori\" Taiwan"
-   ],
-   "kw": [
-    "Nitori",
-    "宜得利"
-   ]
-  },
-  {
-   "id": "eslite",
-   "rg": "tw",
-   "label": "誠品",
-   "queries": [
-    "intitle:\"Eslite\" Taiwan",
-    "intitle:\"Eslite\" Taipei",
-    "intitle:\"誠品\"",
-    "\"Eslite\" Taiwan"
-   ],
-   "kw": [
-    "Eslite",
-    "誠品"
-   ]
-  },
-  {
-   "id": "testrite",
-   "rg": "tw",
-   "label": "特力屋",
-   "queries": [
-    "intitle:\"Test Rite\" Taiwan",
-    "intitle:\"Test Rite\" Taipei",
-    "intitle:\"特力屋\"",
-    "\"Test Rite\" Taiwan"
-   ],
-   "kw": [
-    "Test Rite",
-    "特力屋"
-   ]
-  },
-  {
-   "id": "greattree",
-   "rg": "tw",
-   "label": "大樹藥局",
-   "queries": [
-    "intitle:\"大樹藥局\""
-   ],
-   "kw": [
-    "大樹藥局"
-   ]
-  },
-  {
-   "id": "formosaopt",
-   "rg": "tw",
-   "label": "寶島眼鏡",
-   "queries": [
-    "intitle:\"Formosa Optical\" Taiwan",
-    "intitle:\"Formosa Optical\" Taipei",
-    "intitle:\"寶島眼鏡\"",
-    "\"Formosa Optical\" Taiwan"
-   ],
-   "kw": [
-    "Formosa Optical",
-    "寶島眼鏡"
-   ]
-  },
-  {
-   "id": "tsannkuen",
-   "rg": "tw",
-   "label": "燦坤",
-   "queries": [
-    "intitle:\"Tsann Kuen\" Taiwan",
-    "intitle:\"Tsann Kuen\" Taipei",
-    "intitle:\"燦坤\"",
-    "\"Tsann Kuen\" Taiwan"
-   ],
-   "kw": [
-    "Tsann Kuen",
-    "燦坤"
-   ]
-  },
-  {
-   "id": "elife",
-   "rg": "tw",
-   "label": "全國電子",
-   "queries": [
-    "intitle:\"E-Life\" Taiwan",
-    "intitle:\"E-Life\" Taipei",
-    "intitle:\"全國電子\"",
-    "\"E-Life\" Taiwan"
-   ],
-   "kw": [
-    "E-Life",
-    "全國電子"
-   ]
-  },
-  {
-   "id": "cathay",
-   "rg": "tw",
-   "label": "國泰世華",
-   "queries": [
-    "intitle:\"Cathay United Bank\" Taiwan",
-    "intitle:\"Cathay United Bank\" Taipei",
-    "intitle:\"國泰世華\"",
-    "\"Cathay United Bank\" Taiwan"
-   ],
-   "kw": [
-    "Cathay United Bank",
-    "國泰世華"
-   ]
-  },
-  {
-   "id": "ctbc",
-   "rg": "tw",
-   "label": "中國信託",
-   "queries": [
-    "intitle:\"CTBC Bank\" Taiwan",
-    "intitle:\"CTBC Bank\" Taipei",
-    "intitle:\"中國信託\"",
-    "\"CTBC Bank\" Taiwan"
-   ],
-   "kw": [
-    "CTBC Bank",
-    "中國信託"
-   ]
-  },
-  {
-   "id": "esun",
-   "rg": "tw",
-   "label": "玉山銀行",
-   "queries": [
-    "intitle:\"E.SUN Bank\" Taiwan",
-    "intitle:\"E.SUN Bank\" Taipei",
-    "intitle:\"玉山銀行\"",
-    "\"E.SUN Bank\" Taiwan"
-   ],
-   "kw": [
-    "E.SUN Bank",
-    "玉山銀行"
-   ]
-  },
-  {
-   "id": "taishin",
+   "id": "taishin~2",
    "rg": "tw",
    "label": "台新銀行",
    "queries": [
-    "intitle:\"Taishin Bank\" Taiwan",
-    "intitle:\"Taishin Bank\" Taipei",
-    "intitle:\"台新銀行\"",
-    "\"Taishin Bank\" Taiwan"
+    "intitle:台新銀行 intitle:分行",
+    "intitle:\"Taishin\" Bank branch"
    ],
    "kw": [
     "Taishin Bank",
@@ -1027,63 +161,12 @@
    ]
   },
   {
-   "id": "fubon",
-   "rg": "tw",
-   "label": "台北富邦",
-   "queries": [
-    "intitle:\"Taipei Fubon Bank\" Taiwan",
-    "intitle:\"Taipei Fubon Bank\" Taipei",
-    "intitle:\"台北富邦\"",
-    "\"Taipei Fubon Bank\" Taiwan"
-   ],
-   "kw": [
-    "Taipei Fubon Bank",
-    "台北富邦"
-   ]
-  },
-  {
-   "id": "bot",
-   "rg": "tw",
-   "label": "臺灣銀行",
-   "queries": [
-    "intitle:\"Bank of Taiwan\" Taiwan",
-    "intitle:\"Bank of Taiwan\" Taipei",
-    "intitle:\"臺灣銀行\"",
-    "intitle:\"台灣銀行\"",
-    "\"Bank of Taiwan\" Taiwan"
-   ],
-   "kw": [
-    "Bank of Taiwan",
-    "臺灣銀行",
-    "台灣銀行"
-   ]
-  },
-  {
-   "id": "post",
-   "rg": "tw",
-   "label": "中華郵政",
-   "queries": [
-    "intitle:\"Chunghwa Post\" Taiwan",
-    "intitle:\"Chunghwa Post\" Taipei",
-    "intitle:\"中華郵政\"",
-    "intitle:\"郵局\"",
-    "\"Chunghwa Post\" Taiwan"
-   ],
-   "kw": [
-    "Chunghwa Post",
-    "中華郵政",
-    "郵局"
-   ]
-  },
-  {
-   "id": "cht",
+   "id": "cht~2",
    "rg": "tw",
    "label": "中華電信",
    "queries": [
-    "intitle:\"Chunghwa Telecom\" Taiwan",
-    "intitle:\"Chunghwa Telecom\" Taipei",
-    "intitle:\"中華電信\"",
-    "\"Chunghwa Telecom\" Taiwan"
+    "intitle:中華電信 intitle:門市",
+    "intitle:\"Chunghwa Telecom\" store"
    ],
    "kw": [
     "Chunghwa Telecom",
@@ -1091,14 +174,12 @@
    ]
   },
   {
-   "id": "twm",
+   "id": "twm~2",
    "rg": "tw",
    "label": "台灣大哥大",
    "queries": [
-    "intitle:\"Taiwan Mobile\" Taiwan",
-    "intitle:\"Taiwan Mobile\" Taipei",
-    "intitle:\"台灣大哥大\"",
-    "\"Taiwan Mobile\" Taiwan"
+    "intitle:台灣大哥大 intitle:門市",
+    "intitle:\"Taiwan Mobile\" store"
    ],
    "kw": [
     "Taiwan Mobile",
@@ -1106,60 +187,13 @@
    ]
   },
   {
-   "id": "fet",
-   "rg": "tw",
-   "label": "遠傳",
-   "queries": [
-    "intitle:\"FarEasTone\" Taiwan",
-    "intitle:\"FarEasTone\" Taipei",
-    "intitle:\"遠傳\"",
-    "\"FarEasTone\" Taiwan"
-   ],
-   "kw": [
-    "FarEasTone",
-    "遠傳"
-   ]
-  },
-  {
-   "id": "gogoro",
-   "rg": "tw",
-   "label": "GoStation",
-   "queries": [
-    "intitle:\"Gogoro\" Taiwan",
-    "intitle:\"Gogoro\" Taipei",
-    "intitle:\"GoStation\"",
-    "\"Gogoro\" Taiwan"
-   ],
-   "kw": [
-    "Gogoro",
-    "GoStation"
-   ]
-  },
-  {
-   "id": "kymco",
-   "rg": "tw",
-   "label": "光陽",
-   "queries": [
-    "intitle:\"KYMCO\" Taiwan",
-    "intitle:\"KYMCO\" Taipei",
-    "intitle:\"光陽\"",
-    "\"KYMCO\" Taiwan"
-   ],
-   "kw": [
-    "KYMCO",
-    "光陽"
-   ]
-  },
-  {
-   "id": "cpc",
+   "id": "cpc~2",
    "rg": "tw",
    "label": "中油",
    "queries": [
-    "intitle:\"CPC Corporation\" Taiwan",
-    "intitle:\"CPC Corporation\" Taipei",
-    "intitle:\"中油\"",
-    "intitle:\"台灣中油\"",
-    "\"CPC Corporation\" Taiwan"
+    "intitle:中油 intitle:加油站",
+    "intitle:\"CPC\" gas station Taiwan",
+    "intitle:中油 intitle:站"
    ],
    "kw": [
     "CPC Corporation",
@@ -1168,14 +202,12 @@
    ]
   },
   {
-   "id": "fpcc",
+   "id": "fpcc~2",
    "rg": "tw",
    "label": "台塑石化",
    "queries": [
-    "intitle:\"Formosa Petrochemical\" Taiwan",
-    "intitle:\"Formosa Petrochemical\" Taipei",
-    "intitle:\"台塑石化\"",
-    "\"Formosa Petrochemical\" Taiwan"
+    "intitle:台塑 intitle:加油站",
+    "intitle:\"Formosa Petrochemical\" gas station"
    ],
    "kw": [
     "Formosa Petrochemical",
@@ -1183,29 +215,101 @@
    ]
   },
   {
-   "id": "giant",
+   "id": "tkk~2",
    "rg": "tw",
-   "label": "捷安特",
+   "label": "頂呱呱",
    "queries": [
-    "intitle:\"Giant Bicycles\" Taiwan",
-    "intitle:\"Giant Bicycles\" Taipei",
-    "intitle:\"捷安特\"",
-    "\"Giant Bicycles\" Taiwan"
+    "intitle:頂呱呱 intitle:店",
+    "intitle:\"TKK\" restaurant"
    ],
    "kw": [
-    "Giant Bicycles",
-    "捷安特"
+    "TKK Fried Chicken",
+    "頂呱呱"
    ]
   },
   {
-   "id": "xiaomi",
+   "id": "mrbrown~2",
+   "rg": "tw",
+   "label": "伯朗咖啡",
+   "queries": [
+    "intitle:伯朗咖啡 intitle:館",
+    "intitle:\"Mr. Brown Coffee\" store"
+   ],
+   "kw": [
+    "Mr. Brown",
+    "伯朗咖啡"
+   ]
+  },
+  {
+   "id": "tptea~2",
+   "rg": "tw",
+   "label": "茶湯會",
+   "queries": [
+    "intitle:茶湯會",
+    "intitle:\"TP Tea\" store"
+   ],
+   "kw": [
+    "TP Tea",
+    "茶湯會"
+   ]
+  },
+  {
+   "id": "yifang~2",
+   "rg": "tw",
+   "label": "一芳",
+   "queries": [
+    "intitle:一芳 intitle:店",
+    "intitle:\"Yi Fang\" tea shop"
+   ],
+   "kw": [
+    "Yi Fang",
+    "一芳"
+   ]
+  },
+  {
+   "id": "bot~2",
+   "rg": "tw",
+   "label": "臺灣銀行",
+   "queries": [
+    "intitle:臺灣銀行 intitle:分行",
+    "intitle:\"Bank of Taiwan\" branch"
+   ],
+   "kw": [
+    "Bank of Taiwan",
+    "臺灣銀行",
+    "台灣銀行"
+   ]
+  },
+  {
+   "id": "xiaobei~2",
+   "rg": "tw",
+   "label": "小北百貨",
+   "queries": [
+    "intitle:小北百貨"
+   ],
+   "kw": [
+    "小北百貨"
+   ]
+  },
+  {
+   "id": "dayungs~2",
+   "rg": "tw",
+   "label": "大苑子",
+   "queries": [
+    "intitle:大苑子 intitle:店"
+   ],
+   "kw": [
+    "Dayungs",
+    "大苑子"
+   ]
+  },
+  {
+   "id": "xiaomi~2",
    "rg": "tw",
    "label": "小米之家",
    "queries": [
-    "intitle:\"Xiaomi\" Taiwan",
-    "intitle:\"Xiaomi\" Taipei",
-    "intitle:\"小米之家\"",
-    "\"Xiaomi\" Taiwan"
+    "intitle:小米之家",
+    "intitle:\"Xiaomi\" store Taipei"
    ],
    "kw": [
     "Xiaomi",
@@ -1213,14 +317,12 @@
    ]
   },
   {
-   "id": "sephora",
+   "id": "sephora~2",
    "rg": "tw",
    "label": "絲芙蘭",
    "queries": [
-    "intitle:\"Sephora\" Taiwan",
     "intitle:\"Sephora\" Taipei",
-    "intitle:\"絲芙蘭\"",
-    "\"Sephora\" Taiwan"
+    "intitle:絲芙蘭"
    ],
    "kw": [
     "Sephora",
@@ -1228,852 +330,90 @@
    ]
   },
   {
-   "id": "711@us",
-   "rg": "us",
-   "label": "7-Eleven",
-   "queries": [
-    "intitle:\"7-Eleven\" store United States",
-    "intitle:\"7-Eleven\"",
-    "\"7-Eleven\""
-   ],
-   "kw": [
-    "7-Eleven"
-   ]
-  },
-  {
-   "id": "mcd@us",
-   "rg": "us",
-   "label": "McDonald's",
-   "queries": [
-    "intitle:\"McDonald's\" store United States",
-    "intitle:\"McDonald's\"",
-    "\"McDonald's\""
-   ],
-   "kw": [
-    "McDonald's"
-   ]
-  },
-  {
-   "id": "starbucks@us",
-   "rg": "us",
-   "label": "Starbucks",
-   "queries": [
-    "intitle:\"Starbucks\" store United States",
-    "intitle:\"Starbucks\"",
-    "\"Starbucks\""
-   ],
-   "kw": [
-    "Starbucks"
-   ]
-  },
-  {
-   "id": "costco@us",
-   "rg": "us",
-   "label": "Costco",
-   "queries": [
-    "intitle:\"Costco\" store United States",
-    "intitle:\"Costco\"",
-    "\"Costco\""
-   ],
-   "kw": [
-    "Costco"
-   ]
-  },
-  {
-   "id": "subway@us",
+   "id": "subway@us~2",
    "rg": "us",
    "label": "Subway",
    "queries": [
-    "intitle:\"Subway\" store United States",
-    "intitle:\"Subway\"",
-    "\"Subway\""
+    "intitle:\"Subway\" restaurant United States",
+    "intitle:\"Subway\" sandwich shop",
+    "intitle:\"Subway restaurant\""
    ],
    "kw": [
     "Subway"
    ]
   },
   {
-   "id": "kfc@us",
-   "rg": "us",
-   "label": "KFC",
-   "queries": [
-    "intitle:\"KFC\" store United States",
-    "intitle:\"KFC\"",
-    "\"KFC\""
-   ],
-   "kw": [
-    "KFC"
-   ]
-  },
-  {
-   "id": "bk@us",
-   "rg": "us",
-   "label": "Burger King",
-   "queries": [
-    "intitle:\"Burger King\" store United States",
-    "intitle:\"Burger King\"",
-    "\"Burger King\""
-   ],
-   "kw": [
-    "Burger King"
-   ]
-  },
-  {
-   "id": "pizzahut@us",
-   "rg": "us",
-   "label": "Pizza Hut",
-   "queries": [
-    "intitle:\"Pizza Hut\" store United States",
-    "intitle:\"Pizza Hut\"",
-    "\"Pizza Hut\""
-   ],
-   "kw": [
-    "Pizza Hut"
-   ]
-  },
-  {
-   "id": "dominos@us",
+   "id": "dominos@us~2",
    "rg": "us",
    "label": "Domino's",
    "queries": [
-    "intitle:\"Domino's\" store United States",
-    "intitle:\"Domino's\"",
-    "\"Domino's\""
+    "intitle:\"Domino's Pizza\" store",
+    "intitle:\"Domino's\" location",
+    "intitle:\"Domino's Pizza\" United States"
    ],
    "kw": [
     "Domino's"
    ]
   },
   {
-   "id": "ikea@us",
-   "rg": "us",
-   "label": "IKEA",
-   "queries": [
-    "intitle:\"IKEA\" store United States",
-    "intitle:\"IKEA\"",
-    "\"IKEA\""
-   ],
-   "kw": [
-    "IKEA"
-   ]
-  },
-  {
-   "id": "sephora@us",
-   "rg": "us",
-   "label": "Sephora",
-   "queries": [
-    "intitle:\"Sephora\" store United States",
-    "intitle:\"Sephora\"",
-    "\"Sephora\""
-   ],
-   "kw": [
-    "Sephora"
-   ]
-  },
-  {
-   "id": "walmart",
-   "rg": "us",
-   "label": "Walmart",
-   "queries": [
-    "intitle:\"Walmart\" store United States",
-    "intitle:\"Walmart\"",
-    "\"Walmart\""
-   ],
-   "kw": [
-    "Walmart"
-   ]
-  },
-  {
-   "id": "target",
-   "rg": "us",
-   "label": "Target",
-   "queries": [
-    "intitle:\"Target\" store United States",
-    "intitle:\"Target\"",
-    "\"Target store\""
-   ],
-   "kw": [
-    "Target"
-   ]
-  },
-  {
-   "id": "cvs",
-   "rg": "us",
-   "label": "CVS Pharmacy",
-   "queries": [
-    "intitle:\"CVS Pharmacy\" store United States",
-    "intitle:\"CVS Pharmacy\"",
-    "\"CVS Pharmacy\""
-   ],
-   "kw": [
-    "CVS Pharmacy"
-   ]
-  },
-  {
-   "id": "walgreens",
-   "rg": "us",
-   "label": "Walgreens",
-   "queries": [
-    "intitle:\"Walgreens\" store United States",
-    "intitle:\"Walgreens\"",
-    "\"Walgreens\""
-   ],
-   "kw": [
-    "Walgreens"
-   ]
-  },
-  {
-   "id": "homedepot",
-   "rg": "us",
-   "label": "Home Depot",
-   "queries": [
-    "intitle:\"Home Depot\" store United States",
-    "intitle:\"Home Depot\"",
-    "\"Home Depot\""
-   ],
-   "kw": [
-    "Home Depot"
-   ]
-  },
-  {
-   "id": "lowes",
-   "rg": "us",
-   "label": "Lowe's",
-   "queries": [
-    "intitle:\"Lowe's\" store United States",
-    "intitle:\"Lowe's\"",
-    "\"Lowe's\""
-   ],
-   "kw": [
-    "Lowe's"
-   ]
-  },
-  {
-   "id": "bestbuy",
-   "rg": "us",
-   "label": "Best Buy",
-   "queries": [
-    "intitle:\"Best Buy\" store United States",
-    "intitle:\"Best Buy\"",
-    "\"Best Buy\""
-   ],
-   "kw": [
-    "Best Buy"
-   ]
-  },
-  {
-   "id": "wholefoods",
-   "rg": "us",
-   "label": "Whole Foods Market",
-   "queries": [
-    "intitle:\"Whole Foods Market\" store United States",
-    "intitle:\"Whole Foods Market\"",
-    "\"Whole Foods Market\""
-   ],
-   "kw": [
-    "Whole Foods Market"
-   ]
-  },
-  {
-   "id": "traderjoes",
-   "rg": "us",
-   "label": "Trader Joe's",
-   "queries": [
-    "intitle:\"Trader Joe's\" store United States",
-    "intitle:\"Trader Joe's\"",
-    "\"Trader Joe's\""
-   ],
-   "kw": [
-    "Trader Joe's"
-   ]
-  },
-  {
-   "id": "kroger",
-   "rg": "us",
-   "label": "Kroger",
-   "queries": [
-    "intitle:\"Kroger\" store United States",
-    "intitle:\"Kroger\"",
-    "\"Kroger\""
-   ],
-   "kw": [
-    "Kroger"
-   ]
-  },
-  {
-   "id": "safeway",
+   "id": "safeway~2",
    "rg": "us",
    "label": "Safeway",
    "queries": [
-    "intitle:\"Safeway\" store United States",
-    "intitle:\"Safeway\"",
-    "\"Safeway\""
+    "intitle:\"Safeway\" store",
+    "intitle:\"Safeway\" supermarket"
    ],
    "kw": [
     "Safeway"
    ]
   },
   {
-   "id": "dollartree",
-   "rg": "us",
-   "label": "Dollar Tree",
-   "queries": [
-    "intitle:\"Dollar Tree\" store United States",
-    "intitle:\"Dollar Tree\"",
-    "\"Dollar Tree\""
-   ],
-   "kw": [
-    "Dollar Tree"
-   ]
-  },
-  {
-   "id": "dollargeneral",
-   "rg": "us",
-   "label": "Dollar General",
-   "queries": [
-    "intitle:\"Dollar General\" store United States",
-    "intitle:\"Dollar General\"",
-    "\"Dollar General\""
-   ],
-   "kw": [
-    "Dollar General"
-   ]
-  },
-  {
-   "id": "macys",
-   "rg": "us",
-   "label": "Macy's",
-   "queries": [
-    "intitle:\"Macy's\" store United States",
-    "intitle:\"Macy's\"",
-    "\"Macy's\""
-   ],
-   "kw": [
-    "Macy's"
-   ]
-  },
-  {
-   "id": "tjmaxx",
-   "rg": "us",
-   "label": "TJ Maxx",
-   "queries": [
-    "intitle:\"TJ Maxx\" store United States",
-    "intitle:\"TJ Maxx\"",
-    "\"TJ Maxx\"",
-    "intitle:\"T.J. Maxx\""
-   ],
-   "kw": [
-    "TJ Maxx",
-    "T.J. Maxx"
-   ]
-  },
-  {
-   "id": "barnesnoble",
-   "rg": "us",
-   "label": "Barnes & Noble",
-   "queries": [
-    "intitle:\"Barnes & Noble\" store United States",
-    "intitle:\"Barnes & Noble\"",
-    "\"Barnes & Noble\""
-   ],
-   "kw": [
-    "Barnes & Noble"
-   ]
-  },
-  {
-   "id": "gamestop",
-   "rg": "us",
-   "label": "GameStop",
-   "queries": [
-    "intitle:\"GameStop\" store United States",
-    "intitle:\"GameStop\"",
-    "\"GameStop\""
-   ],
-   "kw": [
-    "GameStop"
-   ]
-  },
-  {
-   "id": "ulta",
-   "rg": "us",
-   "label": "Ulta Beauty",
-   "queries": [
-    "intitle:\"Ulta Beauty\" store United States",
-    "intitle:\"Ulta Beauty\"",
-    "\"Ulta Beauty\""
-   ],
-   "kw": [
-    "Ulta Beauty"
-   ]
-  },
-  {
-   "id": "staples",
-   "rg": "us",
-   "label": "Staples",
-   "queries": [
-    "intitle:\"Staples\" store United States",
-    "intitle:\"Staples\"",
-    "\"Staples\""
-   ],
-   "kw": [
-    "Staples"
-   ]
-  },
-  {
-   "id": "wendys",
-   "rg": "us",
-   "label": "Wendy's",
-   "queries": [
-    "intitle:\"Wendy's\" store United States",
-    "intitle:\"Wendy's\"",
-    "\"Wendy's\""
-   ],
-   "kw": [
-    "Wendy's"
-   ]
-  },
-  {
-   "id": "tacobell",
-   "rg": "us",
-   "label": "Taco Bell",
-   "queries": [
-    "intitle:\"Taco Bell\" store United States",
-    "intitle:\"Taco Bell\"",
-    "\"Taco Bell\""
-   ],
-   "kw": [
-    "Taco Bell"
-   ]
-  },
-  {
-   "id": "chickfila",
-   "rg": "us",
-   "label": "Chick-fil-A",
-   "queries": [
-    "intitle:\"Chick-fil-A\" store United States",
-    "intitle:\"Chick-fil-A\"",
-    "\"Chick-fil-A\""
-   ],
-   "kw": [
-    "Chick-fil-A"
-   ]
-  },
-  {
-   "id": "chipotle",
-   "rg": "us",
-   "label": "Chipotle",
-   "queries": [
-    "intitle:\"Chipotle\" store United States",
-    "intitle:\"Chipotle\"",
-    "\"Chipotle\""
-   ],
-   "kw": [
-    "Chipotle"
-   ]
-  },
-  {
-   "id": "popeyes",
-   "rg": "us",
-   "label": "Popeyes",
-   "queries": [
-    "intitle:\"Popeyes\" store United States",
-    "intitle:\"Popeyes\"",
-    "\"Popeyes\""
-   ],
-   "kw": [
-    "Popeyes"
-   ]
-  },
-  {
-   "id": "papajohns",
-   "rg": "us",
-   "label": "Papa John's",
-   "queries": [
-    "intitle:\"Papa John's\" store United States",
-    "intitle:\"Papa John's\"",
-    "\"Papa John's\""
-   ],
-   "kw": [
-    "Papa John's"
-   ]
-  },
-  {
-   "id": "innout",
-   "rg": "us",
-   "label": "In-N-Out Burger",
-   "queries": [
-    "intitle:\"In-N-Out Burger\" store United States",
-    "intitle:\"In-N-Out Burger\"",
-    "\"In-N-Out Burger\""
-   ],
-   "kw": [
-    "In-N-Out Burger"
-   ]
-  },
-  {
-   "id": "shakeshack",
-   "rg": "us",
-   "label": "Shake Shack",
-   "queries": [
-    "intitle:\"Shake Shack\" store United States",
-    "intitle:\"Shake Shack\"",
-    "\"Shake Shack\""
-   ],
-   "kw": [
-    "Shake Shack"
-   ]
-  },
-  {
-   "id": "fiveguys",
-   "rg": "us",
-   "label": "Five Guys",
-   "queries": [
-    "intitle:\"Five Guys\" store United States",
-    "intitle:\"Five Guys\"",
-    "\"Five Guys\""
-   ],
-   "kw": [
-    "Five Guys"
-   ]
-  },
-  {
-   "id": "panera",
-   "rg": "us",
-   "label": "Panera Bread",
-   "queries": [
-    "intitle:\"Panera Bread\" store United States",
-    "intitle:\"Panera Bread\"",
-    "\"Panera Bread\""
-   ],
-   "kw": [
-    "Panera Bread"
-   ]
-  },
-  {
-   "id": "arbys",
-   "rg": "us",
-   "label": "Arby's",
-   "queries": [
-    "intitle:\"Arby's\" store United States",
-    "intitle:\"Arby's\"",
-    "\"Arby's\""
-   ],
-   "kw": [
-    "Arby's"
-   ]
-  },
-  {
-   "id": "sonic",
-   "rg": "us",
-   "label": "Sonic Drive-In",
-   "queries": [
-    "intitle:\"Sonic Drive-In\" store United States",
-    "intitle:\"Sonic Drive-In\"",
-    "\"Sonic Drive-In\""
-   ],
-   "kw": [
-    "Sonic Drive-In"
-   ]
-  },
-  {
-   "id": "dq",
-   "rg": "us",
-   "label": "Dairy Queen",
-   "queries": [
-    "intitle:\"Dairy Queen\" store United States",
-    "intitle:\"Dairy Queen\"",
-    "\"Dairy Queen\""
-   ],
-   "kw": [
-    "Dairy Queen"
-   ]
-  },
-  {
-   "id": "pandaexpress",
-   "rg": "us",
-   "label": "Panda Express",
-   "queries": [
-    "intitle:\"Panda Express\" store United States",
-    "intitle:\"Panda Express\"",
-    "\"Panda Express\""
-   ],
-   "kw": [
-    "Panda Express"
-   ]
-  },
-  {
-   "id": "jackinthebox",
-   "rg": "us",
-   "label": "Jack in the Box",
-   "queries": [
-    "intitle:\"Jack in the Box\" store United States",
-    "intitle:\"Jack in the Box\"",
-    "\"Jack in the Box\""
-   ],
-   "kw": [
-    "Jack in the Box"
-   ]
-  },
-  {
-   "id": "dunkin",
-   "rg": "us",
-   "label": "Dunkin' Donuts",
-   "queries": [
-    "intitle:\"Dunkin' Donuts\" store United States",
-    "intitle:\"Dunkin' Donuts\"",
-    "\"Dunkin' Donuts\"",
-    "intitle:\"Dunkin\""
-   ],
-   "kw": [
-    "Dunkin' Donuts",
-    "Dunkin"
-   ]
-  },
-  {
-   "id": "krispy",
-   "rg": "us",
-   "label": "Krispy Kreme",
-   "queries": [
-    "intitle:\"Krispy Kreme\" store United States",
-    "intitle:\"Krispy Kreme\"",
-    "\"Krispy Kreme\""
-   ],
-   "kw": [
-    "Krispy Kreme"
-   ]
-  },
-  {
-   "id": "ihop",
-   "rg": "us",
-   "label": "IHOP",
-   "queries": [
-    "intitle:\"IHOP\" store United States",
-    "intitle:\"IHOP\"",
-    "\"IHOP\""
-   ],
-   "kw": [
-    "IHOP"
-   ]
-  },
-  {
-   "id": "dennys",
-   "rg": "us",
-   "label": "Denny's",
-   "queries": [
-    "intitle:\"Denny's\" store United States",
-    "intitle:\"Denny's\"",
-    "\"Denny's\""
-   ],
-   "kw": [
-    "Denny's"
-   ]
-  },
-  {
-   "id": "applebees",
-   "rg": "us",
-   "label": "Applebee's",
-   "queries": [
-    "intitle:\"Applebee's\" store United States",
-    "intitle:\"Applebee's\"",
-    "\"Applebee's\""
-   ],
-   "kw": [
-    "Applebee's"
-   ]
-  },
-  {
-   "id": "olivegarden",
-   "rg": "us",
-   "label": "Olive Garden",
-   "queries": [
-    "intitle:\"Olive Garden\" store United States",
-    "intitle:\"Olive Garden\"",
-    "\"Olive Garden\""
-   ],
-   "kw": [
-    "Olive Garden"
-   ]
-  },
-  {
-   "id": "chase",
-   "rg": "us",
-   "label": "Chase Bank",
-   "queries": [
-    "intitle:\"Chase Bank\" store United States",
-    "intitle:\"Chase Bank\"",
-    "\"Chase Bank\"",
-    "intitle:\"JPMorgan Chase\""
-   ],
-   "kw": [
-    "Chase Bank",
-    "JPMorgan Chase"
-   ]
-  },
-  {
-   "id": "boa",
+   "id": "boa~2",
    "rg": "us",
    "label": "Bank of America",
    "queries": [
-    "intitle:\"Bank of America\" store United States",
-    "intitle:\"Bank of America\"",
-    "\"Bank of America\""
+    "intitle:\"Bank of America\" branch",
+    "intitle:\"Bank of America\" financial center"
    ],
    "kw": [
     "Bank of America"
    ]
   },
   {
-   "id": "wellsfargo",
+   "id": "wellsfargo~2",
    "rg": "us",
    "label": "Wells Fargo",
    "queries": [
-    "intitle:\"Wells Fargo\" store United States",
-    "intitle:\"Wells Fargo\"",
-    "\"Wells Fargo\""
+    "intitle:\"Wells Fargo\" branch",
+    "intitle:\"Wells Fargo Bank\""
    ],
    "kw": [
     "Wells Fargo"
    ]
   },
   {
-   "id": "citi",
-   "rg": "us",
-   "label": "Citibank",
-   "queries": [
-    "intitle:\"Citibank\" store United States",
-    "intitle:\"Citibank\"",
-    "\"Citibank\""
-   ],
-   "kw": [
-    "Citibank"
-   ]
-  },
-  {
-   "id": "usps",
-   "rg": "us",
-   "label": "United States Postal Service",
-   "queries": [
-    "intitle:\"United States Postal Service\" store United States",
-    "intitle:\"United States Postal Service\"",
-    "\"United States Postal Service\"",
-    "intitle:\"USPS\""
-   ],
-   "kw": [
-    "post office",
-    "usps",
-    "postal service"
-   ]
-  },
-  {
-   "id": "ups",
-   "rg": "us",
-   "label": "UPS Store",
-   "queries": [
-    "intitle:\"UPS Store\" store United States",
-    "intitle:\"UPS Store\"",
-    "\"UPS Store\"",
-    "intitle:\"The UPS Store\""
-   ],
-   "kw": [
-    "UPS Store",
-    "The UPS Store"
-   ]
-  },
-  {
-   "id": "fedex",
-   "rg": "us",
-   "label": "FedEx Office",
-   "queries": [
-    "intitle:\"FedEx Office\" store United States",
-    "intitle:\"FedEx Office\"",
-    "\"FedEx Office\"",
-    "intitle:\"FedEx\""
-   ],
-   "kw": [
-    "FedEx Office",
-    "FedEx"
-   ]
-  },
-  {
-   "id": "verizon",
-   "rg": "us",
-   "label": "Verizon",
-   "queries": [
-    "intitle:\"Verizon\" store United States",
-    "intitle:\"Verizon\"",
-    "\"Verizon\""
-   ],
-   "kw": [
-    "Verizon"
-   ]
-  },
-  {
-   "id": "att",
-   "rg": "us",
-   "label": "AT&T",
-   "queries": [
-    "intitle:\"AT&T\" store United States",
-    "intitle:\"AT&T\"",
-    "\"AT&T store\"",
-    "intitle:\"AT&T\""
-   ],
-   "kw": [
-    "AT&T",
-    "AT&T"
-   ]
-  },
-  {
-   "id": "tmobile",
-   "rg": "us",
-   "label": "T-Mobile",
-   "queries": [
-    "intitle:\"T-Mobile\" store United States",
-    "intitle:\"T-Mobile\"",
-    "\"T-Mobile\""
-   ],
-   "kw": [
-    "T-Mobile"
-   ]
-  },
-  {
-   "id": "shell@us",
-   "rg": "us",
-   "label": "Shell",
-   "queries": [
-    "intitle:\"Shell\" store United States",
-    "intitle:\"Shell\"",
-    "\"Shell gas station\"",
-    "intitle:\"Shell\""
-   ],
-   "kw": [
-    "Shell",
-    "Shell"
-   ]
-  },
-  {
-   "id": "exxon",
+   "id": "exxon~2",
    "rg": "us",
    "label": "Exxon",
    "queries": [
-    "intitle:\"Exxon\" store United States",
-    "intitle:\"Exxon\"",
-    "\"Exxon\""
+    "intitle:\"Exxon\" station",
+    "intitle:\"Exxon\" gas station"
    ],
    "kw": [
     "Exxon"
    ]
   },
   {
-   "id": "chevron",
+   "id": "mcd@us~2",
    "rg": "us",
-   "label": "Chevron",
+   "label": "McDonald's",
    "queries": [
-    "intitle:\"Chevron\" store United States",
-    "intitle:\"Chevron\"",
-    "\"Chevron\""
+    "intitle:\"McDonald's\" restaurant United States",
+    "intitle:\"McDonald's\" drive-thru",
+    "intitle:\"McDonald's\" restaurant Illinois"
    ],
    "kw": [
-    "Chevron"
+    "McDonald's"
    ]
   }
  ]
