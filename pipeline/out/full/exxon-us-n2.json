@@ -1,0 +1,38 @@
+{
+ "key": "exxon-us-n2",
+ "id": "exxon",
+ "rg": "us",
+ "title": "File:Exxon, St. Marks, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Exxon,_St._Marks,_Florida.jpg",
+ "boxes": [
+  [
+   238,
+   545,
+   291,
+   568,
+   "Synergy",
+   0.63
+  ],
+  [
+   881,
+   595,
+   935,
+   625,
+   "aM",
+   0.26
+  ],
+  [
+   413,
+   345,
+   604,
+   451,
+   "EXoN",
+   0.46
+  ]
+ ],
+ "src": "commons"
+}

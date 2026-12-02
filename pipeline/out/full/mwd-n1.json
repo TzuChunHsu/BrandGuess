@@ -1,0 +1,22 @@
+{
+ "key": "mwd-n1",
+ "id": "mwd",
+ "rg": "tw",
+ "title": "File:MWD Zhongli Tangcheng Store 20250713.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MWD_Zhongli_Tangcheng_Store_20250713.jpg",
+ "boxes": [
+  [
+   538,
+   385,
+   601,
+   408,
+   "Malmo.",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

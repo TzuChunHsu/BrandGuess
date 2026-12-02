@@ -1,0 +1,62 @@
+{
+ "key": "gamestop-us-n2",
+ "id": "gamestop",
+ "rg": "us",
+ "title": "File:GameStop store in Glen Ellyn Illinois.jpg",
+ "w": 1242,
+ "h": 1649,
+ "artist": "Delicje",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:GameStop_store_in_Glen_Ellyn_Illinois.jpg",
+ "boxes": [
+  [
+   146,
+   226,
+   974,
+   408,
+   "GameSUop",
+   0.46
+  ],
+  [
+   1208,
+   271,
+   1242,
+   362,
+   "(",
+   0.3
+  ],
+  [
+   675,
+   789,
+   842,
+   840,
+   "APEN",
+   0.59
+  ],
+  [
+   1033,
+   806,
+   1210,
+   888,
+   "HOf WENGS",
+   0.15
+  ],
+  [
+   1016,
+   897,
+   1200,
+   934,
+   "630-858-94F",
+   0.52
+  ],
+  [
+   0,
+   923,
+   150,
+   1097,
+   "OP",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

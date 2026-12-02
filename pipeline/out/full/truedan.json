@@ -3,51 +3,52 @@
  "id": "truedan",
  "rg": "tw",
  "title": "File:Truedan in Brunswick Centre, London 2022.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Heeheemalu",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Truedan_in_Brunswick_Centre,_London_2022.jpg",
  "boxes": [
   [
-   499,
-   183,
-   531,
-   197,
+   832,
+   305,
+   885,
+   328,
    "TpE",
    0.34
   ],
   [
-   662,
-   349,
-   769,
-   381,
+   1103,
+   582,
+   1282,
+   635,
    " BEST SELLER",
    0.94
   ],
   [
-   497,
-   168,
-   541,
-   186,
+   828,
+   280,
+   902,
+   310,
    "[$1.2910",
    0.16
   ],
   [
-   350,
-   171,
-   500,
-   217,
+   583,
+   285,
+   833,
+   362,
    "TRUEDAN",
    0.86
   ],
   [
-   147,
-   206,
-   231,
-   238,
+   245,
+   343,
+   385,
+   397,
    "TRUEDAH",
    0.21
   ]
- ]
+ ],
+ "hires": 1
 }

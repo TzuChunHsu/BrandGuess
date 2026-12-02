@@ -1,0 +1,38 @@
+{
+ "key": "ulta-us-n2",
+ "id": "ulta",
+ "rg": "us",
+ "title": "File:Ulta Beauty Stockton, California.jpg",
+ "w": 1600,
+ "h": 1107,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_Stockton,_California.jpg",
+ "boxes": [
+  [
+   588,
+   266,
+   913,
+   435,
+   "ULTA",
+   0.87
+  ],
+  [
+   843,
+   363,
+   913,
+   403,
+   "TY",
+   0.65
+  ],
+  [
+   1138,
+   728,
+   1231,
+   748,
+   "ULTA BEAUTY",
+   0.51
+  ]
+ ],
+ "src": "commons"
+}

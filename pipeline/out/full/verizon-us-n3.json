@@ -1,0 +1,38 @@
+{
+ "key": "verizon-us-n3",
+ "id": "verizon",
+ "rg": "us",
+ "title": "File:Verizon Wireless Store, Griffin.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Verizon_Wireless_Store,_Griffin.JPG",
+ "boxes": [
+  [
+   491,
+   431,
+   691,
+   525,
+   "veri",
+   0.99
+  ],
+  [
+   716,
+   435,
+   1076,
+   521,
+   "Onwireless",
+   0.84
+  ],
+  [
+   691,
+   848,
+   751,
+   871,
+   "POBBL86",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

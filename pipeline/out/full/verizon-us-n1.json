@@ -1,0 +1,22 @@
+{
+ "key": "verizon-us-n1",
+ "id": "verizon",
+ "rg": "us",
+ "title": "File:A modern Verizon retail store in Burlington, Vermont.jpg",
+ "w": 1600,
+ "h": 1058,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_modern_Verizon_retail_store_in_Burlington,_Vermont.jpg",
+ "boxes": [
+  [
+   230,
+   476,
+   633,
+   596,
+   "verizon",
+   0.72
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "safeway-us-n1",
+ "id": "safeway",
+ "rg": "us",
+ "title": "File:Safeway store sign in Lakeview, Oregon..jpg",
+ "w": 1536,
+ "h": 1536,
+ "artist": "Akampfer",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Safeway_store_sign_in_Lakeview,_Oregon..jpg",
+ "boxes": [
+  [
+   572,
+   790,
+   924,
+   876,
+   "SAFEWAY",
+   0.94
+  ],
+  [
+   732,
+   892,
+   864,
+   937,
+   "SERVING",
+   1.0
+  ],
+  [
+   561,
+   926,
+   1032,
+   984,
+   "LAKEVIEW AND LAKE COUNTY ",
+   0.89
+  ],
+  [
+   716,
+   972,
+   870,
+   1011,
+   "SINCE 1939",
+   0.84
+  ]
+ ],
+ "src": "commons"
+}

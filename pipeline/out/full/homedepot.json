@@ -3,27 +3,28 @@
  "id": "homedepot",
  "rg": "us",
  "title": "File:The Home Depot - Store (28026779519).jpg",
- "w": 960,
- "h": 595,
+ "w": 1600,
+ "h": 992,
  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_-_Store_(28026779519).jpg",
  "boxes": [
   [
-   327,
-   169,
-   724,
-   254,
+   545,
+   282,
+   1207,
+   423,
    "THE HOME DEPOT",
    0.52
   ],
   [
-   927,
-   363,
-   959,
-   377,
+   1545,
+   605,
+   1598,
+   628,
    "IrSERY",
    0.21
   ]
- ]
+ ],
+ "hires": 1
 }

@@ -1,0 +1,22 @@
+{
+ "key": "att-us-n4",
+ "id": "att",
+ "rg": "us",
+ "title": "File:AT&T Store, Bainbridge, Georgia.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:AT%26T_Store,_Bainbridge,_Georgia.jpg",
+ "boxes": [
+  [
+   770,
+   205,
+   1043,
+   328,
+   "AT8T",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

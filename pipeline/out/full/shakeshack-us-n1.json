@@ -1,0 +1,94 @@
+{
+ "key": "shakeshack-us-n1",
+ "id": "shakeshack",
+ "rg": "us",
+ "title": "File:Lake Success Shopping Center td (2021-06-20) 17 - Shake Shack.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lake_Success_Shopping_Center_td_(2021-06-20)_17_-_Shake_Shack.jpg",
+ "boxes": [
+  [
+   776,
+   443,
+   1226,
+   531,
+   "SHAKE SHACK",
+   0.78
+  ],
+  [
+   628,
+   691,
+   698,
+   715,
+   "delivery ",
+   0.54
+  ],
+  [
+   633,
+   713,
+   690,
+   726,
+   "PIce-UP",
+   0.45
+  ],
+  [
+   521,
+   481,
+   668,
+   559,
+   "BURGERS",
+   0.8
+  ],
+  [
+   1268,
+   504,
+   1363,
+   567,
+   "CONES ,",
+   0.91
+  ],
+  [
+   645,
+   515,
+   883,
+   618,
+   "FROZEN CUSTARD F",
+   0.36
+  ],
+  [
+   1145,
+   531,
+   1289,
+   611,
+   "CONCRETES '",
+   0.5
+  ],
+  [
+   860,
+   576,
+   941,
+   628,
+   "FRIES",
+   0.96
+  ],
+  [
+   1032,
+   576,
+   1167,
+   653,
+   "~HOT DOGS ",
+   0.53
+  ],
+  [
+   923,
+   591,
+   1028,
+   653,
+   "SHAKES",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

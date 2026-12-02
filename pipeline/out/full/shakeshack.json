@@ -3,27 +3,28 @@
  "id": "shakeshack",
  "rg": "us",
  "title": "File:Lake Success Shopping Center td (2026-11-01) 03d - Shake Shack, Post Office.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "Tdorante10",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Lake_Success_Shopping_Center_td_(2026-11-01)_03d_-_Shake_Shack,_Post_Office.jpg",
  "boxes": [
   [
-   763,
-   158,
-   858,
-   182,
+   1272,
+   263,
+   1430,
+   303,
    "UNITEDSTATES",
    0.98
   ],
   [
-   348,
-   144,
-   696,
-   241,
+   580,
+   240,
+   1160,
+   402,
    "@SHAKESHACK",
    0.92
   ]
- ]
+ ],
+ "hires": 1
 }

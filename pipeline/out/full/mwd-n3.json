@@ -1,0 +1,38 @@
+{
+ "key": "mwd-n3",
+ "id": "mwd",
+ "rg": "tw",
+ "title": "File:Taipei Station Store, My Warm Day Cafe & Brunch 20210207.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Station_Store,_My_Warm_Day_Cafe_%26_Brunch_20210207.jpg",
+ "boxes": [
+  [
+   306,
+   168,
+   428,
+   240,
+   "MWo",
+   0.16
+  ],
+  [
+   803,
+   203,
+   970,
+   363,
+   "館",
+   1.0
+  ],
+  [
+   1435,
+   345,
+   1468,
+   395,
+   "毆",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

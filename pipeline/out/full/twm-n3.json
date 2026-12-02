@@ -1,0 +1,54 @@
+{
+ "key": "twm-n3",
+ "id": "twm",
+ "rg": "tw",
+ "title": "File:TWM Taipei Bade Store closed 20251011.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TWM_Taipei_Bade_Store_closed_20251011.jpg",
+ "boxes": [
+  [
+   818,
+   218,
+   968,
+   278,
+   "myfone",
+   1.0
+  ],
+  [
+   473,
+   228,
+   816,
+   363,
+   "台灣大歌大",
+   0.18
+  ],
+  [
+   633,
+   606,
+   793,
+   660,
+   "台灣大可能",
+   0.98
+  ],
+  [
+   826,
+   658,
+   928,
+   688,
+   "peplerty",
+   0.36
+  ],
+  [
+   840,
+   763,
+   880,
+   773,
+   "1",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

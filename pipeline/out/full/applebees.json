@@ -3,19 +3,20 @@
  "id": "applebees",
  "rg": "us",
  "title": "File:Applebee's (BL) 5876.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "Chris Light",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Applebee%27s_(BL)_5876.jpg",
  "boxes": [
   [
-   336,
-   260,
-   426,
-   284,
+   560,
+   433,
+   710,
+   473,
    "Nelohbouioodt",
    0.18
   ]
- ]
+ ],
+ "hires": 1
 }

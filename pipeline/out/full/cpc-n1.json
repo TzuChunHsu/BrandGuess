@@ -1,0 +1,22 @@
+{
+ "key": "cpc-n1",
+ "id": "cpc",
+ "rg": "tw",
+ "title": "File:台灣中油復興北路站 20080816.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E4%B8%AD%E6%B2%B9%E5%BE%A9%E8%88%88%E5%8C%97%E8%B7%AF%E7%AB%99_20080816.jpg",
+ "boxes": [
+  [
+   1115,
+   648,
+   1168,
+   675,
+   "CCliie",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

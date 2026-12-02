@@ -1,0 +1,30 @@
+{
+ "key": "aimai-n3",
+ "id": "aimai",
+ "rg": "tw",
+ "title": "File:愛買南雅店.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Zsfi",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%84%9B%E8%B2%B7%E5%8D%97%E9%9B%85%E5%BA%97.jpg",
+ "boxes": [
+  [
+   600,
+   1036,
+   666,
+   1083,
+   "100#",
+   0.33
+  ],
+  [
+   615,
+   1145,
+   655,
+   1168,
+   "日",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

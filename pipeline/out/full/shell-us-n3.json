@@ -1,0 +1,30 @@
+{
+ "key": "shell-us-n3",
+ "id": "shell",
+ "rg": "us",
+ "title": "File:Shell OTR Lane Cove December 2023 1.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Marcnut1996",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shell_OTR_Lane_Cove_December_2023_1.jpg",
+ "boxes": [
+  [
+   295,
+   601,
+   361,
+   631,
+   "@",
+   0.31
+  ],
+  [
+   595,
+   561,
+   771,
+   630,
+   "OlRLaneCove",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

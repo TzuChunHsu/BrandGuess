@@ -1,0 +1,30 @@
+{
+ "key": "fami-n1",
+ "id": "fami",
+ "rg": "tw",
+ "title": "File:FamilyMart Taikai Store 20130324.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FamilyMart_Taikai_Store_20130324.jpg",
+ "boxes": [
+  [
+   146,
+   0,
+   628,
+   218,
+   "Hote|",
+   0.5
+  ],
+  [
+   561,
+   245,
+   878,
+   315,
+   "全家 FamilyMart",
+   0.61
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "lowes-us-n1",
+ "id": "lowes",
+ "rg": "us",
+ "title": "File:Lowe's store in Antioch, California.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Thomasfan1916",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lowe%27s_store_in_Antioch,_California.jpg",
+ "boxes": [
+  [
+   1348,
+   279,
+   1430,
+   341,
+   "5503",
+   1.0
+  ],
+  [
+   698,
+   382,
+   992,
+   610,
+   "MueS",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

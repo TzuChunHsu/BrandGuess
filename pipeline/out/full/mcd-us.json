@@ -3,43 +3,44 @@
  "id": "mcd",
  "rg": "us",
  "title": "File:McDonald's restaurant North La Brea (West Hollywood) July 2023.JPG",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Benoît Prieur",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restaurant_North_La_Brea_(West_Hollywood)_July_2023.JPG",
  "boxes": [
   [
-   315,
-   275,
-   401,
-   369,
+   525,
+   458,
+   668,
+   615,
    "M",
    0.84
   ],
   [
-   383,
-   393,
-   409,
-   411,
+   638,
+   655,
+   682,
+   685,
    "RU",
    1.0
   ],
   [
-   305,
-   389,
-   365,
-   457,
+   508,
+   648,
+   608,
+   762,
    "M",
    0.43
   ],
   [
-   302,
-   454,
-   365,
-   484,
+   503,
+   757,
+   608,
+   807,
    "Enter",
    1.0
   ]
- ]
+ ],
+ "hires": 1
 }

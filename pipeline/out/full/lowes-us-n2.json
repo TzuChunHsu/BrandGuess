@@ -1,0 +1,22 @@
+{
+ "key": "lowes-us-n2",
+ "id": "lowes",
+ "rg": "us",
+ "title": "File:Lowe's Home Improvement Store in Eugene, Oregon (52542394186).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lowe%27s_Home_Improvement_Store_in_Eugene,_Oregon_(52542394186).jpg",
+ "boxes": [
+  [
+   636,
+   380,
+   990,
+   500,
+   "LoWes",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

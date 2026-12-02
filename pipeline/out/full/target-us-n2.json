@@ -1,0 +1,30 @@
+{
+ "key": "target-us-n2",
+ "id": "target",
+ "rg": "us",
+ "title": "File:Target exterior in Northern Virginia - November 2019.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Brainulator9",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Target_exterior_in_Northern_Virginia_-_November_2019.jpg",
+ "boxes": [
+  [
+   868,
+   265,
+   1015,
+   488,
+   "0",
+   1.0
+  ],
+  [
+   817,
+   451,
+   1064,
+   629,
+   "target",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

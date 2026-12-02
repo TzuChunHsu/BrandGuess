@@ -3,19 +3,20 @@
  "id": "bk",
  "rg": "us",
  "title": "File:Burger King 200501-F-VX961-1001.jpg",
- "w": 960,
- "h": 540,
+ "w": 1600,
+ "h": 900,
  "artist": "Nelson Y. James",
  "license": "Public domain",
  "desc": "https://commons.wikimedia.org/wiki/File:Burger_King_200501-F-VX961-1001.jpg",
  "boxes": [
   [
-   561,
-   186,
-   641,
-   251,
+   935,
+   310,
+   1068,
+   418,
    "(ira",
    0.17
   ]
- ]
+ ],
+ "hires": 1
 }

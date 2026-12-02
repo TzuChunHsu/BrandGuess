@@ -1,0 +1,38 @@
+{
+ "key": "bestbuy-us-n1",
+ "id": "bestbuy",
+ "rg": "us",
+ "title": "File:Best Buy Store (13919887146).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Best_Buy_Store_(13919887146).jpg",
+ "boxes": [
+  [
+   551,
+   336,
+   1083,
+   538,
+   "BEST ",
+   0.62
+  ],
+  [
+   565,
+   466,
+   1035,
+   658,
+   "BUY",
+   0.95
+  ],
+  [
+   1225,
+   845,
+   1285,
+   871,
+   "QREN",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

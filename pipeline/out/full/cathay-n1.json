@@ -1,0 +1,54 @@
+{
+ "key": "cathay-n1",
+ "id": "cathay",
+ "rg": "tw",
+ "title": "File:Shipai Branch, Cathay United Bank 20161210.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shipai_Branch,_Cathay_United_Bank_20161210.jpg",
+ "boxes": [
+  [
+   898,
+   181,
+   985,
+   215,
+   "石牌宁行",
+   0.18
+  ],
+  [
+   1145,
+   188,
+   1368,
+   221,
+   "Cathay United Bank",
+   0.96
+  ],
+  [
+   268,
+   183,
+   650,
+   273,
+   "國泰世華銀行",
+   0.99
+  ],
+  [
+   196,
+   453,
+   473,
+   503,
+   "T包含理財 這件事",
+   0.34
+  ],
+  [
+   540,
+   536,
+   576,
+   546,
+   "1",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

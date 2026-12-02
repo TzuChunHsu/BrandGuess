@@ -1,0 +1,30 @@
+{
+ "key": "barnesnoble-us-n2",
+ "id": "barnesnoble",
+ "rg": "us",
+ "title": "File:Barnes and Noble Booksellers Retail Store (40160132573).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Barnes_and_Noble_Booksellers_Retail_Store_(40160132573).jpg",
+ "boxes": [
+  [
+   503,
+   466,
+   1156,
+   596,
+   "BARNES &NOBLE",
+   0.64
+  ],
+  [
+   578,
+   581,
+   1088,
+   651,
+   "BOOKSELLERS",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

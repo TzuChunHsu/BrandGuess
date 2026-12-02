@@ -3,19 +3,20 @@
  "id": "sephora",
  "rg": "us",
  "title": "File:Sephora Store (14606936859).jpg",
- "w": 960,
- "h": 658,
+ "w": 1600,
+ "h": 1097,
  "artist": "Mike Mozart from Funny YouTube, USA",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Sephora_Store_(14606936859).jpg",
  "boxes": [
   [
-   180,
-   9,
-   835,
-   200,
+   300,
+   15,
+   1392,
+   333,
    "S E P H0 RA",
    0.75
   ]
- ]
+ ],
+ "hires": 1
 }

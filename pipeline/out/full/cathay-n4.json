@@ -1,0 +1,46 @@
+{
+ "key": "cathay-n4",
+ "id": "cathay",
+ "rg": "tw",
+ "title": "File:Chienchen Branch, Cathay United Bank 20191208.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chienchen_Branch,_Cathay_United_Bank_20191208.jpg",
+ "boxes": [
+  [
+   1130,
+   840,
+   1180,
+   880,
+   "36",
+   1.0
+  ],
+  [
+   970,
+   123,
+   1299,
+   331,
+   "Bank",
+   1.0
+  ],
+  [
+   646,
+   193,
+   997,
+   407,
+   "United",
+   1.0
+  ],
+  [
+   394,
+   292,
+   675,
+   452,
+   "Cathay",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

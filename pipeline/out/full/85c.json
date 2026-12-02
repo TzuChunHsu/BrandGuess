@@ -3,35 +3,36 @@
  "id": "85c",
  "rg": "tw",
  "title": "File:85C Bakery Cafe Qidu Baifu Store 20170304.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:85C_Bakery_Cafe_Qidu_Baifu_Store_20170304.jpg",
  "boxes": [
   [
-   459,
-   66,
-   762,
-   126,
+   765,
+   110,
+   1270,
+   210,
    "咖啡 蛋糕 專門店",
    0.99
   ],
   [
-   192,
-   70,
-   446,
-   170,
+   320,
+   117,
+   743,
+   283,
    "85度C",
    0.86
   ],
   [
-   567,
-   205,
-   677,
-   265,
+   945,
+   342,
+   1128,
+   442,
    "半價",
    0.82
   ]
- ]
+ ],
+ "hires": 1
 }

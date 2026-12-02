@@ -1,0 +1,62 @@
+{
+ "key": "simple-n1",
+ "id": "simple",
+ "rg": "tw",
+ "title": "File:Simple Mart Xizhi Ming Feng Store 20160722.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Padai",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Simple_Mart_Xizhi_Ming_Feng_Store_20160722.jpg",
+ "boxes": [
+  [
+   411,
+   633,
+   726,
+   745,
+   "Simple Mart",
+   0.76
+  ],
+  [
+   771,
+   575,
+   1093,
+   728,
+   "美廉社",
+   0.99
+  ],
+  [
+   96,
+   710,
+   195,
+   761,
+   "美廉社",
+   0.97
+  ],
+  [
+   243,
+   843,
+   346,
+   890,
+   "3|533.",
+   0.25
+  ],
+  [
+   471,
+   1045,
+   515,
+   1071,
+   "UR",
+   0.26
+  ],
+  [
+   1348,
+   1141,
+   1411,
+   1168,
+   "1:3J1(",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

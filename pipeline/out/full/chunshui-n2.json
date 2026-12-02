@@ -1,0 +1,46 @@
+{
+ "key": "chunshui-n2",
+ "id": "chunshui",
+ "rg": "tw",
+ "title": "File:Chun Shui Tang (Original Store), Taichung, Jan 2025 (2).jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "Ralff Nestor Nacor",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chun_Shui_Tang_(Original_Store),_Taichung,_Jan_2025_(2).jpg",
+ "boxes": [
+  [
+   666,
+   520,
+   1165,
+   643,
+   "春水堂創始店",
+   0.79
+  ],
+  [
+   673,
+   618,
+   1161,
+   670,
+   "The Original Store ofChun ShuiTang",
+   0.74
+  ],
+  [
+   838,
+   711,
+   885,
+   738,
+   "est.",
+   0.97
+  ],
+  [
+   880,
+   703,
+   993,
+   756,
+   "1983",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

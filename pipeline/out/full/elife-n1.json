@@ -1,0 +1,38 @@
+{
+ "key": "elife-n1",
+ "id": "elife",
+ "rg": "tw",
+ "title": "File:E-life Mall Guoguang Store 20210109.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:E-life_Mall_Guoguang_Store_20210109.jpg",
+ "boxes": [
+  [
+   595,
+   121,
+   735,
+   181,
+   "巨",
+   0.16
+  ],
+  [
+   1540,
+   343,
+   1590,
+   410,
+   "字",
+   0.21
+  ],
+  [
+   908,
+   521,
+   945,
+   545,
+   "8oy",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "att-us-n2",
+ "id": "att",
+ "rg": "us",
+ "title": "File:An AT&T wireless retail store in Asheville, North Carolina 03.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:An_AT%26T_wireless_retail_store_in_Asheville,_North_Carolina_03.jpg",
+ "boxes": [
+  [
+   692,
+   470,
+   789,
+   547,
+   "atxt",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

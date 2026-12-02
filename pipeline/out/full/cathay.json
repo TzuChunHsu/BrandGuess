@@ -3,51 +3,52 @@
  "id": "cathay",
  "rg": "tw",
  "title": "File:TW 台灣 Taiwan 台北 Taipei 松山 SongShan 八德路 Bade Road Cathay United Bank 黃昏天氣 evening March 2024 R12S 21.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Ounfs Robmmy 238",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E6%9D%BE%E5%B1%B1_SongShan_%E5%85%AB%E5%BE%B7%E8%B7%AF_Bade_Road_Cathay_United_Bank_%E9%BB%83%E6%98%8F%E5%A4%A9%E6%B0%A3_evening_March_2024_R12S_21.jpg",
  "boxes": [
   [
-   196,
-   148,
-   794,
-   225,
+   327,
+   247,
+   1323,
+   375,
    "泰世華銀行 Cathay United Bank",
    0.67
   ],
   [
-   184,
-   241,
-   341,
-   280,
+   307,
+   402,
+   568,
+   467,
    "自動化服務區",
    1.0
   ],
   [
-   361,
-   249,
-   550,
-   285,
+   602,
+   415,
+   917,
+   475,
    "elf Service Banking",
    0.68
   ],
   [
-   562,
-   256,
-   608,
-   280,
+   937,
+   427,
+   1013,
+   467,
    "ATM",
    1.0
   ],
   [
-   746,
-   670,
-   932,
-   696,
+   1243,
+   1117,
+   1553,
+   1160,
    "2024.03.1!=17:43",
    0.66
   ]
- ]
+ ],
+ "hires": 1
 }

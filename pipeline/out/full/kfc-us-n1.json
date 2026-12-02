@@ -1,0 +1,62 @@
+{
+ "key": "kfc-us-n1",
+ "id": "kfc",
+ "rg": "us",
+ "title": "File:KFC RESTAURANT IN CHINA (5).jpg",
+ "w": 1600,
+ "h": 965,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_RESTAURANT_IN_CHINA_(5).jpg",
+ "boxes": [
+  [
+   1170,
+   496,
+   1260,
+   546,
+   "oah",
+   0.17
+  ],
+  [
+   976,
+   543,
+   1013,
+   556,
+   "Klie",
+   0.18
+  ],
+  [
+   1318,
+   575,
+   1443,
+   623,
+   "043293",
+   0.23
+  ],
+  [
+   1121,
+   825,
+   1191,
+   851,
+   "m 299",
+   0.66
+  ],
+  [
+   1148,
+   851,
+   1195,
+   878,
+   "\"L99\"",
+   0.5
+  ],
+  [
+   115,
+   233,
+   404,
+   431,
+   "KFC",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

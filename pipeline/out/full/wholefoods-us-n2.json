@@ -1,0 +1,38 @@
+{
+ "key": "wholefoods-us-n2",
+ "id": "wholefoods",
+ "rg": "us",
+ "title": "File:Whole Foods Market in Colonie, New York.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tyler A. McNeil",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Market_in_Colonie,_New_York.jpg",
+ "boxes": [
+  [
+   730,
+   248,
+   1418,
+   351,
+   "WHOLE FOODS MARKET",
+   0.72
+  ],
+  [
+   1390,
+   703,
+   1600,
+   750,
+   "SERITAGL",
+   0.7
+  ],
+  [
+   1395,
+   740,
+   1598,
+   770,
+   "Growth Propertic",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

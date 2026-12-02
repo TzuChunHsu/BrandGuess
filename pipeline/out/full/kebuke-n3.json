@@ -1,0 +1,70 @@
+{
+ "key": "kebuke-n3",
+ "id": "kebuke",
+ "rg": "tw",
+ "title": "File:Kebuke Tea Keelung Xiao 1st Store and China Travel Service (Taiwan) Keelung Branch 20220326.jpg",
+ "w": 1600,
+ "h": 1063,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kebuke_Tea_Keelung_Xiao_1st_Store_and_China_Travel_Service_(Taiwan)_Keelung_Branch_20220326.jpg",
+ "boxes": [
+  [
+   1011,
+   91,
+   1045,
+   135,
+   "基",
+   0.86
+  ],
+  [
+   1091,
+   65,
+   1125,
+   148,
+   "冶",
+   0.21
+  ],
+  [
+   1011,
+   235,
+   1045,
+   271,
+   "司",
+   0.93
+  ],
+  [
+   353,
+   373,
+   758,
+   478,
+   "KEBUKE",
+   1.0
+  ],
+  [
+   500,
+   550,
+   540,
+   596,
+   "招",
+   0.96
+  ],
+  [
+   641,
+   568,
+   748,
+   591,
+   "02-21255399",
+   0.34
+  ],
+  [
+   196,
+   583,
+   253,
+   596,
+   "11",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

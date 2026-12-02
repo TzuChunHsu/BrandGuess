@@ -3,43 +3,44 @@
  "id": "ulta",
  "rg": "us",
  "title": "File:An Ulta Beauty retail store in Forestville, Maryland.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Harrison Keely",
  "license": "CC BY 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:An_Ulta_Beauty_retail_store_in_Forestville,_Maryland.jpg",
  "boxes": [
   [
-   221,
-   213,
-   339,
-   303,
+   368,
+   355,
+   565,
+   505,
    "(UH",
    0.24
   ],
   [
-   691,
-   180,
-   896,
-   278,
+   1152,
+   300,
+   1493,
+   463,
    "(ULTA",
    0.97
   ],
   [
-   1,
-   403,
-   91,
-   441,
+   2,
+   672,
+   152,
+   735,
    "FuRASHLR}",
    0.25
   ],
   [
-   9,
-   435,
-   59,
-   455,
+   15,
+   725,
+   98,
+   758,
    "Home:",
    0.29
   ]
- ]
+ ],
+ "hires": 1
 }

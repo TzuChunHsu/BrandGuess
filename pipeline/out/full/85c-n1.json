@@ -1,0 +1,38 @@
+{
+ "key": "85c-n1",
+ "id": "85c",
+ "rg": "tw",
+ "title": "File:85C Bakery Cafe Guangfu North Road Store 20141218.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:85C_Bakery_Cafe_Guangfu_North_Road_Store_20141218.jpg",
+ "boxes": [
+  [
+   1340,
+   0,
+   1403,
+   46,
+   "16?",
+   0.36
+  ],
+  [
+   535,
+   138,
+   641,
+   381,
+   "8",
+   1.0
+  ],
+  [
+   561,
+   46,
+   1171,
+   521,
+   "85",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

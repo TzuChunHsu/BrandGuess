@@ -1,0 +1,38 @@
+{
+ "key": "wholefoods-us-n1",
+ "id": "wholefoods",
+ "rg": "us",
+ "title": "File:Whole Foods Grocery Store (13933379468).jpg",
+ "w": 1600,
+ "h": 1092,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Grocery_Store_(13933379468).jpg",
+ "boxes": [
+  [
+   620,
+   293,
+   997,
+   482,
+   "WHOLE",
+   0.94
+  ],
+  [
+   858,
+   503,
+   963,
+   549,
+   "E T",
+   0.5
+  ],
+  [
+   653,
+   515,
+   854,
+   572,
+   "M A R K",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

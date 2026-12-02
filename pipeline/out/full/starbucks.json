@@ -3,27 +3,28 @@
  "id": "starbucks",
  "rg": "tw",
  "title": "File:Starbucks Caoshan Store, Taipei, Taiwan 2020.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Heeheemalu",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Starbucks_Caoshan_Store,_Taipei,_Taiwan_2020.jpg",
  "boxes": [
   [
-   239,
-   107,
-   301,
-   151,
+   398,
+   178,
+   502,
+   252,
    "目目",
    0.24
   ],
   [
-   204,
-   400,
-   230,
-   434,
+   340,
+   667,
+   383,
+   723,
    "5",
    1.0
   ]
- ]
+ ],
+ "hires": 1
 }

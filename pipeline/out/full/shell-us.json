@@ -3,51 +3,52 @@
  "id": "shell",
  "rg": "us",
  "title": "File:Shell, S S Food Store, FL47, Lake City.JPG",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Michael Rivera",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Shell,_S_S_Food_Store,_FL47,_Lake_City.JPG",
  "boxes": [
   [
-   358,
-   230,
-   388,
-   296,
+   597,
+   383,
+   647,
+   493,
    "d",
    0.19
   ],
   [
-   261,
-   290,
-   300,
-   311,
+   435,
+   483,
+   500,
+   518,
    "Shell\"",
    0.35
   ],
   [
-   222,
-   169,
-   287,
-   209,
+   370,
+   282,
+   478,
+   348,
    "Regular",
    0.99
   ],
   [
-   217,
-   188,
-   378,
-   301,
+   362,
+   313,
+   630,
+   502,
    "2M",
    0.37
   ],
   [
-   258,
-   298,
-   350,
-   337,
+   430,
+   497,
+   583,
+   562,
    "V-Power",
    0.98
   ]
- ]
+ ],
+ "hires": 1
 }

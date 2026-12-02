@@ -1,0 +1,70 @@
+{
+ "key": "ups-us-n2",
+ "id": "ups",
+ "rg": "us",
+ "title": "File:Pahrump, Nevada - Lili's Boutique and Accessories, The UPS Store, Happy Nails and Tan.jpg",
+ "w": 1600,
+ "h": 879,
+ "artist": "Alexis Jazz",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Lili%27s_Boutique_and_Accessories,_The_UPS_Store,_Happy_Nails_and_Tan.jpg",
+ "boxes": [
+  [
+   625,
+   351,
+   938,
+   411,
+   "[The UPS Store",
+   0.55
+  ],
+  [
+   1125,
+   361,
+   1165,
+   395,
+   "0",
+   0.73
+  ],
+  [
+   1105,
+   376,
+   1310,
+   460,
+   "RAILS",
+   0.7
+  ],
+  [
+   1365,
+   385,
+   1505,
+   458,
+   "TAAIN",
+   0.66
+  ],
+  [
+   1138,
+   688,
+   1205,
+   711,
+   "PEDIcuRE",
+   0.28
+  ],
+  [
+   1368,
+   688,
+   1431,
+   711,
+   "TANNING",
+   0.81
+  ],
+  [
+   220,
+   323,
+   389,
+   413,
+   "Boutique",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

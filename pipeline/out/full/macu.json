@@ -3,35 +3,36 @@
  "id": "macu",
  "rg": "tw",
  "title": "File:Macu, Wootea, iPhone and brown miniskirt on NongAn Street 20251206.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Macu,_Wootea,_iPhone_and_brown_miniskirt_on_NongAn_Street_20251206.jpg",
  "boxes": [
   [
-   222,
-   106,
-   290,
-   130,
+   370,
+   177,
+   483,
+   217,
    "麻古棻坊",
    0.42
   ],
   [
-   443,
-   107,
-   521,
-   143,
+   738,
+   178,
+   868,
+   238,
    "MACU",
    0.92
   ],
   [
-   618,
-   107,
-   802,
-   155,
+   1030,
+   178,
+   1337,
+   258,
    "五桐號00EA.",
    0.25
   ]
- ]
+ ],
+ "hires": 1
 }

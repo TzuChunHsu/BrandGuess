@@ -1,0 +1,30 @@
+{
+ "key": "kfc-us-n2",
+ "id": "kfc",
+ "rg": "us",
+ "title": "File:KFC Pretoria.jpg",
+ "w": 852,
+ "h": 511,
+ "artist": "Blixempie",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_Pretoria.jpg",
+ "boxes": [
+  [
+   62,
+   42,
+   188,
+   138,
+   "KFC",
+   1.0
+  ],
+  [
+   583,
+   72,
+   710,
+   160,
+   "KFC",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

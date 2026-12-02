@@ -1,0 +1,62 @@
+{
+ "key": "711-us-n1",
+ "id": "711",
+ "rg": "us",
+ "title": "File:7-Eleven Store at 1810 N Cahuenga Blvd, Los Angeles 20110807 1.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "DXR",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Store_at_1810_N_Cahuenga_Blvd,_Los_Angeles_20110807_1.jpg",
+ "boxes": [
+  [
+   433,
+   276,
+   591,
+   323,
+   "KING KONG",
+   0.87
+  ],
+  [
+   453,
+   306,
+   570,
+   346,
+   "360 3-D",
+   0.79
+  ],
+  [
+   436,
+   336,
+   476,
+   376,
+   "515",
+   0.84
+  ],
+  [
+   1403,
+   360,
+   1473,
+   400,
+   "ELEVEn |",
+   0.5
+  ],
+  [
+   871,
+   525,
+   908,
+   545,
+   "CCIN",
+   0.74
+  ],
+  [
+   1085,
+   578,
+   1165,
+   598,
+   "LRANDERA",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

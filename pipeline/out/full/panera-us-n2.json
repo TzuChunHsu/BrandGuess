@@ -1,0 +1,30 @@
+{
+ "key": "panera-us-n2",
+ "id": "panera",
+ "rg": "us",
+ "title": "File:Panera Bread The Villages Florida.jpg",
+ "w": 1600,
+ "h": 901,
+ "artist": "Motwog",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panera_Bread_The_Villages_Florida.jpg",
+ "boxes": [
+  [
+   318,
+   398,
+   610,
+   521,
+   "Tenea",
+   0.52
+  ],
+  [
+   670,
+   463,
+   785,
+   518,
+   "BR E",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

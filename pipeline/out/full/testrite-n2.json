@@ -1,0 +1,70 @@
+{
+ "key": "testrite-n2",
+ "id": "testrite",
+ "rg": "tw",
+ "title": "File:士林特力屋Hola - panoramio (1).jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_(1).jpg",
+ "boxes": [
+  [
+   620,
+   1986,
+   1018,
+   2078,
+   "源自西班牙世界知名品牌",
+   0.99
+  ],
+  [
+   828,
+   2055,
+   1198,
+   2128,
+   "ROCA衛浴 騎力屋 販售",
+   0.28
+  ],
+  [
+   545,
+   831,
+   1093,
+   1119,
+   "L",
+   0.24
+  ],
+  [
+   636,
+   1345,
+   1089,
+   1583,
+   "Roca",
+   0.97
+  ],
+  [
+   653,
+   1548,
+   819,
+   1618,
+   "Innovative",
+   0.98
+  ],
+  [
+   825,
+   1578,
+   966,
+   1638,
+   "Bathroom",
+   0.98
+  ],
+  [
+   971,
+   1603,
+   1073,
+   1658,
+   "Desigp",
+   0.58
+  ]
+ ],
+ "src": "commons"
+}

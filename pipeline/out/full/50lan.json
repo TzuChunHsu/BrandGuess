@@ -3,35 +3,36 @@
  "id": "50lan",
  "rg": "tw",
  "title": "File:50 Lan MRT Shandao Temple Store and Uber Eats scooter 20241019 night.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:50_Lan_MRT_Shandao_Temple_Store_and_Uber_Eats_scooter_20241019_night.jpg",
  "boxes": [
   [
-   611,
-   263,
-   633,
-   277,
+   1018,
+   438,
+   1055,
+   462,
    "YOU",
    0.9
   ],
   [
-   106,
-   610,
-   154,
-   634,
+   177,
+   1017,
+   257,
+   1057,
    "Uber",
    0.59
   ],
   [
-   102,
-   624,
-   157,
-   651,
+   170,
+   1040,
+   262,
+   1085,
    "Eats",
    0.68
   ]
- ]
+ ],
+ "hires": 1
 }

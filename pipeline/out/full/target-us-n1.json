@@ -1,0 +1,22 @@
+{
+ "key": "target-us-n1",
+ "id": "target",
+ "rg": "us",
+ "title": "File:Target store in Stuart, FL.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Winnebaggo",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Target_store_in_Stuart,_FL.jpg",
+ "boxes": [
+  [
+   831,
+   615,
+   945,
+   638,
+   "ordcr pickup",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

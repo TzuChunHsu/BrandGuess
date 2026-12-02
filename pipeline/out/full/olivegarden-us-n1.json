@@ -1,0 +1,30 @@
+{
+ "key": "olivegarden-us-n1",
+ "id": "olivegarden",
+ "rg": "us",
+ "title": "File:An Olive Garden restaurant in California, Maryland.jpg",
+ "w": 1600,
+ "h": 1152,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:An_Olive_Garden_restaurant_in_California,_Maryland.jpg",
+ "boxes": [
+  [
+   885,
+   449,
+   966,
+   482,
+   "Kitchen",
+   0.53
+  ],
+  [
+   821,
+   465,
+   863,
+   487,
+   "MAL",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}

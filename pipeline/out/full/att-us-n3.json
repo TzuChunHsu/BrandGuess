@@ -1,0 +1,38 @@
+{
+ "key": "att-us-n3",
+ "id": "att",
+ "rg": "us",
+ "title": "File:AT&T Store (14150499903).jpg",
+ "w": 1600,
+ "h": 825,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:AT%26T_Store_(14150499903).jpg",
+ "boxes": [
+  [
+   1071,
+   325,
+   1171,
+   395,
+   "Jaila",
+   0.17
+  ],
+  [
+   96,
+   350,
+   263,
+   440,
+   "atet",
+   0.61
+  ],
+  [
+   458,
+   332,
+   602,
+   459,
+   "JRf",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

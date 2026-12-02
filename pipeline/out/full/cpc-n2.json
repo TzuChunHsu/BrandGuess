@@ -1,0 +1,38 @@
+{
+ "key": "cpc-n2",
+ "id": "cpc",
+ "rg": "tw",
+ "title": "File:台灣中油吉林路站 20080313.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E4%B8%AD%E6%B2%B9%E5%90%89%E6%9E%97%E8%B7%AF%E7%AB%99_20080313.jpg",
+ "boxes": [
+  [
+   626,
+   123,
+   733,
+   163,
+   "中油",
+   0.46
+  ],
+  [
+   508,
+   565,
+   801,
+   705,
+   "CPC",
+   1.0
+  ],
+  [
+   1250,
+   80,
+   1341,
+   130,
+   "CpC",
+   0.52
+  ]
+ ],
+ "src": "commons"
+}

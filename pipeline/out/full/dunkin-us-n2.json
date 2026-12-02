@@ -1,0 +1,38 @@
+{
+ "key": "dunkin-us-n2",
+ "id": "dunkin",
+ "rg": "us",
+ "title": "File:The Original Dunkin Donuts Store (6409285561).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Shinya Suzuki from New York, U.S.A.",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:The_Original_Dunkin_Donuts_Store_(6409285561).jpg",
+ "boxes": [
+  [
+   28,
+   378,
+   95,
+   405,
+   "FM",
+   0.54
+  ],
+  [
+   530,
+   400,
+   843,
+   450,
+   "ORICiNal Dunkin' Location",
+   0.16
+  ],
+  [
+   858,
+   388,
+   1096,
+   435,
+   "ESTADLISHED 1950",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

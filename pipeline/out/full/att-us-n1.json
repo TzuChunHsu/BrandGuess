@@ -1,0 +1,38 @@
+{
+ "key": "att-us-n1",
+ "id": "att",
+ "rg": "us",
+ "title": "File:At&t store in new Berlin wi.jpg",
+ "w": 1437,
+ "h": 1510,
+ "artist": "Ceeren",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:At%26t_store_in_new_Berlin_wi.jpg",
+ "boxes": [
+  [
+   585,
+   477,
+   872,
+   639,
+   "atet",
+   0.99
+  ],
+  [
+   606,
+   633,
+   932,
+   687,
+   "Authorized Retailer",
+   0.76
+  ],
+  [
+   1041,
+   928,
+   1133,
+   956,
+   "intetnet",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

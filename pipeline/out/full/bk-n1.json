@@ -1,0 +1,38 @@
+{
+ "key": "bk-n1",
+ "id": "bk",
+ "rg": "tw",
+ "title": "File:Burger King Taipei Bade 20230428.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Burger_King_Taipei_Bade_20230428.jpg",
+ "boxes": [
+  [
+   440,
+   620,
+   526,
+   670,
+   "]$[09",
+   0.18
+  ],
+  [
+   0,
+   696,
+   36,
+   743,
+   "雙",
+   0.73
+  ],
+  [
+   5,
+   751,
+   31,
+   791,
+   "月",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

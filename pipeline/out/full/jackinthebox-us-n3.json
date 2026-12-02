@@ -1,0 +1,54 @@
+{
+ "key": "jackinthebox-us-n3",
+ "id": "jackinthebox",
+ "rg": "us",
+ "title": "File:Jack in the Box Stockton, California.jpg",
+ "w": 1600,
+ "h": 1049,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_Stockton,_California.jpg",
+ "boxes": [
+  [
+   750,
+   286,
+   866,
+   380,
+   "Ik",
+   0.62
+  ],
+  [
+   1366,
+   373,
+   1446,
+   426,
+   "9Ffo=",
+   0.16
+  ],
+  [
+   255,
+   435,
+   301,
+   468,
+   "920",
+   1.0
+  ],
+  [
+   1425,
+   441,
+   1461,
+   465,
+   "ED",
+   0.23
+  ],
+  [
+   753,
+   387,
+   867,
+   424,
+   "Linthpbox",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

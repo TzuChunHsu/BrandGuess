@@ -1,0 +1,30 @@
+{
+ "key": "px-n3",
+ "id": "px",
+ "rg": "tw",
+ "title": "File:PX Mart Jingcheng Store.jpg",
+ "w": 1600,
+ "h": 1187,
+ "artist": "Dquai",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PX_Mart_Jingcheng_Store.jpg",
+ "boxes": [
+  [
+   1096,
+   343,
+   1300,
+   428,
+   "全聯生鮮",
+   0.89
+  ],
+  [
+   1096,
+   405,
+   1301,
+   488,
+   "大大新鮮",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "carrefour-n2",
+ "id": "carrefour",
+ "rg": "tw",
+ "title": "File:20260915 185934 Prosperity Plaza Carrefour Taiping.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Saimmx",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:20260915_185934_Prosperity_Plaza_Carrefour_Taiping.jpg",
+ "boxes": [
+  [
+   526,
+   310,
+   785,
+   390,
+   "Carrefour",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

@@ -3,43 +3,44 @@
  "id": "ihop",
  "rg": "us",
  "title": "File:IHOP, Skiff Street (54539005929).jpg",
- "w": 960,
- "h": 638,
+ "w": 1600,
+ "h": 1064,
  "artist": "Ethan Long",
  "license": "CC BY-SA 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:IHOP,_Skiff_Street_(54539005929).jpg",
  "boxes": [
   [
-   53,
-   354,
-   118,
-   381,
+   88,
+   590,
+   197,
+   635,
    "Welcome",
    0.99
   ],
   [
-   67,
-   417,
-   93,
-   429,
+   112,
+   695,
+   155,
+   715,
    "[op]",
    0.26
   ],
   [
-   210,
-   414,
-   252,
-   438,
+   350,
+   690,
+   420,
+   730,
    "Mie",
    0.58
   ],
   [
-   473,
-   543,
-   499,
-   559,
+   788,
+   905,
+   832,
+   932,
    "IHoP",
    0.24
   ]
- ]
+ ],
+ "hires": 1
 }

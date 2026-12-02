@@ -1,0 +1,30 @@
+{
+ "key": "taishin-n1",
+ "id": "taishin",
+ "rg": "tw",
+ "title": "File:Taishin International Bank Minsheng Branch 20150603.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taishin_International_Bank_Minsheng_Branch_20150603.jpg",
+ "boxes": [
+  [
+   833,
+   286,
+   913,
+   383,
+   "6",
+   0.32
+  ],
+  [
+   885,
+   305,
+   1074,
+   421,
+   "台新銀行",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

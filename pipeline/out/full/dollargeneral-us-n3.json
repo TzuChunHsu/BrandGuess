@@ -1,0 +1,22 @@
+{
+ "key": "dollargeneral-us-n3",
+ "id": "dollargeneral",
+ "rg": "us",
+ "title": "File:Dollar General, Hartford, New York.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tyler A. McNeil",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Hartford,_New_York.jpg",
+ "boxes": [
+  [
+   940,
+   476,
+   1433,
+   570,
+   "DOLLAR GENERALT",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

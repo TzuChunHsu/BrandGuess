@@ -1,0 +1,62 @@
+{
+ "key": "applebees-us-n2",
+ "id": "applebees",
+ "rg": "us",
+ "title": "File:Applebee's night view.jpg",
+ "w": 1600,
+ "h": 992,
+ "artist": "Anthony92931",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Applebee%27s_night_view.jpg",
+ "boxes": [
+  [
+   896,
+   216,
+   1320,
+   346,
+   "Applebees",
+   1.0
+  ],
+  [
+   170,
+   363,
+   438,
+   428,
+   "Neighborhood",
+   0.93
+  ],
+  [
+   470,
+   363,
+   566,
+   413,
+   "Grill",
+   0.95
+  ],
+  [
+   590,
+   360,
+   630,
+   406,
+   "&",
+   0.9
+  ],
+  [
+   670,
+   356,
+   756,
+   403,
+   "Ber",
+   0.87
+  ],
+  [
+   973,
+   496,
+   1240,
+   536,
+   "Welcome Backl",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "traderjoes-us-n1",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe's in Rockridge.jpg",
+ "w": 1600,
+ "h": 901,
+ "artist": "Mx. Granger",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_in_Rockridge.jpg",
+ "boxes": [
+  [
+   1493,
+   486,
+   1600,
+   538,
+   "PHARI",
+   0.89
+  ],
+  [
+   708,
+   276,
+   956,
+   384,
+   "TRALER",
+   0.49
+  ]
+ ],
+ "src": "commons"
+}

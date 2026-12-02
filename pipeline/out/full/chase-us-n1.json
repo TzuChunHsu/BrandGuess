@@ -1,0 +1,30 @@
+{
+ "key": "chase-us-n1",
+ "id": "chase",
+ "rg": "us",
+ "title": "File:A Chase bank location in Birmingham, Alabama.jpg",
+ "w": 1600,
+ "h": 1199,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Chase_bank_location_in_Birmingham,_Alabama.jpg",
+ "boxes": [
+  [
+   740,
+   586,
+   890,
+   633,
+   "CHASE",
+   0.98
+  ],
+  [
+   1548,
+   975,
+   1591,
+   995,
+   "JQ",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

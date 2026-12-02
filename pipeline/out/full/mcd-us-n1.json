@@ -1,0 +1,54 @@
+{
+ "key": "mcd-us-n1",
+ "id": "mcd",
+ "rg": "us",
+ "title": "File:McDonalds Museum.jpg",
+ "w": 1024,
+ "h": 654,
+ "artist": "Bruce Marlin",
+ "license": "CC BY-SA 2.5",
+ "desc": "https://commons.wikimedia.org/wiki/File:McDonalds_Museum.jpg",
+ "boxes": [
+  [
+   681,
+   212,
+   932,
+   279,
+   "McDonalds",
+   0.58
+  ],
+  [
+   819,
+   267,
+   856,
+   284,
+   "STSTEN",
+   0.17
+  ],
+  [
+   478,
+   340,
+   622,
+   386,
+   "McDenalds",
+   0.32
+  ],
+  [
+   657,
+   277,
+   950,
+   359,
+   "'HAMBURGERE",
+   0.48
+  ],
+  [
+   665,
+   337,
+   938,
+   371,
+   "Ie kaue Soed OVER 1 MILLIOA",
+   0.28
+  ]
+ ],
+ "src": "commons"
+}

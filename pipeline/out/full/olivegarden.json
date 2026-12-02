@@ -3,35 +3,36 @@
  "id": "olivegarden",
  "rg": "us",
  "title": "File:Olive Garden, Hattiesburg.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "hattiesburgmemory",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Olive_Garden,_Hattiesburg.jpg",
  "boxes": [
   [
-   440,
-   278,
-   488,
-   306,
+   733,
+   463,
+   813,
+   510,
    "Wne",
    0.6
   ],
   [
-   425,
-   299,
-   519,
-   341,
+   708,
+   498,
+   865,
+   568,
    "gerdet",
    0.37
   ],
   [
-   498,
-   330,
-   542,
-   338,
+   830,
+   550,
+   903,
+   563,
    "@STAUALUT",
    0.21
   ]
- ]
+ ],
+ "hires": 1
 }

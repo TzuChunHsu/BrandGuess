@@ -3,19 +3,20 @@
  "id": "chevron",
  "rg": "us",
  "title": "File:Chevron, Wright, Florida.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "The Bushranger",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Chevron,_Wright,_Florida.jpg",
  "boxes": [
   [
-   581,
-   309,
-   692,
-   340,
+   968,
+   515,
+   1153,
+   567,
    "Chevron",
    0.91
   ]
- ]
+ ],
+ "hires": 1
 }

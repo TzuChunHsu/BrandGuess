@@ -1,0 +1,22 @@
+{
+ "key": "starbucks-n2",
+ "id": "starbucks",
+ "rg": "tw",
+ "title": "File:STARBUCKS COFFEE BAIHUA STORE, SHENZHEN.jpg",
+ "w": 1600,
+ "h": 985,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_BAIHUA_STORE,_SHENZHEN.jpg",
+ "boxes": [
+  [
+   571,
+   176,
+   1243,
+   308,
+   "SfARBUCKS COFFEE",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

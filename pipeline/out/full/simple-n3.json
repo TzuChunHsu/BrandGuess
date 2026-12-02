@@ -1,0 +1,78 @@
+{
+ "key": "simple-n3",
+ "id": "simple",
+ "rg": "tw",
+ "title": "File:Simple Mart Nangang Dongming Store 20150815.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Simple_Mart_Nangang_Dongming_Store_20150815.jpg",
+ "boxes": [
+  [
+   355,
+   583,
+   600,
+   628,
+   "simpLE mnRT",
+   0.47
+  ],
+  [
+   1215,
+   675,
+   1291,
+   701,
+   "可口可柴",
+   1.0
+  ],
+  [
+   558,
+   721,
+   635,
+   785,
+   "59",
+   0.75
+  ],
+  [
+   635,
+   721,
+   688,
+   751,
+   "倍迭",
+   0.79
+  ],
+  [
+   1121,
+   705,
+   1188,
+   775,
+   "29",
+   1.0
+  ],
+  [
+   1213,
+   706,
+   1296,
+   760,
+   "189",
+   0.97
+  ],
+  [
+   720,
+   840,
+   783,
+   883,
+   "88",
+   1.0
+  ],
+  [
+   716,
+   933,
+   790,
+   983,
+   "65",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

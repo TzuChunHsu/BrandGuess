@@ -1,0 +1,30 @@
+{
+ "key": "elife-n3",
+ "id": "elife",
+ "rg": "tw",
+ "title": "File:E-life Mall Xinsheng Store 20130908.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:E-life_Mall_Xinsheng_Store_20130908.jpg",
+ "boxes": [
+  [
+   1131,
+   108,
+   1273,
+   156,
+   "新生門市",
+   0.97
+  ],
+  [
+   605,
+   251,
+   641,
+   275,
+   "罔",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

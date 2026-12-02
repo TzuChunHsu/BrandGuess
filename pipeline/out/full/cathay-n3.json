@@ -1,0 +1,30 @@
+{
+ "key": "cathay-n3",
+ "id": "cathay",
+ "rg": "tw",
+ "title": "File:Ximen Branch, Cathay United Bank 20170624.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ximen_Branch,_Cathay_United_Bank_20170624.jpg",
+ "boxes": [
+  [
+   851,
+   741,
+   945,
+   765,
+   "Eiiha Urited",
+   0.31
+  ],
+  [
+   606,
+   740,
+   833,
+   786,
+   "國泰世華銀行",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

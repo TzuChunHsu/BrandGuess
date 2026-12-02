@@ -1,0 +1,22 @@
+{
+ "key": "mcd-us-n2",
+ "id": "mcd",
+ "rg": "us",
+ "title": "File:McDonald's store in Lemery, Batangas.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Aerous",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s_store_in_Lemery,_Batangas.jpg",
+ "boxes": [
+  [
+   681,
+   1346,
+   1130,
+   1476,
+   "McDonald$",
+   0.75
+  ]
+ ],
+ "src": "commons"
+}

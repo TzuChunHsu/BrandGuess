@@ -1,0 +1,38 @@
+{
+ "key": "chatime-n3",
+ "id": "chatime",
+ "rg": "tw",
+ "title": "File:Chatime Keelung Baifu Store closed 20251126 T1739.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_closed_20251126_T1739.jpg",
+ "boxes": [
+  [
+   810,
+   120,
+   903,
+   230,
+   "0",
+   0.94
+  ],
+  [
+   338,
+   648,
+   385,
+   668,
+   "U5er",
+   0.21
+  ],
+  [
+   885,
+   115,
+   1267,
+   303,
+   "Cletiie",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

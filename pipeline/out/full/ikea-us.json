@@ -3,27 +3,28 @@
  "id": "ikea",
  "rg": "us",
  "title": "File:IKEA Home Furnishings Store in Bloomington Minnesota (53764455255).jpg",
- "w": 960,
- "h": 558,
+ "w": 1600,
+ "h": 929,
  "artist": "Tony Webster",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:IKEA_Home_Furnishings_Store_in_Bloomington_Minnesota_(53764455255).jpg",
  "boxes": [
   [
-   673,
-   283,
-   795,
-   321,
+   1122,
+   472,
+   1325,
+   535,
    "IKEA",
    0.8
   ],
   [
-   802,
-   297,
-   916,
-   324,
+   1337,
+   495,
+   1527,
+   540,
    "Home furnishings",
    0.81
   ]
- ]
+ ],
+ "hires": 1
 }

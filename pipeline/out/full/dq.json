@@ -3,27 +3,28 @@
  "id": "dq",
  "rg": "us",
  "title": "File:Dairy Queen, Kingsville, Ontario, 2025-06-29.jpg",
- "w": 960,
- "h": 543,
+ "w": 1600,
+ "h": 904,
  "artist": "Chris Woodrich",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Dairy_Queen,_Kingsville,_Ontario,_2025-06-29.jpg",
  "boxes": [
   [
-   665,
-   181,
-   705,
-   217,
+   1108,
+   302,
+   1175,
+   362,
    "DQ",
    0.99
   ],
   [
-   286,
-   168,
-   338,
-   208,
+   477,
+   280,
+   563,
+   347,
    "Chiu)",
    0.34
   ]
- ]
+ ],
+ "hires": 1
 }

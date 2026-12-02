@@ -1,0 +1,54 @@
+{
+ "key": "huxuzhang-n1",
+ "id": "huxuzhang",
+ "rg": "tw",
+ "title": "File:Formosa Chang Taipei Jinzhou Store 20150901.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Chang_Taipei_Jinzhou_Store_20150901.jpg",
+ "boxes": [
+  [
+   206,
+   291,
+   1258,
+   498,
+   "鬍 鬚 張 魯肉飯",
+   0.3
+  ],
+  [
+   1263,
+   423,
+   1443,
+   463,
+   "25012989",
+   0.89
+  ],
+  [
+   706,
+   503,
+   750,
+   516,
+   "125",
+   0.39
+  ],
+  [
+   296,
+   508,
+   453,
+   558,
+   "秋烤肉禮盒",
+   0.39
+  ],
+  [
+   53,
+   185,
+   198,
+   299,
+   "|25012989|",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

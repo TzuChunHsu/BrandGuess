@@ -3,35 +3,36 @@
  "id": "simple",
  "rg": "tw",
  "title": "File:Simple Mart Keelung Bai 6th Store 20251011 night.jpg",
- "w": 960,
- "h": 540,
+ "w": 1600,
+ "h": 900,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Simple_Mart_Keelung_Bai_6th_Store_20251011_night.jpg",
  "boxes": [
   [
-   419,
-   57,
-   544,
-   123,
+   698,
+   95,
+   907,
+   205,
    "Mart",
    1.0
   ],
   [
-   565,
-   45,
-   782,
-   145,
+   942,
+   75,
+   1303,
+   242,
    "美廉社",
    1.0
   ],
   [
-   226,
-   37,
-   375,
-   127,
+   377,
+   62,
+   625,
+   212,
    "Simp",
    0.79
   ]
- ]
+ ],
+ "hires": 1
 }

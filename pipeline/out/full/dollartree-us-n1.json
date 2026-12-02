@@ -1,0 +1,54 @@
+{
+ "key": "dollartree-us-n1",
+ "id": "dollartree",
+ "rg": "us",
+ "title": "File:Dollar Tree discount store exterior in Greenville, South Carolina 02.jpg",
+ "w": 1600,
+ "h": 1185,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_discount_store_exterior_in_Greenville,_South_Carolina_02.jpg",
+ "boxes": [
+  [
+   703,
+   675,
+   893,
+   720,
+   "GRAND OPENING",
+   0.99
+  ],
+  [
+   571,
+   768,
+   611,
+   791,
+   "z",
+   0.36
+  ],
+  [
+   571,
+   791,
+   608,
+   811,
+   "Now",
+   0.57
+  ],
+  [
+   508,
+   309,
+   941,
+   490,
+   "DOLLAR",
+   0.93
+  ],
+  [
+   573,
+   423,
+   850,
+   569,
+   "TREE",
+   0.61
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "sushiexp-n3",
+ "id": "sushiexp",
+ "rg": "tw",
+ "title": "File:Sushi Express NTU Store 20220611.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sushi_Express_NTU_Store_20220611.jpg",
+ "boxes": [
+  [
+   935,
+   181,
+   1083,
+   248,
+   "SUSHI",
+   0.97
+  ],
+  [
+   935,
+   220,
+   1138,
+   291,
+   "EXPRESs",
+   0.66
+  ],
+  [
+   1295,
+   495,
+   1338,
+   521,
+   "里#",
+   0.37
+  ],
+  [
+   686,
+   101,
+   946,
+   293,
+   "爭鮮",
+   0.52
+  ]
+ ],
+ "src": "commons"
+}

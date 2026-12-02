@@ -1,0 +1,102 @@
+{
+ "key": "gongcha-n3",
+ "id": "gongcha",
+ "rg": "tw",
+ "title": "File:Gong Cha, 56 Ly Thuong Kiet Street, Hoan Kiem District, Hanoi, Vietnam (1).jpg",
+ "w": 1600,
+ "h": 1766,
+ "artist": "TaiwaneseWaveVN",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gong_Cha,_56_Ly_Thuong_Kiet_Street,_Hoan_Kiem_District,_Hanoi,_Vietnam_(1).jpg",
+ "boxes": [
+  [
+   1440,
+   0,
+   1600,
+   70,
+   "eAA(",
+   0.18
+  ],
+  [
+   526,
+   276,
+   773,
+   396,
+   "Cong",
+   1.0
+  ],
+  [
+   1468,
+   590,
+   1590,
+   656,
+   "Mon",
+   1.0
+  ],
+  [
+   0,
+   771,
+   78,
+   835,
+   "380",
+   1.0
+  ],
+  [
+   1300,
+   796,
+   1340,
+   806,
+   "#",
+   0.16
+  ],
+  [
+   1341,
+   1291,
+   1378,
+   1318,
+   "19:",
+   0.21
+  ],
+  [
+   1343,
+   1303,
+   1416,
+   1343,
+   "152.36",
+   0.55
+  ],
+  [
+   1279,
+   14,
+   1456,
+   127,
+   "TUC",
+   0.34
+  ],
+  [
+   762,
+   246,
+   939,
+   378,
+   "Cha",
+   0.76
+  ],
+  [
+   106,
+   575,
+   198,
+   633,
+   "Cungca",
+   0.17
+  ],
+  [
+   55,
+   783,
+   152,
+   858,
+   "234",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "walmart-n1",
+ "id": "walmart",
+ "rg": "us",
+ "title": "File:Walmart Store sign.jpg",
+ "w": 1600,
+ "h": 1246,
+ "artist": "MikeMozartJeepersMedia",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Store_sign.jpg",
+ "boxes": [
+  [
+   252,
+   180,
+   1199,
+   748,
+   "Walmart *",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

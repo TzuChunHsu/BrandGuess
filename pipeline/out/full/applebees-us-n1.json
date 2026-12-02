@@ -1,0 +1,30 @@
+{
+ "key": "applebees-us-n1",
+ "id": "applebees",
+ "rg": "us",
+ "title": "File:Applebee's, Coral Springs.jpg",
+ "w": 1600,
+ "h": 1065,
+ "artist": "Afl2784 ( talk )",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Applebee%27s,_Coral_Springs.jpg",
+ "boxes": [
+  [
+   765,
+   393,
+   1076,
+   448,
+   "Nelghborhood Grill & Bar",
+   0.98
+  ],
+  [
+   763,
+   297,
+   1075,
+   420,
+   "[lpplebees",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

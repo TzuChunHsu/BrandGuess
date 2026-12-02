@@ -3,35 +3,36 @@
  "id": "esun",
  "rg": "tw",
  "title": "File:Chungshan Branch, E.SUN Bank 20190814.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "Diamo Laung Bobpuao",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Chungshan_Branch,_E.SUN_Bank_20190814.jpg",
  "boxes": [
   [
-   57,
-   449,
-   155,
-   502,
+   95,
+   748,
+   258,
+   837,
    "145",
    0.79
   ],
   [
-   740,
-   223,
-   836,
-   286,
+   1233,
+   372,
+   1393,
+   477,
    "ESUN",
    0.9
   ],
   [
-   816,
-   247,
-   893,
-   304,
+   1360,
+   412,
+   1488,
+   507,
    "BANK",
    0.96
   ]
- ]
+ ],
+ "hires": 1
 }

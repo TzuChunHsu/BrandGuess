@@ -1,0 +1,30 @@
+{
+ "key": "starbucks-n1",
+ "id": "starbucks",
+ "rg": "tw",
+ "title": "File:Starbucks Yangmingshan Store 星巴克陽明山門市 - panoramio.jpg",
+ "w": 1600,
+ "h": 1181,
+ "artist": "lienyuan lee",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Starbucks_Yangmingshan_Store_%E6%98%9F%E5%B7%B4%E5%85%8B%E9%99%BD%E6%98%8E%E5%B1%B1%E9%96%80%E5%B8%82_-_panoramio.jpg",
+ "boxes": [
+  [
+   236,
+   131,
+   1381,
+   316,
+   "STARBUCKS CORREE",
+   0.58
+  ],
+  [
+   61,
+   570,
+   93,
+   705,
+   "3",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

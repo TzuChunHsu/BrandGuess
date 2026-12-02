@@ -1,0 +1,46 @@
+{
+ "key": "pandaexpress-us-n3",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Panda Express Chinese Kitchen (PRS).jpg",
+ "w": 1434,
+ "h": 807,
+ "artist": "Phil and Jo Schiffbauer",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_Chinese_Kitchen_(PRS).jpg",
+ "boxes": [
+  [
+   110,
+   197,
+   298,
+   430,
+   "0",
+   1.0
+  ],
+  [
+   492,
+   179,
+   593,
+   278,
+   "ANDA",
+   0.98
+  ],
+  [
+   484,
+   309,
+   601,
+   421,
+   "ChiNEse`",
+   0.28
+  ],
+  [
+   580,
+   321,
+   693,
+   423,
+   "Kitcher",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

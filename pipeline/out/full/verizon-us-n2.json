@@ -1,0 +1,38 @@
+{
+ "key": "verizon-us-n2",
+ "id": "verizon",
+ "rg": "us",
+ "title": "File:Verizon Wireless store, Macclenny.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Verizon_Wireless_store,_Macclenny.JPG",
+ "boxes": [
+  [
+   696,
+   538,
+   1048,
+   618,
+   "veri_onwireless",
+   0.7
+  ],
+  [
+   701,
+   608,
+   1035,
+   641,
+   "cellularsales com | Authorzed Relailer",
+   0.59
+  ],
+  [
+   1358,
+   668,
+   1425,
+   695,
+   "Dominots",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

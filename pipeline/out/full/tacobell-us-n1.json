@@ -1,0 +1,62 @@
+{
+ "key": "tacobell-us-n1",
+ "id": "tacobell",
+ "rg": "us",
+ "title": "File:New Taco Bell Cantina in Old Town Alexandria.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Ser_Amantio_di_Nicolao",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:New_Taco_Bell_Cantina_in_Old_Town_Alexandria.jpg",
+ "boxes": [
+  [
+   588,
+   508,
+   768,
+   578,
+   "TACO",
+   0.98
+  ],
+  [
+   871,
+   508,
+   1035,
+   575,
+   "BELL",
+   0.83
+  ],
+  [
+   1220,
+   530,
+   1483,
+   583,
+   "THE IRISH",
+   0.93
+  ],
+  [
+   1500,
+   526,
+   1600,
+   576,
+   "WAL",
+   1.0
+  ],
+  [
+   768,
+   588,
+   871,
+   611,
+   "cantina",
+   0.34
+  ],
+  [
+   403,
+   656,
+   483,
+   710,
+   "89N",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

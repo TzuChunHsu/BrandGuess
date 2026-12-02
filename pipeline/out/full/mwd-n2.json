@@ -1,0 +1,54 @@
+{
+ "key": "mwd-n2",
+ "id": "mwd",
+ "rg": "tw",
+ "title": "File:Keelung Baifu Guangji Store, My Warm Day Cafe & Brunch closed 20210629.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Baifu_Guangji_Store,_My_Warm_Day_Cafe_%26_Brunch_closed_20210629.jpg",
+ "boxes": [
+  [
+   653,
+   398,
+   738,
+   431,
+   "Halmo",
+   0.28
+  ],
+  [
+   585,
+   411,
+   1038,
+   525,
+   "Muo麥味登",
+   0.38
+  ],
+  [
+   793,
+   496,
+   1030,
+   540,
+   "Cafe&Brunch",
+   0.83
+  ],
+  [
+   1225,
+   621,
+   1281,
+   655,
+   "日",
+   0.93
+  ],
+  [
+   623,
+   651,
+   863,
+   711,
+   "送*紅茶一杯",
+   0.58
+  ]
+ ],
+ "src": "commons"
+}

@@ -3,67 +3,68 @@
  "id": "verizon",
  "rg": "us",
  "title": "File:Verizon store, Saratoga Shopping Center.jpg",
- "w": 960,
- "h": 906,
+ "w": 1600,
+ "h": 1510,
  "artist": "Ser Amantio di Nicolao",
  "license": "CC BY-SA 3.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Verizon_store,_Saratoga_Shopping_Center.jpg",
  "boxes": [
   [
-   266,
-   256,
-   588,
-   352,
+   443,
+   427,
+   980,
+   587,
    "Fverizon",
    0.56
   ],
   [
-   531,
-   349,
-   575,
-   361,
+   885,
+   582,
+   958,
+   602,
    "Rotalier",
    0.24
   ],
   [
-   295,
-   355,
-   379,
-   371,
+   492,
+   592,
+   632,
+   618,
    "Tho Wifoios5",
    0.22
   ],
   [
-   383,
-   355,
-   429,
-   369,
+   638,
+   592,
+   715,
+   615,
    "comior",
    0.3
   ],
   [
-   906,
-   358,
-   960,
-   426,
+   1510,
+   597,
+   1600,
+   710,
    "L",
    0.23
   ],
   [
-   841,
-   599,
-   897,
-   619,
+   1402,
+   998,
+   1495,
+   1032,
    "@PEN",
    0.5
   ],
   [
-   837,
-   639,
-   917,
-   655,
+   1395,
+   1065,
+   1528,
+   1092,
    "SPA PEDICURE",
    0.78
   ]
- ]
+ ],
+ "hires": 1
 }

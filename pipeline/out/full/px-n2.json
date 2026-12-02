@@ -1,0 +1,38 @@
+{
+ "key": "px-n2",
+ "id": "px",
+ "rg": "tw",
+ "title": "File:PX Mart Wanhua Changsha Store 20180929.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PX_Mart_Wanhua_Changsha_Store_20180929.jpg",
+ "boxes": [
+  [
+   316,
+   180,
+   516,
+   230,
+   "PXMART",
+   0.7
+  ],
+  [
+   715,
+   150,
+   1275,
+   253,
+   "全聯福利中心",
+   0.98
+  ],
+  [
+   1271,
+   208,
+   1355,
+   241,
+   "西門町店",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

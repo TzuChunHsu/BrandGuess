@@ -1,0 +1,46 @@
+{
+ "key": "simple-n2",
+ "id": "simple",
+ "rg": "tw",
+ "title": "File:Simple Mart Nangang Dongming Store 20100426.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Simple_Mart_Nangang_Dongming_Store_20100426.jpg",
+ "boxes": [
+  [
+   1220,
+   3,
+   1260,
+   53,
+   "膚",
+   0.71
+  ],
+  [
+   353,
+   450,
+   586,
+   490,
+   "SimpLE mnRT",
+   0.89
+  ],
+  [
+   703,
+   536,
+   890,
+   583,
+   "驍一麵包%",
+   0.25
+  ],
+  [
+   776,
+   575,
+   953,
+   618,
+   "新鮮配送~",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

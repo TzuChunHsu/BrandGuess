@@ -3,27 +3,28 @@
  "id": "sonic",
  "rg": "us",
  "title": "File:Sonic Drive-In Ripon, California.jpg",
- "w": 960,
- "h": 632,
+ "w": 1600,
+ "h": 1053,
  "artist": "TaurusEmerald",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Sonic_Drive-In_Ripon,_California.jpg",
  "boxes": [
   [
-   666,
-   233,
-   808,
-   262,
+   1110,
+   388,
+   1347,
+   437,
    "Americas Drive-In",
    0.85
   ],
   [
-   662,
-   138,
-   893,
-   237,
+   1103,
+   230,
+   1488,
+   395,
    "sonIC",
    0.26
   ]
- ]
+ ],
+ "hires": 1
 }

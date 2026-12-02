@@ -1,0 +1,30 @@
+{
+ "key": "muji-n1",
+ "id": "muji",
+ "rg": "tw",
+ "title": "File:Muji Kaohsiung Gangshan Store.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Lumery",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Muji_Kaohsiung_Gangshan_Store.jpg",
+ "boxes": [
+  [
+   741,
+   348,
+   961,
+   458,
+   "MUJI",
+   0.7
+  ],
+  [
+   770,
+   443,
+   936,
+   496,
+   "無印良品",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

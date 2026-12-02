@@ -3,35 +3,36 @@
  "id": "pandaexpress",
  "rg": "us",
  "title": "File:Panda Express 8172.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "Chris Light",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_8172.jpg",
  "boxes": [
   [
-   63,
-   263,
-   101,
-   279,
+   105,
+   438,
+   168,
+   465,
    "QA ExP",
    0.38
   ],
   [
-   49,
-   345,
-   117,
-   361,
+   82,
+   575,
+   195,
+   602,
    "Drive Thru",
    0.53
   ],
   [
-   456,
-   115,
-   508,
-   162,
+   760,
+   192,
+   847,
+   270,
    "&PRES,",
    0.24
   ]
- ]
+ ],
+ "hires": 1
 }

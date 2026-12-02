@@ -1,0 +1,30 @@
+{
+ "key": "dtf-n2",
+ "id": "dtf",
+ "rg": "tw",
+ "title": "File:Din Tai Fung Xinyi Branch 20230704.jpg",
+ "w": 1600,
+ "h": 1690,
+ "artist": "Yu tptw",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_Xinyi_Branch_20230704.jpg",
+ "boxes": [
+  [
+   1216,
+   1156,
+   1430,
+   1240,
+   "Lucy's",
+   0.98
+  ],
+  [
+   1216,
+   1291,
+   1311,
+   1341,
+   "SALE",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

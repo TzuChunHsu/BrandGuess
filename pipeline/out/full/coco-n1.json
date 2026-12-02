@@ -1,0 +1,62 @@
+{
+ "key": "coco-n1",
+ "id": "coco",
+ "rg": "tw",
+ "title": "File:CoCo Tea Baifu Store 20200129.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Tea_Baifu_Store_20200129.jpg",
+ "boxes": [
+  [
+   455,
+   55,
+   886,
+   230,
+   "CoCo",
+   0.97
+  ],
+  [
+   658,
+   188,
+   878,
+   258,
+   "都可茶飲",
+   0.92
+  ],
+  [
+   1045,
+   371,
+   1128,
+   405,
+   "EoCo",
+   0.45
+  ],
+  [
+   1343,
+   706,
+   1433,
+   746,
+   "Coto0",
+   0.34
+  ],
+  [
+   1516,
+   666,
+   1556,
+   746,
+   "屋",
+   0.19
+  ],
+  [
+   115,
+   998,
+   195,
+   1031,
+   "962[7|",
+   0.52
+  ]
+ ],
+ "src": "commons"
+}

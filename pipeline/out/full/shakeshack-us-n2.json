@@ -1,0 +1,46 @@
+{
+ "key": "shakeshack-us-n2",
+ "id": "shakeshack",
+ "rg": "us",
+ "title": "File:A Shake Shack restaurant at The Summit shopping mall in Birmingham, Alabama.jpg",
+ "w": 1600,
+ "h": 1168,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Shake_Shack_restaurant_at_The_Summit_shopping_mall_in_Birmingham,_Alabama.jpg",
+ "boxes": [
+  [
+   498,
+   535,
+   778,
+   635,
+   "SHAKE",
+   1.0
+  ],
+  [
+   0,
+   745,
+   45,
+   775,
+   "MT",
+   0.93
+  ],
+  [
+   0,
+   818,
+   48,
+   841,
+   "IAVEL",
+   0.19
+  ],
+  [
+   752,
+   533,
+   935,
+   654,
+   "SHAC",
+   0.74
+  ]
+ ],
+ "src": "commons"
+}

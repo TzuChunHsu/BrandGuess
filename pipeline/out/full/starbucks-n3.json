@@ -1,0 +1,22 @@
+{
+ "key": "starbucks-n3",
+ "id": "starbucks",
+ "rg": "tw",
+ "title": "File:STARBUCKS COFFEE TIANJIAN BUILDING STORE, SHENZHEN.jpg",
+ "w": 1600,
+ "h": 991,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_TIANJIAN_BUILDING_STORE,_SHENZHEN.jpg",
+ "boxes": [
+  [
+   230,
+   245,
+   1418,
+   390,
+   "STARBUCKS COFFEE",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

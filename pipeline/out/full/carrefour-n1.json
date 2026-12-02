@@ -1,0 +1,54 @@
+{
+ "key": "carrefour-n1",
+ "id": "carrefour",
+ "rg": "tw",
+ "title": "File:嘉義市 家樂福嘉義店 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Chi-Hung Lin",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82_%E5%AE%B6%E6%A8%82%E7%A6%8F%E5%98%89%E7%BE%A9%E5%BA%97_-_panoramio.jpg",
+ "boxes": [
+  [
+   96,
+   626,
+   228,
+   678,
+   "服務全方[",
+   0.17
+  ],
+  [
+   670,
+   693,
+   730,
+   733,
+   "小時",
+   0.74
+  ],
+  [
+   845,
+   811,
+   901,
+   835,
+   "1313",
+   0.39
+  ],
+  [
+   72,
+   383,
+   332,
+   549,
+   "rfe",
+   0.22
+  ],
+  [
+   282,
+   401,
+   528,
+   589,
+   "fot",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

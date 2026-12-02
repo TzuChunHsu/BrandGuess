@@ -1,0 +1,54 @@
+{
+ "key": "jackinthebox-us-n1",
+ "id": "jackinthebox",
+ "rg": "us",
+ "title": "File:Cool Jack in the Box (48316243441).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "George",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cool_Jack_in_the_Box_(48316243441).jpg",
+ "boxes": [
+  [
+   803,
+   573,
+   926,
+   613,
+   "CHICKEN",
+   1.0
+  ],
+  [
+   803,
+   600,
+   926,
+   640,
+   "CLUBSALAD",
+   0.94
+  ],
+  [
+   635,
+   678,
+   685,
+   705,
+   "@gla",
+   0.27
+  ],
+  [
+   1054,
+   85,
+   1333,
+   329,
+   "in",
+   0.69
+  ],
+  [
+   1094,
+   231,
+   1297,
+   388,
+   ".",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

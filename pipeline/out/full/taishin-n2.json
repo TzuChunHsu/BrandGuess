@@ -1,0 +1,22 @@
+{
+ "key": "taishin-n2",
+ "id": "taishin",
+ "rg": "tw",
+ "title": "File:TSIB Dunnan Branch 20130324.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TSIB_Dunnan_Branch_20130324.jpg",
+ "boxes": [
+  [
+   980,
+   231,
+   1076,
+   280,
+   "Bank",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

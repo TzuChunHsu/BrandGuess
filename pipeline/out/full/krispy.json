@@ -3,27 +3,28 @@
  "id": "krispy",
  "rg": "us",
  "title": "File:Krispy Kreme Shady Grove MD 2021-12-04 08-11-42 1.jpg",
- "w": 960,
- "h": 540,
+ "w": 1600,
+ "h": 900,
  "artist": "G. Edward Johnson",
  "license": "CC BY 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Shady_Grove_MD_2021-12-04_08-11-42_1.jpg",
  "boxes": [
   [
-   414,
-   228,
-   498,
-   252,
+   690,
+   380,
+   830,
+   420,
    "Huspitureme",
    0.36
   ],
   [
-   649,
-   365,
-   697,
-   381,
+   1082,
+   608,
+   1162,
+   635,
    "0e3",
    0.17
   ]
- ]
+ ],
+ "hires": 1
 }

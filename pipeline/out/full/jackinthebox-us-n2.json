@@ -1,0 +1,30 @@
+{
+ "key": "jackinthebox-us-n2",
+ "id": "jackinthebox",
+ "rg": "us",
+ "title": "File:Grand Prairie May 2019 18 (Jack in the Box).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Barera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Grand_Prairie_May_2019_18_(Jack_in_the_Box).jpg",
+ "boxes": [
+  [
+   488,
+   351,
+   775,
+   411,
+   "JkJin the box",
+   0.56
+  ],
+  [
+   991,
+   561,
+   1025,
+   598,
+   "2",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

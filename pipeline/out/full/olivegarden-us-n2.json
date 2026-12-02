@@ -1,0 +1,46 @@
+{
+ "key": "olivegarden-us-n2",
+ "id": "olivegarden",
+ "rg": "us",
+ "title": "File:Olive Garden - October 2023 - Sarah Stierch 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Missvain",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Olive_Garden_-_October_2023_-_Sarah_Stierch_01.jpg",
+ "boxes": [
+  [
+   370,
+   361,
+   804,
+   689,
+   "Ilve",
+   0.47
+  ],
+  [
+   367,
+   364,
+   1042,
+   925,
+   "(ganden",
+   0.3
+  ],
+  [
+   778,
+   677,
+   996,
+   817,
+   "KITCHEN",
+   0.46
+  ],
+  [
+   616,
+   760,
+   809,
+   892,
+   "ITALIAN",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

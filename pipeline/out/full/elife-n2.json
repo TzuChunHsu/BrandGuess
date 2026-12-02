@@ -1,0 +1,54 @@
+{
+ "key": "elife-n2",
+ "id": "elife",
+ "rg": "tw",
+ "title": "File:E-LIFE Mall Chongqing Store 20160723.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:E-LIFE_Mall_Chongqing_Store_20160723.jpg",
+ "boxes": [
+  [
+   155,
+   538,
+   201,
+   565,
+   "全匝",
+   0.3
+  ],
+  [
+   568,
+   851,
+   905,
+   935,
+   "全國霙子",
+   0.2
+  ],
+  [
+   1165,
+   891,
+   1296,
+   966,
+   "全",
+   0.94
+  ],
+  [
+   1048,
+   971,
+   1098,
+   1005,
+   "1",
+   0.99
+  ],
+  [
+   540,
+   1023,
+   580,
+   1063,
+   "問",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

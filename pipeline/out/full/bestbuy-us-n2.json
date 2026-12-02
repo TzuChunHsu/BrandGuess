@@ -1,0 +1,30 @@
+{
+ "key": "bestbuy-us-n2",
+ "id": "bestbuy",
+ "rg": "us",
+ "title": "File:Best Buy Store, Newington, CT. 7 2014 (14404944008).jpg",
+ "w": 1600,
+ "h": 1018,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Best_Buy_Store,_Newington,_CT._7_2014_(14404944008).jpg",
+ "boxes": [
+  [
+   735,
+   315,
+   1051,
+   418,
+   "BEST",
+   0.73
+  ],
+  [
+   735,
+   395,
+   1010,
+   506,
+   "BUY",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

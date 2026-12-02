@@ -1,0 +1,46 @@
+{
+ "key": "qingxin-n1",
+ "id": "qingxin",
+ "rg": "tw",
+ "title": "File:Ching-Shin Fu-Chuan Bai 3rd Store 20200406.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ching-Shin_Fu-Chuan_Bai_3rd_Store_20200406.jpg",
+ "boxes": [
+  [
+   1316,
+   226,
+   1466,
+   270,
+   "百三店 231",
+   0.65
+  ],
+  [
+   1031,
+   341,
+   1151,
+   371,
+   "Since1987",
+   0.94
+  ],
+  [
+   490,
+   663,
+   610,
+   703,
+   "清心漏全",
+   0.19
+  ],
+  [
+   685,
+   1005,
+   748,
+   1031,
+   "T UGC",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

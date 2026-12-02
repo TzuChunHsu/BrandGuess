@@ -3,67 +3,68 @@
  "id": "bafang",
  "rg": "tw",
  "title": "File:HK 港島東區 Eastern District 北角道 North Point Road 八方雲集 restaurant January 2021 SS2.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Gutvoixam Radfwi Headzd",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E6%B8%AF%E5%B3%B6%E6%9D%B1%E5%8D%80_Eastern_District_%E5%8C%97%E8%A7%92%E9%81%93_North_Point_Road_%E5%85%AB%E6%96%B9%E9%9B%B2%E9%9B%86_restaurant_January_2021_SS2.jpg",
  "boxes": [
   [
-   824,
-   309,
-   960,
-   365,
+   1373,
+   515,
+   1600,
+   608,
    "濰京坊",
    1.0
   ],
   [
-   902,
-   352,
-   960,
-   376,
+   1503,
+   587,
+   1600,
+   627,
    "招牌雲",
    0.56
   ],
   [
-   874,
-   390,
-   960,
-   414,
+   1457,
+   650,
+   1600,
+   690,
    "2578 7825",
    1.0
   ],
   [
-   298,
-   134,
-   442,
-   227,
+   497,
+   223,
+   737,
+   378,
    "BAFHNG",
    0.49
   ],
   [
-   420,
-   188,
-   546,
-   268,
+   700,
+   313,
+   910,
+   447,
    "DUMPLWNG",
    0.35
   ],
   [
-   373,
-   210,
-   452,
-   270,
+   622,
+   350,
+   753,
+   450,
    "EST.",
    0.99
   ],
   [
-   438,
-   235,
-   504,
-   288,
+   730,
+   392,
+   840,
+   480,
    "1998",
    0.87
   ]
- ]
+ ],
+ "hires": 1
 }

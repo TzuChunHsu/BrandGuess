@@ -1,0 +1,54 @@
+{
+ "key": "chunshui-n1",
+ "id": "chunshui",
+ "rg": "tw",
+ "title": "File:Sign board of Chun Shui Tang and Chiou Shan Tang at National Taiwan Museum of Fine Arts 20240823.jpg",
+ "w": 1600,
+ "h": 1473,
+ "artist": "阿道",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sign_board_of_Chun_Shui_Tang_and_Chiou_Shan_Tang_at_National_Taiwan_Museum_of_Fine_Arts_20240823.jpg",
+ "boxes": [
+  [
+   1196,
+   270,
+   1273,
+   310,
+   "Tang",
+   0.76
+  ],
+  [
+   986,
+   301,
+   1070,
+   343,
+   "Chun",
+   1.0
+  ],
+  [
+   965,
+   149,
+   1297,
+   317,
+   "春水堂",
+   0.97
+  ],
+  [
+   1093,
+   281,
+   1168,
+   326,
+   "Shui",
+   1.0
+  ],
+  [
+   1001,
+   516,
+   1330,
+   656,
+   "秋山堂",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

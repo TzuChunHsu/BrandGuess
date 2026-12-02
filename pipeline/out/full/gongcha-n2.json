@@ -1,0 +1,30 @@
+{
+ "key": "gongcha-n2",
+ "id": "gongcha",
+ "rg": "tw",
+ "title": "File:GONG CHA DingYu, 67A Hang Bong, Hoan Kiem District, Hanoi, Vietnam (02).jpg",
+ "w": 1600,
+ "h": 2264,
+ "artist": "TaiwaneseWaveVN",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:GONG_CHA_DingYu,_67A_Hang_Bong,_Hoan_Kiem_District,_Hanoi,_Vietnam_(02).jpg",
+ "boxes": [
+  [
+   181,
+   1053,
+   333,
+   1098,
+   "CONC CHA",
+   0.42
+  ],
+  [
+   1528,
+   1131,
+   1595,
+   1158,
+   "Llil1",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

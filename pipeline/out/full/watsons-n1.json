@@ -1,0 +1,22 @@
+{
+ "key": "watsons-n1",
+ "id": "watsons",
+ "rg": "tw",
+ "title": "File:屈臣氏崇光門市夜景 20080729.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%B1%88%E8%87%A3%E6%B0%8F%E5%B4%87%E5%85%89%E9%96%80%E5%B8%82%E5%A4%9C%E6%99%AF_20080729.jpg",
+ "boxes": [
+  [
+   893,
+   466,
+   1066,
+   516,
+   "Watsun5",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "sephora-us-n2",
+ "id": "sephora",
+ "rg": "us",
+ "title": "File:SephoraSouthEdmontonCommon.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Rowanlovescars",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:SephoraSouthEdmontonCommon.jpg",
+ "boxes": [
+  [
+   346,
+   316,
+   886,
+   465,
+   "SEPHORA",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

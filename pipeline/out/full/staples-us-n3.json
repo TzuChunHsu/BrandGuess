@@ -1,0 +1,38 @@
+{
+ "key": "staples-us-n3",
+ "id": "staples",
+ "rg": "us",
+ "title": "File:A typical Staples office supply store 04.jpg",
+ "w": 1600,
+ "h": 1187,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_typical_Staples_office_supply_store_04.jpg",
+ "boxes": [
+  [
+   566,
+   328,
+   1078,
+   476,
+   "STAPLES",
+   1.0
+  ],
+  [
+   581,
+   443,
+   1065,
+   505,
+   "The Office Superstore",
+   0.86
+  ],
+  [
+   881,
+   665,
+   931,
+   688,
+   "sale",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

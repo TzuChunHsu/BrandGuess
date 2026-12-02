@@ -1,0 +1,62 @@
+{
+ "key": "fet-n2",
+ "id": "fet",
+ "rg": "tw",
+ "title": "File:FET Keelung Baifu Store 20220404 night.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FET_Keelung_Baifu_Store_20220404_night.jpg",
+ "boxes": [
+  [
+   1286,
+   446,
+   1393,
+   496,
+   "FET",
+   0.29
+  ],
+  [
+   385,
+   491,
+   428,
+   518,
+   "F",
+   0.42
+  ],
+  [
+   458,
+   488,
+   498,
+   521,
+   "FE",
+   0.99
+  ],
+  [
+   1071,
+   91,
+   1269,
+   233,
+   "遠傳",
+   0.85
+  ],
+  [
+   411,
+   249,
+   772,
+   395,
+   "瑟|專FT",
+   0.28
+  ],
+  [
+   255,
+   260,
+   366,
+   331,
+   "FET",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

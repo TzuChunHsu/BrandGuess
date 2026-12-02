@@ -1,0 +1,30 @@
+{
+ "key": "fubon-n1",
+ "id": "fubon",
+ "rg": "tw",
+ "title": "File:Taipei Fubon Bank headquarters 20160723.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Fubon_Bank_headquarters_20160723.jpg",
+ "boxes": [
+  [
+   383,
+   553,
+   680,
+   596,
+   "TaipeiFubon Bank",
+   0.85
+  ],
+  [
+   885,
+   501,
+   1365,
+   605,
+   "台北富邦銀行",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

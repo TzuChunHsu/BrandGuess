@@ -1,0 +1,54 @@
+{
+ "key": "barnesnoble-us-n1",
+ "id": "barnesnoble",
+ "rg": "us",
+ "title": "File:Barnes & Noble Book Store (13943604313).jpg",
+ "w": 1600,
+ "h": 1196,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Barnes_%26_Noble_Book_Store_(13943604313).jpg",
+ "boxes": [
+  [
+   373,
+   478,
+   1221,
+   606,
+   "Barnes & Noble",
+   0.95
+  ],
+  [
+   288,
+   621,
+   431,
+   681,
+   "Music",
+   0.98
+  ],
+  [
+   626,
+   610,
+   960,
+   690,
+   "Bookstore",
+   1.0
+  ],
+  [
+   1171,
+   621,
+   1295,
+   688,
+   "Cafe",
+   0.52
+  ],
+  [
+   1063,
+   806,
+   1140,
+   846,
+   "Caie",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

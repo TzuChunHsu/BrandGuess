@@ -1,0 +1,30 @@
+{
+ "key": "papajohns-us-n1",
+ "id": "papajohns",
+ "rg": "us",
+ "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Papa_John%27s_pizza_restaurant_in_Asheville,_North_Carolina_01.jpg",
+ "boxes": [
+  [
+   0,
+   406,
+   126,
+   453,
+   "Dves",
+   0.43
+  ],
+  [
+   825,
+   591,
+   861,
+   611,
+   "1833 ",
+   0.32
+  ]
+ ],
+ "src": "commons"
+}

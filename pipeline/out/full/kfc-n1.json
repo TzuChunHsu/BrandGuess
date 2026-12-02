@@ -1,0 +1,54 @@
+{
+ "key": "kfc-n1",
+ "id": "kfc",
+ "rg": "tw",
+ "title": "File:KFC Hsinchu Datong Restaurant and J.Piin 20210116.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_Hsinchu_Datong_Restaurant_and_J.Piin_20210116.jpg",
+ "boxes": [
+  [
+   8,
+   1505,
+   121,
+   1531,
+   "就是並但味!",
+   0.23
+  ],
+  [
+   1556,
+   1513,
+   1600,
+   1566,
+   "W",
+   0.99
+  ],
+  [
+   358,
+   1558,
+   558,
+   1625,
+   "神 風 鬥",
+   0.4
+  ],
+  [
+   1180,
+   1553,
+   1290,
+   1640,
+   "KFC",
+   0.52
+  ],
+  [
+   625,
+   51,
+   734,
+   128,
+   "/20;00",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

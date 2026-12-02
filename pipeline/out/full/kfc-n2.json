@@ -1,0 +1,30 @@
+{
+ "key": "kfc-n2",
+ "id": "kfc",
+ "rg": "tw",
+ "title": "File:KFC Taipei E-Mei Restaurant at night (40356511773).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Naoki Nakashima",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_Taipei_E-Mei_Restaurant_at_night_(40356511773).jpg",
+ "boxes": [
+  [
+   670,
+   391,
+   985,
+   540,
+   "KFC",
+   0.97
+  ],
+  [
+   208,
+   691,
+   248,
+   718,
+   "Oo6",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

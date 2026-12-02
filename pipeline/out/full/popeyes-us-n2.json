@@ -1,0 +1,30 @@
+{
+ "key": "popeyes-us-n2",
+ "id": "popeyes",
+ "rg": "us",
+ "title": "File:Popeyes Olomouc večer (2).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "V0lkanic",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Popeyes_Olomouc_ve%C4%8Der_(2).jpg",
+ "boxes": [
+  [
+   586,
+   223,
+   981,
+   325,
+   "Popeves",
+   0.78
+  ],
+  [
+   593,
+   300,
+   973,
+   343,
+   "FAMOUS LOUISIANA CHICKEN",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

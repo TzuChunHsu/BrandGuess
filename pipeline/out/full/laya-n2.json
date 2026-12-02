@@ -1,0 +1,62 @@
+{
+ "key": "laya-n2",
+ "id": "laya",
+ "rg": "tw",
+ "title": "File:Pingzhen Guangping Store, Laya Burger 20240406.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pingzhen_Guangping_Store,_Laya_Burger_20240406.jpg",
+ "boxes": [
+  [
+   903,
+   65,
+   1071,
+   120,
+   "-03-422-4011'",
+   0.61
+  ],
+  [
+   230,
+   83,
+   453,
+   173,
+   "LAH",
+   0.35
+  ],
+  [
+   235,
+   148,
+   456,
+   221,
+   "BURGER",
+   0.93
+  ],
+  [
+   610,
+   433,
+   730,
+   473,
+   "BURGER",
+   0.72
+  ],
+  [
+   736,
+   375,
+   1195,
+   525,
+   "拉亞漢堡",
+   0.93
+  ],
+  [
+   845,
+   -4,
+   1069,
+   91,
+   ";藝術美學館",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

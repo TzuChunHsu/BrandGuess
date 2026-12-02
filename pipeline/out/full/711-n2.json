@@ -1,0 +1,30 @@
+{
+ "key": "711-n2",
+ "id": "711",
+ "rg": "tw",
+ "title": "File:Fumin Ecology Park and 7-Eleven Zhengtang Store 20150531.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Fumin_Ecology_Park_and_7-Eleven_Zhengtang_Store_20150531.jpg",
+ "boxes": [
+  [
+   511,
+   475,
+   551,
+   501,
+   "Hla",
+   0.21
+  ],
+  [
+   395,
+   293,
+   479,
+   343,
+   "ELEUEn",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "chatime-n1",
+ "id": "chatime",
+ "rg": "tw",
+ "title": "File:Chatime Keelung Baifu Store 20200604.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_20200604.jpg",
+ "boxes": [
+  [
+   560,
+   263,
+   1098,
+   371,
+   "CChotire 幽茶",
+   0.16
+  ],
+  [
+   226,
+   410,
+   266,
+   453,
+   "元",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

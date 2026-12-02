@@ -1,0 +1,54 @@
+{
+ "key": "twm-n2",
+ "id": "twm",
+ "rg": "tw",
+ "title": "File:TWM Taipei Bade Store closed 20260130.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TWM_Taipei_Bade_Store_closed_20260130.jpg",
+ "boxes": [
+  [
+   983,
+   106,
+   1130,
+   153,
+   "myfone",
+   0.9
+  ],
+  [
+   613,
+   106,
+   970,
+   200,
+   "台灣大哥大",
+   1.0
+  ],
+  [
+   980,
+   150,
+   1130,
+   190,
+   "八德直營門市",
+   0.66
+  ],
+  [
+   451,
+   438,
+   625,
+   485,
+   "台灣大可能",
+   0.92
+  ],
+  [
+   666,
+   520,
+   716,
+   533,
+   "=",
+   0.69
+  ]
+ ],
+ "src": "commons"
+}

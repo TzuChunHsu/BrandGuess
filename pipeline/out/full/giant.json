@@ -3,27 +3,28 @@
  "id": "giant",
  "rg": "tw",
  "title": "File:2011-10-13 高雄市區捷安特自行車店 (8432486126).jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Kenming Wang from Taipei, Taiwan",
  "license": "CC BY-SA 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:2011-10-13_%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%80%E6%8D%B7%E5%AE%89%E7%89%B9%E8%87%AA%E8%A1%8C%E8%BB%8A%E5%BA%97_(8432486126).jpg",
  "boxes": [
   [
-   719,
-   385,
-   747,
-   401,
+   1198,
+   642,
+   1245,
+   668,
    "169",
    0.99
   ],
   [
-   307,
-   279,
-   559,
-   340,
+   512,
+   465,
+   932,
+   567,
    "2O12RABOBANK車隊版車款",
    0.76
   ]
- ]
+ ],
+ "hires": 1
 }

@@ -1,0 +1,22 @@
+{
+ "key": "pizzahut-n1",
+ "id": "pizzahut",
+ "rg": "tw",
+ "title": "File:Pizza Hut Minsheng Delivery Store 20150613.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Minsheng_Delivery_Store_20150613.jpg",
+ "boxes": [
+  [
+   1075,
+   655,
+   1118,
+   678,
+   "3889",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

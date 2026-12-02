@@ -1,0 +1,22 @@
+{
+ "key": "fami-n2",
+ "id": "fami",
+ "rg": "tw",
+ "title": "File:7-Eleven Minyou Store and FamilyMart Fubei Store 20240323.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Minyou_Store_and_FamilyMart_Fubei_Store_20240323.jpg",
+ "boxes": [
+  [
+   1136,
+   490,
+   1380,
+   543,
+   "全家 FamilyMart",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

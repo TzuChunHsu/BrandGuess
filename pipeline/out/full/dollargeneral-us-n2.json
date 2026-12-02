@@ -1,0 +1,22 @@
+{
+ "key": "dollargeneral-us-n2",
+ "id": "dollargeneral",
+ "rg": "us",
+ "title": "File:Dollar General Sapulpa OIK 2026-09-15 09-51-53.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg",
+ "boxes": [
+  [
+   755,
+   480,
+   1260,
+   565,
+   "DOLLARI GENERAL",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}

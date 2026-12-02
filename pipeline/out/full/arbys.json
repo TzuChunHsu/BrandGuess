@@ -3,27 +3,28 @@
  "id": "arbys",
  "rg": "us",
  "title": "File:Arby's (45249698994).jpg",
- "w": 960,
- "h": 540,
+ "w": 1600,
+ "h": 900,
  "artist": "Mr. Blue MauMau from USA",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Arby%27s_(45249698994).jpg",
  "boxes": [
   [
-   486,
-   217,
-   531,
-   245,
+   810,
+   362,
+   885,
+   408,
    "Avbys",
    0.54
   ],
   [
-   626,
-   244,
-   722,
-   300,
+   1043,
+   407,
+   1203,
+   500,
    "Hubys-",
    0.2
   ]
- ]
+ ],
+ "hires": 1
 }

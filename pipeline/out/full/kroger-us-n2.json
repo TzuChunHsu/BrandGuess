@@ -1,0 +1,30 @@
+{
+ "key": "kroger-us-n2",
+ "id": "kroger",
+ "rg": "us",
+ "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_01.jpg",
+ "boxes": [
+  [
+   561,
+   298,
+   1020,
+   533,
+   "Kroqer ",
+   0.22
+  ],
+  [
+   433,
+   683,
+   510,
+   733,
+   "(STOP)",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

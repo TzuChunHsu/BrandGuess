@@ -1,0 +1,30 @@
+{
+ "key": "tmobile-us-n1",
+ "id": "tmobile",
+ "rg": "us",
+ "title": "File:T-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando,_Florida.jpg",
+ "boxes": [
+  [
+   651,
+   451,
+   715,
+   478,
+   "MU",
+   0.28
+  ],
+  [
+   136,
+   590,
+   206,
+   633,
+   "STOP)",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

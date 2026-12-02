@@ -3,27 +3,28 @@
  "id": "okmart",
  "rg": "tw",
  "title": "File:OK Mart Keelung Chang-an Store 20150220.jpg",
- "w": 960,
- "h": 960,
+ "w": 1440,
+ "h": 1440,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:OK_Mart_Keelung_Chang-an_Store_20150220.jpg",
  "boxes": [
   [
-   349,
-   419,
-   587,
-   575,
+   524,
+   628,
+   880,
+   862,
    "]@",
    0.16
   ],
   [
-   112,
-   764,
-   164,
-   828,
+   168,
+   1146,
+   246,
+   1242,
    "盒",
    0.98
   ]
- ]
+ ],
+ "hires": 1
 }

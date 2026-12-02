@@ -1,0 +1,30 @@
+{
+ "key": "poya-n1",
+ "id": "poya",
+ "rg": "tw",
+ "title": "File:Poya Songshan Raohe Store and Bade Road 20240310.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Ounfs Robmmy 238",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Poya_Songshan_Raohe_Store_and_Bade_Road_20240310.jpg",
+ "boxes": [
+  [
+   136,
+   583,
+   625,
+   695,
+   "POYA寶雅",
+   0.97
+  ],
+  [
+   1243,
+   1116,
+   1550,
+   1156,
+   "2024.03.10-17:41",
+   0.91
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "dunkin-us-n1",
+ "id": "dunkin",
+ "rg": "us",
+ "title": "File:Dunkin Donuts store, closed.png",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Curlyrnd",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dunkin_Donuts_store,_closed.png",
+ "boxes": [
+  [
+   545,
+   158,
+   903,
+   266,
+   "Dunkin'",
+   0.86
+  ],
+  [
+   1008,
+   143,
+   1373,
+   255,
+   "DoNutS",
+   0.31
+  ],
+  [
+   855,
+   791,
+   908,
+   815,
+   "NeW",
+   0.8
+  ],
+  [
+   841,
+   828,
+   901,
+   848,
+   "DUNK",
+   0.57
+  ],
+  [
+   1550,
+   873,
+   1600,
+   923,
+   "Ibo",
+   0.46
+  ],
+  [
+   1561,
+   915,
+   1598,
+   945,
+   "No",
+   0.36
+  ],
+  [
+   1538,
+   938,
+   1598,
+   971,
+   "HIbI",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "mcd-n4",
+ "id": "mcd",
+ "rg": "tw",
+ "title": "File:McDonald's Kintetsu Higashi-Ikomaekimae store.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tokumeigakarinoaoshima",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Kintetsu_Higashi-Ikomaekimae_store.jpg",
+ "boxes": [
+  [
+   995,
+   333,
+   1496,
+   468,
+   "McDonalds",
+   1.0
+  ],
+  [
+   1401,
+   538,
+   1468,
+   571,
+   "新己",
+   0.15
+  ],
+  [
+   1415,
+   765,
+   1468,
+   791,
+   "Llik",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "pandaexpress-us-n1",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Pandaexpressrestaurant.jpg",
+ "w": 1536,
+ "h": 1152,
+ "artist": "en:user:Coolcaesar",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pandaexpressrestaurant.jpg",
+ "boxes": [
+  [
+   822,
+   252,
+   935,
+   358,
+   "@XPRESS",
+   0.25
+  ],
+  [
+   763,
+   361,
+   839,
+   441,
+   "(",
+   0.6
+  ],
+  [
+   657,
+   808,
+   716,
+   834,
+   "ENTRY",
+   0.39
+  ]
+ ],
+ "src": "commons"
+}

@@ -3,27 +3,28 @@
  "id": "kfc",
  "rg": "us",
  "title": "File:KFC 20230422 HOF00763 RAW-Export cens.png",
- "w": 960,
- "h": 757,
+ "w": 1600,
+ "h": 1262,
  "artist": "PantheraLeo1359531",
  "license": "CC BY 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:KFC_20230422_HOF00763_RAW-Export_cens.png",
  "boxes": [
   [
-   376,
-   439,
-   487,
-   495,
+   627,
+   732,
+   812,
+   825,
    "KFC",
    1.0
   ],
   [
-   430,
-   84,
-   646,
-   232,
+   717,
+   140,
+   1077,
+   387,
    "KFCI",
    0.35
   ]
- ]
+ ],
+ "hires": 1
 }

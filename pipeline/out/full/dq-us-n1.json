@@ -1,0 +1,30 @@
+{
+ "key": "dq-us-n1",
+ "id": "dq",
+ "rg": "us",
+ "title": "File:Dairy Queen - Cedar Rapids, Iowa (24626554995).jpg",
+ "w": 1600,
+ "h": 1086,
+ "artist": "Tony Webster from Portland, Oregon",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dairy_Queen_-_Cedar_Rapids,_Iowa_(24626554995).jpg",
+ "boxes": [
+  [
+   545,
+   395,
+   861,
+   461,
+   "DairuQueen]",
+   0.85
+  ],
+  [
+   430,
+   530,
+   506,
+   580,
+   "DQ",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

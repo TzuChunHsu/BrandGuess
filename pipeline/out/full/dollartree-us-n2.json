@@ -1,0 +1,30 @@
+{
+ "key": "dollartree-us-n2",
+ "id": "dollartree",
+ "rg": "us",
+ "title": "File:Dollar Tree Store (14809139773).jpg",
+ "w": 1600,
+ "h": 949,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_Store_(14809139773).jpg",
+ "boxes": [
+  [
+   110,
+   138,
+   1508,
+   423,
+   "DOLLAR TEE",
+   0.94
+  ],
+  [
+   1015,
+   661,
+   1058,
+   685,
+   "Wech",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "shell-us-n2",
+ "id": "shell",
+ "rg": "us",
+ "title": "File:Shell Stn 287.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Chris Light",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shell_Stn_287.jpg",
+ "boxes": [
+  [
+   1198,
+   498,
+   1301,
+   525,
+   " Lh",
+   0.19
+  ],
+  [
+   75,
+   238,
+   458,
+   401,
+   "SHELL",
+   0.96
+  ],
+  [
+   989,
+   303,
+   1088,
+   361,
+   "STORE",
+   0.68
+  ],
+  [
+   933,
+   320,
+   1007,
+   371,
+   "FEED",
+   0.96
+  ],
+  [
+   824,
+   330,
+   952,
+   394,
+   "HAILSTONE ",
+   0.35
+  ],
+  [
+   406,
+   408,
+   561,
+   464,
+   "THTTT",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

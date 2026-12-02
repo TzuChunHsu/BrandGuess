@@ -3,27 +3,28 @@
  "id": "costco",
  "rg": "tw",
  "title": "File:Costco - Kaohsiung, Taiwan (2013).JPG",
- "w": 960,
- "h": 638,
+ "w": 1600,
+ "h": 1064,
  "artist": "Nandaro",
  "license": "CC BY-SA 3.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Costco_-_Kaohsiung,_Taiwan_(2013).JPG",
  "boxes": [
   [
-   395,
-   509,
-   451,
-   525,
+   658,
+   848,
+   752,
+   875,
    "alfliCE",
    0.33
   ],
   [
-   577,
-   117,
-   788,
-   289,
+   962,
+   195,
+   1313,
+   482,
    "C3",
    0.21
   ]
- ]
+ ],
+ "hires": 1
 }

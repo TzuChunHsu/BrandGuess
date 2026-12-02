@@ -1,0 +1,30 @@
+{
+ "key": "fubon-n3",
+ "id": "fubon",
+ "rg": "tw",
+ "title": "File:Taipei Fubon Bank Minsheng Branch 20120119.JPG",
+ "w": 1600,
+ "h": 1201,
+ "artist": "玄史生",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Fubon_Bank_Minsheng_Branch_20120119.JPG",
+ "boxes": [
+  [
+   1290,
+   508,
+   1428,
+   560,
+   "宮邦證券",
+   0.85
+  ],
+  [
+   918,
+   507,
+   1226,
+   611,
+   "台北富邦銀行",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

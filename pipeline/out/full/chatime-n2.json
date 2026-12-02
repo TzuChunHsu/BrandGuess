@@ -1,0 +1,54 @@
+{
+ "key": "chatime-n2",
+ "id": "chatime",
+ "rg": "tw",
+ "title": "File:Chatime Keelung Baifu Store 20190518.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chatime_Keelung_Baifu_Store_20190518.jpg",
+ "boxes": [
+  [
+   26,
+   266,
+   125,
+   301,
+   "CrChatine",
+   0.21
+  ],
+  [
+   560,
+   308,
+   885,
+   368,
+   "人氣推薦排行榜任選",
+   0.98
+  ],
+  [
+   540,
+   348,
+   905,
+   408,
+   "買二杯送一杯 限時限量",
+   0.63
+  ],
+  [
+   923,
+   340,
+   1036,
+   390,
+   "Cai",
+   0.23
+  ],
+  [
+   1186,
+   366,
+   1250,
+   406,
+   "茜週",
+   0.36
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "tenhoyun-n1",
+ "id": "tenhoyun",
+ "rg": "tw",
+ "title": "File:Hoyii Taipei Station Store, Tim Ho Wan 20190811.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Hisaou 28lFIGEU",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hoyii_Taipei_Station_Store,_Tim_Ho_Wan_20190811.jpg",
+ "boxes": [
+  [
+   0,
+   690,
+   83,
+   730,
+   "大文教",
+   0.57
+  ],
+  [
+   668,
+   37,
+   868,
+   146,
+   "Securities",
+   1.0
+  ],
+  [
+   572,
+   100,
+   697,
+   176,
+   "Fubon",
+   0.87
+  ],
+  [
+   312,
+   94,
+   607,
+   275,
+   "富邦證券",
+   0.97
+  ],
+  [
+   977,
+   300,
+   1399,
+   506,
+   "添好運",
+   0.9
+  ],
+  [
+   402,
+   419,
+   765,
+   573,
+   "iHollan",
+   0.62
+  ]
+ ],
+ "src": "commons"
+}

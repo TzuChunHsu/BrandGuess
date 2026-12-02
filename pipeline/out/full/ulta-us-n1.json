@@ -1,0 +1,38 @@
+{
+ "key": "ulta-us-n1",
+ "id": "ulta",
+ "rg": "us",
+ "title": "File:Ulta Beauty stores - October 2023 - Sarah Stierch.jpg",
+ "w": 1600,
+ "h": 1121,
+ "artist": "Missvain",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_stores_-_October_2023_-_Sarah_Stierch.jpg",
+ "boxes": [
+  [
+   521,
+   601,
+   558,
+   635,
+   "MULTa",
+   0.35
+  ],
+  [
+   585,
+   110,
+   1097,
+   451,
+   "(ULTA",
+   0.54
+  ],
+  [
+   991,
+   350,
+   1088,
+   418,
+   "Ty",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

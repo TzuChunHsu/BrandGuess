@@ -1,0 +1,70 @@
+{
+ "key": "sushiexp-n2",
+ "id": "sushiexp",
+ "rg": "tw",
+ "title": "File:Shijie Store, Sushi Express 20220528.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shijie_Store,_Sushi_Express_20220528.jpg",
+ "boxes": [
+  [
+   348,
+   68,
+   746,
+   318,
+   "爭鮮",
+   0.69
+  ],
+  [
+   183,
+   463,
+   453,
+   503,
+   "SUSHI EXPRESS",
+   0.65
+  ],
+  [
+   596,
+   460,
+   710,
+   500,
+   "SUSHl",
+   0.56
+  ],
+  [
+   721,
+   461,
+   878,
+   495,
+   "EXPRES5",
+   0.36
+  ],
+  [
+   1026,
+   453,
+   1143,
+   493,
+   "SUSHI",
+   0.83
+  ],
+  [
+   1153,
+   450,
+   1316,
+   490,
+   "EXPRESS",
+   0.77
+  ],
+  [
+   580,
+   633,
+   630,
+   673,
+   "加",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

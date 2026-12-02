@@ -3,27 +3,28 @@
  "id": "papajohns",
  "rg": "us",
  "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 03.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Harrison Keely",
  "license": "CC BY 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:A_Papa_John%27s_pizza_restaurant_in_Asheville,_North_Carolina_03.jpg",
  "boxes": [
   [
-   485,
-   407,
-   521,
-   423,
+   808,
+   678,
+   868,
+   705,
    "Sulte 180 |",
    0.4
   ],
   [
-   347,
-   126,
-   408,
-   167,
+   578,
+   210,
+   680,
+   278,
    "{PILLA L",
    0.2
   ]
- ]
+ ],
+ "hires": 1
 }

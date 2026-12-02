@@ -1,0 +1,22 @@
+{
+ "key": "krispy-us-n1",
+ "id": "krispy",
+ "rg": "us",
+ "title": "File:Krispy Kreme store (14199834443).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Willis Lam",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_store_(14199834443).jpg",
+ "boxes": [
+  [
+   681,
+   518,
+   870,
+   573,
+   "huprueme",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

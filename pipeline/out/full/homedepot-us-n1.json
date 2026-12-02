@@ -1,0 +1,38 @@
+{
+ "key": "homedepot-us-n1",
+ "id": "homedepot",
+ "rg": "us",
+ "title": "File:A Home Depot store in Blairsville, Ga.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Home_Depot_store_in_Blairsville,_Ga.jpg",
+ "boxes": [
+  [
+   778,
+   655,
+   821,
+   685,
+   "DRDER",
+   0.2
+  ],
+  [
+   862,
+   372,
+   1312,
+   565,
+   "DIPDT",
+   0.43
+  ],
+  [
+   548,
+   430,
+   860,
+   579,
+   "HDMB",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

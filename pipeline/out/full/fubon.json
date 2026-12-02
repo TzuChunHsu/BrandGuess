@@ -3,35 +3,36 @@
  "id": "fubon",
  "rg": "tw",
  "title": "File:Minsheng Branch, Taipei Fubon Bank 20210923.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "玄史生",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:Minsheng_Branch,_Taipei_Fubon_Bank_20210923.jpg",
  "boxes": [
   [
-   477,
-   83,
-   736,
-   168,
+   795,
+   138,
+   1227,
+   280,
    "台北富邦銀行",
    0.99
   ],
   [
-   911,
-   671,
-   960,
-   707,
+   1518,
+   1118,
+   1600,
+   1178,
    "ADI-",
    0.29
   ],
   [
-   758,
-   107,
-   820,
-   133,
+   1263,
+   178,
+   1367,
+   222,
    "民生分行",
    0.98
   ]
- ]
+ ],
+ "hires": 1
 }

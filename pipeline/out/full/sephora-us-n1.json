@@ -1,0 +1,30 @@
+{
+ "key": "sephora-us-n1",
+ "id": "sephora",
+ "rg": "us",
+ "title": "File:A Sephora retail store at The Summit mall in Birmingham, Alabama.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Sephora_retail_store_at_The_Summit_mall_in_Birmingham,_Alabama.jpg",
+ "boxes": [
+  [
+   640,
+   476,
+   941,
+   580,
+   "SEPHORA",
+   1.0
+  ],
+  [
+   528,
+   671,
+   565,
+   695,
+   "OrA",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

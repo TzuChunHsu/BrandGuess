@@ -1,0 +1,46 @@
+{
+ "key": "711-n5",
+ "id": "711",
+ "rg": "tw",
+ "title": "File:7-ELEVEN STORE IN CHINA (7).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_STORE_IN_CHINA_(7).jpg",
+ "boxes": [
+  [
+   851,
+   511,
+   958,
+   571,
+   "CAE",
+   0.66
+  ],
+  [
+   589,
+   235,
+   692,
+   290,
+   "ELH",
+   0.27
+  ],
+  [
+   1096,
+   401,
+   1144,
+   418,
+   "I11",
+   0.21
+  ],
+  [
+   950,
+   898,
+   1001,
+   932,
+   "9元",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

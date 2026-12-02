@@ -1,0 +1,38 @@
+{
+ "key": "fubon-n2",
+ "id": "fubon",
+ "rg": "tw",
+ "title": "File:Taipei 101 Branch, Taipei Fubon Bank 20160723.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_101_Branch,_Taipei_Fubon_Bank_20160723.jpg",
+ "boxes": [
+  [
+   550,
+   200,
+   776,
+   240,
+   "TTFii1Ti",
+   0.34
+  ],
+  [
+   513,
+   466,
+   1028,
+   555,
+   "乃 台北富邦銀行",
+   0.28
+  ],
+  [
+   1061,
+   515,
+   1171,
+   545,
+   "台 t101分行",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

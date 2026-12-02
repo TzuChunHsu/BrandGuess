@@ -3,35 +3,36 @@
  "id": "pizzahut",
  "rg": "tw",
  "title": "File:Pizza Hut Dunhua Restaurant main entrance 20250201.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Solomon203",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Dunhua_Restaurant_main_entrance_20250201.jpg",
  "boxes": [
   [
-   570,
-   344,
-   610,
-   352,
+   950,
+   573,
+   1017,
+   587,
    "1",
    0.62
   ],
   [
-   620,
-   346,
-   668,
-   352,
+   1033,
+   577,
+   1113,
+   587,
    "1#",
    0.24
   ],
   [
-   773,
-   201,
-   836,
-   239,
+   1288,
+   335,
+   1393,
+   398,
    "PIZZA",
    0.95
   ]
- ]
+ ],
+ "hires": 1
 }

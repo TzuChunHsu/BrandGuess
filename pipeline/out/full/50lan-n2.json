@@ -1,0 +1,46 @@
+{
+ "key": "50lan-n2",
+ "id": "50lan",
+ "rg": "tw",
+ "title": "File:50 Lan Minsheng Store and Foodpanda worker (51053502392).jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:50_Lan_Minsheng_Store_and_Foodpanda_worker_(51053502392).jpg",
+ "boxes": [
+  [
+   1413,
+   201,
+   1600,
+   261,
+   "Nature.He",
+   0.76
+  ],
+  [
+   536,
+   203,
+   746,
+   363,
+   "S崮",
+   0.19
+  ],
+  [
+   1245,
+   651,
+   1301,
+   678,
+   "104",
+   1.0
+  ],
+  [
+   1340,
+   65,
+   1611,
+   240,
+   "泉發",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

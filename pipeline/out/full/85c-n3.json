@@ -1,0 +1,38 @@
+{
+ "key": "85c-n3",
+ "id": "85c",
+ "rg": "tw",
+ "title": "File:85C in Shanghai, China.jpg",
+ "w": 1600,
+ "h": 957,
+ "artist": "Tzuhsun Hsu from Taipei, Taiwan",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:85C_in_Shanghai,_China.jpg",
+ "boxes": [
+  [
+   658,
+   0,
+   938,
+   245,
+   "85",
+   0.97
+  ],
+  [
+   649,
+   342,
+   825,
+   417,
+   ")元亨外送服務",
+   0.26
+  ],
+  [
+   747,
+   375,
+   938,
+   449,
+   "5533-8585",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

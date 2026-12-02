@@ -1,0 +1,30 @@
+{
+ "key": "meiermei-n1",
+ "id": "meiermei",
+ "rg": "tw",
+ "title": "File:第二代美而美大同店 20120619.jpg",
+ "w": 1600,
+ "h": 1043,
+ "artist": "美而美二代",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%BA%8C%E4%BB%A3%E7%BE%8E%E8%80%8C%E7%BE%8E%E5%A4%A7%E5%90%8C%E5%BA%97_20120619.jpg",
+ "boxes": [
+  [
+   1131,
+   35,
+   1600,
+   181,
+   "咖啡牛奶/",
+   0.97
+  ],
+  [
+   323,
+   873,
+   1300,
+   1000,
+   "三重區大圖南略152號",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

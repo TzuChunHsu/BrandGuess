@@ -3,19 +3,20 @@
  "id": "gamestop",
  "rg": "us",
  "title": "File:GameStop Retail Store - Vallejo - California (50906730711).jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Will Buckner",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:GameStop_Retail_Store_-_Vallejo_-_California_(50906730711).jpg",
  "boxes": [
   [
-   246,
-   187,
-   688,
-   300,
+   410,
+   312,
+   1147,
+   500,
    "GameStop",
    0.6
   ]
- ]
+ ],
+ "hires": 1
 }

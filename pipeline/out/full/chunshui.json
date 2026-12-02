@@ -3,35 +3,36 @@
  "id": "chunshui",
  "rg": "tw",
  "title": "File:Chun Shui Tang in West Kowloon Station 2018.jpg",
- "w": 960,
- "h": 640,
+ "w": 1600,
+ "h": 1067,
  "artist": "Wpcpey",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Chun_Shui_Tang_in_West_Kowloon_Station_2018.jpg",
  "boxes": [
   [
-   460,
-   106,
-   612,
-   187,
+   767,
+   177,
+   1020,
+   312,
    "春水堂",
    0.95
   ],
   [
-   896,
-   272,
-   930,
-   280,
+   1493,
+   453,
+   1550,
+   467,
    "11=",
    0.18
   ],
   [
-   595,
-   140,
-   677,
-   184,
+   992,
+   233,
+   1128,
+   307,
    "人文茶館",
    0.16
   ]
- ]
+ ],
+ "hires": 1
 }

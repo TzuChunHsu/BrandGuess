@@ -3,59 +3,60 @@
  "id": "panera",
  "rg": "us",
  "title": "File:Panera Bread Riverbank, California.jpg",
- "w": 960,
- "h": 608,
+ "w": 1600,
+ "h": 1013,
  "artist": "TaurusEmerald",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Panera_Bread_Riverbank,_California.jpg",
  "boxes": [
   [
-   124,
-   225,
-   305,
-   288,
+   207,
+   375,
+   508,
+   480,
    "Panera",
    1.0
   ],
   [
-   173,
-   269,
-   260,
-   293,
+   288,
+   448,
+   433,
+   488,
    "BREAD",
    0.5
   ],
   [
-   805,
-   315,
-   893,
-   333,
+   1342,
+   525,
+   1488,
+   555,
    "Drive Thru",
    0.22
   ],
   [
-   383,
-   443,
-   415,
-   455,
+   638,
+   738,
+   692,
+   758,
    "Poncra",
    0.23
   ],
   [
-   249,
-   567,
-   311,
-   581,
+   415,
+   945,
+   518,
+   968,
    "Fike LAnE",
    0.18
   ],
   [
-   329,
-   565,
-   395,
-   579,
+   548,
+   942,
+   658,
+   965,
    "Nu FakaING",
    0.24
   ]
- ]
+ ],
+ "hires": 1
 }

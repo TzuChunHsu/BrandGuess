@@ -1,0 +1,22 @@
+{
+ "key": "tacobell-us-n2",
+ "id": "tacobell",
+ "rg": "us",
+ "title": "File:Taco Bell Store Redesign - Outside.jpg",
+ "w": 1131,
+ "h": 755,
+ "artist": "Yum! Brands",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taco_Bell_Store_Redesign_-_Outside.jpg",
+ "boxes": [
+  [
+   320,
+   373,
+   461,
+   407,
+   "Iacobell",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

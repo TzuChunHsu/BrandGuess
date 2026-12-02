@@ -3,35 +3,36 @@
  "id": "staples",
  "rg": "us",
  "title": "File:A typical Staples office supply store 01.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Harrison Keely",
  "license": "CC BY 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:A_typical_Staples_office_supply_store_01.jpg",
  "boxes": [
   [
-   246,
-   169,
-   628,
-   303,
+   410,
+   282,
+   1047,
+   505,
    "STAPLES",
    0.84
   ],
   [
-   260,
-   271,
-   621,
-   326,
+   433,
+   452,
+   1035,
+   543,
    "The Ofice Superstore",
    0.72
   ],
   [
-   616,
-   452,
-   662,
-   482,
+   1027,
+   753,
+   1103,
+   803,
    "sale",
    1.0
   ]
- ]
+ ],
+ "hires": 1
 }

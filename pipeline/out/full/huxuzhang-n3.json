@@ -1,0 +1,54 @@
+{
+ "key": "huxuzhang-n3",
+ "id": "huxuzhang",
+ "rg": "tw",
+ "title": "File:Formosa Chang Taichung Chaofu Store 20220219.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Chang_Taichung_Chaofu_Store_20220219.jpg",
+ "boxes": [
+  [
+   1386,
+   653,
+   1558,
+   735,
+   "鬍鬚張",
+   0.74
+  ],
+  [
+   225,
+   873,
+   976,
+   1083,
+   "鬣鬚張魯鹵飯",
+   0.3
+  ],
+  [
+   956,
+   968,
+   1148,
+   1051,
+   "台朝富",
+   0.64
+  ],
+  [
+   248,
+   1023,
+   625,
+   1103,
+   "FORMOSA CHANG;",
+   0.64
+  ],
+  [
+   860,
+   1056,
+   943,
+   1110,
+   "FAN",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "subway-us-n1",
+ "id": "subway",
+ "rg": "us",
+ "title": "File:Subway store in Lincoln City, Oregon (51288139332).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Subway_store_in_Lincoln_City,_Oregon_(51288139332).jpg",
+ "boxes": [
+  [
+   931,
+   248,
+   971,
+   281,
+   "247",
+   1.0
+  ],
+  [
+   315,
+   251,
+   468,
+   321,
+   "SUBWAY",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "walgreens-us-n1",
+ "id": "walgreens",
+ "rg": "us",
+ "title": "File:Walgreens in Laurens, SC.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Computermusic1999 (Nicholas Osorio)",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Walgreens_in_Laurens,_SC.jpg",
+ "boxes": [
+  [
+   410,
+   193,
+   466,
+   240,
+   "thru [",
+   0.25
+  ],
+  [
+   873,
+   396,
+   1033,
+   436,
+   "Food Mart",
+   0.16
+  ],
+  [
+   291,
+   50,
+   596,
+   259,
+   "(algreeu",
+   0.27
+  ],
+  [
+   448,
+   206,
+   559,
+   274,
+   "1 pharmacy ",
+   0.21
+  ],
+  [
+   436,
+   358,
+   494,
+   394,
+   "68 @8",
+   0.18
+  ],
+  [
+   438,
+   428,
+   489,
+   458,
+   "T",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

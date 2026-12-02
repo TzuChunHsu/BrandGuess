@@ -1,0 +1,46 @@
+{
+ "key": "lacoste-us-n1",
+ "id": "lacoste",
+ "rg": "us",
+ "title": "File:A Lacoste retail store in Delaware, United States.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg",
+ "boxes": [
+  [
+   395,
+   346,
+   936,
+   470,
+   "LACOSTE",
+   1.0
+  ],
+  [
+   1388,
+   685,
+   1441,
+   708,
+   "Parring|",
+   0.2
+  ],
+  [
+   428,
+   698,
+   471,
+   725,
+   "119",
+   0.98
+  ],
+  [
+   1265,
+   808,
+   1315,
+   838,
+   "503",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

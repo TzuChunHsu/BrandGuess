@@ -1,0 +1,38 @@
+{
+ "key": "qingxin-n2",
+ "id": "qingxin",
+ "rg": "tw",
+ "title": "File:Ching-Shin Fu-Chuan Nangang Store 20190216.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ching-Shin_Fu-Chuan_Nangang_Store_20190216.jpg",
+ "boxes": [
+  [
+   566,
+   176,
+   995,
+   331,
+   "清心福全",
+   0.96
+  ],
+  [
+   1101,
+   275,
+   1215,
+   308,
+   "南港店 F78",
+   0.82
+  ],
+  [
+   681,
+   755,
+   738,
+   778,
+   "thetri",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

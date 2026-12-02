@@ -1,0 +1,54 @@
+{
+ "key": "kebuke-n2",
+ "id": "kebuke",
+ "rg": "tw",
+ "title": "File:Kebuke Tea Keelung Xiao 1st Store and Chunghwa Telecom JY-5012 20240101.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kebuke_Tea_Keelung_Xiao_1st_Store_and_Chunghwa_Telecom_JY-5012_20240101.jpg",
+ "boxes": [
+  [
+   453,
+   115,
+   758,
+   196,
+   "瓜EBUKE",
+   0.74
+  ],
+  [
+   0,
+   640,
+   43,
+   690,
+   "銃",
+   0.97
+  ],
+  [
+   453,
+   646,
+   753,
+   726,
+   "KEBUKE",
+   1.0
+  ],
+  [
+   1005,
+   646,
+   1446,
+   738,
+   "可不可熟成紅茶",
+   0.87
+  ],
+  [
+   498,
+   800,
+   556,
+   829,
+   "CoriD",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

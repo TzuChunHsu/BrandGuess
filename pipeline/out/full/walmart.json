@@ -3,19 +3,20 @@
  "id": "walmart",
  "rg": "us",
  "title": "File:Walmart store exterior 5266815680.jpg",
- "w": 960,
- "h": 721,
+ "w": 1600,
+ "h": 1202,
  "artist": "Walmart Corporate from Bentonville, USA",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_store_exterior_5266815680.jpg",
  "boxes": [
   [
-   277,
-   152,
-   718,
-   325,
+   462,
+   253,
+   1197,
+   542,
    "Walmart",
    1.0
   ]
- ]
+ ],
+ "hires": 1
 }

@@ -1,0 +1,46 @@
+{
+ "key": "mos-n2",
+ "id": "mos",
+ "rg": "tw",
+ "title": "File:Mos Burger Zhonghua Store 20231022.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mos_Burger_Zhonghua_Store_20231022.jpg",
+ "boxes": [
+  [
+   616,
+   673,
+   666,
+   716,
+   "乙",
+   0.51
+  ],
+  [
+   750,
+   700,
+   916,
+   740,
+   "門市儲備幹部",
+   0.98
+  ],
+  [
+   563,
+   713,
+   686,
+   763,
+   "募集申",
+   0.56
+  ],
+  [
+   781,
+   735,
+   885,
+   755,
+   "1111533 0003",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

@@ -3,35 +3,36 @@
  "id": "711",
  "rg": "us",
  "title": "File:7-Eleven store (West Los Angeles) Sept. 2024.JPG",
- "w": 960,
- "h": 570,
+ "w": 1600,
+ "h": 949,
  "artist": "Alexis Doine",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_store_(West_Los_Angeles)_Sept._2024.JPG",
  "boxes": [
   [
-   457,
-   197,
-   495,
-   209,
+   762,
+   328,
+   825,
+   348,
    "EleVen",
    0.16
   ],
   [
-   561,
-   303,
-   597,
-   317,
+   935,
+   505,
+   995,
+   528,
    "[0834",
    0.62
   ],
   [
-   473,
-   319,
-   497,
-   333,
+   788,
+   532,
+   828,
+   555,
    "3*8",
    0.36
   ]
- ]
+ ],
+ "hires": 1
 }

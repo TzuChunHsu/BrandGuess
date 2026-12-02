@@ -1,0 +1,30 @@
+{
+ "key": "safeway-us-n2",
+ "id": "safeway",
+ "rg": "us",
+ "title": "File:Safeway - Thayer Ave 01.jpg",
+ "w": 1600,
+ "h": 1026,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Safeway_-_Thayer_Ave_01.jpg",
+ "boxes": [
+  [
+   465,
+   396,
+   678,
+   476,
+   "SAFEWAY",
+   1.0
+  ],
+  [
+   1088,
+   395,
+   1260,
+   443,
+   "PHARMACY",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

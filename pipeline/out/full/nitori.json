@@ -3,35 +3,36 @@
  "id": "nitori",
  "rg": "tw",
  "title": "File:GD 廣東 Guangdong 東莞 Dongguan 民盈 國貿城 DC Mall shop 宜得利家居 Nitori Household n Furniture Store December 2024 R12S 02.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "TaiZiThee 832",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E6%9D%B1%E8%8E%9E_Dongguan_%E6%B0%91%E7%9B%88_%E5%9C%8B%E8%B2%BF%E5%9F%8E_DC_Mall_shop_%E5%AE%9C%E5%BE%97%E5%88%A9%E5%AE%B6%E5%B1%85_Nitori_Household_n_Furniture_Store_December_2024_R12S_02.jpg",
  "boxes": [
   [
-   30,
-   118,
-   960,
-   257,
+   50,
+   197,
+   1600,
+   428,
    "NITORI宜得利家居",
    0.65
   ],
   [
-   745,
-   669,
-   863,
-   693,
+   1242,
+   1115,
+   1438,
+   1155,
    "2024.12.13",
    0.66
   ],
   [
-   870,
-   670,
-   932,
-   694,
+   1450,
+   1117,
+   1553,
+   1157,
    "15:06",
    0.99
   ]
- ]
+ ],
+ "hires": 1
 }

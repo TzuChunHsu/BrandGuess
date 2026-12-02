@@ -1,0 +1,70 @@
+{
+ "key": "krispy-us-n2",
+ "id": "krispy",
+ "rg": "us",
+ "title": "File:Krispy Kreme Ponce de leon atlanta ga.jpg",
+ "w": 1600,
+ "h": 1064,
+ "artist": "CharlieCLC",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Ponce_de_leon_atlanta_ga.jpg",
+ "boxes": [
+  [
+   1050,
+   146,
+   1185,
+   241,
+   "KK",
+   0.91
+  ],
+  [
+   835,
+   258,
+   1421,
+   413,
+   "Huspykeme",
+   0.49
+  ],
+  [
+   706,
+   436,
+   1576,
+   596,
+   "doughNus",
+   0.27
+  ],
+  [
+   1095,
+   665,
+   1161,
+   688,
+   "SECohd",
+   0.29
+  ],
+  [
+   1091,
+   688,
+   1165,
+   711,
+   "GLAZEd",
+   0.34
+  ],
+  [
+   1168,
+   708,
+   1208,
+   731,
+   "OF F",
+   0.8
+  ],
+  [
+   291,
+   748,
+   443,
+   793,
+   "hupylemes",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

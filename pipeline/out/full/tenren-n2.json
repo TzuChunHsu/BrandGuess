@@ -1,0 +1,62 @@
+{
+ "key": "tenren-n2",
+ "id": "tenren",
+ "rg": "tw",
+ "title": "File:Zhongxiao Store, Ten Ren's Tea 20080730.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Zhongxiao_Store,_Ten_Ren%27s_Tea_20080730.jpg",
+ "boxes": [
+  [
+   451,
+   341,
+   675,
+   451,
+   "天仁",
+   0.94
+  ],
+  [
+   813,
+   300,
+   1118,
+   451,
+   "茗茶",
+   0.99
+  ],
+  [
+   1148,
+   358,
+   1428,
+   418,
+   "CeRens TEA",
+   0.44
+  ],
+  [
+   1053,
+   840,
+   1156,
+   886,
+   "天1二",
+   0.24
+  ],
+  [
+   1198,
+   841,
+   1320,
+   903,
+   "茗茶",
+   1.0
+  ],
+  [
+   24,
+   295,
+   259,
+   459,
+   "茗茶",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

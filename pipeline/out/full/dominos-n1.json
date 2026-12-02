@@ -1,0 +1,30 @@
+{
+ "key": "dominos-n1",
+ "id": "dominos",
+ "rg": "tw",
+ "title": "File:Domino's Pizza Longjian Store 20150901.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Domino%27s_Pizza_Longjian_Store_20150901.jpg",
+ "boxes": [
+  [
+   615,
+   481,
+   968,
+   585,
+   "Domino's",
+   0.97
+  ],
+  [
+   492,
+   478,
+   597,
+   591,
+   "達美樂",
+   0.9
+  ]
+ ],
+ "src": "commons"
+}

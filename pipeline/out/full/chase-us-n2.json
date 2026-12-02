@@ -1,0 +1,30 @@
+{
+ "key": "chase-us-n2",
+ "id": "chase",
+ "rg": "us",
+ "title": "File:Chase Bank, Montrose Boulevard, Houston.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chase_Bank,_Montrose_Boulevard,_Houston.jpg",
+ "boxes": [
+  [
+   671,
+   341,
+   898,
+   405,
+   "CHASE",
+   1.0
+  ],
+  [
+   1238,
+   568,
+   1311,
+   588,
+   "SAVINGS",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

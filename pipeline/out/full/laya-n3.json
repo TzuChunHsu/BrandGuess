@@ -1,0 +1,62 @@
+{
+ "key": "laya-n3",
+ "id": "laya",
+ "rg": "tw",
+ "title": "File:Xizhi Zhongxiao Store, Laya Burger 20220507.jpg",
+ "w": 1600,
+ "h": 1063,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xizhi_Zhongxiao_Store,_Laya_Burger_20220507.jpg",
+ "boxes": [
+  [
+   65,
+   221,
+   171,
+   288,
+   "LM",
+   0.22
+  ],
+  [
+   321,
+   205,
+   790,
+   350,
+   "拉亞漢堡",
+   0.92
+  ],
+  [
+   521,
+   465,
+   708,
+   495,
+   "T BUaGHR",
+   0.18
+  ],
+  [
+   661,
+   521,
+   705,
+   541,
+   "had",
+   0.24
+  ],
+  [
+   1296,
+   578,
+   1418,
+   613,
+   "Handmade",
+   1.0
+  ],
+  [
+   56,
+   261,
+   174,
+   323,
+   "BURCER",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

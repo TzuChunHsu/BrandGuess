@@ -1,0 +1,22 @@
+{
+ "key": "ichiran-n1",
+ "id": "ichiran",
+ "rg": "tw",
+ "title": "File:Ichiran Main Building.JPG",
+ "w": 1600,
+ "h": 1228,
+ "artist": "Jkr2255",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ichiran_Main_Building.JPG",
+ "boxes": [
+  [
+   451,
+   771,
+   608,
+   838,
+   "23-x",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

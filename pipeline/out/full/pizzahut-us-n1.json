@@ -1,0 +1,22 @@
+{
+ "key": "pizzahut-us-n1",
+ "id": "pizzahut",
+ "rg": "us",
+ "title": "File:7-Eleven Pizza Hut Fairland MD 2024-06-19 08-50-01.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Pizza_Hut_Fairland_MD_2024-06-19_08-50-01.jpg",
+ "boxes": [
+  [
+   873,
+   413,
+   1066,
+   466,
+   "Piza-Hut",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

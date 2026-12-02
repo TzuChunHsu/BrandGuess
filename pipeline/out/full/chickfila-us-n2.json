@@ -1,0 +1,38 @@
+{
+ "key": "chickfila-us-n2",
+ "id": "chickfila",
+ "rg": "us",
+ "title": "File:Restaurant Chick-Fil-A in Sugar House SLC.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Saalebaer",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Restaurant_Chick-Fil-A_in_Sugar_House_SLC.JPG",
+ "boxes": [
+  [
+   771,
+   380,
+   1140,
+   446,
+   "ORIGINAL CHICKEN_",
+   0.62
+  ],
+  [
+   280,
+   386,
+   453,
+   510,
+   "6",
+   0.56
+  ],
+  [
+   702,
+   400,
+   780,
+   451,
+   "THE",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "tenren-n1",
+ "id": "tenren",
+ "rg": "tw",
+ "title": "File:Ten Ren's Tea Culture Building 20101104.jpg",
+ "w": 1536,
+ "h": 2048,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ten_Ren%27s_Tea_Culture_Building_20101104.jpg",
+ "boxes": [
+  [
+   1025,
+   1150,
+   1176,
+   1208,
+   "cha FOR TEA",
+   0.96
+  ],
+  [
+   737,
+   1451,
+   907,
+   1550,
+   "天1",
+   0.32
+  ],
+  [
+   984,
+   1460,
+   1147,
+   1556,
+   "茗茶",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

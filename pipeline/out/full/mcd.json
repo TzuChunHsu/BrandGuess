@@ -3,43 +3,44 @@
  "id": "mcd",
  "rg": "tw",
  "title": "File:SZ 深圳 Shenzhen 鹽田區 Yantian 大梅沙 Dameisha hotel restaurant 麥當勞餐廳 McDonald's February 2025 R12S 01.jpg",
- "w": 960,
- "h": 1280,
+ "w": 1600,
+ "h": 2133,
  "artist": "Shwim WIAIOP 226",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%B9%BD%E7%94%B0%E5%8D%80_Yantian_%E5%A4%A7%E6%A2%85%E6%B2%99_Dameisha_hotel_restaurant_%E9%BA%A5%E7%95%B6%E5%8B%9E%E9%A4%90%E5%BB%B3_McDonald%27s_February_2025_R12S_01.jpg",
  "boxes": [
   [
-   411,
-   779,
-   491,
-   797,
+   685,
+   1298,
+   818,
+   1328,
    "McDonald's",
    0.39
   ],
   [
-   586,
-   780,
-   682,
-   804,
+   977,
+   1300,
+   1137,
+   1340,
    "ilie fonald",
    0.18
   ],
   [
-   677,
-   1213,
-   921,
-   1250,
+   1128,
+   2022,
+   1535,
+   2083,
    "2025.02.27_13:21",
    0.74
   ],
   [
-   487,
-   340,
-   861,
-   596,
+   812,
+   567,
+   1435,
+   993,
    "d(",
    0.32
   ]
- ]
+ ],
+ "hires": 1
 }

@@ -1,0 +1,70 @@
+{
+ "key": "gamestop-us-n1",
+ "id": "gamestop",
+ "rg": "us",
+ "title": "File:GameStop store Ypsilanti.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Dwight Burdette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:GameStop_store_Ypsilanti.JPG",
+ "boxes": [
+  [
+   0,
+   20,
+   126,
+   113,
+   "TY",
+   0.34
+  ],
+  [
+   0,
+   110,
+   116,
+   200,
+   "LY",
+   0.86
+  ],
+  [
+   486,
+   68,
+   838,
+   255,
+   "Galiies",
+   0.75
+  ],
+  [
+   306,
+   700,
+   421,
+   733,
+   "HAL?",
+   0.32
+  ],
+  [
+   518,
+   705,
+   571,
+   725,
+   "\"1492-",
+   0.16
+  ],
+  [
+   518,
+   735,
+   568,
+   755,
+   "{2492",
+   0.16
+  ],
+  [
+   777,
+   90,
+   1065,
+   284,
+   "Stopp",
+   0.53
+  ]
+ ],
+ "src": "commons"
+}

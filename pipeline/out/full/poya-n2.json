@@ -1,0 +1,54 @@
+{
+ "key": "poya-n2",
+ "id": "poya",
+ "rg": "tw",
+ "title": "File:Xizhi Zhongxing Store, Poya Living Mart 20210206.jpg",
+ "w": 1600,
+ "h": 1063,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xizhi_Zhongxing_Store,_Poya_Living_Mart_20210206.jpg",
+ "boxes": [
+  [
+   1116,
+   530,
+   1206,
+   570,
+   "POYA",
+   0.62
+  ],
+  [
+   731,
+   695,
+   771,
+   718,
+   "195",
+   1.0
+  ],
+  [
+   554,
+   140,
+   759,
+   297,
+   "寶雅",
+   0.69
+  ],
+  [
+   332,
+   200,
+   586,
+   353,
+   "POYA",
+   0.24
+  ],
+  [
+   1186,
+   345,
+   1282,
+   393,
+   "汐止店",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

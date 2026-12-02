@@ -1,0 +1,110 @@
+{
+ "key": "misterdonut-n2",
+ "id": "misterdonut",
+ "rg": "tw",
+ "title": "File:Scene on Sanmin Rd. near Yizhong street, Taichung.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "H.T. Yu",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Scene_on_Sanmin_Rd._near_Yizhong_street,_Taichung.jpg",
+ "boxes": [
+  [
+   216,
+   0,
+   416,
+   306,
+   "骨",
+   0.33
+  ],
+  [
+   0,
+   1160,
+   53,
+   1210,
+   "UN",
+   1.0
+  ],
+  [
+   71,
+   1155,
+   343,
+   1246,
+   "文具批發",
+   0.62
+  ],
+  [
+   885,
+   1175,
+   1190,
+   1243,
+   "MiSter Dorut",
+   0.27
+  ],
+  [
+   56,
+   1303,
+   100,
+   1346,
+   "威",
+   0.93
+  ],
+  [
+   596,
+   1300,
+   906,
+   1515,
+   "3",
+   0.95
+  ],
+  [
+   -9,
+   347,
+   97,
+   424,
+   "K書",
+   0.97
+  ],
+  [
+   652,
+   296,
+   1295,
+   858,
+   "Ooiuut",
+   0.16
+  ],
+  [
+   163,
+   613,
+   349,
+   686,
+   "WiSter",
+   0.69
+  ],
+  [
+   163,
+   650,
+   344,
+   718,
+   "Dont",
+   0.45
+  ],
+  [
+   163,
+   701,
+   259,
+   756,
+   "0 20",
+   0.63
+  ],
+  [
+   1250,
+   1036,
+   1623,
+   1245,
+   "MiSte",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

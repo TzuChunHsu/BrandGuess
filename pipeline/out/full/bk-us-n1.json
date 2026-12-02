@@ -1,0 +1,30 @@
+{
+ "key": "bk-us-n1",
+ "id": "bk",
+ "rg": "us",
+ "title": "File:Happy World Fries We Share Friending Machine at Burger King.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Alexander Rea",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Happy_World_Fries_We_Share_Friending_Machine_at_Burger_King.jpg",
+ "boxes": [
+  [
+   701,
+   63,
+   1141,
+   338,
+   "(BURGER",
+   0.84
+  ],
+  [
+   694,
+   141,
+   1185,
+   468,
+   "KNNG",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

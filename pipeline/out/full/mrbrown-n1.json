@@ -1,0 +1,54 @@
+{
+ "key": "mrbrown-n1",
+ "id": "mrbrown",
+ "rg": "tw",
+ "title": "File:Mr. Brown Coffee 2nd Minsheng Store 20141012.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mr._Brown_Coffee_2nd_Minsheng_Store_20141012.jpg",
+ "boxes": [
+  [
+   258,
+   141,
+   521,
+   205,
+   "伯 朗 咖",
+   0.98
+  ],
+  [
+   538,
+   145,
+   615,
+   205,
+   "啡",
+   1.0
+  ],
+  [
+   1108,
+   148,
+   1168,
+   211,
+   "N",
+   0.57
+  ],
+  [
+   1186,
+   146,
+   1423,
+   213,
+   "BuFFHE",
+   0.3
+  ],
+  [
+   213,
+   370,
+   755,
+   441,
+   "金車:噶瑪蘭威土忌展售中心",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

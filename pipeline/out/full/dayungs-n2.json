@@ -1,0 +1,30 @@
+{
+ "key": "dayungs-n2",
+ "id": "dayungs",
+ "rg": "tw",
+ "title": "File:斗南 文元街 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%96%97%E5%8D%97_%E6%96%87%E5%85%83%E8%A1%97_-_panoramio.jpg",
+ "boxes": [
+  [
+   295,
+   571,
+   335,
+   605,
+   "佗",
+   0.62
+  ],
+  [
+   1045,
+   418,
+   1178,
+   508,
+   "大苑子",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

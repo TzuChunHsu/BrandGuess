@@ -1,0 +1,46 @@
+{
+ "key": "dennys-us-n1",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:Denny's restaurant in Niagara Falls, Ontario- panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Idawriter",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_restaurant_in_Niagara_Falls,_Ontario-_panoramio.jpg",
+ "boxes": [
+  [
+   263,
+   493,
+   490,
+   576,
+   "Dennys;",
+   0.42
+  ],
+  [
+   341,
+   561,
+   408,
+   585,
+   "Dinet",
+   0.66
+  ],
+  [
+   365,
+   625,
+   478,
+   658,
+   "Rerug",
+   0.35
+  ],
+  [
+   531,
+   628,
+   578,
+   655,
+   "99",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

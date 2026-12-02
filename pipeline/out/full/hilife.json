@@ -3,35 +3,36 @@
  "id": "hilife",
  "rg": "tw",
  "title": "File:Hi-Life Taipei Gangcheng Store 20140816.jpg",
- "w": 960,
- "h": 636,
+ "w": 1600,
+ "h": 1060,
  "artist": "玄史生",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Gangcheng_Store_20140816.jpg",
  "boxes": [
   [
-   327,
-   313,
-   365,
-   333,
+   545,
+   522,
+   608,
+   555,
    "Lirid",
    0.18
   ],
   [
-   544,
-   420,
-   598,
-   446,
+   907,
+   700,
+   997,
+   743,
    " Cafe",
    0.61
   ],
   [
-   433,
-   193,
-   509,
-   241,
+   722,
+   322,
+   848,
+   402,
    "Mule",
    0.2
   ]
- ]
+ ],
+ "hires": 1
 }

@@ -1,0 +1,62 @@
+{
+ "key": "starbucks-n4",
+ "id": "starbucks",
+ "rg": "tw",
+ "title": "File:STARBUCKS COFFEE WORLD FINANCE CENTER STORE, SHENZHEN.jpg",
+ "w": 1600,
+ "h": 941,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_WORLD_FINANCE_CENTER_STORE,_SHENZHEN.jpg",
+ "boxes": [
+  [
+   963,
+   0,
+   1090,
+   40,
+   "onsplant",
+   0.2
+  ],
+  [
+   831,
+   51,
+   901,
+   115,
+   "6",
+   0.78
+  ],
+  [
+   388,
+   158,
+   1215,
+   340,
+   "STARRBUCKSCo匪",
+   0.15
+  ],
+  [
+   596,
+   21,
+   771,
+   108,
+   "本座首層",
+   0.38
+  ],
+  [
+   895,
+   58,
+   1009,
+   138,
+   "8181",
+   1.0
+  ],
+  [
+   987,
+   75,
+   1104,
+   151,
+   "8899",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "mcd-us-n3",
+ "id": "mcd",
+ "rg": "us",
+ "title": "File:McDonald's Kirchheim 1.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Emilius123",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Kirchheim_1.jpg",
+ "boxes": [
+  [
+   570,
+   360,
+   960,
+   446,
+   "cDonalds",
+   0.91
+  ]
+ ],
+ "src": "commons"
+}

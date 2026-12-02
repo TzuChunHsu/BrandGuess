@@ -3,35 +3,36 @@
  "id": "usps",
  "rg": "us",
  "title": "File:United States Postal Service in Benicia 2022-04-17 1742 2.jpg",
- "w": 960,
- "h": 717,
+ "w": 1600,
+ "h": 1194,
  "artist": "Lhimec",
  "license": "CC0",
  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Service_in_Benicia_2022-04-17_1742_2.jpg",
  "boxes": [
   [
-   674,
-   294,
-   960,
-   338,
+   1123,
+   490,
+   1600,
+   563,
    "BENICIA CALIFORN",
    0.57
   ],
   [
-   24,
-   320,
-   360,
-   352,
+   40,
+   533,
+   600,
+   587,
    "UNITED STATES POST OFFICE",
    0.96
   ],
   [
-   493,
-   371,
-   551,
-   387,
+   822,
+   618,
+   918,
+   645,
    "290 EAST L",
    0.96
   ]
- ]
+ ],
+ "hires": 1
 }

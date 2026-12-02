@@ -1,0 +1,38 @@
+{
+ "key": "panera-us-n3",
+ "id": "panera",
+ "rg": "us",
+ "title": "File:Panera Bread.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Miosotis Jade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panera_Bread.jpg",
+ "boxes": [
+  [
+   415,
+   386,
+   733,
+   558,
+   "Panera=",
+   0.37
+  ],
+  [
+   593,
+   546,
+   748,
+   629,
+   "DRIVE",
+   0.69
+  ],
+  [
+   735,
+   575,
+   859,
+   644,
+   "THRU",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

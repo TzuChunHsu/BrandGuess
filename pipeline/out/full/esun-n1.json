@@ -1,0 +1,30 @@
+{
+ "key": "esun-n1",
+ "id": "esun",
+ "rg": "tw",
+ "title": "File:Penghu Branch, E.SUN Commercial Bank 03.jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "舟集 Boattoad",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Penghu_Branch,_E.SUN_Commercial_Bank_03.jpg",
+ "boxes": [
+  [
+   0,
+   540,
+   341,
+   660,
+   "玉山銀行",
+   1.0
+  ],
+  [
+   718,
+   541,
+   1050,
+   650,
+   "玉山 銀 行",
+   0.46
+  ]
+ ],
+ "src": "commons"
+}

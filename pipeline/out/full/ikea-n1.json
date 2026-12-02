@@ -1,0 +1,38 @@
+{
+ "key": "ikea-n1",
+ "id": "ikea",
+ "rg": "tw",
+ "title": "File:IKEA Hsinchuang Store 20240101.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Sean Young (@assanges)",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:IKEA_Hsinchuang_Store_20240101.jpg",
+ "boxes": [
+  [
+   353,
+   310,
+   593,
+   400,
+   "Home",
+   1.0
+  ],
+  [
+   588,
+   286,
+   1036,
+   426,
+   "furnishings",
+   1.0
+  ],
+  [
+   518,
+   568,
+   588,
+   595,
+   ":3,891",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

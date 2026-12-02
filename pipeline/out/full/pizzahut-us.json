@@ -3,27 +3,28 @@
  "id": "pizzahut",
  "rg": "us",
  "title": "File:Pizza Hut in Oklahoma City.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1201,
  "artist": "TheDoctorWho",
  "license": "CC BY-SA 4.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_in_Oklahoma_City.jpg",
  "boxes": [
   [
-   232,
-   270,
-   365,
-   312,
+   387,
+   450,
+   608,
+   520,
    "WingStreet}",
    0.53
   ],
   [
-   516,
-   229,
-   611,
-   297,
+   860,
+   382,
+   1018,
+   495,
    "Piza",
    0.15
   ]
- ]
+ ],
+ "hires": 1
 }

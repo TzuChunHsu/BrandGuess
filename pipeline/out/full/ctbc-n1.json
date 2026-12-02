@@ -1,0 +1,38 @@
+{
+ "key": "ctbc-n1",
+ "id": "ctbc",
+ "rg": "tw",
+ "title": "File:Night view of Chinatrust Commercial Bank Minsheng Branch.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Night_view_of_Chinatrust_Commercial_Bank_Minsheng_Branch.JPG",
+ "boxes": [
+  [
+   205,
+   393,
+   373,
+   456,
+   "hinatrust",
+   0.97
+  ],
+  [
+   588,
+   325,
+   1078,
+   476,
+   "中國 信 託",
+   0.62
+  ],
+  [
+   136,
+   663,
+   180,
+   676,
+   "1",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

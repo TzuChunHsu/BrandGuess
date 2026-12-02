@@ -1,0 +1,46 @@
+{
+ "key": "dollargeneral-us-n1",
+ "id": "dollargeneral",
+ "rg": "us",
+ "title": "File:Dollar General, Barstow.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "YosemiteYamper",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Barstow.jpg",
+ "boxes": [
+  [
+   840,
+   676,
+   903,
+   716,
+   "471",
+   1.0
+  ],
+  [
+   725,
+   831,
+   771,
+   861,
+   "EVEN",
+   0.99
+  ],
+  [
+   580,
+   411,
+   889,
+   536,
+   "DOLLAR",
+   1.0
+  ],
+  [
+   871,
+   458,
+   1151,
+   571,
+   "GENERAL",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

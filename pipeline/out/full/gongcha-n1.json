@@ -1,0 +1,62 @@
+{
+ "key": "gongcha-n1",
+ "id": "gongcha",
+ "rg": "tw",
+ "title": "File:Gong Cha 1.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Curlyrnd",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gong_Cha_1.jpg",
+ "boxes": [
+  [
+   446,
+   60,
+   496,
+   136,
+   "貞",
+   0.38
+  ],
+  [
+   513,
+   65,
+   1108,
+   233,
+   "GONG CHA",
+   0.74
+  ],
+  [
+   1428,
+   578,
+   1565,
+   608,
+   " Hiuir Toti",
+   0.16
+  ],
+  [
+   545,
+   625,
+   685,
+   651,
+   "EUBBLE WAFFLE",
+   0.21
+  ],
+  [
+   223,
+   656,
+   306,
+   670,
+   "1",
+   0.16
+  ],
+  [
+   855,
+   651,
+   915,
+   675,
+   "JELL`",
+   0.62
+  ]
+ ],
+ "src": "commons"
+}

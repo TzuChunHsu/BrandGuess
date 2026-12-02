@@ -1,0 +1,38 @@
+{
+ "key": "uniqlo-n2",
+ "id": "uniqlo",
+ "rg": "tw",
+ "title": "File:A UNIQLO STORE IN IN COCO PARK, SHENZHEN.jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Dinkun Chen",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_UNIQLO_STORE_IN_IN_COCO_PARK,_SHENZHEN.jpg",
+ "boxes": [
+  [
+   1380,
+   371,
+   1545,
+   478,
+   "UNI",
+   0.99
+  ],
+  [
+   566,
+   733,
+   603,
+   746,
+   "_!;11:",
+   0.18
+  ],
+  [
+   1387,
+   446,
+   1554,
+   552,
+   "QL0",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

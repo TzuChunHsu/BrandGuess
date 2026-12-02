@@ -1,0 +1,22 @@
+{
+ "key": "homedepot-us-n2",
+ "id": "homedepot",
+ "rg": "us",
+ "title": "File:The Home Depot Home Improvement Store in Ontario, Oregon.jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_Home_Improvement_Store_in_Ontario,_Oregon.jpg",
+ "boxes": [
+  [
+   340,
+   301,
+   1313,
+   481,
+   "THE HOME DEPOT",
+   0.7
+  ]
+ ],
+ "src": "commons"
+}

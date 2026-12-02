@@ -3,51 +3,52 @@
  "id": "tacobell",
  "rg": "us",
  "title": "File:New Taco Bell Miami (27866610076).jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Phillip Pessar from Miami, USA",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:New_Taco_Bell_Miami_(27866610076).jpg",
  "boxes": [
   [
-   61,
-   342,
-   246,
-   383,
+   102,
+   570,
+   410,
+   638,
    "JACO DELL",
    0.41
   ],
   [
-   227,
-   427,
-   249,
-   441,
+   378,
+   712,
+   415,
+   735,
    "AR",
    0.96
   ],
   [
    0,
-   424,
-   26,
-   460,
+   707,
+   43,
+   767,
    "8",
    0.68
   ],
   [
-   693,
-   324,
-   796,
-   374,
+   1155,
+   540,
+   1327,
+   623,
    "#co",
    0.26
   ],
   [
-   -16,
-   426,
-   68,
-   508,
+   -27,
+   710,
+   113,
+   847,
    "GRAND",
    0.78
   ]
- ]
+ ],
+ "hires": 1
 }

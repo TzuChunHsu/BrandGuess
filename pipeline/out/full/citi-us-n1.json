@@ -1,0 +1,22 @@
+{
+ "key": "citi-us-n1",
+ "id": "citi",
+ "rg": "us",
+ "title": "File:Citibank, Koreatown (6351960009).jpg",
+ "w": 1600,
+ "h": 1063,
+ "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Citibank,_Koreatown_(6351960009).jpg",
+ "boxes": [
+  [
+   690,
+   345,
+   823,
+   418,
+   "Ieeg",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

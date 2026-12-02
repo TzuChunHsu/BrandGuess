@@ -1,0 +1,30 @@
+{
+ "key": "gogoro-n1",
+ "id": "gogoro",
+ "rg": "tw",
+ "title": "File:Gogoro NTNU Heping Store April 2026.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "4300streetcar",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gogoro_NTNU_Heping_Store_April_2026.jpg",
+ "boxes": [
+  [
+   641,
+   230,
+   1088,
+   413,
+   "9090(0",
+   0.41
+  ],
+  [
+   413,
+   513,
+   523,
+   566,
+   "T",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

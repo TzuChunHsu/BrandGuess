@@ -1,0 +1,102 @@
+{
+ "key": "fedex-us-n2",
+ "id": "fedex",
+ "rg": "us",
+ "title": "File:FedEx Office Print and Ship Center - Store in Washington DC - The Ross Center.jpg",
+ "w": 1600,
+ "h": 1114,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FedEx_Office_Print_and_Ship_Center_-_Store_in_Washington_DC_-_The_Ross_Center.jpg",
+ "boxes": [
+  [
+   383,
+   253,
+   803,
+   346,
+   "FedEzOffice",
+   0.83
+  ],
+  [
+   356,
+   460,
+   443,
+   506,
+   "@PENE",
+   0.33
+  ],
+  [
+   1385,
+   478,
+   1555,
+   511,
+   "COPY & PRINT",
+   0.67
+  ],
+  [
+   1383,
+   520,
+   1540,
+   560,
+   "PACK & SHIP",
+   0.87
+  ],
+  [
+   488,
+   535,
+   551,
+   601,
+   "s",
+   0.6
+  ],
+  [
+   708,
+   558,
+   751,
+   581,
+   "Fed",
+   0.62
+  ],
+  [
+   768,
+   555,
+   831,
+   581,
+   "Office",
+   1.0
+  ],
+  [
+   1383,
+   566,
+   1600,
+   606,
+   "SIGNS & BANNERS",
+   1.0
+  ],
+  [
+   1383,
+   610,
+   1586,
+   650,
+   "~OFFICE SUPPLIES",
+   0.68
+  ],
+  [
+   1388,
+   661,
+   1541,
+   695,
+   "DIRECT MAIL",
+   0.98
+  ],
+  [
+   1378,
+   725,
+   1600,
+   798,
+   "Now Hiring",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

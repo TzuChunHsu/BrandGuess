@@ -1,0 +1,62 @@
+{
+ "key": "papajohns-us-n2",
+ "id": "papajohns",
+ "rg": "us",
+ "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 02.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Papa_John%27s_pizza_restaurant_in_Asheville,_North_Carolina_02.jpg",
+ "boxes": [
+  [
+   581,
+   278,
+   685,
+   311,
+   "iPIzZA}",
+   0.21
+  ],
+  [
+   608,
+   308,
+   808,
+   415,
+   "JomD",
+   0.29
+  ],
+  [
+   998,
+   621,
+   1058,
+   655,
+   "1833",
+   0.74
+  ],
+  [
+   975,
+   645,
+   1093,
+   685,
+   "[Suite180 ",
+   0.31
+  ],
+  [
+   1498,
+   671,
+   1558,
+   698,
+   "{99",
+   0.35
+  ],
+  [
+   460,
+   311,
+   626,
+   430,
+   "@APA",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

@@ -3,27 +3,28 @@
  "id": "barnesnoble",
  "rg": "us",
  "title": "File:Barnes & Noble (14370252093).jpg",
- "w": 960,
- "h": 717,
+ "w": 1600,
+ "h": 1195,
  "artist": "Mike Mozart from Funny YouTube, USA",
  "license": "CC BY 2.0",
  "desc": "https://commons.wikimedia.org/wiki/File:Barnes_%26_Noble_(14370252093).jpg",
  "boxes": [
   [
-   271,
-   297,
-   640,
-   388,
+   452,
+   495,
+   1067,
+   647,
    "Bookselleng",
    0.52
   ],
   [
-   645,
-   543,
-   683,
-   561,
+   1075,
+   905,
+   1138,
+   935,
    "Cale",
    0.88
   ]
- ]
+ ],
+ "hires": 1
 }

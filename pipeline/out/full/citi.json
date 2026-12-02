@@ -3,67 +3,68 @@
  "id": "citi",
  "rg": "us",
  "title": "File:HK Central Pedder Street Wheelock House Citibank.JPG",
- "w": 960,
- "h": 720,
+ "w": 1280,
+ "h": 960,
  "artist": "No machine-readable author provided. Monikazhen assumed (based on copyright claims).",
  "license": "CC BY-SA 2.5",
  "desc": "https://commons.wikimedia.org/wiki/File:HK_Central_Pedder_Street_Wheelock_House_Citibank.JPG",
  "boxes": [
   [
-   568,
-   41,
-   923,
-   177,
+   757,
+   55,
+   1231,
+   236,
    "citibank",
    0.87
   ],
   [
-   791,
-   273,
-   833,
-   287,
+   1055,
+   364,
+   1111,
+   383,
    "Me",
    0.65
   ],
   [
-   611,
-   687,
-   678,
-   720,
+   815,
+   916,
+   904,
+   960,
    "53",
    0.18
   ],
   [
-   200,
-   343,
-   258,
-   366,
+   267,
+   457,
+   344,
+   488,
    "Vezux Acad C",
    0.3
   ],
   [
-   250,
-   349,
-   288,
-   370,
+   333,
+   465,
+   384,
+   493,
    "Central",
    0.68
   ],
   [
-   601,
-   384,
-   643,
-   408,
+   801,
+   512,
+   857,
+   544,
    "'Atwt",
    0.52
   ],
   [
-   121,
-   590,
-   192,
-   631,
+   161,
+   787,
+   256,
+   841,
    "E4",
    0.21
   ]
- ]
+ ],
+ "hires": 1
 }

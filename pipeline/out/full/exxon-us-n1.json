@@ -1,0 +1,38 @@
+{
+ "key": "exxon-us-n1",
+ "id": "exxon",
+ "rg": "us",
+ "title": "File:Common Cents convenience store and Exxon gas station in Gillette, Wyoming.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mr. Satterly",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Common_Cents_convenience_store_and_Exxon_gas_station_in_Gillette,_Wyoming.jpg",
+ "boxes": [
+  [
+   438,
+   103,
+   673,
+   236,
+   "EXOM",
+   0.53
+  ],
+  [
+   445,
+   418,
+   505,
+   441,
+   "Synergy",
+   0.59
+  ],
+  [
+   621,
+   388,
+   915,
+   455,
+   "Comon Cents",
+   0.89
+  ]
+ ],
+ "src": "commons"
+}

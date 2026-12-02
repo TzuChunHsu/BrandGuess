@@ -1,0 +1,38 @@
+{
+ "key": "cathay-n2",
+ "id": "cathay",
+ "rg": "tw",
+ "title": "File:Duxing Branch, Cathay United Bank 20170819.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Duxing_Branch,_Cathay_United_Bank_20170819.jpg",
+ "boxes": [
+  [
+   826,
+   296,
+   1151,
+   365,
+   "國泰世華銀行",
+   0.99
+  ],
+  [
+   1343,
+   313,
+   1518,
+   341,
+   "Cathay United Bank",
+   0.71
+  ],
+  [
+   123,
+   320,
+   373,
+   370,
+   "國秦世華銀行",
+   0.91
+  ]
+ ],
+ "src": "commons"
+}

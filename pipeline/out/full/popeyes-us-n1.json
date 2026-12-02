@@ -1,0 +1,118 @@
+{
+ "key": "popeyes-us-n1",
+ "id": "popeyes",
+ "rg": "us",
+ "title": "File:Popeyes Louisiana Kitchen (51195358373).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Popeyes_Louisiana_Kitchen_(51195358373).jpg",
+ "boxes": [
+  [
+   580,
+   223,
+   1066,
+   368,
+   "Popeves",
+   0.57
+  ],
+  [
+   611,
+   360,
+   1020,
+   400,
+   "LOUISIANA KITCHEN",
+   0.99
+  ],
+  [
+   905,
+   668,
+   948,
+   691,
+   "Cjun",
+   0.89
+  ],
+  [
+   511,
+   685,
+   565,
+   708,
+   "Ordci",
+   0.51
+  ],
+  [
+   1026,
+   670,
+   1083,
+   710,
+   "510",
+   0.76
+  ],
+  [
+   1081,
+   688,
+   1161,
+   708,
+   "Tondcrs Mical",
+   0.28
+  ],
+  [
+   1208,
+   685,
+   1341,
+   711,
+   "The Sandwich",
+   1.0
+  ],
+  [
+   500,
+   700,
+   578,
+   730,
+   "Delivery ",
+   0.56
+  ],
+  [
+   510,
+   723,
+   563,
+   736,
+   "Omout",
+   0.19
+  ],
+  [
+   870,
+   683,
+   990,
+   736,
+   "Saodwdieh",
+   0.29
+  ],
+  [
+   515,
+   738,
+   561,
+   761,
+   "Appl",
+   0.78
+  ],
+  [
+   703,
+   840,
+   756,
+   896,
+   "E",
+   0.4
+  ],
+  [
+   708,
+   885,
+   751,
+   918,
+   "pasi;",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

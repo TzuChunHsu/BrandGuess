@@ -3,35 +3,36 @@
  "id": "kfc",
  "rg": "tw",
  "title": "File:KFC Sanchong Sanhe 20130615.jpg",
- "w": 960,
- "h": 720,
+ "w": 1600,
+ "h": 1200,
  "artist": "Solomon203",
  "license": "CC BY-SA 3.0",
  "desc": "https://commons.wikimedia.org/wiki/File:KFC_Sanchong_Sanhe_20130615.jpg",
  "boxes": [
   [
-   74,
-   210,
-   92,
-   277,
+   123,
+   350,
+   153,
+   462,
    "3",
    0.26
   ],
   [
-   440,
-   199,
-   589,
-   268,
+   733,
+   332,
+   982,
+   447,
    "肯德基",
    0.91
   ],
   [
-   455,
-   527,
-   569,
-   571,
+   758,
+   878,
+   948,
+   952,
    "KFC",
    0.95
   ]
- ]
+ ],
+ "hires": 1
 }
