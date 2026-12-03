@@ -1,74 +1,436 @@
 [
  {
-  "title": "File:Kuala Terengganu - 7-Eleven store on Jalan Sultan Zainal Abidin - May 2024.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kuala_Terengganu_-_7-Eleven_store_on_Jalan_Sultan_Zainal_Abidin_-_May_2024.jpg/330px-Kuala_Terengganu_-_7-Eleven_store_on_Jalan_Sultan_Zainal_Abidin_-_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5762,
-  "h": 3841,
-  "mime": "image/jpeg",
-  "artist": "Dominic Nelson",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Kuala_Terengganu_-_7-Eleven_store_on_Jalan_Sultan_Zainal_Abidin_-_May_2024.jpg",
-  "date": "2024-05-19 09:09:24",
+  "title": "File:7-Eleven Store in southwest Eugene, Oregon (52527810845).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/7-Eleven_Store_in_southwest_Eugene%2C_Oregon_%2852527810845%29.jpg/960px-7-Eleven_Store_in_southwest_Eugene%2C_Oregon_%2852527810845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3937,
+  "h": 2584,
+  "artist": "Rick Obst",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Store_in_southwest_Eugene,_Oregon_(52527810845).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.345,
+    0.285,
+    0.425,
+    0.357,
+    "4193",
+    0.45,
+    0
+   ],
+   [
+    0.446,
+    0.312,
+    0.517,
+    0.366,
+    "ELEVEn",
+    0.82,
+    1.0
+   ],
+   [
+    0.344,
+    0.349,
+    0.425,
+    0.431,
+    "5 793",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.054,
+  "score": 19.4,
   "i": 0
  },
  {
-  "title": "File:7-Eleven Store at 1810 N Cahuenga Blvd, Los Angeles 20110807 1.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/7-Eleven_Store_at_1810_N_Cahuenga_Blvd%2C_Los_Angeles_20110807_1.jpg/330px-7-Eleven_Store_at_1810_N_Cahuenga_Blvd%2C_Los_Angeles_20110807_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4555,
-  "h": 2562,
-  "mime": "image/jpeg",
-  "artist": "DXR",
+  "title": "File:HK Central night 雲咸街 Wyndham Street shop 7-11 newspaper stand name display March 2016 DSC.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/HK_Central_night_%E9%9B%B2%E5%92%B8%E8%A1%97_Wyndham_Street_shop_7-11_newspaper_stand_name_display_March_2016_DSC.JPG/960px-HK_Central_night_%E9%9B%B2%E5%92%B8%E8%A1%97_Wyndham_Street_shop_7-11_newspaper_stand_name_display_March_2016_DSC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2736,
+  "h": 3648,
+  "artist": "Ahardeefortm",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Store_at_1810_N_Cahuenga_Blvd,_Los_Angeles_20110807_1.jpg",
-  "date": "2011-08-07 10:11:18",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_Central_night_%E9%9B%B2%E5%92%B8%E8%A1%97_Wyndham_Street_shop_7-11_newspaper_stand_name_display_March_2016_DSC.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.217,
+    0.059,
+    0.554,
+    0.122,
+    "InternationalAet _lorke",
+    0.32,
+    0
+   ],
+   [
+    0.285,
+    0.159,
+    0.349,
+    0.199,
+    "THE",
+    0.94,
+    0
+   ],
+   [
+    0.219,
+    0.245,
+    0.64,
+    0.298,
+    "InternationalAct llorkeimes",
+    0.33,
+    0
+   ],
+   [
+    0.231,
+    0.388,
+    0.293,
+    0.402,
+    "Giman Tent",
+    0.31,
+    0
+   ],
+   [
+    0.246,
+    0.338,
+    0.604,
+    0.402,
+    "FINANCLII TMES",
+    0.27,
+    0
+   ],
+   [
+    0.219,
+    0.427,
+    0.636,
+    0.472,
+    "IntcrnationalANew Wlork Cimcs",
+    0.62,
+    0
+   ],
+   [
+    0.233,
+    0.558,
+    0.556,
+    0.59,
+    "IntcrnationalAcw Lork",
+    0.63,
+    0
+   ],
+   [
+    0.212,
+    0.609,
+    0.629,
+    0.649,
+    "Zntcrnational -ANew Wlork Cimcs",
+    0.22,
+    0
+   ],
+   [
+    0.346,
+    0.732,
+    0.396,
+    0.747,
+    "WSA",
+    0.58,
+    0
+   ],
+   [
+    0.349,
+    0.743,
+    0.429,
+    0.761,
+    "{ODAY",
+    0.47,
+    0
+   ],
+   [
+    0.346,
+    0.757,
+    0.462,
+    0.776,
+    "NEEKEND",
+    0.95,
+    0
+   ],
+   [
+    0.206,
+    0.786,
+    0.626,
+    0.827,
+    "ZntcrnationalAcw Wlork Cimcs",
+    0.43,
+    0
+   ],
+   [
+    0.508,
+    0.86,
+    0.544,
+    0.869,
+    "SAt",
+    0.26,
+    0
+   ],
+   [
+    0.586,
+    0.844,
+    0.731,
+    0.871,
+    "ICt L TIONI",
+    0.3,
+    0
+   ],
+   [
+    0.586,
+    0.858,
+    0.729,
+    0.888,
+    "WTFLOOR",
+    0.66,
+    0
+   ],
+   [
+    0.871,
+    0.909,
+    0.899,
+    0.936,
+    "$",
+    0.87,
+    0
+   ],
+   [
+    0.532,
+    0.079,
+    0.639,
+    0.126,
+    "Cimcs",
+    0.81,
+    0
+   ],
+   [
+    0.499,
+    0.183,
+    0.615,
+    0.232,
+    "JQURNAL",
+    0.58,
+    0
+   ],
+   [
+    0.726,
+    0.52,
+    0.767,
+    0.617,
+    "1",
+    0.38,
+    0
+   ],
+   [
+    0.546,
+    0.562,
+    0.644,
+    0.597,
+    "Cimcs ",
+    0.68,
+    0
+   ],
+   [
+    0.746,
+    0.859,
+    0.885,
+    0.931,
+    "77 vh =",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 1
  },
  {
-  "title": "File:7-ELEVEN STORE IN CHINA.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/7-ELEVEN_STORE_IN_CHINA.jpg/330px-7-ELEVEN_STORE_IN_CHINA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7516,
-  "h": 4574,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:7-Eleven gas station, Germantown, Maryland, June 2016.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/7-Eleven_gas_station%2C_Germantown%2C_Maryland%2C_June_2016.jpg/960px-7-Eleven_gas_station%2C_Germantown%2C_Maryland%2C_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "Illegitimate Barrister",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_STORE_IN_CHINA.jpg",
-  "date": "Taken on 13 July 202",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_gas_station,_Germantown,_Maryland,_June_2016.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 2
  },
  {
-  "title": "File:7-ELEVEN STORE IN CHINA (3).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/7-ELEVEN_STORE_IN_CHINA_%283%29.jpg/330px-7-ELEVEN_STORE_IN_CHINA_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5557,
-  "h": 4163,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_STORE_IN_CHINA_(3).jpg",
-  "date": "2023-06-23 14:01:27",
+  "title": "File:Kwik-e-mart-7-11.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Kwik-e-mart-7-11.jpg/960px-Kwik-e-mart-7-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1143,
+  "h": 698,
+  "artist": "SchmuckyTheCat at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kwik-e-mart-7-11.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.103,
+    0.105,
+    0.147,
+    0.177,
+    "15'",
+    0.39,
+    0
+   ],
+   [
+    0.083,
+    0.168,
+    0.162,
+    0.236,
+    "MARI}",
+    0.43,
+    0
+   ],
+   [
+    0.688,
+    0.466,
+    0.738,
+    0.511,
+    "MRT",
+    0.54,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:7-ELEVEN STORE IN CHINA (2).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/7-ELEVEN_STORE_IN_CHINA_%282%29.jpg/330px-7-ELEVEN_STORE_IN_CHINA_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4338,
-  "h": 6542,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:7-Eleven - Georgia Avenue.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/7-Eleven_-_Georgia_Avenue.jpg/960px-7-Eleven_-_Georgia_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5456,
+  "h": 3507,
+  "artist": "Farragutful",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_STORE_IN_CHINA_(2).jpg",
-  "date": "2022-12-12 11:48:48",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_-_Georgia_Avenue.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:7-ELEVEN STORE IN CHINA (7).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/7-ELEVEN_STORE_IN_CHINA_%287%29.jpg/330px-7-ELEVEN_STORE_IN_CHINA_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8192,
-  "h": 5464,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_STORE_IN_CHINA_(7).jpg",
-  "date": "2024-06-12 14:48:33",
+  "title": "File:7-Eleven - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/7-Eleven_-_panoramio.jpg/960px-7-Eleven_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Idawriter",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:7-Eleven Beltsville MD 2026-01-20 13-32-53.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/7-Eleven_Beltsville_MD_2026-01-20_13-32-53.jpg/960px-7-Eleven_Beltsville_MD_2026-01-20_13-32-53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8085,
+  "h": 4547,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Beltsville_MD_2026-01-20_13-32-53.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:7-Eleven gas Beltsvillle MD 2026-01-20 13-32-26.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/7-Eleven_gas_Beltsvillle_MD_2026-01-20_13-32-26.jpg/960px-7-Eleven_gas_Beltsvillle_MD_2026-01-20_13-32-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7206,
+  "h": 4804,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_gas_Beltsvillle_MD_2026-01-20_13-32-26.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.407,
+    0.465,
+    0.443,
+    0.494,
+    "2g928",
+    0.32,
+    0
+   ],
+   [
+    0.41,
+    0.502,
+    0.443,
+    0.531,
+    "3651",
+    0.52,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:7-Eleven South San Gabriel, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/7-Eleven_South_San_Gabriel%2C_California.jpg/960px-7-Eleven_South_San_Gabriel%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2874,
+  "h": 2293,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_South_San_Gabriel,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.079,
+    0.364,
+    0.168,
+    0.437,
+    "l 4B",
+    0.2,
+    0
+   ],
+   [
+    0.074,
+    0.424,
+    0.169,
+    0.504,
+    "(34",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Exxon and 7-Eleven.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Exxon_and_7-Eleven.jpg/960px-Exxon_and_7-Eleven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5446,
+  "h": 3741,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Exxon_and_7-Eleven.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.2,
+    0.466,
+    0.286,
+    0.514,
+    "EXONE",
+    0.39,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]
