@@ -1,332 +1,528 @@
 [
  {
-  "title": "File:PetSmart Miracle Marketplace, November 2022.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/PetSmart_Miracle_Marketplace%2C_November_2022.jpg/960px-PetSmart_Miracle_Marketplace%2C_November_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Phillip Pessar",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Miracle_Marketplace,_November_2022.jpg",
+  "title": "File:Petsmart with Banfield - Hillsboro, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Petsmart_with_Banfield_-_Hillsboro%2C_Oregon.JPG/960px-Petsmart_with_Banfield_-_Hillsboro%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2987,
+  "h": 1776,
+  "artist": "M.O. Stevens",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_with_Banfield_-_Hillsboro,_Oregon.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.74,
-    0.474,
-    0.889,
-    0.531,
-    "PetsHotel",
-    1.0,
-    0
-   ],
-   [
-    0.304,
-    0.694,
-    0.357,
-    0.72,
-    "Pctketel",
-    0.25,
-    0
-   ],
-   [
-    0.332,
-    0.228,
-    0.641,
-    0.442,
-    "SMART",
-    0.76,
-    1.0
-   ]
-  ],
-  "mh": 0.214,
-  "score": 35.4,
-  "i": 0
- },
- {
-  "title": "File:PetSmart Manteca, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/PetSmart_Manteca%2C_California.jpg/960px-PetSmart_Manteca%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3841,
-  "h": 2603,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Manteca,_California.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.254,
-    0.207,
-    0.76,
-    0.404,
-    "PETSMART\"",
-    0.58,
-    1.0
-   ]
-  ],
-  "mh": 0.197,
-  "score": 33.7,
-  "i": 1
- },
- {
-  "title": "File:PetSmart Brentwood, Tennessee.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/PetSmart_Brentwood%2C_Tennessee.jpg/960px-PetSmart_Brentwood%2C_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Brentwood,_Tennessee.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.324,
-    0.329,
-    0.599,
-    0.497,
-    "SMART",
-    0.96,
-    1.0
-   ]
-  ],
-  "mh": 0.168,
-  "score": 30.799999999999997,
-  "i": 2
- },
- {
-  "title": "File:PetSmart (East Hartford, Connecticut) (51183749591).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/PetSmart_%28East_Hartford%2C_Connecticut%29_%2851183749591%29.jpg/960px-PetSmart_%28East_Hartford%2C_Connecticut%29_%2851183749591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_(East_Hartford,_Connecticut)_(51183749591).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.201,
-    0.4,
-    0.697,
-    0.563,
-    "BEISMART",
-    0.63,
-    0.75
-   ],
-   [
-    0.212,
-    0.535,
-    0.426,
-    0.602,
-    "PetshOteL",
-    0.23,
-    0
-   ]
-  ],
-  "mh": 0.163,
-  "score": 30.299999999999994,
-  "i": 3
- },
- {
-  "title": "File:PetSmart - November 2024 - Sarah Stierch.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/PetSmart_-_November_2024_-_Sarah_Stierch.jpg/960px-PetSmart_-_November_2024_-_Sarah_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5712,
-  "h": 4284,
-  "artist": "Missvain",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_-_November_2024_-_Sarah_Stierch.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.768,
-    0.241,
-    0.819,
-    0.28,
-    "1954",
-    0.98,
-    0
-   ],
-   [
-    0.326,
-    0.339,
-    0.424,
-    0.417,
-    "PEt",
-    0.32,
-    1.0
-   ],
-   [
-    0.402,
-    0.282,
-    0.606,
-    0.41,
-    "'SMART",
-    0.52,
-    1.0
-   ]
-  ],
-  "mh": 0.128,
-  "score": 26.8,
-  "i": 4
- },
- {
-  "title": "File:Petsmart (Hampshire Mall, Hadley, Massachusetts) (40704032863).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Petsmart_%28Hampshire_Mall%2C_Hadley%2C_Massachusetts%29_%2840704032863%29.jpg/960px-Petsmart_%28Hampshire_Mall%2C_Hadley%2C_Massachusetts%29_%2840704032863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_(Hampshire_Mall,_Hadley,_Massachusetts)_(40704032863).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.441,
-    0.413,
-    0.584,
-    0.565,
-    "FEU",
-    0.22,
-    0
-   ],
-   [
-    0.539,
-    0.448,
-    0.714,
-    0.576,
-    "SMART",
-    0.55,
-    1.0
-   ]
-  ],
-  "mh": 0.128,
-  "score": 26.799999999999997,
-  "i": 5
- },
- {
-  "title": "File:PetSmart (53782944140).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/PetSmart_%2853782944140%29.jpg/960px-PetSmart_%2853782944140%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Todd Van Hoosear",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_(53782944140).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.349,
-    0.143,
-    0.653,
-    0.254,
-    "PELSMART",
-    0.87,
+    0.121,
+    0.486,
+    0.467,
+    0.643,
+    "PEUSMART",
+    0.49,
     0.88
    ],
    [
-    0.007,
-    0.217,
-    0.194,
-    0.276,
-    "GKOONG",
-    0.22,
-    0
-   ]
-  ],
-  "mh": 0.111,
-  "score": 25.1,
-  "i": 6
- },
- {
-  "title": "File:Petsmart Orchard Center Calverton MD 2023-01-26 08-41-08.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Petsmart_Orchard_Center_Calverton_MD_2023-01-26_08-41-08.jpg/960px-Petsmart_Orchard_Center_Calverton_MD_2023-01-26_08-41-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7552,
-  "h": 4248,
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_Orchard_Center_Calverton_MD_2023-01-26_08-41-08.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.569,
-    0.447,
-    0.688,
-    0.536,
-    "YSMART'",
-    0.44,
-    0.71
-   ],
-   [
-    0.222,
-    0.523,
-    0.299,
-    0.573,
-    "FiNeBE",
+    0.621,
+    0.54,
+    0.729,
+    0.577,
+    "petshotel",
     0.24,
     0
    ],
    [
-    0.24,
-    0.63,
-    0.274,
-    0.669,
-    "n'",
-    0.53,
+    0.872,
+    0.519,
+    0.986,
+    0.575,
+    "Bantield",
+    0.65,
+    0
+   ],
+   [
+    0.171,
+    0.801,
+    0.218,
+    0.834,
+    "nrnd",
+    0.49,
     0
    ]
   ],
-  "mh": 0.089,
-  "score": 22.900000000000002,
-  "i": 7
+  "mh": 0.157,
+  "score": 29.700000000000003,
+  "i": 0
  },
  {
-  "title": "File:Storefront of PetSmart store at Brenham Crossing.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Storefront_of_PetSmart_store_at_Brenham_Crossing.jpg/960px-Storefront_of_PetSmart_store_at_Brenham_Crossing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "PiperMcCorkle",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Storefront_of_PetSmart_store_at_Brenham_Crossing.jpg",
+  "title": "File:\"Australian Shepherds\" Morgan and Mitch (19389368435).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%22Australian_Shepherds%22_Morgan_and_Mitch_%2819389368435%29.jpg/960px-%22Australian_Shepherds%22_Morgan_and_Mitch_%2819389368435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1904,
+  "h": 1392,
+  "artist": "Ted Van Pelt",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%22Australian_Shepherds%22_Morgan_and_Mitch_(19389368435).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.228,
+    0.156,
+    0.571,
+    0.297,
+    "Petemart",
+    0.46,
+    0.88
+   ],
+   [
+    0.703,
+    0.741,
+    0.801,
+    0.772,
+    "~UNCONINTIONAL",
+    0.27,
+    0
+   ],
+   [
+    0.711,
+    0.76,
+    0.799,
+    0.793,
+    "\"SATESFACTOX",
+    0.23,
+    0
+   ],
+   [
+    0.714,
+    0.779,
+    0.796,
+    0.806,
+    "GUARANTEFD",
+    0.79,
+    0
+   ]
+  ],
+  "mh": 0.141,
+  "score": 27.099999999999998,
+  "i": 1
+ },
+ {
+  "title": "File:Pet Smart, Valdosta far.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pet_Smart%2C_Valdosta_far.JPG/960px-Pet_Smart%2C_Valdosta_far.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pet_Smart,_Valdosta_far.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.407,
-    0.417,
-    0.615,
-    0.491,
-    "PETSMART",
-    0.84,
+    0.344,
+    0.313,
+    0.724,
+    0.435,
+    "PEUSMART",
+    0.29,
+    0.88
+   ]
+  ],
+  "mh": 0.122,
+  "score": 26.2,
+  "i": 2
+ },
+ {
+  "title": "File:PetSmart, Griffin.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/PetSmart%2C_Griffin.JPG/960px-PetSmart%2C_Griffin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Griffin.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.339,
+    0.328,
+    0.689,
+    0.448,
+    "PESMART",
+    0.27,
+    0.93
+   ],
+   [
+    0.626,
+    0.483,
+    0.69,
+    0.509,
+    "PetShaRT",
+    0.23,
+    0.88
+   ],
+   [
+    0.639,
+    0.526,
+    0.675,
+    0.541,
+    "Orele",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.12,
+  "score": 26.0,
+  "i": 3
+ },
+ {
+  "title": "File:Petsmart (10779088496).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Petsmart_%2810779088496%29.jpg/960px-Petsmart_%2810779088496%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Random Retail",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_(10779088496).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.597,
+    0.237,
+    0.807,
+    0.341,
+    "SMART",
+    0.98,
     1.0
    ],
    [
-    0.532,
+    0.271,
+    0.45,
+    0.307,
+    0.476,
+    "ISTOP]",
+    0.74,
+    0
+   ],
+   [
     0.494,
-    0.618,
-    0.52,
-    "Adoptoi",
-    0.3,
+    0.215,
+    0.629,
+    0.341,
+    "PEUS",
+    0.31,
     0
    ]
   ],
-  "mh": 0.074,
-  "score": 21.400000000000002,
-  "i": 8
+  "mh": 0.104,
+  "score": 24.400000000000006,
+  "i": 4
  },
  {
-  "title": "File:PetSmart on Capital Circle NE, Tallahassee, Florida.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/PetSmart_on_Capital_Circle_NE%2C_Tallahassee%2C_Florida.jpg/960px-PetSmart_on_Capital_Circle_NE%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:PetSmart, McDonough, Georgia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/PetSmart%2C_McDonough%2C_Georgia.jpg/960px-PetSmart%2C_McDonough%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_McDonough,_Georgia.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.249,
+    0.183,
+    0.782,
+    0.286,
+    "PEZSMART",
+    0.58,
+    0.88
+   ]
+  ],
+  "mh": 0.103,
+  "score": 24.299999999999997,
+  "i": 5
+ },
+ {
+  "title": "File:PetSmart, Lecanto, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PetSmart%2C_Lecanto%2C_Florida.jpg/960px-PetSmart%2C_Lecanto%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2908,
+  "h": 2205,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Lecanto,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.435,
+    0.319,
+    0.625,
+    0.41,
+    "SMART",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.091,
+  "score": 23.099999999999998,
+  "i": 6
+ },
+ {
+  "title": "File:Petsmart - Maplewood, MN - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Petsmart_-_Maplewood%2C_MN_-_panoramio.jpg/960px-Petsmart_-_Maplewood%2C_MN_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2156,
+  "h": 3019,
+  "artist": "Gabriel Vanslette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_-_Maplewood,_MN_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.25,
+    0.337,
+    0.612,
+    0.403,
+    "PETSMART]",
+    0.64,
+    1.0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 20.6,
+  "i": 7
+ },
+ {
+  "title": "File:PetSmart at Pier Park North, Panama City Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PetSmart_at_Pier_Park_North%2C_Panama_City_Beach.jpg/960px-PetSmart_at_Pier_Park_North%2C_Panama_City_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3264,
   "h": 2448,
   "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_on_Capital_Circle_NE,_Tallahassee,_Florida.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_at_Pier_Park_North,_Panama_City_Beach.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.257,
-    0.365,
-    0.465,
-    0.439,
-    "FEUSMART",
-    0.33,
+    0.394,
+    0.541,
+    0.517,
+    0.596,
+    "PIYEMART",
+    0.29,
     0.75
+   ],
+   [
+    0.743,
+    0.554,
+    0.835,
+    0.583,
+    "STRITCH Zok",
+    0.24,
+    0
    ]
   ],
-  "mh": 0.074,
-  "score": 21.400000000000002,
+  "mh": 0.055,
+  "score": 19.499999999999993,
+  "i": 8
+ },
+ {
+  "title": "File:Flatiron District td 30 - 10 Madison Square West.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flatiron_District_td_30_-_10_Madison_Square_West.jpg/960px-Flatiron_District_td_30_-_10_Madison_Square_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Flatiron_District_td_30_-_10_Madison_Square_West.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.39,
+    0.231,
+    0.514,
+    0.322,
+    "coming",
+    1.0,
+    0
+   ],
+   [
+    0.405,
+    0.291,
+    0.493,
+    0.361,
+    "soon",
+    0.96,
+    0
+   ],
+   [
+    0.55,
+    0.782,
+    0.649,
+    0.837,
+    "petsmar",
+    0.28,
+    1.0
+   ]
+  ],
+  "mh": 0.055,
+  "score": 18.499999999999993,
   "i": 9
+ },
+ {
+  "title": "File:20190603 133423 PetSmart.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20190603_133423_PetSmart.jpg/960px-20190603_133423_PetSmart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Gayest Frogs",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20190603_133423_PetSmart.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.072,
+    0.215,
+    0.122,
+    0.259,
+    "dog",
+    1.0,
+    0
+   ],
+   [
+    0.212,
+    0.276,
+    0.251,
+    0.306,
+    "dor_",
+    0.64,
+    0
+   ],
+   [
+    0.915,
+    0.361,
+    0.957,
+    0.391,
+    "PET",
+    0.44,
+    1.0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 17.000000000000004,
+  "i": 10
+ },
+ {
+  "title": "File:PetSmart Retail Store - Davenport - Iowa.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/PetSmart_Retail_Store_-_Davenport_-_Iowa.jpg/960px-PetSmart_Retail_Store_-_Davenport_-_Iowa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8418,
+  "h": 5683,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Retail_Store_-_Davenport_-_Iowa.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:Henry at Petsmart - Maplewood, MN - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Henry_at_Petsmart_-_Maplewood%2C_MN_-_panoramio.jpg/960px-Henry_at_Petsmart_-_Maplewood%2C_MN_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "Gabriel Vanslette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Henry_at_Petsmart_-_Maplewood,_MN_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:PetSmart, Yorba Linda.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/PetSmart%2C_Yorba_Linda.jpg/960px-PetSmart%2C_Yorba_Linda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3800,
+  "h": 2565,
+  "artist": "Anthony92931",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Yorba_Linda.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.438,
+    0.623,
+    0.476,
+    0.648,
+    "DE8C",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:PetSmart (14786406208).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/PetSmart_%2814786406208%29.jpg/960px-PetSmart_%2814786406208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1975,
+  "h": 1419,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_(14786406208).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.189,
+    0.205,
+    0.804,
+    0.421,
+    "PEUSMADI",
+    0.24,
+    0
+   ],
+   [
+    0.19,
+    0.382,
+    0.453,
+    0.475,
+    "Petshotel ",
+    0.38,
+    0
+   ],
+   [
+    0.554,
+    0.361,
+    0.792,
+    0.465,
+    "Banlteld",
+    0.81,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:PetSmart (14872943633).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/PetSmart_%2814872943633%29.jpg/960px-PetSmart_%2814872943633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2387,
+  "h": 1266,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_(14872943633).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.774,
+    0.492,
+    0.842,
+    0.547,
+    "[Beilfed",
+    0.29,
+    0
+   ],
+   [
+    0.513,
+    0.272,
+    0.72,
+    0.479,
+    "SMAET",
+    0.43,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
