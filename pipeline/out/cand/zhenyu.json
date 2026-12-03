@@ -1,101 +1,5 @@
 [
  {
-  "title": "File:雲林虎尾店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E9%9B%B2%E6%9E%97%E8%99%8E%E5%B0%BE%E5%BA%97.jpg/960px-%E9%9B%B2%E6%9E%97%E8%99%8E%E5%B0%BE%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1188,
-  "h": 890,
-  "artist": "金五力",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E6%9E%97%E8%99%8E%E5%B0%BE%E5%BA%97.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.519,
-    0.23,
-    0.692,
-    0.334,
-    "ZhenYu",
-    0.99,
-    0
-   ],
-   [
-    0.114,
-    0.412,
-    0.181,
-    0.468,
-    "虎尾店",
-    0.99,
-    0
-   ],
-   [
-    0.693,
-    0.406,
-    0.89,
-    0.481,
-    "05-632-02 ?8",
-    0.98,
-    0
-   ],
-   [
-    0.597,
-    0.432,
-    0.697,
-    0.501,
-    "虎尾店",
-    1.0,
-    0
-   ],
-   [
-    0.677,
-    0.187,
-    0.844,
-    0.275,
-    "Hardwars",
-    0.88,
-    0
-   ],
-   [
-    0.689,
-    0.256,
-    0.843,
-    0.336,
-    " since1989",
-    0.7,
-    0
-   ],
-   [
-    0.283,
-    0.256,
-    0.534,
-    0.428,
-    "振宇五金",
-    0.99,
-    1.0
-   ],
-   [
-    0.321,
-    0.432,
-    0.391,
-    0.464,
-    "口",
-    0.52,
-    0
-   ],
-   [
-    0.268,
-    0.439,
-    0.324,
-    0.488,
-    "L*T",
-    0.23,
-    0
-   ]
-  ],
-  "mh": 0.172,
-  "score": 29.2,
-  "i": 0
- },
- {
   "title": "File:彰化鹿港店.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%BD%B0%E5%8C%96%E9%B9%BF%E6%B8%AF%E5%BA%97.jpg/960px-%E5%BD%B0%E5%8C%96%E9%B9%BF%E6%B8%AF%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
@@ -111,7 +15,7 @@
     0.949,
     0.487,
     "鹿港店",
-    0.74,
+    0.73,
     0
    ],
    [
@@ -135,145 +39,7 @@
   ],
   "mh": 0.135,
   "score": 25.5,
-  "i": 1
- },
- {
-  "title": "File:新北林口店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E6%96%B0%E5%8C%97%E6%9E%97%E5%8F%A3%E5%BA%97.jpg/960px-%E6%96%B0%E5%8C%97%E6%9E%97%E5%8F%A3%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1464,
-  "h": 975,
-  "artist": "金五力",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%8C%97%E6%9E%97%E5%8F%A3%E5%BA%97.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.021,
-    0.349,
-    0.057,
-    0.382,
-    "口店",
-    0.79,
-    0
-   ],
-   [
-    0.615,
-    0.436,
-    0.715,
-    0.47,
-    "Wecome",
-    0.27,
-    0
-   ],
-   [
-    0.487,
-    0.188,
-    0.592,
-    0.25,
-    "Hardware",
-    0.95,
-    0
-   ],
-   [
-    0.386,
-    0.208,
-    0.5,
-    0.289,
-    "ZhenYu",
-    1.0,
-    0
-   ],
-   [
-    0.235,
-    0.225,
-    0.403,
-    0.356,
-    "振宇五金",
-    0.81,
-    1.0
-   ],
-   [
-    0.543,
-    0.24,
-    0.584,
-    0.284,
-    "[989",
-    0.32,
-    0
-   ],
-   [
-    0.758,
-    0.234,
-    0.938,
-    0.315,
-    "`02-2600-6271",
-    0.38,
-    0
-   ],
-   [
-    0.495,
-    0.248,
-    0.555,
-    0.297,
-    "since1",
-    0.67,
-    0
-   ],
-   [
-    0.681,
-    0.268,
-    0.759,
-    0.331,
-    "林口店",
-    1.0,
-    0
-   ],
-   [
-    0.425,
-    0.325,
-    0.482,
-    0.354,
-    "1",
-    0.21,
-    0
-   ]
-  ],
-  "mh": 0.131,
-  "score": 25.099999999999998,
-  "i": 2
- },
- {
-  "title": "File:屏東恆春店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5%E5%BA%97.jpg/960px-%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1153,
-  "artist": "金五力",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5%E5%BA%97.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.176,
-    0.383,
-    0.328,
-    0.501,
-    "振宇五金",
-    0.99,
-    1.0
-   ],
-   [
-    0.314,
-    0.425,
-    0.44,
-    0.498,
-    "Zhenluladwm",
-    0.25,
-    0
-   ]
-  ],
-  "mh": 0.118,
-  "score": 23.799999999999997,
-  "i": 3
+  "i": 0
  },
  {
   "title": "File:南投埔里店.jpg",
@@ -306,7 +72,7 @@
   ],
   "mh": 0.114,
   "score": 23.4,
-  "i": 4
+  "i": 1
  },
  {
   "title": "File:高雄鼓山店.jpg",
@@ -330,7 +96,7 @@
   ],
   "mh": 0.102,
   "score": 22.200000000000003,
-  "i": 5
+  "i": 2
  },
  {
   "title": "File:嘉義興業東店.jpg",
@@ -348,7 +114,7 @@
     0.939,
     0.163,
     "0",
-    0.31,
+    0.32,
     0
    ],
    [
@@ -381,67 +147,7 @@
   ],
   "mh": 0.1,
   "score": 22.000000000000004,
-  "i": 6
- },
- {
-  "title": "File:台南金華店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%E5%8F%B0%E5%8D%97%E9%87%91%E8%8F%AF%E5%BA%97.jpg/960px-%E5%8F%B0%E5%8D%97%E9%87%91%E8%8F%AF%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1478,
-  "h": 1108,
-  "artist": "金五力",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8D%97%E9%87%91%E8%8F%AF%E5%BA%97.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.489,
-    0.4,
-    0.565,
-    0.435,
-    "Haroware",
-    0.86,
-    0
-   ],
-   [
-    0.678,
-    0.444,
-    0.861,
-    0.496,
-    "金華店 06-262-0589",
-    0.99,
-    0
-   ],
-   [
-    0.0,
-    0.694,
-    0.06,
-    0.72,
-    "357 62",
-    0.28,
-    0
-   ],
-   [
-    0.411,
-    0.401,
-    0.498,
-    0.456,
-    "ZhenYu",
-    0.99,
-    0
-   ],
-   [
-    0.299,
-    0.41,
-    0.424,
-    0.494,
-    "振宇五金",
-    0.84,
-    1.0
-   ]
-  ],
-  "mh": 0.084,
-  "score": 20.400000000000002,
-  "i": 7
+  "i": 3
  },
  {
   "title": "File:台中梧棲店.jpg",
@@ -492,7 +198,7 @@
   ],
   "mh": 0.079,
   "score": 19.899999999999995,
-  "i": 8
+  "i": 4
  },
  {
   "title": "File:台中南屯店.jpg",
@@ -543,6 +249,351 @@
   ],
   "mh": 0.074,
   "score": 19.400000000000002,
+  "i": 5
+ },
+ {
+  "title": "File:2947上櫃.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2947%E4%B8%8A%E6%AB%83.jpg/960px-2947%E4%B8%8A%E6%AB%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 2304,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2947%E4%B8%8A%E6%AB%83.jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.108,
+    0.254,
+    0.968,
+    0.348,
+    "恭賀 振宇五金(2947)上櫃掛牌",
+    0.8,
+    1.0
+   ],
+   [
+    0.919,
+    0.662,
+    1.0,
+    0.706,
+    "change",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.094,
+  "score": 19.4,
+  "i": 6
+ },
+ {
+  "title": "File:罗振宇 111833.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E7%BD%97%E6%8C%AF%E5%AE%87_111833.jpg/960px-%E7%BD%97%E6%8C%AF%E5%AE%87_111833.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2609,
+  "h": 3480,
+  "artist": "Uuongkinghe",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E6%8C%AF%E5%AE%87_111833.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:朴振宇烈士纪念碑 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_2.jpg/960px-%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "H2v5o68z",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_2.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.382,
+    0.439,
+    0.426,
+    0.459,
+    "主任",
+    0.57,
+    0
+   ],
+   [
+    0.485,
+    0.526,
+    0.526,
+    0.545,
+    "先士",
+    0.63,
+    0
+   ],
+   [
+    0.581,
+    0.313,
+    0.63,
+    0.336,
+    "二",
+    0.75,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:朴振宇烈士纪念碑 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_1.jpg/960px-%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "H2v5o68z",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9C%B4%E6%8C%AF%E5%AE%87%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91_1.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.0,
+    0.421,
+    0.368,
+    0.448,
+    "士永垂 不朽",
+    0.49,
+    0
+   ],
+   [
+    0.41,
+    0.526,
+    0.438,
+    0.584,
+    "K",
+    0.74,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 9
+ },
+ {
+  "title": "File:總部外觀.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E7%B8%BD%E9%83%A8%E5%A4%96%E8%A7%80.jpg/960px-%E7%B8%BD%E9%83%A8%E5%A4%96%E8%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1631,
+  "h": 917,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E7%B8%BD%E9%83%A8%E5%A4%96%E8%A7%80.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 10
+ },
+ {
+  "title": "File:苗栗頭份店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E5%BA%97.jpg/960px-%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1478,
+  "h": 1108,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E5%BA%97.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.815,
+    0.228,
+    0.835,
+    0.317,
+    "8",
+    0.99,
+    0
+   ],
+   [
+    0.162,
+    0.38,
+    0.226,
+    0.413,
+    "\"28-008",
+    0.38,
+    0
+   ],
+   [
+    0.158,
+    0.291,
+    0.235,
+    0.346,
+    "KFC",
+    0.97,
+    0
+   ],
+   [
+    0.422,
+    0.425,
+    0.489,
+    0.484,
+    "Zianlo",
+    0.43,
+    0
+   ],
+   [
+    0.474,
+    0.446,
+    0.53,
+    0.489,
+    "ii)",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 11
+ },
+ {
+  "title": "File:台北松山店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%E5%8F%B0%E5%8C%97%E6%9D%BE%E5%B1%B1%E5%BA%97.jpg/960px-%E5%8F%B0%E5%8C%97%E6%9D%BE%E5%B1%B1%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1773,
+  "h": 896,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E6%9D%BE%E5%B1%B1%E5%BA%97.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.771,
+    0.695,
+    0.804,
+    0.734,
+    "1",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 12
+ },
+ {
+  "title": "File:桃園春日店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E6%A1%83%E5%9C%92%E6%98%A5%E6%97%A5%E5%BA%97.jpg/960px-%E6%A1%83%E5%9C%92%E6%98%A5%E6%97%A5%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1478,
+  "h": 1108,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E6%98%A5%E6%97%A5%E5%BA%97.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.071,
+    0.306,
+    0.101,
+    0.343,
+    "振",
+    0.65,
+    0
+   ],
+   [
+    0.115,
+    0.42,
+    0.14,
+    0.469,
+    "%",
+    0.37,
+    0
+   ],
+   [
+    0.478,
+    0.422,
+    0.617,
+    0.48,
+    "春日店 03-355-",
+    0.83,
+    0
+   ],
+   [
+    0.603,
+    0.414,
+    0.67,
+    0.468,
+    "-0867",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 13
+ },
+ {
+  "title": "File:新竹竹南店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E6%96%B0%E7%AB%B9%E7%AB%B9%E5%8D%97%E5%BA%97.jpg/960px-%E6%96%B0%E7%AB%B9%E7%AB%B9%E5%8D%97%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1706,
+  "h": 960,
+  "artist": "金五力",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E7%AB%B9%E5%8D%97%E5%BA%97.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.726,
+    0.625,
+    0.762,
+    0.664,
+    "037",
+    0.65,
+    0
+   ],
+   [
+    0.179,
+    0.472,
+    0.216,
+    0.578,
+    "垚",
+    0.32,
+    0
+   ],
+   [
+    0.452,
+    0.569,
+    0.514,
+    0.621,
+    "Haidwao",
+    0.24,
+    0
+   ],
+   [
+    0.388,
+    0.58,
+    0.462,
+    0.655,
+    "Zhanlo",
+    0.4,
+    0
+   ],
+   [
+    0.754,
+    0.601,
+    0.848,
+    0.664,
+    "-481-638",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 14
+ },
+ {
+  "title": "File:连振宇.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%E8%BF%9E%E6%8C%AF%E5%AE%87.jpg/960px-%E8%BF%9E%E6%8C%AF%E5%AE%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3615,
+  "h": 5421,
+  "artist": "lianzhenyu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%9E%E6%8C%AF%E5%AE%87.jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 15
  }
 ]

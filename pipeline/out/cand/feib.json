@@ -1,0 +1,655 @@
+[
+ {
+  "title": "File:FEIB ATM light box 20101204.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/FEIB_ATM_light_box_20101204.jpg/960px-FEIB_ATM_light_box_20101204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "Solomon203",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FEIB_ATM_light_box_20101204.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.307,
+    0.424,
+    0.881,
+    0.535,
+    "遠東國際商業銀行",
+    1.0,
+    1.0
+   ],
+   [
+    0.314,
+    0.513,
+    0.881,
+    0.567,
+    "Far Eastern International Bank",
+    0.81,
+    1.0
+   ],
+   [
+    0.306,
+    0.58,
+    0.885,
+    0.659,
+    "自動櫃員機 A T M",
+    0.88,
+    0
+   ]
+  ],
+  "mh": 0.111,
+  "score": 24.100000000000005,
+  "i": 0
+ },
+ {
+  "title": "File:Far Eastern International Bank Taipei Hsiang Yang Branch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Far_Eastern_International_Bank_Taipei_Hsiang_Yang_Branch.jpg/960px-Far_Eastern_International_Bank_Taipei_Hsiang_Yang_Branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_Taipei_Hsiang_Yang_Branch.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.453,
+    0.426,
+    0.514,
+    0.441,
+    "1",
+    0.52,
+    0
+   ],
+   [
+    0.2,
+    0.406,
+    0.446,
+    0.494,
+    "遠東國際商業銀行",
+    0.75,
+    1.0
+   ],
+   [
+    0.524,
+    0.431,
+    0.557,
+    0.457,
+    "Hank",
+    0.79,
+    0
+   ]
+  ],
+  "mh": 0.088,
+  "score": 22.799999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:FEIB Taipei Tungmen Branch 20190721.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/FEIB_Taipei_Tungmen_Branch_20190721.jpg/960px-FEIB_Taipei_Tungmen_Branch_20190721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Tungmen_Branch_20190721.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.289,
+    0.281,
+    0.553,
+    0.33,
+    "遠東國際商業銀行",
+    0.84,
+    1.0
+   ],
+   [
+    0.286,
+    0.319,
+    0.569,
+    0.363,
+    "Far Eastern Intl Bank",
+    0.68,
+    0
+   ],
+   [
+    0.943,
+    0.443,
+    0.974,
+    0.465,
+    "135",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.049,
+  "score": 17.9,
+  "i": 2
+ },
+ {
+  "title": "File:FEIB Taipei Chung Hsiao Branch 20241019.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/FEIB_Taipei_Chung_Hsiao_Branch_20241019.jpg/960px-FEIB_Taipei_Chung_Hsiao_Branch_20241019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 2592,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Chung_Hsiao_Branch_20241019.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.185,
+    0.58,
+    0.326,
+    0.62,
+    "Fan Easlemi Irl Bank",
+    0.29,
+    0.71
+   ]
+  ],
+  "mh": 0.04,
+  "score": 17.000000000000004,
+  "i": 3
+ },
+ {
+  "title": "File:Far Eastern International Bank Taipei Songshan Branch 20120131.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Far_Eastern_International_Bank_Taipei_Songshan_Branch_20120131.jpg/960px-Far_Eastern_International_Bank_Taipei_Songshan_Branch_20120131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "玄史生",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_Taipei_Songshan_Branch_20120131.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.462,
+    0.465,
+    0.643,
+    0.494,
+    "Far EastemIntl Bank",
+    0.66,
+    0.84
+   ]
+  ],
+  "mh": 0.029,
+  "score": 16.9,
+  "i": 4
+ },
+ {
+  "title": "File:東亞銀行 長洲分行（前身是遠東銀行長洲分行）.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%E6%9D%B1%E4%BA%9E%E9%8A%80%E8%A1%8C_%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%88%E5%89%8D%E8%BA%AB%E6%98%AF%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%89.JPG/960px-%E6%9D%B1%E4%BA%9E%E9%8A%80%E8%A1%8C_%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%88%E5%89%8D%E8%BA%AB%E6%98%AF%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%89.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1728,
+  "h": 2592,
+  "artist": "Sunnyli1981",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%9E%E9%8A%80%E8%A1%8C_%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%88%E5%89%8D%E8%BA%AB%E6%98%AF%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E9%95%B7%E6%B4%B2%E5%88%86%E8%A1%8C%EF%BC%89.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.542,
+    0.089,
+    0.581,
+    0.131,
+    "外",
+    0.89,
+    0
+   ],
+   [
+    0.071,
+    0.256,
+    0.093,
+    0.284,
+    "$",
+    0.64,
+    0
+   ],
+   [
+    0.693,
+    0.468,
+    0.869,
+    0.497,
+    "BEA東亞銀行",
+    0.99,
+    0.75
+   ]
+  ],
+  "mh": 0.029,
+  "score": 15.899999999999997,
+  "i": 5
+ },
+ {
+  "title": "File:Far Eastern International Bank and Chinfon Bank notice on Chinfon Bank headquarters 20100908.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Far_Eastern_International_Bank_and_Chinfon_Bank_notice_on_Chinfon_Bank_headquarters_20100908.jpg/960px-Far_Eastern_International_Bank_and_Chinfon_Bank_notice_on_Chinfon_Bank_headquarters_20100908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_and_Chinfon_Bank_notice_on_Chinfon_Bank_headquarters_20100908.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.594,
+    0.404,
+    0.631,
+    0.415,
+    "#",
+    0.71,
+    0
+   ],
+   [
+    0.111,
+    0.552,
+    0.153,
+    0.563,
+    "1",
+    0.98,
+    0
+   ],
+   [
+    0.25,
+    0.633,
+    0.292,
+    0.648,
+    "1",
+    0.41,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:Far Eastern International Bank in Far Eastern Plaza.2023-08-29.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Far_Eastern_International_Bank_in_Far_Eastern_Plaza.2023-08-29.jpg/960px-Far_Eastern_International_Bank_in_Far_Eastern_Plaza.2023-08-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_in_Far_Eastern_Plaza.2023-08-29.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:FEIB Taipei Chung Hsiao Branch and Toyota Wish TDB-0727 right side 20240312.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FEIB_Taipei_Chung_Hsiao_Branch_and_Toyota_Wish_TDB-0727_right_side_20240312.jpg/960px-FEIB_Taipei_Chung_Hsiao_Branch_and_Toyota_Wish_TDB-0727_right_side_20240312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Hauskyg YWICAORP",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Chung_Hsiao_Branch_and_Toyota_Wish_TDB-0727_right_side_20240312.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.776,
+    0.931,
+    0.901,
+    0.965,
+    "2024.03.12",
+    0.62,
+    0
+   ],
+   [
+    0.91,
+    0.935,
+    0.971,
+    0.965,
+    "09:04",
+    0.95,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:FEIB Taipei Chung Hsiao Branch and Zhongxiao East Road zebra crossing 20120714.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/FEIB_Taipei_Chung_Hsiao_Branch_and_Zhongxiao_East_Road_zebra_crossing_20120714.jpg/960px-FEIB_Taipei_Chung_Hsiao_Branch_and_Zhongxiao_East_Road_zebra_crossing_20120714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 1728,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Chung_Hsiao_Branch_and_Zhongxiao_East_Road_zebra_crossing_20120714.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.551,
+    0.452,
+    0.593,
+    0.481,
+    "U.55",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
+ },
+ {
+  "title": "File:TW 台灣 Taiwan 台北 Taipei 南京东路 Nanjing East Road am walk March 2024 R12S 222.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF_Nanjing_East_Road_am_walk_March_2024_R12S_222.jpg/960px-TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF_Nanjing_East_Road_am_walk_March_2024_R12S_222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Ounfs Robmmy 238",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF_Nanjing_East_Road_am_walk_March_2024_R12S_222.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.779,
+    0.931,
+    0.901,
+    0.969,
+    "2024,03.13",
+    0.94,
+    0
+   ],
+   [
+    0.91,
+    0.935,
+    0.957,
+    0.965,
+    "09:4",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 10
+ },
+ {
+  "title": "File:HK MK 旺角 Mongkok Nelson Street 遠東銀行旺角大廈 Far East Consortium Mongkok Building entrance December 2022 Px3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HK_MK_%E6%97%BA%E8%A7%92_Mongkok_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_entrance_December_2022_Px3.jpg/960px-HK_MK_%E6%97%BA%E8%A7%92_Mongkok_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_entrance_December_2022_Px3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "MICDWIM YAINZ RPMMO",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_MK_%E6%97%BA%E8%A7%92_Mongkok_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_entrance_December_2022_Px3.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.401,
+    0.209,
+    0.432,
+    0.246,
+    "北",
+    0.98,
+    0
+   ],
+   [
+    0.086,
+    0.285,
+    0.131,
+    0.3,
+    "11",
+    0.47,
+    0
+   ],
+   [
+    0.4,
+    0.267,
+    0.433,
+    0.315,
+    "道",
+    0.96,
+    0
+   ],
+   [
+    0.796,
+    0.935,
+    0.971,
+    0.972,
+    "2022.12.17 13:53",
+    0.43,
+    0
+   ],
+   [
+    0.013,
+    0.786,
+    0.058,
+    0.816,
+    "D",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:HK YTM MK 旺角 Mong Kok 奶路臣街 11 Nelson Street 遠東銀行旺角大廈 Far East Consortium Mongkok Building July 2022 Px3 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_02.jpg/960px-HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "Pinktigra TADOU",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_02.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.218,
+    0.018,
+    0.274,
+    0.059,
+    "中",
+    0.99,
+    0
+   ],
+   [
+    0.154,
+    0.036,
+    0.215,
+    0.08,
+    "小",
+    0.47,
+    0
+   ],
+   [
+    0.522,
+    0.25,
+    0.567,
+    0.281,
+    "ST",
+    0.52,
+    0
+   ],
+   [
+    0.59,
+    0.232,
+    0.699,
+    0.274,
+    "N0. 11",
+    0.44,
+    0
+   ],
+   [
+    0.835,
+    0.551,
+    0.907,
+    0.572,
+    "管理處",
+    0.72,
+    0
+   ],
+   [
+    0.29,
+    0.586,
+    0.34,
+    0.601,
+    "Hiti lald",
+    0.27,
+    0
+   ],
+   [
+    0.14,
+    0.595,
+    0.193,
+    0.609,
+    "51",
+    0.71,
+    0
+   ],
+   [
+    0.288,
+    0.599,
+    0.338,
+    0.616,
+    "!]9181!1",
+    0.5,
+    0
+   ],
+   [
+    0.288,
+    0.614,
+    0.34,
+    0.63,
+    "139181!!",
+    0.31,
+    0
+   ],
+   [
+    0.761,
+    0.952,
+    0.958,
+    0.977,
+    "2022.8.3 22:41",
+    0.89,
+    0
+   ],
+   [
+    0.335,
+    0.067,
+    0.793,
+    0.19,
+    "廈大角旺展發東筵",
+    0.22,
+    0
+   ],
+   [
+    0.406,
+    0.252,
+    0.519,
+    0.297,
+    "NELSON",
+    0.46,
+    0
+   ],
+   [
+    0.196,
+    0.737,
+    0.25,
+    0.766,
+    "20.00",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 12
+ },
+ {
+  "title": "File:HK YTM MK 旺角 Mong Kok 奶路臣街 11 Nelson Street 遠東銀行旺角大廈 Far East Consortium Mongkok Building July 2022 Px3 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_01.jpg/960px-HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Pinktigra TADOU",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_11_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_July_2022_Px3_01.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.818,
+    0.935,
+    0.971,
+    0.972,
+    "2022.8.3 22:35",
+    0.88,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:HK YTM MK 旺角 Mong Kok 砵蘭街 Portland Street 奶路臣街 Nelson Street 遠東銀行旺角大廈 Far East Consortium Mongkok Building mall July 2022 Px3 2 Cafe 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_mall_July_2022_Px3_2_Cafe_03.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Pinktigra TADOU",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_mall_July_2022_Px3_2_Cafe_03.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.821,
+    0.935,
+    0.971,
+    0.972,
+    "2022.8.3 22;38",
+    0.67,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:HK YTM MK 旺角 Mong Kok 砵蘭街 Portland Street 奶路臣街 Nelson Street 遠東銀行旺角大廈 Far East Consortium Mongkok Building mall July 2022 Px3 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_mall_July_2022_Px3_01.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Pinktigra TADOU",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_YTM_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E5%A5%B6%E8%B7%AF%E8%87%A3%E8%A1%97_Nelson_Street_%E9%81%A0%E6%9D%B1%E9%8A%80%E8%A1%8C%E6%97%BA%E8%A7%92%E5%A4%A7%E5%BB%88_Far_East_Consortium_Mongkok_Building_mall_July_2022_Px3_01.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.66,
+    0.261,
+    0.999,
+    0.446,
+    "大 MALL",
+    0.67,
+    0
+   ],
+   [
+    0.064,
+    0.357,
+    0.371,
+    0.528,
+    "大MALL王",
+    0.27,
+    0
+   ],
+   [
+    0.526,
+    0.398,
+    1.0,
+    0.526,
+    "合作熱線: 5606 6$",
+    0.62,
+    0
+   ],
+   [
+    0.818,
+    0.935,
+    0.971,
+    0.972,
+    "2022.8,3 22:36",
+    0.49,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
+ }
+]

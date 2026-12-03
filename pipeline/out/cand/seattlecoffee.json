@@ -1,56 +1,5 @@
 [
  {
-  "title": "File:Barista Coffee Zhongxiao Beili Store 20180505.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Barista_Coffee_Zhongxiao_Beili_Store_20180505.jpg/960px-Barista_Coffee_Zhongxiao_Beili_Store_20180505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3600,
-  "h": 2700,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Barista_Coffee_Zhongxiao_Beili_Store_20180505.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.339,
-    0.207,
-    0.767,
-    0.307,
-    "BARiSTA CoFFEE",
-    0.42,
-    0
-   ],
-   [
-    0.433,
-    0.322,
-    0.675,
-    0.37,
-    "西雅圖極品咖啡",
-    0.39,
-    1.0
-   ],
-   [
-    0.36,
-    0.894,
-    0.393,
-    0.917,
-    "L194",
-    0.21,
-    0
-   ],
-   [
-    0.207,
-    0.323,
-    0.268,
-    0.372,
-    "0F3",
-    0.55,
-    0
-   ]
-  ],
-  "mh": 0.048,
-  "score": 16.799999999999997,
-  "i": 0
- },
- {
   "title": "File:Barista Coffee NTU Store 20190615.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Barista_Coffee_NTU_Store_20190615.jpg/960px-Barista_Coffee_NTU_Store_20190615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4912,
@@ -66,46 +15,13 @@
     0.624,
     0.303,
     "GoFFEE",
-    0.47,
+    0.5,
     0
    ]
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 1
- },
- {
-  "title": "File:Barista Coffee Dazhi Store 20201010.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Barista_Coffee_Dazhi_Store_20201010.jpg/960px-Barista_Coffee_Dazhi_Store_20201010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4912,
-  "h": 2763,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Barista_Coffee_Dazhi_Store_20201010.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.225,
-    0.237,
-    0.347,
-    0.301,
-    "酉 雅日極",
-    0.39,
-    0
-   ],
-   [
-    0.0,
-    0.277,
-    0.044,
-    0.336,
-    "666",
-    0.98,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 2
+  "i": 0
  },
  {
   "title": "File:Tukuyomi Maid Café Taichung Store and Barista Coffee 20260103.jpg",
@@ -138,31 +54,7 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 3
- },
- {
-  "title": "File:Tukuyomi Maid Café Taichung Store and Barista Coffee 20211219.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg/960px-Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4912,
-  "h": 2763,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.651,
-    0.378,
-    0.729,
-    0.422,
-    "TUKUYO",
-    0.48,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 4
+  "i": 1
  },
  {
   "title": "File:Tukuyomi Maid Café Taichung Store and Barista Coffee closed 20230610.jpg",
@@ -186,7 +78,55 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 5
+  "i": 2
+ },
+ {
+  "title": "File:Tukuyomi Maid Café Taichung Store and Barista Coffee 20211219.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg/960px-Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 2763,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tukuyomi_Maid_Caf%C3%A9_Taichung_Store_and_Barista_Coffee_20211219.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.651,
+    0.378,
+    0.729,
+    0.422,
+    "TUKUYO",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ },
+ {
+  "title": "File:EBC, CTBC Bank, and Barista Coffee banner on Chung Sheng Building 20150628.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/EBC%2C_CTBC_Bank%2C_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg/960px-EBC%2C_CTBC_Bank%2C_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 1800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EBC,_CTBC_Bank,_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.325,
+    0.353,
+    0.588,
+    0.449,
+    "DBC 東 森 電視",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
  },
  {
   "title": "File:EBC, Chinatrust Bank, and Barista Coffee banner on Chung Sheng Building 20110307.jpg",
@@ -219,31 +159,7 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 6
- },
- {
-  "title": "File:EBC, CTBC Bank, and Barista Coffee banner on Chung Sheng Building 20150628.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/EBC%2C_CTBC_Bank%2C_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg/960px-EBC%2C_CTBC_Bank%2C_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3200,
-  "h": 1800,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:EBC,_CTBC_Bank,_and_Barista_Coffee_banner_on_Chung_Sheng_Building_20150628.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.325,
-    0.353,
-    0.588,
-    0.449,
-    "DBC 東 森 電視",
-    0.24,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 7
+  "i": 5
  },
  {
   "title": "File:Barista Coffee, Central Insurance Building and Shin Kong Life Tower 20120714.jpg",
@@ -257,7 +173,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 8
+  "i": 6
  },
  {
   "title": "File:Tukuyomi Maid Café Taichung Store 20220101.jpg",
@@ -290,6 +206,6 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 9
+  "i": 7
  }
 ]

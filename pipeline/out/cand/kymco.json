@@ -8,131 +8,10 @@
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:CSP_Props_Studio_and_Kymco_Jockey_511-ESM_20260822.jpg",
   "pre": 4,
-  "ocr": [
-   [
-    0.468,
-    0.425,
-    0.767,
-    0.83,
-    "^",
-    0.2,
-    0
-   ]
-  ],
+  "ocr": [],
   "mh": 0.0,
   "score": 4,
   "i": 0
- },
- {
-  "title": "File:Hi-Life Taipei Akihabara Store and Kymco Super Jockey 126-MUY 20190112.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20190112.jpg/960px-Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20190112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20190112.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.382,
-    0.109,
-    0.483,
-    0.189,
-    "Huile",
-    0.47,
-    0
-   ],
-   [
-    0.375,
-    0.219,
-    0.489,
-    0.278,
-    "萊爾富",
-    0.7,
-    0
-   ],
-   [
-    0.0,
-    0.448,
-    0.036,
-    0.519,
-    "久",
-    0.54,
-    0
-   ],
-   [
-    0.549,
-    0.506,
-    0.61,
-    0.543,
-    "Gafe",
-    0.43,
-    0
-   ],
-   [
-    0.393,
-    0.543,
-    0.474,
-    0.617,
-    "39.",
-    0.76,
-    0
-   ],
-   [
-    0.431,
-    0.611,
-    0.469,
-    0.674,
-    "5",
-    0.89,
-    0
-   ],
-   [
-    0.885,
-    0.702,
-    0.901,
-    0.757,
-    "{",
-    0.28,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 1
- },
- {
-  "title": "File:Hi-Life Taipei Akihabara Store and Kymco Super Jockey 126-MUY 20221030.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20221030.jpg/960px-Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20221030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20221030.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.301,
-    0.206,
-    0.396,
-    0.276,
-    "Huile",
-    0.69,
-    0
-   ],
-   [
-    0.506,
-    0.283,
-    0.667,
-    0.341,
-    "北市秋葉原店",
-    0.96,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 2
  },
  {
   "title": "File:Hi-Life Taipei Akihabara Store and Kymco Super Jockey 126-MUY 20221119.jpg",
@@ -168,7 +47,7 @@
     0.914,
     0.513,
     "SA",
-    0.51,
+    0.53,
     0
    ],
    [
@@ -255,7 +134,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 3
+  "i": 1
  },
  {
   "title": "File:Hi-Life Taipei Akihabara Store and Kymco Super Jockey 126-MUY 20230115.jpg",
@@ -306,7 +185,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 4
+  "i": 2
  },
  {
   "title": "File:Kymco Jockey 125 with Uber Eats box at CHB Hsisung Branch 20211112.jpg",
@@ -330,7 +209,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 5
+  "i": 3
  },
  {
   "title": "File:Kymco Jockey 698-HRW end Yamaha SMAX MQD-3236 left side at Taipei Chang Gung Memorial Hospital 20221021.jpg",
@@ -344,7 +223,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 6
+  "i": 4
  },
  {
   "title": "File:Kymco Jockey AET-9332 left side on Zhonghua Road 20230909.jpg",
@@ -368,7 +247,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 7
+  "i": 5
  },
  {
   "title": "File:Kymco Jockey MCE-5186 right side on Xinsheng South Road 20221118.jpg",
@@ -382,7 +261,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 8
+  "i": 6
  },
  {
   "title": "File:Rioleia Maid Café and Kymco Jockey 132-KBN end 20250201.jpg",
@@ -396,6 +275,186 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Rioleia Maid Café and Kymco Jockey 132-KBN left side 20250201.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Rioleia_Maid_Caf%C3%A9_and_Kymco_Jockey_132-KBN_left_side_20250201.jpg/960px-Rioleia_Maid_Caf%C3%A9_and_Kymco_Jockey_132-KBN_left_side_20250201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5336,
+  "h": 4002,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rioleia_Maid_Caf%C3%A9_and_Kymco_Jockey_132-KBN_left_side_20250201.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.762,
+    0.25,
+    0.838,
+    0.276,
+    "RuoLri&",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:TCFD BEL-2731 left side and Kymco Super Jockey MBZ-6899 right side 20200220.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/TCFD_BEL-2731_left_side_and_Kymco_Super_Jockey_MBZ-6899_right_side_20200220.jpg/960px-TCFD_BEL-2731_left_side_and_Kymco_Super_Jockey_MBZ-6899_right_side_20200220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TCFD_BEL-2731_left_side_and_Kymco_Super_Jockey_MBZ-6899_right_side_20200220.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 9
+ },
+ {
+  "title": "File:Song Shan Branch, EnTie Commercial Bank and Kymco Grand King 20120714.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Song_Shan_Branch%2C_EnTie_Commercial_Bank_and_Kymco_Grand_King_20120714.jpg/960px-Song_Shan_Branch%2C_EnTie_Commercial_Bank_and_Kymco_Grand_King_20120714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2800,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Song_Shan_Branch,_EnTie_Commercial_Bank_and_Kymco_Grand_King_20120714.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.258,
+    0.337,
+    0.682,
+    0.407,
+    "EnTie Commercial Bank",
+    0.98,
+    0
+   ],
+   [
+    0.093,
+    0.583,
+    0.129,
+    0.613,
+    "547",
+    0.8,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 10
+ },
+ {
+  "title": "File:ChanghuaBusTienchungStationInfoDesk1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/ChanghuaBusTienchungStationInfoDesk1.jpg/960px-ChanghuaBusTienchungStationInfoDesk1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Shxpeng",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:ChanghuaBusTienchungStationInfoDesk1.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:Four Seasons Beef Noodles 20100913.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Four_Seasons_Beef_Noodles_20100913.jpg/960px-Four_Seasons_Beef_Noodles_20100913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "othree",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Beef_Noodles_20100913.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.304,
+    0.298,
+    0.34,
+    0.335,
+    "山",
+    0.84,
+    0
+   ],
+   [
+    0.965,
+    0.913,
+    0.999,
+    0.943,
+    "3",
+    0.62,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 12
+ },
+ {
+  "title": "File:Groovy Bar and MCH-7366 20260214.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Groovy_Bar_and_MCH-7366_20260214.jpg/960px-Groovy_Bar_and_MCH-7366_20260214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4500,
+  "h": 6000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Groovy_Bar_and_MCH-7366_20260214.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:Groovy Bar and MCH-7366 20260418.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Groovy_Bar_and_MCH-7366_20260418.jpg/960px-Groovy_Bar_and_MCH-7366_20260418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5336,
+  "h": 4002,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Groovy_Bar_and_MCH-7366_20260418.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.239,
+    0.874,
+    0.344,
+    0.969,
+    "721 CH0`",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:Ikkoku-kan Comic Bookshop Shilin Branch 20210314.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ikkoku-kan_Comic_Bookshop_Shilin_Branch_20210314.jpg/960px-Ikkoku-kan_Comic_Bookshop_Shilin_Branch_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4352,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ikkoku-kan_Comic_Bookshop_Shilin_Branch_20210314.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.214,
+    0.904,
+    0.28,
+    0.952,
+    "HiESiid",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]
