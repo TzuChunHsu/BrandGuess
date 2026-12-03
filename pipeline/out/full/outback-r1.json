@@ -1,0 +1,30 @@
+{
+ "key": "outback-r1",
+ "id": "outback",
+ "rg": "us",
+ "title": "File:Outback Steakhouse Brentwood, Tennessee.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse_Brentwood,_Tennessee.jpg",
+ "boxes": [
+  [
+   588,
+   241,
+   1023,
+   370,
+   "QUTBACK",
+   0.35
+  ],
+  [
+   806,
+   690,
+   866,
+   703,
+   "UTN",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

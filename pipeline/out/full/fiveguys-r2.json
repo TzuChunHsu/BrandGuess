@@ -1,0 +1,86 @@
+{
+ "key": "fiveguys-r2",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:Five Guys, Merritt Island.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Merritt_Island.JPG",
+ "boxes": [
+  [
+   1103,
+   396,
+   1180,
+   436,
+   "share THE",
+   0.34
+  ],
+  [
+   740,
+   423,
+   1093,
+   506,
+   "FE GuYS",
+   0.67
+  ],
+  [
+   1146,
+   450,
+   1196,
+   500,
+   "Card ",
+   0.74
+  ],
+  [
+   155,
+   541,
+   228,
+   565,
+   "DO NOT",
+   0.79
+  ],
+  [
+   158,
+   581,
+   221,
+   608,
+   "ENTER",
+   1.0
+  ],
+  [
+   1105,
+   99,
+   1242,
+   200,
+   "'GUYS ",
+   0.59
+  ],
+  [
+   1037,
+   138,
+   1142,
+   223,
+   "JFive E",
+   0.19
+  ],
+  [
+   1118,
+   173,
+   1214,
+   228,
+   "Jana FRiES",
+   0.26
+  ],
+  [
+   1060,
+   194,
+   1140,
+   247,
+   "~BURGERS ,",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

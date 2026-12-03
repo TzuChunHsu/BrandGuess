@@ -1,0 +1,46 @@
+{
+ "key": "baskin-r1",
+ "id": "baskin",
+ "rg": "us",
+ "title": "File:Baskin-Robbins store on TV Hwy in southeast Hillsboro, Oregon.jpg",
+ "w": 1600,
+ "h": 1232,
+ "artist": "Steve Morgan",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Baskin-Robbins_store_on_TV_Hwy_in_southeast_Hillsboro,_Oregon.jpg",
+ "boxes": [
+  [
+   388,
+   310,
+   1065,
+   481,
+   "Baskiw @ Robbids",
+   0.27
+  ],
+  [
+   0,
+   428,
+   55,
+   498,
+   "S",
+   0.27
+  ],
+  [
+   550,
+   733,
+   593,
+   746,
+   "reqn",
+   0.38
+  ],
+  [
+   853,
+   743,
+   933,
+   783,
+   "OPEN",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "safeway-r1",
+ "id": "safeway",
+ "rg": "us",
+ "title": "File:Safeway Manteca, California.jpg",
+ "w": 1600,
+ "h": 914,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Manteca,_California.jpg",
+ "boxes": [
+  [
+   533,
+   190,
+   988,
+   323,
+   "SAFEWAY",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

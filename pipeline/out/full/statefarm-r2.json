@@ -1,0 +1,30 @@
+{
+ "key": "statefarm-r2",
+ "id": "statefarm",
+ "rg": "us",
+ "title": "File:State Farm, Ted Wilkes, Douglas.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mjrmtg",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:State_Farm,_Ted_Wilkes,_Douglas.jpg",
+ "boxes": [
+  [
+   320,
+   430,
+   460,
+   470,
+   "StateFarm",
+   0.86
+  ],
+  [
+   376,
+   493,
+   463,
+   506,
+   "12-291-0455",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

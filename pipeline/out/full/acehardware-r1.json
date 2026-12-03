@@ -1,0 +1,30 @@
+{
+ "key": "acehardware-r1",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Ace Hardware, Killearn, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ace_Hardware,_Killearn,_Florida.jpg",
+ "boxes": [
+  [
+   823,
+   546,
+   1036,
+   640,
+   "ACE",
+   0.89
+  ],
+  [
+   823,
+   633,
+   1033,
+   683,
+   "Hardware",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

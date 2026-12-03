@@ -1,0 +1,30 @@
+{
+ "key": "capitalone-r1",
+ "id": "capitalone",
+ "rg": "us",
+ "title": "File:Queens Bl Junction Bl td 04 - Capital One Bank.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Queens_Bl_Junction_Bl_td_04_-_Capital_One_Bank.jpg",
+ "boxes": [
+  [
+   997,
+   136,
+   1587,
+   425,
+   "Bank",
+   1.0
+  ],
+  [
+   230,
+   246,
+   1058,
+   603,
+   "capitalOne",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

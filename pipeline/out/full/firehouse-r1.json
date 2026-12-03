@@ -1,0 +1,86 @@
+{
+ "key": "firehouse-r1",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:Inland Port Center Firehouse Subs-Cell Medix.jpg",
+ "w": 1600,
+ "h": 1112,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Inland_Port_Center_Firehouse_Subs-Cell_Medix.jpg",
+ "boxes": [
+  [
+   0,
+   210,
+   116,
+   383,
+   "S",
+   0.72
+  ],
+  [
+   1368,
+   541,
+   1445,
+   611,
+   "Svj",
+   0.16
+  ],
+  [
+   613,
+   723,
+   701,
+   756,
+   "Welcome",
+   0.81
+  ],
+  [
+   1055,
+   828,
+   1085,
+   865,
+   "3K",
+   0.69
+  ],
+  [
+   541,
+   246,
+   973,
+   448,
+   "FIREHOUSE",
+   0.91
+  ],
+  [
+   675,
+   340,
+   859,
+   449,
+   "SUBS",
+   0.78
+  ],
+  [
+   1026,
+   380,
+   1171,
+   496,
+   "Cell",
+   1.0
+  ],
+  [
+   1130,
+   408,
+   1321,
+   539,
+   "Medix",
+   1.0
+  ],
+  [
+   1413,
+   546,
+   1547,
+   644,
+   "JNALLS",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}
