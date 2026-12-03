@@ -1,0 +1,63 @@
+[
+ {
+  "title": "File:乾杯という名のバラ (52868196867).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%E4%B9%BE%E6%9D%AF%E3%81%A8%E3%81%84%E3%81%86%E5%90%8D%E3%81%AE%E3%83%90%E3%83%A9_%2852868196867%29.jpg/960px-%E4%B9%BE%E6%9D%AF%E3%81%A8%E3%81%84%E3%81%86%E5%90%8D%E3%81%AE%E3%83%90%E3%83%A9_%2852868196867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "nakashi from Chofu, Tokyo, JAPAN",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B9%BE%E6%9D%AF%E3%81%A8%E3%81%84%E3%81%86%E5%90%8D%E3%81%AE%E3%83%90%E3%83%A9_(52868196867).jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.653,
+    0.216,
+    0.81,
+    0.321,
+    "乾 杯",
+    0.47,
+    1.0
+   ],
+   [
+    0.688,
+    0.294,
+    0.788,
+    0.364,
+    "Korpal",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.105,
+  "score": 21.5,
+  "i": 0
+ },
+ {
+  "title": "File:Kanpai Classic Qingcheng Store Front 20170101.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kanpai_Classic_Qingcheng_Store_Front_20170101.jpg/960px-Kanpai_Classic_Qingcheng_Store_Front_20170101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kanpai_Classic_Qingcheng_Store_Front_20170101.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:クリームソーダで乾杯 (6950384038).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%BD%E3%83%BC%E3%83%80%E3%81%A7%E4%B9%BE%E6%9D%AF_%286950384038%29.jpg/960px-%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%BD%E3%83%BC%E3%83%80%E3%81%A7%E4%B9%BE%E6%9D%AF_%286950384038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1300,
+  "h": 868,
+  "artist": "Manabu Itoh",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%BD%E3%83%BC%E3%83%80%E3%81%A7%E4%B9%BE%E6%9D%AF_(6950384038).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ }
+]
