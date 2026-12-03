@@ -1,284 +1,698 @@
 [
  {
-  "title": "File:TJ Maxx (15225566801).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TJ_Maxx_%2815225566801%29.jpg/960px-TJ_Maxx_%2815225566801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1936,
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(15225566801).jpg",
+  "title": "File:T.J. Maxx Modesto, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/T.J._Maxx_Modesto%2C_California.jpg/960px-T.J._Maxx_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_Modesto,_California.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.344,
-    0.015,
-    0.895,
-    0.305,
-    "wmaxx",
-    0.22,
-    0.73
+    0.543,
+    0.68,
+    0.579,
+    0.702,
+    "opon",
+    0.97,
+    0
    ],
    [
-    0.05,
-    0.283,
-    0.183,
-    0.381,
-    "#mox",
-    0.51,
+    0.379,
+    0.757,
+    0.432,
+    0.783,
+    "Hmax",
+    0.27,
+    0.67
+   ],
+   [
+    0.307,
+    0.176,
+    0.829,
+    0.474,
+    "tMox",
+    0.62,
+    0.67
+   ],
+   [
+    0.463,
+    0.665,
+    0.508,
+    0.698,
+    "shop",
+    0.92,
     0
    ]
   ],
-  "mh": 0.29,
-  "score": 43.0,
+  "mh": 0.298,
+  "score": 43.8,
   "i": 0
  },
  {
-  "title": "File:T.J. Maxx (Square One Mall) (51918682783).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/T.J._Maxx_%28Square_One_Mall%29_%2851918682783%29.jpg/960px-T.J._Maxx_%28Square_One_Mall%29_%2851918682783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Windham, Connecticut, USA",
+  "title": "File:TJ Maxx (51922971696).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TJ_Maxx_%2851922971696%29.jpg/960px-TJ_Maxx_%2851922971696%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4500,
+  "h": 2531,
+  "artist": "ajay_suresh",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Square_One_Mall)_(51918682783).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(51922971696).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.158,
-    0.333,
-    0.735,
-    0.565,
-    "tJMox",
-    0.3,
-    0.8
-   ],
-   [
-    0.653,
-    0.763,
-    0.689,
-    0.807,
-    "9",
-    0.34,
-    0
-   ],
-   [
-    0.711,
-    0.807,
-    0.742,
-    0.822,
-    "T",
-    0.46,
-    0
-   ]
-  ],
-  "mh": 0.232,
-  "score": 37.19999999999999,
-  "i": 1
- },
- {
-  "title": "File:TJ Maxx- Manitowoc, WI - Flickr - MichaelSteeber (6).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TJ_Maxx-_Manitowoc%2C_WI_-_Flickr_-_MichaelSteeber_%286%29.jpg/960px-TJ_Maxx-_Manitowoc%2C_WI_-_Flickr_-_MichaelSteeber_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Michael Steeber from USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx-_Manitowoc,_WI_-_Flickr_-_MichaelSteeber_(6).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.249,
-    0.206,
-    0.762,
-    0.413,
-    "tmOx",
-    0.31,
-    0.67
-   ],
-   [
-    0.029,
-    0.531,
-    0.096,
-    0.561,
-    "Hmax",
-    0.34,
-    0.67
-   ],
-   [
-    0.762,
-    0.539,
-    0.793,
-    0.561,
-    "Soo",
-    0.47,
-    0
-   ],
-   [
-    0.329,
-    0.646,
-    0.382,
-    0.669,
-    "#max",
-    0.24,
+    0.335,
+    0.348,
+    0.665,
+    0.506,
+    "TJmax",
+    0.59,
     1.0
    ]
   ],
-  "mh": 0.207,
-  "score": 34.7,
-  "i": 2
+  "mh": 0.158,
+  "score": 29.800000000000004,
+  "i": 1
  },
  {
-  "title": "File:TJ Maxx, Lake City Mall.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/TJ_Maxx%2C_Lake_City_Mall.JPG/960px-TJ_Maxx%2C_Lake_City_Mall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4320,
-  "h": 3240,
-  "artist": "Michael Rivera",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx,_Lake_City_Mall.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.324,
-    0.483,
-    0.396,
-    0.517,
-    "Tmax",
-    0.83,
-    0.89
-   ]
-  ],
-  "mh": 0.034,
-  "score": 17.400000000000002,
-  "i": 3
- },
- {
-  "title": "File:TJMaxx at Carriage Gate, Tallahassee, Florida.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/TJMaxx_at_Carriage_Gate%2C_Tallahassee%2C_Florida.jpg/960px-TJMaxx_at_Carriage_Gate%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "The Bushranger",
+  "title": "File:College Point Center td (2021-10-07) 29.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/College_Point_Center_td_%282021-10-07%29_29.jpg/960px-College_Point_Center_td_%282021-10-07%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJMaxx_at_Carriage_Gate,_Tallahassee,_Florida.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:College_Point_Center_td_(2021-10-07)_29.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.751,
-    0.78,
-    0.807,
-    0.802,
-    "Tmaxx",
-    0.33,
-    0.91
-   ]
-  ],
-  "mh": 0.022,
-  "score": 16.200000000000003,
-  "i": 4
- },
- {
-  "title": "File:TJ Max Hattiesburg MS 2009.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/TJ_Max_Hattiesburg_MS_2009.jpg/960px-TJ_Max_Hattiesburg_MS_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3456,
-  "h": 2304,
-  "artist": "hattiesburgmemory",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Max_Hattiesburg_MS_2009.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 5
- },
- {
-  "title": "File:T.J. Maxx (East Brook Mall, Mansfield, Connecticut) (46358929055).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/T.J._Maxx_%28East_Brook_Mall%2C_Mansfield%2C_Connecticut%29_%2846358929055%29.jpg/960px-T.J._Maxx_%28East_Brook_Mall%2C_Mansfield%2C_Connecticut%29_%2846358929055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4048,
-  "h": 3036,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(East_Brook_Mall,_Mansfield,_Connecticut)_(46358929055).jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 6
- },
- {
-  "title": "File:T.J. Maxx (Killingly, Connecticut) (45956348154).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/T.J._Maxx_%28Killingly%2C_Connecticut%29_%2845956348154%29.jpg/960px-T.J._Maxx_%28Killingly%2C_Connecticut%29_%2845956348154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Killingly,_Connecticut)_(45956348154).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.32,
-    0.248,
-    0.88,
-    0.633,
-    "Timox",
-    0.36,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 7
- },
- {
-  "title": "File:T.J. Maxx (Vernon, Connecticut) (37403714950).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/T.J._Maxx_%28Vernon%2C_Connecticut%29_%2837403714950%29.jpg/960px-T.J._Maxx_%28Vernon%2C_Connecticut%29_%2837403714950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Vernon,_Connecticut)_(37403714950).jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 8
- },
- {
-  "title": "File:TJ Maxx (14989556752).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/TJ_Maxx_%2814989556752%29.jpg/960px-TJ_Maxx_%2814989556752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1581,
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(14989556752).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.888,
-    0.693,
-    0.932,
-    0.725,
-    "shop",
+    0.283,
+    0.025,
+    0.657,
+    0.144,
+    "PCRICHARD",
     0.98,
     0
    ],
    [
-    0.89,
-    0.716,
-    0.954,
-    0.748,
-    "tax-Irce",
-    0.51,
+    0.507,
+    0.104,
+    0.656,
+    0.181,
+    "€ SON",
+    0.82,
     0
    ],
    [
-    0.89,
-    0.739,
-    0.94,
-    0.77,
-    "today",
+    0.285,
+    0.21,
+    0.653,
+    0.377,
+    "TJmaxx",
+    0.75,
+    1.0
+   ],
+   [
+    0.346,
+    0.406,
+    0.656,
+    0.475,
+    "shopcollegepoint com",
+    0.84,
+    0
+   ]
+  ],
+  "mh": 0.167,
+  "score": 29.7,
+  "i": 2
+ },
+ {
+  "title": "File:TJMaxx (Westerly, Rhode Island) (51483899461).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/TJMaxx_%28Westerly%2C_Rhode_Island%29_%2851483899461%29.jpg/960px-TJMaxx_%28Westerly%2C_Rhode_Island%29_%2851483899461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJMaxx_(Westerly,_Rhode_Island)_(51483899461).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.35,
+    0.439,
+    0.671,
+    0.581,
+    "tMox",
+    0.57,
+    0.67
+   ]
+  ],
+  "mh": 0.142,
+  "score": 28.199999999999996,
+  "i": 3
+ },
+ {
+  "title": "File:T.J. Maxx discount store entrance.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/T.J._Maxx_discount_store_entrance.jpg/960px-T.J._Maxx_discount_store_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Raman Shaunia",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_discount_store_entrance.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.356,
+    0.365,
+    0.688,
+    0.506,
+    "TJmax",
+    0.47,
+    1.0
+   ]
+  ],
+  "mh": 0.141,
+  "score": 28.1,
+  "i": 4
+ },
+ {
+  "title": "File:T.J. Maxx, Tifton Mall.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/T.J._Maxx%2C_Tifton_Mall.JPG/960px-T.J._Maxx%2C_Tifton_Mall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx,_Tifton_Mall.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.39,
+    0.346,
+    0.676,
+    0.457,
+    "tlmax",
+    0.2,
+    0.8
+   ],
+   [
+    0.904,
+    0.454,
+    0.971,
+    0.48,
+    "classes",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.111,
+  "score": 25.100000000000005,
+  "i": 5
+ },
+ {
+  "title": "File:TJ Maxx, South Point Shopping Center, McDonough.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/TJ_Maxx%2C_South_Point_Shopping_Center%2C_McDonough.jpg/960px-TJ_Maxx%2C_South_Point_Shopping_Center%2C_McDonough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Mjrmtg",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx,_South_Point_Shopping_Center,_McDonough.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.406,
+    0.333,
+    0.625,
+    0.433,
+    "tmox",
+    0.22,
+    0.67
+   ],
+   [
+    0.0,
+    0.425,
+    0.05,
+    0.475,
+    "VDS",
+    0.87,
+    0
+   ]
+  ],
+  "mh": 0.1,
+  "score": 24.0,
+  "i": 6
+ },
+ {
+  "title": "File:620 6th Av twilite jeh.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/620_6th_Av_twilite_jeh.jpg/960px-620_6th_Av_twilite_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2199,
+  "h": 2599,
+  "artist": "Jim.henderson",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:620_6th_Av_twilite_jeh.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.726,
+    0.647,
+    0.779,
+    0.692,
+    "TJ",
     1.0,
+    0
+   ],
+   [
+    0.883,
+    0.66,
+    0.931,
+    0.698,
+    "~Shoe",
+    0.24,
+    0
+   ],
+   [
+    0.465,
+    0.803,
+    0.504,
+    0.826,
+    "Md",
+    0.7,
+    0
+   ],
+   [
+    0.864,
+    0.562,
+    0.986,
+    0.626,
+    "Marshak",
+    0.81,
+    0
+   ],
+   [
+    0.651,
+    0.566,
+    0.795,
+    0.636,
+    "tmax",
+    0.55,
+    0.89
+   ],
+   [
+    0.523,
+    0.607,
+    0.638,
+    0.665,
+    "TMarshals",
+    0.29,
+    0
+   ],
+   [
+    0.571,
+    0.663,
+    0.625,
+    0.691,
+    "Macsh",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.07,
+  "score": 20.000000000000007,
+  "i": 7
+ },
+ {
+  "title": "File:TJ Maxx, Waycross Mall.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/TJ_Maxx%2C_Waycross_Mall.jpg/960px-TJ_Maxx%2C_Waycross_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx,_Waycross_Mall.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.443,
+    0.369,
+    0.561,
+    0.429,
+    "#max",
+    0.45,
+    1.0
+   ]
+  ],
+  "mh": 0.06,
+  "score": 20.0,
+  "i": 8
+ },
+ {
+  "title": "File:Hyland Bl New Dorp Ln td 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hyland_Bl_New_Dorp_Ln_td_02.jpg/960px-Hyland_Bl_New_Dorp_Ln_td_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hyland_Bl_New_Dorp_Ln_td_02.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.815,
+    0.531,
+    0.868,
+    0.556,
+    "umax ",
+    0.43,
+    0.67
+   ],
+   [
+    0.69,
+    0.54,
+    0.765,
+    0.573,
+    "rookie",
+    0.69,
+    0
+   ],
+   [
+    0.391,
+    0.365,
+    0.483,
+    0.452,
+    "fiver",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.025,
+  "score": 15.500000000000002,
+  "i": 9
+ },
+ {
+  "title": "File:TJ Maxx - Cranberry TWP, PA - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/TJ_Maxx_-_Cranberry_TWP%2C_PA_-_panoramio.jpg/960px-TJ_Maxx_-_Cranberry_TWP%2C_PA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "v343790",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_-_Cranberry_TWP,_PA_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 10
+ },
+ {
+  "title": "File:T.J.Maxx® - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/T.J.Maxx%C2%AE_-_panoramio.jpg/960px-T.J.Maxx%C2%AE_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3672,
+  "artist": "Corey Coyle",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J.Maxx%C2%AE_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:Marshalls HomeGoods TJMaxx Boston Downtown Crossing.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg/960px-Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 2268,
+  "artist": "Grk1011",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.162,
+    0.284,
+    0.19,
+    0.338,
+    "E",
+    1.0,
+    0
+   ],
+   [
+    0.269,
+    0.311,
+    0.314,
+    0.37,
+    "AY",
+    0.54,
+    0
+   ],
+   [
+    0.658,
+    0.37,
+    0.75,
+    0.435,
+    "RING FINDS",
+    0.64,
+    0
+   ],
+   [
+    0.044,
+    0.41,
+    0.354,
+    0.588,
+    "Marshalls",
+    1.0,
+    0
+   ],
+   [
+    0.629,
+    0.521,
+    0.769,
+    0.617,
+    "lomeGoods",
+    0.67,
+    0
+   ],
+   [
+    0.046,
+    0.183,
+    0.175,
+    0.299,
+    "WIHAt",
+    0.33,
+    0
+   ],
+   [
+    0.082,
+    0.255,
+    0.147,
+    0.335,
+    "ILo",
+    0.65,
+    0
+   ],
+   [
+    0.195,
+    0.279,
+    0.273,
+    0.365,
+    "Fod",
+    0.62,
+    0
+   ],
+   [
+    0.632,
+    0.299,
+    0.739,
+    0.39,
+    "HcmeGuc ds",
+    0.52,
+    0
+   ],
+   [
+    0.613,
+    0.349,
+    0.669,
+    0.419,
+    "INSP E",
+    0.69,
+    0
+   ],
+   [
+    0.693,
+    0.413,
+    0.757,
+    0.474,
+    "PiCes",
+    0.51,
     0
    ]
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 9
+  "i": 12
+ },
+ {
+  "title": "File:T.J. Maxx (Attleborough, Massachusetts) (33697508868).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/T.J._Maxx_%28Attleborough%2C_Massachusetts%29_%2833697508868%29.jpg/960px-T.J._Maxx_%28Attleborough%2C_Massachusetts%29_%2833697508868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Attleborough,_Massachusetts)_(33697508868).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:T.J. Maxx.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/T.J._Maxx.JPG/960px-T.J._Maxx.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4400,
+  "h": 2684,
+  "artist": "Anthony92931",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.539,
+    0.582,
+    0.583,
+    0.636,
+    "giler",
+    0.88,
+    0
+   ],
+   [
+    0.756,
+    0.595,
+    0.886,
+    0.668,
+    "nobx",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:TJ Maxx (Greendale Mall) (50306843157).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/TJ_Maxx_%28Greendale_Mall%29_%2850306843157%29.jpg/960px-TJ_Maxx_%28Greendale_Mall%29_%2850306843157%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(Greendale_Mall)_(50306843157).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.81,
+    0.398,
+    0.84,
+    0.424,
+    "due",
+    0.82,
+    0
+   ],
+   [
+    0.879,
+    0.461,
+    0.954,
+    0.494,
+    "not enter",
+    0.99,
+    0
+   ],
+   [
+    0.862,
+    0.502,
+    0.899,
+    0.524,
+    "face",
+    0.77,
+    0
+   ],
+   [
+    0.047,
+    0.593,
+    0.233,
+    0.641,
+    "Homeooouse",
+    0.2,
+    0
+   ],
+   [
+    0.454,
+    0.68,
+    0.493,
+    0.706,
+    "caxme",
+    0.29,
+    0
+   ],
+   [
+    0.9,
+    0.347,
+    0.951,
+    0.392,
+    "locol",
+    0.9,
+    0
+   ],
+   [
+    0.878,
+    0.366,
+    0.971,
+    0.421,
+    "'customors",
+    0.49,
+    0
+   ],
+   [
+    0.847,
+    0.371,
+    0.893,
+    0.41,
+    "etato ",
+    0.3,
+    0
+   ],
+   [
+    0.89,
+    0.388,
+    0.974,
+    0.44,
+    "covcringb",
+    0.35,
+    0
+   ],
+   [
+    0.872,
+    0.427,
+    0.923,
+    0.468,
+    "\"store",
+    0.37,
+    0
+   ],
+   [
+    0.893,
+    0.472,
+    0.978,
+    0.52,
+    "covoring\"",
+    0.98,
+    0
+   ],
+   [
+    0.796,
+    0.507,
+    0.858,
+    0.543,
+    "wlthout .",
+    0.46,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
