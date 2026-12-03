@@ -1,0 +1,656 @@
+[
+ {
+  "title": "File:MVI 2861 Waffle House in Fort Worth.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/MVI_2861_Waffle_House_in_Fort_Worth.jpg/960px-MVI_2861_Waffle_House_in_Fort_Worth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 720,
+  "artist": "Billy Hathorn",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MVI_2861_Waffle_House_in_Fort_Worth.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.222,
+    0.296,
+    0.543,
+    0.447,
+    "WAFFLE",
+    1.0,
+    1.0
+   ],
+   [
+    0.594,
+    0.319,
+    0.85,
+    0.452,
+    "HOUSE",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.151,
+  "score": 29.1,
+  "i": 0
+ },
+ {
+  "title": "File:Waffle House Museum Exterior.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Waffle_House_Museum_Exterior.jpg/960px-Waffle_House_Museum_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3872,
+  "h": 2592,
+  "artist": "Big Wang",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House_Museum_Exterior.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.178,
+    0.317,
+    0.271,
+    0.384,
+    "FOOD",
+    0.48,
+    0
+   ],
+   [
+    0.103,
+    0.131,
+    0.329,
+    0.276,
+    "WAFFLD",
+    0.72,
+    0
+   ],
+   [
+    0.103,
+    0.206,
+    0.328,
+    0.353,
+    "House",
+    0.42,
+    1.0
+   ],
+   [
+    0.076,
+    0.301,
+    0.187,
+    0.377,
+    "GOOD",
+    0.87,
+    0
+   ],
+   [
+    0.61,
+    0.422,
+    0.736,
+    0.489,
+    "MAFFLE HOUSE",
+    0.74,
+    0.91
+   ]
+  ],
+  "mh": 0.147,
+  "score": 28.7,
+  "i": 1
+ },
+ {
+  "title": "File:Waffle House, Bandit St, Madison County.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Waffle_House%2C_Bandit_St%2C_Madison_County.jpg/960px-Waffle_House%2C_Bandit_St%2C_Madison_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House,_Bandit_St,_Madison_County.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.11,
+    0.4,
+    0.375,
+    0.494,
+    "WAFFLE HOUSE",
+    0.7,
+    1.0
+   ],
+   [
+    0.506,
+    0.417,
+    0.59,
+    0.481,
+    "WAFFLE",
+    0.8,
+    1.0
+   ],
+   [
+    0.581,
+    0.423,
+    0.657,
+    0.495,
+    "HOUSE",
+    0.83,
+    1.0
+   ]
+  ],
+  "mh": 0.094,
+  "score": 23.4,
+  "i": 2
+ },
+ {
+  "title": "File:Waffle House at The Shoppes at Freeport, Freeport, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Waffle_House_at_The_Shoppes_at_Freeport%2C_Freeport%2C_Florida.jpg/960px-Waffle_House_at_The_Shoppes_at_Freeport%2C_Freeport%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2688,
+  "h": 2268,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House_at_The_Shoppes_at_Freeport,_Freeport,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.404,
+    0.368,
+    0.667,
+    0.449,
+    "WAFFLE",
+    0.99,
+    1.0
+   ],
+   [
+    0.685,
+    0.362,
+    0.894,
+    0.444,
+    "HOusE",
+    0.28,
+    1.0
+   ],
+   [
+    0.399,
+    0.479,
+    0.449,
+    0.502,
+    "16290",
+    0.94,
+    0
+   ]
+  ],
+  "mh": 0.082,
+  "score": 22.200000000000003,
+  "i": 3
+ },
+ {
+  "title": "File:Waffle House.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Waffle_House.JPG/960px-Waffle_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 967,
+  "h": 967,
+  "artist": "Joshjrowe",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.354,
+    0.336,
+    0.619,
+    0.411,
+    "VAFFLE HOUSE",
+    0.49,
+    0.91
+   ],
+   [
+    0.672,
+    0.257,
+    0.765,
+    0.311,
+    "HOUSe",
+    0.38,
+    1.0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.499999999999996,
+  "i": 4
+ },
+ {
+  "title": "File:Waffle House, Midway, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Waffle_House%2C_Midway%2C_Florida.jpg/960px-Waffle_House%2C_Midway%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2715,
+  "h": 1535,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House,_Midway,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.45,
+    0.496,
+    0.675,
+    0.555,
+    "WAFFLE House",
+    0.63,
+    1.0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.900000000000006,
+  "i": 5
+ },
+ {
+  "title": "File:Waffle House, Bluewater Bay, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Waffle_House%2C_Bluewater_Bay%2C_Florida.jpg/960px-Waffle_House%2C_Bluewater_Bay%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House,_Bluewater_Bay,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.249,
+    0.496,
+    0.369,
+    0.563,
+    "MAFFD",
+    0.44,
+    0
+   ],
+   [
+    0.261,
+    0.548,
+    0.361,
+    0.604,
+    "HOusE",
+    0.5,
+    1.0
+   ],
+   [
+    0.385,
+    0.548,
+    0.539,
+    0.602,
+    "~WAFFLE House",
+    0.36,
+    1.0
+   ],
+   [
+    0.661,
+    0.544,
+    0.85,
+    0.596,
+    "WAFFLE House",
+    0.7,
+    1.0
+   ]
+  ],
+  "mh": 0.056,
+  "score": 19.599999999999994,
+  "i": 6
+ },
+ {
+  "title": "File:Staff Shortages at the Waffle House, Austinburg Township, Ashtabula County, Ohio - 20220216.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Staff_Shortages_at_the_Waffle_House%2C_Austinburg_Township%2C_Ashtabula_County%2C_Ohio_-_20220216.jpg/960px-Staff_Shortages_at_the_Waffle_House%2C_Austinburg_Township%2C_Ashtabula_County%2C_Ohio_-_20220216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3907,
+  "h": 2930,
+  "artist": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Staff_Shortages_at_the_Waffle_House,_Austinburg_Township,_Ashtabula_County,_Ohio_-_20220216.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.672,
+    0.124,
+    0.946,
+    0.239,
+    "ATTENTION",
+    0.97,
+    0
+   ],
+   [
+    0.683,
+    0.252,
+    0.736,
+    0.267,
+    "Bucau50",
+    0.34,
+    0
+   ],
+   [
+    0.75,
+    0.241,
+    0.926,
+    0.269,
+    "'unprecedented staffing and",
+    0.45,
+    0
+   ],
+   [
+    0.682,
+    0.265,
+    0.924,
+    0.287,
+    "supply chalin challengcs, we may need t0;",
+    0.54,
+    0
+   ],
+   [
+    0.715,
+    0.302,
+    0.765,
+    0.324,
+    "Reduce ",
+    1.0,
+    0
+   ],
+   [
+    0.761,
+    0.294,
+    0.871,
+    0.328,
+    "Seating Capacity",
+    1.0,
+    0
+   ],
+   [
+    0.712,
+    0.328,
+    0.799,
+    0.354,
+    "Limit Service",
+    0.99,
+    0
+   ],
+   [
+    0.81,
+    0.328,
+    0.899,
+    0.35,
+    "To-Go Only or",
+    0.89,
+    0
+   ],
+   [
+    0.712,
+    0.35,
+    0.793,
+    0.376,
+    "Dine-In Only",
+    1.0,
+    0
+   ],
+   [
+    0.712,
+    0.38,
+    0.749,
+    0.406,
+    "otfer_",
+    0.48,
+    0
+   ],
+   [
+    0.757,
+    0.376,
+    0.846,
+    0.402,
+    "Limited Menu",
+    0.98,
+    0
+   ],
+   [
+    0.712,
+    0.406,
+    0.838,
+    0.431,
+    "Limit Customization",
+    1.0,
+    0
+   ],
+   [
+    0.851,
+    0.406,
+    0.901,
+    0.428,
+    "Food or",
+    0.84,
+    0
+   ],
+   [
+    0.126,
+    0.398,
+    0.308,
+    0.494,
+    "NOW",
+    1.0,
+    0
+   ],
+   [
+    0.708,
+    0.426,
+    0.836,
+    0.481,
+    "EienSatioice Hours =",
+    0.34,
+    0
+   ],
+   [
+    0.846,
+    0.454,
+    0.885,
+    0.48,
+    "Close",
+    1.0,
+    0
+   ],
+   [
+    0.71,
+    0.476,
+    0.804,
+    0.502,
+    "The Restaurant",
+    0.79,
+    0
+   ],
+   [
+    0.096,
+    0.472,
+    0.35,
+    0.576,
+    "HIRING",
+    1.0,
+    0
+   ],
+   [
+    0.69,
+    0.509,
+    0.746,
+    0.531,
+    "We hope",
+    0.78,
+    0
+   ],
+   [
+    0.761,
+    0.511,
+    0.808,
+    0.526,
+    "bebach",
+    0.32,
+    0
+   ],
+   [
+    0.568,
+    0.502,
+    0.59,
+    0.58,
+    "D",
+    0.33,
+    0
+   ],
+   [
+    0.09,
+    0.55,
+    0.362,
+    0.661,
+    "Friendly Folks",
+    0.86,
+    0
+   ],
+   [
+    0.164,
+    0.674,
+    0.194,
+    0.685,
+    "TK",
+    0.3,
+    0
+   ],
+   [
+    0.153,
+    0.689,
+    0.214,
+    0.704,
+    "COKPLETE",
+    0.94,
+    0
+   ],
+   [
+    0.25,
+    0.685,
+    0.319,
+    0.7,
+    "PPLICATIOR",
+    0.76,
+    0
+   ],
+   [
+    0.185,
+    0.7,
+    0.271,
+    0.75,
+    "TEXT",
+    0.99,
+    0
+   ],
+   [
+    0.133,
+    0.73,
+    0.329,
+    0.796,
+    "CAREERS",
+    1.0,
+    0
+   ],
+   [
+    0.212,
+    0.787,
+    0.251,
+    0.817,
+    "To",
+    0.87,
+    0
+   ],
+   [
+    0.156,
+    0.807,
+    0.314,
+    0.863,
+    "WAFFLE",
+    1.0,
+    1.0
+   ],
+   [
+    0.153,
+    0.852,
+    0.317,
+    0.9,
+    "(923353)",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.056,
+  "score": 19.599999999999994,
+  "i": 7
+ },
+ {
+  "title": "File:Waffle House Austinburg Twp Ohio - Aug 2018.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Waffle_House_Austinburg_Twp_Ohio_-_Aug_2018.jpg/960px-Waffle_House_Austinburg_Twp_Ohio_-_Aug_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Waffle_House_Austinburg_Twp_Ohio_-_Aug_2018.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.106,
+    0.553,
+    0.388,
+    0.603,
+    "WAFFLE house",
+    0.58,
+    1.0
+   ],
+   [
+    0.347,
+    0.178,
+    0.625,
+    0.246,
+    "MACG",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 18.999999999999993,
+  "i": 8
+ },
+ {
+  "title": "File:Restaurant Waffle House à Orlando (février 2022).JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Restaurant_Waffle_House_%C3%A0_Orlando_%28f%C3%A9vrier_2022%29.JPG/960px-Restaurant_Waffle_House_%C3%A0_Orlando_%28f%C3%A9vrier_2022%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Benoît Prieur",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Restaurant_Waffle_House_%C3%A0_Orlando_(f%C3%A9vrier_2022).JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.349,
+    0.314,
+    0.425,
+    0.342,
+    "{od",
+    0.21,
+    0
+   ],
+   [
+    0.395,
+    0.331,
+    0.509,
+    0.379,
+    "HOuse",
+    0.4,
+    1.0
+   ],
+   [
+    0.699,
+    0.363,
+    0.806,
+    0.409,
+    "WaY",
+    0.78,
+    0
+   ],
+   [
+    0.633,
+    0.375,
+    0.717,
+    0.419,
+    "SUBL",
+    0.5,
+    0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 9
+ }
+]

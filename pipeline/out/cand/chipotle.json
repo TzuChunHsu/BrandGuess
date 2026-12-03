@@ -1,74 +1,449 @@
 [
  {
-  "title": "File:Chipotle 7-Eleven Kensington Shopping Center MD 2023-04-23 18-07-11.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Chipotle_7-Eleven_Kensington_Shopping_Center_MD_2023-04-23_18-07-11.jpg/330px-Chipotle_7-Eleven_Kensington_Shopping_Center_MD_2023-04-23_18-07-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7464,
-  "h": 4199,
-  "mime": "image/jpeg",
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_7-Eleven_Kensington_Shopping_Center_MD_2023-04-23_18-07-11.jpg",
-  "date": "2023-04-23 18:07:11",
+  "title": "File:Chipotle Mexican Grill.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Chipotle_Mexican_Grill.jpg/960px-Chipotle_Mexican_Grill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "https://www.flickr.com/photos/tacvbo/",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.167,
+    0.331,
+    0.651,
+    0.609,
+    "Chipolle",
+    0.88,
+    0.88
+   ],
+   [
+    0.543,
+    0.509,
+    0.647,
+    0.567,
+    "GRICL",
+    0.5,
+    0
+   ]
+  ],
+  "mh": 0.278,
+  "score": 40.8,
   "i": 0
  },
  {
-  "title": "File:Chipotle - Playa Bowls - Simply Mac in Stadium Centre, Tallahassee, Florida.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chipotle_-_Playa_Bowls_-_Simply_Mac_in_Stadium_Centre%2C_Tallahassee%2C_Florida.jpg/330px-Chipotle_-_Playa_Bowls_-_Simply_Mac_in_Stadium_Centre%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "The Bushranger",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_-_Playa_Bowls_-_Simply_Mac_in_Stadium_Centre,_Tallahassee,_Florida.jpg",
-  "date": "Taken on 5 March 202",
+  "title": "File:Chipotle Float (9185636306).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chipotle_Float_%289185636306%29.jpg/960px-Chipotle_Float_%289185636306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "puroticorico",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Float_(9185636306).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.882,
+    0.239,
+    0.918,
+    0.272,
+    "fe",
+    1.0,
+    0
+   ],
+   [
+    0.807,
+    0.328,
+    0.871,
+    0.354,
+    "7-0989",
+    0.73,
+    0
+   ],
+   [
+    0.788,
+    0.454,
+    0.838,
+    0.483,
+    "Cuisike",
+    0.37,
+    0
+   ],
+   [
+    0.25,
+    0.046,
+    0.518,
+    0.244,
+    "CHiPoTLe)",
+    0.23,
+    1.0
+   ]
+  ],
+  "mh": 0.198,
+  "score": 32.8,
   "i": 1
  },
  {
-  "title": "File:Ira F. Powers Building - Portland, Oregon (2018).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ira_F._Powers_Building_-_Portland%2C_Oregon_%282018%29.jpg/330px-Ira_F._Powers_Building_-_Portland%2C_Oregon_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3143,
-  "h": 3287,
-  "mime": "image/jpeg",
-  "artist": "Steve Morgan",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ira_F._Powers_Building_-_Portland,_Oregon_(2018).jpg",
-  "date": "2018-12-25",
+  "title": "File:Chipotle Mexican Grill in Ontario, Oregon (54088151084).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chipotle_Mexican_Grill_in_Ontario%2C_Oregon_%2854088151084%29.jpg/960px-Chipotle_Mexican_Grill_in_Ontario%2C_Oregon_%2854088151084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3064,
+  "artist": "Rick Obst",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_in_Ontario,_Oregon_(54088151084).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.202,
+    0.204,
+    0.389,
+    0.37,
+    "\"CHIPOTLE |",
+    0.49,
+    1.0
+   ],
+   [
+    0.715,
+    0.289,
+    0.881,
+    0.409,
+    "CHIPOJLE",
+    0.46,
+    0.88
+   ]
+  ],
+  "mh": 0.166,
+  "score": 29.6,
   "i": 2
  },
  {
-  "title": "File:University of Denver campus pics 107.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/University_of_Denver_campus_pics_107.jpg/330px-University_of_Denver_campus_pics_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2272,
-  "h": 1704,
-  "mime": "image/jpeg",
-  "artist": "CW221 at English Wikipedia",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:University_of_Denver_campus_pics_107.jpg",
-  "date": "6 August 2008 (origi",
+  "title": "File:Chipotle Mexican Grill Manteca, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Chipotle_Mexican_Grill_Manteca%2C_California.jpg/960px-Chipotle_Mexican_Grill_Manteca%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3089,
+  "h": 2119,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Manteca,_California.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.386,
+    0.2,
+    0.592,
+    0.334,
+    "Chipotle",
+    0.9,
+    1.0
+   ],
+   [
+    0.382,
+    0.318,
+    0.507,
+    0.35,
+    "MEXICAN",
+    0.99,
+    1.0
+   ],
+   [
+    0.515,
+    0.318,
+    0.596,
+    0.35,
+    "GrILL",
+    0.27,
+    1.0
+   ],
+   [
+    0.0,
+    0.356,
+    0.083,
+    0.421,
+    "NGS",
+    0.83,
+    0
+   ],
+   [
+    0.0,
+    0.577,
+    0.068,
+    0.609,
+    "IOW OPEN",
+    0.42,
+    0
+   ]
+  ],
+  "mh": 0.134,
+  "score": 26.4,
   "i": 3
  },
  {
-  "title": "File:Vista Palms Aspen Dental Visionworks Orlando FL 2025-02-12 15-47-05.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Vista_Palms_Aspen_Dental_Visionworks_Orlando_FL_2025-02-12_15-47-05.jpg/330px-Vista_Palms_Aspen_Dental_Visionworks_Orlando_FL_2025-02-12_15-47-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8048,
-  "h": 4024,
-  "mime": "image/jpeg",
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Vista_Palms_Aspen_Dental_Visionworks_Orlando_FL_2025-02-12_15-47-05.jpg",
-  "date": "2025-02-12 15:47:05",
+  "title": "File:Chipotle Mexican Grill (14904194989).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chipotle_Mexican_Grill_%2814904194989%29.jpg/960px-Chipotle_Mexican_Grill_%2814904194989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2398,
+  "h": 1936,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_(14904194989).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.089,
+    0.761,
+    0.147,
+    0.809,
+    "FREE",
+    1.0,
+    0
+   ],
+   [
+    0.298,
+    0.266,
+    0.583,
+    0.388,
+    "CHIPOTLE",
+    0.88,
+    1.0
+   ],
+   [
+    0.341,
+    0.361,
+    0.483,
+    0.432,
+    "'MEXicAN",
+    0.29,
+    1.0
+   ]
+  ],
+  "mh": 0.122,
+  "score": 25.2,
   "i": 4
  },
  {
-  "title": "File:Calvert Center building Washington DC 2025-08-27 11-30-43.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Calvert_Center_building_Washington_DC_2025-08-27_11-30-43.jpg/330px-Calvert_Center_building_Washington_DC_2025-08-27_11-30-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7860,
-  "h": 4422,
-  "mime": "image/jpeg",
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Calvert_Center_building_Washington_DC_2025-08-27_11-30-43.jpg",
-  "date": "2025-08-27 11:30:43",
+  "title": "File:Chipotle Brandon.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Chipotle_Brandon.jpeg/960px-Chipotle_Brandon.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "User:proshob",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Brandon.jpeg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.181,
+    0.252,
+    0.565,
+    0.37,
+    "CHIPoTLE",
+    0.45,
+    1.0
+   ],
+   [
+    0.285,
+    0.42,
+    0.304,
+    0.465,
+    "8",
+    0.34,
+    0
+   ],
+   [
+    0.51,
+    0.443,
+    0.549,
+    0.465,
+    "Tacos",
+    0.58,
+    0
+   ],
+   [
+    0.51,
+    0.465,
+    0.549,
+    0.491,
+    "Salad",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.118,
+  "score": 24.799999999999997,
   "i": 5
+ },
+ {
+  "title": "File:Chipotle at 6370 Camp Bowie Boulevard.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chipotle_at_6370_Camp_Bowie_Boulevard.jpg/960px-Chipotle_at_6370_Camp_Bowie_Boulevard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6120,
+  "h": 8160,
+  "artist": "Aspensmonster",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_at_6370_Camp_Bowie_Boulevard.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.256,
+    0.144,
+    0.836,
+    0.258,
+    "CHIPOTLE",
+    0.89,
+    1.0
+   ],
+   [
+    0.939,
+    0.381,
+    1.0,
+    0.406,
+    "(RESEF",
+    0.96,
+    0
+   ],
+   [
+    0.949,
+    0.403,
+    0.999,
+    0.424,
+    "PARI",
+    0.53,
+    0
+   ],
+   [
+    0.4,
+    0.475,
+    0.497,
+    0.506,
+    "6370",
+    0.99,
+    0
+   ],
+   [
+    0.206,
+    0.621,
+    0.239,
+    0.629,
+    "TEAK",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.114,
+  "score": 24.400000000000002,
+  "i": 6
+ },
+ {
+  "title": "File:Chipotle Mexican Grill (53451126636).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Chipotle_Mexican_Grill_%2853451126636%29.jpg/960px-Chipotle_Mexican_Grill_%2853451126636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Todd Van Hoosear",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_(53451126636).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.493,
+    0.509,
+    0.532,
+    0.539,
+    "227",
+    1.0,
+    0
+   ],
+   [
+    0.538,
+    0.189,
+    0.709,
+    0.313,
+    "GEKCAN",
+    0.66,
+    0
+   ],
+   [
+    0.293,
+    0.235,
+    0.542,
+    0.337,
+    "chipotle",
+    0.65,
+    1.0
+   ]
+  ],
+  "mh": 0.102,
+  "score": 23.200000000000003,
+  "i": 7
+ },
+ {
+  "title": "File:Chipotle Mexican Grill Restaurant.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Chipotle_Mexican_Grill_Restaurant.jpg/960px-Chipotle_Mexican_Grill_Restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1000,
+  "h": 687,
+  "artist": "MiosotisJade",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Restaurant.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.408,
+    0.234,
+    0.635,
+    0.335,
+    "CHIPOTLE",
+    0.64,
+    1.0
+   ]
+  ],
+  "mh": 0.101,
+  "score": 23.1,
+  "i": 8
+ },
+ {
+  "title": "File:Chipotle Mexican Grill Vintage Faire Mall Modesto, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chipotle_Mexican_Grill_Vintage_Faire_Mall_Modesto%2C_California.jpg/960px-Chipotle_Mexican_Grill_Vintage_Faire_Mall_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Vintage_Faire_Mall_Modesto,_California.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.39,
+    0.711,
+    0.435,
+    0.732,
+    "650",
+    1.0,
+    0
+   ],
+   [
+    0.31,
+    0.242,
+    0.558,
+    0.331,
+    "CHPOTLE",
+    0.49,
+    0.93
+   ],
+   [
+    0.356,
+    0.305,
+    0.472,
+    0.35,
+    "TEXIGAN",
+    0.52,
+    0
+   ],
+   [
+    0.496,
+    0.352,
+    0.601,
+    0.404,
+    "3401",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.089,
+  "score": 21.900000000000002,
+  "i": 9
  }
 ]
