@@ -1,0 +1,22 @@
+{
+ "key": "tra-u1",
+ "id": "tra",
+ "rg": "tw",
+ "title": "File:Taipei Taiwan Taipei-Station-02.jpg",
+ "w": 1600,
+ "h": 850,
+ "artist": "CEphoto, Uwe Aranas",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-02.jpg",
+ "boxes": [
+  [
+   880,
+   738,
+   1370,
+   838,
+   "3TATFO下",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

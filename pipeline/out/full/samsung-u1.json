@@ -1,0 +1,30 @@
+{
+ "key": "samsung-u1",
+ "id": "samsung",
+ "rg": "tw",
+ "title": "File:Taipei Ximen Service Center, Samsung Electronics Taiwan 20210314.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Ximen_Service_Center,_Samsung_Electronics_Taiwan_20210314.jpg",
+ "boxes": [
+  [
+   1103,
+   223,
+   1520,
+   376,
+   "SAMSUI6",
+   0.36
+  ],
+  [
+   1473,
+   806,
+   1520,
+   850,
+   "0",
+   0.61
+  ]
+ ],
+ "src": "commons"
+}
