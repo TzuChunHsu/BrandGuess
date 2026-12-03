@@ -1,348 +1,652 @@
 [
  {
-  "title": "File:Safeway Gasoline Station 180.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Safeway_Gasoline_Station_180.jpg/960px-Safeway_Gasoline_Station_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "Gillfoto",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Gasoline_Station_180.jpg",
+  "title": "File:Safeway sign, SF, CA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Safeway_sign%2C_SF%2C_CA.jpg/960px-Safeway_sign%2C_SF%2C_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2136,
+  "h": 2848,
+  "artist": "Zoom Zoom from San Francisco, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_sign,_SF,_CA.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.347,
-    0.235,
-    0.64,
-    0.378,
-    "AFEWAY]",
-    0.33,
+    0.239,
+    0.197,
+    1.042,
+    0.567,
+    "ISAFEW",
+    0.61,
+    0.77
+   ]
+  ],
+  "mh": 0.37,
+  "score": 50.99999999999999,
+  "i": 0
+ },
+ {
+  "title": "File:Safeway Manteca, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Safeway_Manteca%2C_California.jpg/960px-Safeway_Manteca%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2698,
+  "h": 1542,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Manteca,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.333,
+    0.209,
+    0.621,
+    0.357,
+    "SAFEWAY",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.148,
+  "score": 28.799999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:Safeway in 1663 Branham Lane, San Jose, CA 95118(2).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Safeway_in_1663_Branham_Lane%2C_San_Jose%2C_CA_95118%282%29.jpg/960px-Safeway_in_1663_Branham_Lane%2C_San_Jose%2C_CA_95118%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4289,
+  "h": 2166,
+  "artist": "Safeway_in_1663_Branham_Lane,_San_Jose,_CA_95118.jpg : Safeway/Davidcaballero864 derivative work: An",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_in_1663_Branham_Lane,_San_Jose,_CA_95118(2).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.718,
+    0.442,
+    0.879,
+    0.541,
+    "SAFEWAY(",
+    0.96,
+    1.0
+   ]
+  ],
+  "mh": 0.099,
+  "score": 23.900000000000006,
+  "i": 2
+ },
+ {
+  "title": "File:Safeway Santa Cruz, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Safeway_Santa_Cruz%2C_California.jpg/960px-Safeway_Santa_Cruz%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3942,
+  "h": 2574,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Santa_Cruz,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.349,
+    0.283,
+    0.588,
+    0.377,
+    "SAFEWAY",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.094,
+  "score": 23.400000000000002,
+  "i": 3
+ },
+ {
+  "title": "File:Safewaygaspump.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Safewaygaspump.jpg/960px-Safewaygaspump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1024,
+  "artist": "No machine-readable author provided. EnsRedShirt~commonswiki assumed (based on copyright claims).",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safewaygaspump.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.314,
+    0.068,
+    0.532,
+    0.161,
+    "SAFEWAY '",
+    0.29,
     1.0
    ],
    [
-    0.339,
-    0.4,
-    0.438,
-    0.461,
-    "uHLEADed",
+    0.625,
+    0.09,
+    0.658,
+    0.139,
+    "7",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.093,
+  "score": 23.3,
+  "i": 4
+ },
+ {
+  "title": "File:Thank you sign outside Safeway in Menlo Park.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Thank_you_sign_outside_Safeway_in_Menlo_Park.jpg/960px-Thank_you_sign_outside_Safeway_in_Menlo_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Suiren2022",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Thank_you_sign_outside_Safeway_in_Menlo_Park.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.275,
+    0.072,
+    0.571,
+    0.187,
+    "Thank you for",
+    0.55,
+    0
+   ],
+   [
+    0.665,
+    0.119,
+    0.786,
+    0.2,
+    "heroes",
+    0.69,
+    0
+   ],
+   [
+    0.118,
+    0.157,
+    0.242,
+    0.211,
+    "Wovkersi",
+    0.74,
+    0
+   ],
+   [
+    0.788,
+    0.15,
+    0.838,
+    0.217,
+    "tb",
+    0.91,
+    0
+   ],
+   [
+    0.14,
+    0.206,
+    0.185,
+    0.231,
+    "El;t+",
+    0.25,
+    0
+   ],
+   [
+    0.267,
+    0.154,
+    0.789,
+    0.27,
+    "keeping US sdfe ard healthy:",
+    0.42,
+    0
+   ],
+   [
+    0.322,
+    0.252,
+    0.478,
+    0.307,
+    "Wilh lols of",
+    0.55,
+    0
+   ],
+   [
+    0.531,
+    0.257,
+    0.753,
+    0.315,
+    "First grdders at PBS",
+    0.62,
+    0
+   ],
+   [
+    0.125,
+    0.322,
+    0.386,
+    0.415,
+    "SAEEWAy",
+    0.49,
+    0.86
+   ],
+   [
+    0.772,
+    0.352,
+    0.817,
+    0.404,
+    "Fav",
+    0.3,
+    0
+   ],
+   [
+    0.526,
+    0.383,
+    0.593,
+    0.413,
+    "ILs Safe",
+    0.32,
+    0
+   ],
+   [
+    0.722,
+    0.426,
+    0.822,
+    0.485,
+    "thank",
+    0.85,
+    0
+   ],
+   [
+    0.41,
+    0.476,
+    0.457,
+    0.506,
+    "puch",
+    0.37,
+    0
+   ],
+   [
+    0.281,
+    0.604,
+    0.346,
+    0.652,
+    "rockse",
+    0.91,
+    0
+   ],
+   [
+    0.51,
+    0.606,
+    0.593,
+    0.639,
+    "SaFewd?",
+    0.39,
+    0.77
+   ],
+   [
+    0.61,
+    0.602,
+    0.886,
+    0.68,
+    "Tsanki> #HANK",
+    0.23,
+    0
+   ],
+   [
+    0.378,
+    0.68,
+    0.443,
+    0.73,
+    "op<(",
+    0.64,
+    0
+   ],
+   [
+    0.453,
+    0.685,
+    0.583,
+    0.73,
+    "Forin DZLAN",
+    0.59,
+    0
+   ],
+   [
+    0.114,
+    0.065,
+    0.232,
+    0.141,
+    "Thank",
+    0.46,
+    0
+   ],
+   [
+    0.554,
+    0.098,
+    0.679,
+    0.209,
+    "'being _",
+    0.59,
+    0
+   ],
+   [
+    0.47,
+    0.254,
+    0.537,
+    0.313,
+    "love ,",
+    0.78,
+    0
+   ],
+   [
+    0.425,
+    0.506,
+    0.474,
+    0.533,
+    "From",
+    0.38,
+    0
+   ],
+   [
+    0.373,
+    0.612,
+    0.451,
+    0.669,
+    "#hanr",
+    0.41,
+    0
+   ]
+  ],
+  "mh": 0.093,
+  "score": 23.299999999999997,
+  "i": 5
+ },
+ {
+  "title": "File:Safeway in San Francisco.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Safeway_in_San_Francisco.jpg/960px-Safeway_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4160,
+  "h": 3120,
+  "artist": "DestinationFearFan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_in_San_Francisco.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.215,
+    0.32,
+    0.26,
+    0.346,
+    "GhaHTS",
     0.24,
     0
    ],
    [
+    0.735,
     0.45,
-    0.374,
-    0.556,
-    0.47,
-    "331",
-    0.88,
+    0.776,
+    0.472,
+    "Tim",
+    0.39,
     0
    ],
    [
-    0.381,
-    0.493,
-    0.436,
-    0.541,
-    "PLUS",
-    0.81,
-    0
-   ],
-   [
-    0.45,
-    0.463,
-    0.569,
-    0.556,
-    "34 /9",
-    0.44,
-    0
-   ],
-   [
-    0.343,
-    0.574,
-    0.438,
-    0.63,
-    "~PREMIUM",
-    0.49,
-    0
-   ],
-   [
-    0.45,
-    0.548,
-    0.569,
-    0.644,
-    "35 /9",
-    0.92,
-    0
-   ],
-   [
-    0.446,
-    0.624,
-    0.576,
-    0.739,
-    "3099",
-    0.9,
-    0
-   ],
-   [
-    0.488,
-    0.976,
-    0.529,
-    1.0,
-    "Cto",
-    0.26,
-    0
-   ]
-  ],
-  "mh": 0.143,
-  "score": 28.3,
-  "i": 0
- },
- {
-  "title": "File:4-H club touring a Safeway Stores meat packing house in Los Angeles, Calif., 1941.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles%2C_Calif.%2C_1941.jpg/960px-4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles%2C_Calif.%2C_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6147,
-  "h": 4913,
-  "artist": "Los Angeles Daily News",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles,_Calif.,_1941.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.9,
-    0.49,
-    0.936,
-    0.539,
-    "3",
-    0.53,
-    0
-   ],
-   [
-    0.064,
-    0.637,
-    0.1,
-    0.772,
-    "6",
-    0.54,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 1
- },
- {
-  "title": "File:Denver Division, Albertsons Safeway, Centennial, CO.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Denver_Division%2C_Albertsons_Safeway%2C_Centennial%2C_CO.jpg/960px-Denver_Division%2C_Albertsons_Safeway%2C_Centennial%2C_CO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2285,
-  "h": 1286,
-  "artist": "Xnatedawgx",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denver_Division,_Albertsons_Safeway,_Centennial,_CO.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.464,
-    0.667,
-    0.55,
-    0.736,
-    "DTNSYOR",
-    0.45,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 2
- },
- {
-  "title": "File:GM HBC Warehouse, Safeway, Denver.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/GM_HBC_Warehouse%2C_Safeway%2C_Denver.jpg/960px-GM_HBC_Warehouse%2C_Safeway%2C_Denver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 1836,
-  "artist": "Xnatedawgx",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:GM_HBC_Warehouse,_Safeway,_Denver.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 3
- },
- {
-  "title": "File:Safeway Stores and Office and Warehouse Building.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Safeway_Stores_and_Office_and_Warehouse_Building.jpg/960px-Safeway_Stores_and_Office_and_Warehouse_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1280,
-  "h": 960,
-  "artist": "Mwkruse",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Stores_and_Office_and_Warehouse_Building.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.351,
-    0.152,
-    0.433,
-    0.191,
-    "34",
-    0.43,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 4
- },
- {
-  "title": "File:Safewayheadquarters.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Safewayheadquarters.jpg/960px-Safewayheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2829,
-  "h": 2205,
-  "artist": "Coolcaesar at English Wikipedia",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safewayheadquarters.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.918,
-    0.74,
-    0.982,
-    0.765,
-    "5913-5918",
-    0.95,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 5
- },
- {
-  "title": "File:Wickenburg-Safeway Pay and Takit.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Wickenburg-Safeway_Pay_and_Takit.jpg/960px-Wickenburg-Safeway_Pay_and_Takit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1080,
-  "h": 810,
-  "artist": "Tony the Marine ( talk )",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wickenburg-Safeway_Pay_and_Takit.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.336,
-    0.363,
-    0.492,
-    0.411,
-    "[CHAPARRAL]",
+    0.039,
+    0.578,
+    0.14,
+    0.628,
+    "Driscoles",
     0.94,
     0
    ],
    [
-    0.408,
-    0.543,
-    0.569,
-    0.6,
-    "HoME MBDE",
-    0.25,
-    0
+    0.778,
+    0.221,
+    0.892,
+    0.313,
+    "SAFEWAY",
+    0.98,
+    1.0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.092,
+  "score": 23.2,
   "i": 6
  },
  {
-  "title": "File:Ballard - Safeway Store.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ballard_-_Safeway_Store.jpg/960px-Ballard_-_Safeway_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "Publichall",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ballard_-_Safeway_Store.jpg",
+  "title": "File:Kailuasafeway.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kailuasafeway.JPG/960px-Kailuasafeway.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "artist": "Glenn Cando",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kailuasafeway.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.393,
-    0.409,
-    0.443,
-    0.446,
-    "CHHERH",
-    0.2,
-    0
-   ],
-   [
-    0.61,
-    0.398,
-    0.725,
-    0.446,
-    "BALLARD",
+    0.428,
+    0.219,
+    0.488,
+    0.256,
+    "OPEN",
     1.0,
     0
    ],
    [
-    0.615,
-    0.435,
-    0.719,
+    0.224,
+    0.226,
+    0.404,
+    0.307,
+    "SAFEWAY",
+    1.0,
+    1.0
+   ],
+   [
+    0.417,
+    0.241,
+    0.5,
+    0.285,
+    "24 HRS",
+    0.99,
+    0
+   ],
+   [
+    0.076,
+    0.469,
+    0.115,
+    0.491,
+    "DELI",
+    0.91,
+    0
+   ],
+   [
+    0.124,
+    0.465,
+    0.165,
+    0.491,
+    "FISH",
+    0.42,
+    0
+   ],
+   [
+    0.196,
+    0.457,
+    0.271,
+    0.487,
+    "BAKERY",
+    0.99,
+    0
+   ],
+   [
+    0.285,
+    0.454,
+    0.36,
     0.483,
-    "CAMERA",
+    "FLORAL",
     1.0,
+    0
+   ],
+   [
+    0.388,
+    0.437,
+    0.514,
+    0.483,
+    "PHARMACY",
+    0.68,
     0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.081,
+  "score": 22.1,
   "i": 7
  },
  {
-  "title": "File:Clarkston - Former Safeway Store.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Clarkston_-_Former_Safeway_Store.jpg/960px-Clarkston_-_Former_Safeway_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "artist": "Publichall",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Clarkston_-_Former_Safeway_Store.jpg",
+  "title": "File:Safeway in 1663 Branham Lane, San Jose, CA 95118.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Safeway_in_1663_Branham_Lane%2C_San_Jose%2C_CA_95118.jpg/960px-Safeway_in_1663_Branham_Lane%2C_San_Jose%2C_CA_95118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Davidcaballero864",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_in_1663_Branham_Lane,_San_Jose,_CA_95118.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.678,
-    0.6,
-    0.732,
-    0.622,
-    "aTAT2",
-    0.4,
-    0
-   ],
-   [
-    0.5,
-    0.593,
-    0.575,
-    0.637,
-    "OPEN",
-    0.97,
-    0
-   ],
-   [
-    0.131,
-    0.644,
-    0.242,
-    0.704,
-    "Espnosso",
-    0.35,
-    0
+    0.683,
+    0.557,
+    0.835,
+    0.631,
+    "SAFEWAYC",
+    0.98,
+    1.0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.074,
+  "score": 21.399999999999995,
   "i": 8
  },
  {
-  "title": "File:DISDHumanDevelopment(formerSafeway).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/DISDHumanDevelopment%28formerSafeway%29.jpg/960px-DISDHumanDevelopment%28formerSafeway%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3296,
-  "h": 2472,
-  "artist": "strangelv from DALLAS",
+  "title": "File:Safeway (3694211491).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Safeway_%283694211491%29.jpg/960px-Safeway_%283694211491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "teofilo",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:DISDHumanDevelopment(formerSafeway).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_(3694211491).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.06,
+    0.476,
+    0.232,
+    0.528,
+    "SAFBWAY",
+    0.46,
+    0.86
+   ]
+  ],
+  "mh": 0.052,
+  "score": 19.200000000000003,
+  "i": 9
+ },
+ {
+  "title": "File:Safeway Shady Grove MD 2021-12-04 08-10-28 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Safeway_Shady_Grove_MD_2021-12-04_08-10-28_1.jpg/960px-Safeway_Shady_Grove_MD_2021-12-04_08-10-28_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5248,
+  "h": 2952,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Shady_Grove_MD_2021-12-04_08-10-28_1.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.618,
+    0.383,
+    0.685,
+    0.417,
+    "SAFEWA",
+    0.98,
+    1.0
+   ],
+   [
+    0.457,
+    0.595,
+    0.526,
+    0.635,
+    "FALLSCRINE",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.034,
+  "score": 17.4,
+  "i": 10
+ },
+ {
+  "title": "File:Safeway in Brentwood, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Safeway_in_Brentwood%2C_California.jpg/960px-Safeway_in_Brentwood%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2685,
+  "h": 2014,
+  "artist": "Thomasfan1916",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_in_Brentwood,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.454,
+    0.491,
+    0.518,
+    0.513,
+    "SAFEWA",
+    0.27,
+    1.0
+   ]
+  ],
+  "mh": 0.022,
+  "score": 16.200000000000003,
+  "i": 11
+ },
+ {
+  "title": "File:Former Natural Grocers store in what was originally a Safeway, downtown Beaverton OR (2026).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Former_Natural_Grocers_store_in_what_was_originally_a_Safeway%2C_downtown_Beaverton_OR_%282026%29.jpg/960px-Former_Natural_Grocers_store_in_what_was_originally_a_Safeway%2C_downtown_Beaverton_OR_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4904,
+  "h": 2314,
+  "artist": "Steve Morgan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Former_Natural_Grocers_store_in_what_was_originally_a_Safeway,_downtown_Beaverton_OR_(2026).jpg",
   "pre": 4,
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 9
+  "i": 12
+ },
+ {
+  "title": "File:Former Safeway, Austin, TX, night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Former_Safeway%2C_Austin%2C_TX%2C_night.jpg/960px-Former_Safeway%2C_Austin%2C_TX%2C_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Matthew Rutledge from Austin, TX",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Former_Safeway,_Austin,_TX,_night.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:Former Safeway, Miles City, MT.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Former_Safeway%2C_Miles_City%2C_MT.jpg/960px-Former_Safeway%2C_Miles_City%2C_MT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "dave_mcmt from Redmond, Washington, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Former_Safeway,_Miles_City,_MT.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:Old Safeway, Bellevue, WA, night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Old_Safeway%2C_Bellevue%2C_WA%2C_night.jpg/960px-Old_Safeway%2C_Bellevue%2C_WA%2C_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3056,
+  "h": 2296,
+  "artist": "Matthew Rutledge from Austin, TX",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Old_Safeway,_Bellevue,_WA,_night.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
