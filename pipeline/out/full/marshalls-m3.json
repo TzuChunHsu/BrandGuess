@@ -1,0 +1,38 @@
+{
+ "key": "marshalls-m3",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshall's Store (14340828117).jpg",
+ "w": 1600,
+ "h": 1025,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_Store_(14340828117).jpg",
+ "boxes": [
+  [
+   550,
+   275,
+   1191,
+   518,
+   "Marshalls",
+   0.92
+  ],
+  [
+   628,
+   765,
+   671,
+   785,
+   "'",
+   0.41
+  ],
+  [
+   336,
+   786,
+   400,
+   830,
+   "~Roicov",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

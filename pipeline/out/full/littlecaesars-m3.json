@@ -1,0 +1,62 @@
+{
+ "key": "littlecaesars-m3",
+ "id": "littlecaesars",
+ "rg": "us",
+ "title": "File:Little Caesars in Marquette, Michigan.jpg",
+ "w": 1600,
+ "h": 1169,
+ "artist": "Mrmiscellanious",
+ "license": "CC BY 2.5",
+ "desc": "https://commons.wikimedia.org/wiki/File:Little_Caesars_in_Marquette,_Michigan.jpg",
+ "boxes": [
+  [
+   573,
+   463,
+   1073,
+   591,
+   "Little Caesars",
+   0.88
+  ],
+  [
+   708,
+   651,
+   805,
+   721,
+   "E",
+   0.35
+  ],
+  [
+   1081,
+   648,
+   1168,
+   718,
+   "D",
+   0.27
+  ],
+  [
+   715,
+   721,
+   808,
+   791,
+   "65",
+   0.48
+  ],
+  [
+   958,
+   698,
+   1068,
+   761,
+   "5500",
+   0.45
+  ],
+  [
+   1088,
+   718,
+   1165,
+   781,
+   "55",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

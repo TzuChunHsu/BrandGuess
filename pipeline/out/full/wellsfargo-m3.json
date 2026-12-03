@@ -1,0 +1,30 @@
+{
+ "key": "wellsfargo-m3",
+ "id": "wellsfargo",
+ "rg": "us",
+ "title": "File:Wells Fargo Bank at Sunset - Los Angeles - California (52943228128).jpg",
+ "w": 1600,
+ "h": 1088,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Bank_at_Sunset_-_Los_Angeles_-_California_(52943228128).jpg",
+ "boxes": [
+  [
+   721,
+   475,
+   1001,
+   600,
+   "WELLS",
+   1.0
+  ],
+  [
+   721,
+   551,
+   997,
+   678,
+   "FARGO",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

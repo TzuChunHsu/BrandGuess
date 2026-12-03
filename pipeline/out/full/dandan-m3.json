@@ -1,0 +1,54 @@
+{
+ "key": "dandan-m3",
+ "id": "dandan",
+ "rg": "tw",
+ "title": "File:Dandan Hamburg Sizihwan Store 20111204.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "MiNe from Taipei, Taiwan",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20111204.jpg",
+ "boxes": [
+  [
+   243,
+   456,
+   293,
+   510,
+   "堡",
+   0.58
+  ],
+  [
+   446,
+   416,
+   536,
+   496,
+   "35.",
+   0.77
+  ],
+  [
+   1471,
+   498,
+   1585,
+   531,
+   "鹽海二路",
+   0.24
+  ],
+  [
+   1471,
+   528,
+   1581,
+   551,
+   "Linhalind Rd",
+   0.24
+  ],
+  [
+   75,
+   635,
+   191,
+   661,
+   "1#1R 5)3-0513",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

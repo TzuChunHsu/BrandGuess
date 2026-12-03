@@ -1,0 +1,86 @@
+{
+ "key": "oreilly-m1",
+ "id": "oreilly",
+ "rg": "us",
+ "title": "File:O'Reilly Auto Parts store in Eugene, Oregon (52025345344).jpg",
+ "w": 1600,
+ "h": 1071,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:O%27Reilly_Auto_Parts_store_in_Eugene,_Oregon_(52025345344).jpg",
+ "boxes": [
+  [
+   631,
+   495,
+   671,
+   518,
+   "2020",
+   0.92
+  ],
+  [
+   451,
+   545,
+   521,
+   568,
+   "curesIdE",
+   0.21
+  ],
+  [
+   458,
+   561,
+   515,
+   581,
+   "PIcKUp",
+   0.22
+  ],
+  [
+   448,
+   578,
+   525,
+   598,
+   "AvaILABLE",
+   0.25
+  ],
+  [
+   768,
+   608,
+   835,
+   628,
+   "BRAKE JuB",
+   0.24
+  ],
+  [
+   911,
+   670,
+   973,
+   701,
+   "O",
+   0.75
+  ],
+  [
+   308,
+   105,
+   692,
+   328,
+   "Oreiy",
+   0.59
+  ],
+  [
+   683,
+   210,
+   906,
+   336,
+   "AUtO",
+   0.38
+  ],
+  [
+   881,
+   235,
+   1116,
+   356,
+   "PARTS",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

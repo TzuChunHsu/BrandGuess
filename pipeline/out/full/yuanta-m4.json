@@ -1,0 +1,22 @@
+{
+ "key": "yuanta-m4",
+ "id": "yuanta",
+ "rg": "tw",
+ "title": "File:Datong Branch, Yuanta Bank 20191208.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Datong_Branch,_Yuanta_Bank_20191208.jpg",
+ "boxes": [
+  [
+   811,
+   318,
+   1135,
+   431,
+   "元大銀行",
+   0.84
+  ]
+ ],
+ "src": "commons"
+}

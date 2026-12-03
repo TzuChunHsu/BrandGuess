@@ -1,0 +1,46 @@
+{
+ "key": "yungching-m4",
+ "id": "yungching",
+ "rg": "tw",
+ "title": "File:Zhongshan Minquan Store, Yung Ching Rehouse 20230312.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Zhongshan_Minquan_Store,_Yung_Ching_Rehouse_20230312.jpg",
+ "boxes": [
+  [
+   1061,
+   145,
+   1361,
+   205,
+   "中山民權直營店",
+   1.0
+  ],
+  [
+   1053,
+   203,
+   1366,
+   283,
+   "2585-5355",
+   0.36
+  ],
+  [
+   1060,
+   333,
+   1363,
+   373,
+   "EvERTRuST COM.TW",
+   0.53
+  ],
+  [
+   318,
+   651,
+   378,
+   685,
+   "nds",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

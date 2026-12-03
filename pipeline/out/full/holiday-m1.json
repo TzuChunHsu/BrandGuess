@@ -1,0 +1,38 @@
+{
+ "key": "holiday-m1",
+ "id": "holiday",
+ "rg": "tw",
+ "title": "File:好樂迪歡唱 - panoramio - Tianmu peter (1).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%A5%BD%E6%A8%82%E8%BF%AA%E6%AD%A1%E5%94%B1_-_panoramio_-_Tianmu_peter_(1).jpg",
+ "boxes": [
+  [
+   483,
+   181,
+   1008,
+   330,
+   "L0_DA/",
+   0.2
+  ],
+  [
+   791,
+   611,
+   948,
+   671,
+   "折400元",
+   0.6
+  ],
+  [
+   353,
+   983,
+   433,
+   1036,
+   "400",
+   0.9
+  ]
+ ],
+ "src": "commons"
+}

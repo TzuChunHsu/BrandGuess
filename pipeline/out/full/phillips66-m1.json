@@ -1,0 +1,22 @@
+{
+ "key": "phillips66-m1",
+ "id": "phillips66",
+ "rg": "us",
+ "title": "File:Union 76 gas station in Martinez, California.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Thomasfan1916",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Union_76_gas_station_in_Martinez,_California.jpg",
+ "boxes": [
+  [
+   185,
+   261,
+   278,
+   335,
+   "76",
+   0.91
+  ]
+ ],
+ "src": "commons"
+}

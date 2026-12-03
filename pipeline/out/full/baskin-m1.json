@@ -1,0 +1,38 @@
+{
+ "key": "baskin-m1",
+ "id": "baskin",
+ "rg": "us",
+ "title": "File:Baskin-Robbins Modesto, California.jpg",
+ "w": 1600,
+ "h": 1065,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Baskin-Robbins_Modesto,_California.jpg",
+ "boxes": [
+  [
+   468,
+   60,
+   1108,
+   208,
+   "baskiBRTobbiNg",
+   0.41
+  ],
+  [
+   963,
+   406,
+   1003,
+   446,
+   "G",
+   0.27
+  ],
+  [
+   608,
+   531,
+   685,
+   565,
+   "OpeN",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "jerseymikes-m2",
+ "id": "jerseymikes",
+ "rg": "us",
+ "title": "File:Jersey Mike's Subs.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JBTHEMILKER",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jersey_Mike%27s_Subs.jpg",
+ "boxes": [
+  [
+   753,
+   243,
+   848,
+   298,
+   "SuBS",
+   0.63
+  ],
+  [
+   1020,
+   750,
+   1120,
+   800,
+   "jorm",
+   0.18
+  ],
+  [
+   695,
+   63,
+   941,
+   209,
+   "0engy",
+   0.2
+  ],
+  [
+   707,
+   136,
+   941,
+   281,
+   "Ciey)",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

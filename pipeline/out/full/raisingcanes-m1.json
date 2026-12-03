@@ -1,0 +1,30 @@
+{
+ "key": "raisingcanes-m1",
+ "id": "raisingcanes",
+ "rg": "us",
+ "title": "File:Raising Cane's Chicken Fingers (48609524093).jpg",
+ "w": 1600,
+ "h": 1059,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_Chicken_Fingers_(48609524093).jpg",
+ "boxes": [
+  [
+   853,
+   310,
+   926,
+   350,
+   "7301",
+   0.48
+  ],
+  [
+   678,
+   341,
+   888,
+   451,
+   "Ganes",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "outback-m2",
+ "id": "outback",
+ "rg": "us",
+ "title": "File:Outback Steakhouse Modesto, California.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse_Modesto,_California.jpg",
+ "boxes": [
+  [
+   770,
+   418,
+   1135,
+   506,
+   "STEAKHOUSE",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

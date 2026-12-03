@@ -1,0 +1,38 @@
+{
+ "key": "capitalone-m2",
+ "id": "capitalone",
+ "rg": "us",
+ "title": "File:Capital One Cafe Switched from Peet’s to Verve, Miami FL September 2023 - 1.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Capital_One_Cafe_Switched_from_Peet%E2%80%99s_to_Verve,_Miami_FL_September_2023_-_1.jpg",
+ "boxes": [
+  [
+   420,
+   110,
+   480,
+   163,
+   "W",
+   0.95
+  ],
+  [
+   1131,
+   151,
+   1161,
+   188,
+   "A",
+   0.97
+  ],
+  [
+   965,
+   310,
+   1273,
+   426,
+   "Capllalore",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

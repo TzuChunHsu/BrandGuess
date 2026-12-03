@@ -1,0 +1,38 @@
+{
+ "key": "hardees-m2",
+ "id": "hardees",
+ "rg": "us",
+ "title": "File:Hardee's Red Burrito, Live Oak.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hardee%27s_Red_Burrito,_Live_Oak.JPG",
+ "boxes": [
+  [
+   568,
+   361,
+   778,
+   448,
+   "Hondees",
+   0.56
+  ],
+  [
+   651,
+   451,
+   745,
+   485,
+   "BURRITO]",
+   0.69
+  ],
+  [
+   258,
+   591,
+   298,
+   615,
+   "531",
+   0.46
+  ]
+ ],
+ "src": "commons"
+}

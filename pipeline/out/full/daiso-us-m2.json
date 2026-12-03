@@ -1,0 +1,46 @@
+{
+ "key": "daiso-us-m2",
+ "id": "daiso",
+ "rg": "us",
+ "title": "File:20140401-0109 Irvine.JPG",
+ "w": 1600,
+ "h": 1064,
+ "artist": "Nandaro",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:20140401-0109_Irvine.JPG",
+ "boxes": [
+  [
+   798,
+   295,
+   941,
+   361,
+   "9T)",
+   0.32
+  ],
+  [
+   428,
+   265,
+   774,
+   431,
+   "DAISO",
+   0.57
+  ],
+  [
+   593,
+   382,
+   763,
+   456,
+   "JAPAN",
+   0.94
+  ],
+  [
+   303,
+   478,
+   385,
+   525,
+   "14280",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

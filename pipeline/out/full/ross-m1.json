@@ -1,0 +1,62 @@
+{
+ "key": "ross-m1",
+ "id": "ross",
+ "rg": "us",
+ "title": "File:Ross Modesto, California 2.jpg",
+ "w": 1600,
+ "h": 1116,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ross_Modesto,_California_2.jpg",
+ "boxes": [
+  [
+   740,
+   210,
+   1173,
+   493,
+   "ross",
+   0.9
+  ],
+  [
+   359,
+   231,
+   693,
+   516,
+   "72055",
+   0.38
+  ],
+  [
+   763,
+   370,
+   953,
+   488,
+   "Dress",
+   0.68
+  ],
+  [
+   521,
+   380,
+   651,
+   488,
+   "1555",
+   0.18
+  ],
+  [
+   927,
+   423,
+   1034,
+   504,
+   "For",
+   0.63
+  ],
+  [
+   1011,
+   445,
+   1134,
+   529,
+   "LEss",
+   0.41
+  ]
+ ],
+ "src": "commons"
+}

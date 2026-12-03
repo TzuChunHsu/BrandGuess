@@ -1,0 +1,70 @@
+{
+ "key": "papajohns-m1",
+ "id": "papajohns",
+ "rg": "us",
+ "title": "File:Papa John's, Thomasville.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s,_Thomasville.jpg",
+ "boxes": [
+  [
+   621,
+   211,
+   1090,
+   340,
+   "RAPA JOHNS",
+   0.52
+  ],
+  [
+   1495,
+   248,
+   1600,
+   311,
+   "Tig_",
+   0.28
+  ],
+  [
+   1541,
+   308,
+   1598,
+   331,
+   "MAl",
+   0.46
+  ],
+  [
+   1536,
+   556,
+   1583,
+   603,
+   "R",
+   0.98
+  ],
+  [
+   758,
+   698,
+   821,
+   721,
+   "M",
+   0.17
+  ],
+  [
+   755,
+   718,
+   825,
+   745,
+   "BECTER",
+   0.27
+  ],
+  [
+   755,
+   741,
+   788,
+   778,
+   "BEZ",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

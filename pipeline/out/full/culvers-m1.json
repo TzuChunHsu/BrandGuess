@@ -1,0 +1,22 @@
+{
+ "key": "culvers-m1",
+ "id": "culvers",
+ "rg": "us",
+ "title": "File:Culver's® - panoramio.jpg",
+ "w": 1600,
+ "h": 1152,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Culver%27s%C2%AE_-_panoramio.jpg",
+ "boxes": [
+  [
+   0,
+   148,
+   121,
+   251,
+   "J",
+   0.48
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "deltaco-m3",
+ "id": "deltaco",
+ "rg": "us",
+ "title": "File:Del Taco Santa Nella, California.jpg",
+ "w": 1600,
+ "h": 1070,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Santa_Nella,_California.jpg",
+ "boxes": [
+  [
+   1065,
+   438,
+   1135,
+   471,
+   "OPEN ",
+   0.23
+  ],
+  [
+   955,
+   665,
+   1008,
+   688,
+   "Tacos",
+   0.21
+  ],
+  [
+   43,
+   786,
+   140,
+   830,
+   "ICE",
+   0.99
+  ],
+  [
+   378,
+   243,
+   645,
+   364,
+   "Deltaco",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

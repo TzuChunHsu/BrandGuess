@@ -1,0 +1,38 @@
+{
+ "key": "fami-m2",
+ "id": "fami",
+ "rg": "tw",
+ "title": "File:FamilyMart CTS Store and SYM Duke 20201031.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FamilyMart_CTS_Store_and_SYM_Duke_20201031.jpg",
+ "boxes": [
+  [
+   646,
+   386,
+   863,
+   433,
+   "全家 FamilyMart",
+   0.99
+  ],
+  [
+   1326,
+   440,
+   1463,
+   483,
+   "忠孝雅苑",
+   0.93
+  ],
+  [
+   1350,
+   480,
+   1426,
+   493,
+   "110",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

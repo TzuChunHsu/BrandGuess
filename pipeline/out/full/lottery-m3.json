@@ -1,0 +1,46 @@
+{
+ "key": "lottery-m3",
+ "id": "lottery",
+ "rg": "tw",
+ "title": "File:Taiwan Lottery light boxes, Mazda CX-5 BST-9238 and Toyota Wish TDL-9861 20240922.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Lottery_light_boxes,_Mazda_CX-5_BST-9238_and_Toyota_Wish_TDL-9861_20240922.jpg",
+ "boxes": [
+  [
+   665,
+   116,
+   845,
+   205,
+   ")A益彩券",
+   0.61
+  ],
+  [
+   1026,
+   106,
+   1086,
+   150,
+   "Ca",
+   0.25
+  ],
+  [
+   90,
+   398,
+   161,
+   421,
+   "+",
+   0.47
+  ],
+  [
+   94,
+   151,
+   311,
+   239,
+   "師大第一腿",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

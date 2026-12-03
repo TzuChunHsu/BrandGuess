@@ -1,0 +1,118 @@
+{
+ "key": "starbucks-us-m2",
+ "id": "starbucks",
+ "rg": "us",
+ "title": "File:Original Starbucks sign.jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Kingofthedead",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Original_Starbucks_sign.jpg",
+ "boxes": [
+  [
+   473,
+   391,
+   640,
+   465,
+   "GARBUCG",
+   0.33
+  ],
+  [
+   736,
+   408,
+   898,
+   475,
+   "SARBUCIS",
+   0.45
+  ],
+  [
+   1000,
+   415,
+   1165,
+   485,
+   "SARBUCI",
+   0.36
+  ],
+  [
+   521,
+   588,
+   581,
+   621,
+   "TEA",
+   1.0
+  ],
+  [
+   790,
+   596,
+   850,
+   636,
+   "TEA",
+   0.96
+  ],
+  [
+   1056,
+   606,
+   1120,
+   646,
+   "TEA",
+   0.84
+  ],
+  [
+   640,
+   760,
+   886,
+   813,
+   "Mexican grocer9",
+   0.27
+  ],
+  [
+   829,
+   530,
+   936,
+   642,
+   "SPICES",
+   0.98
+  ],
+  [
+   441,
+   541,
+   531,
+   626,
+   "PFFEE",
+   0.61
+  ],
+  [
+   698,
+   541,
+   803,
+   638,
+   "OFFEE ",
+   0.68
+  ],
+  [
+   563,
+   545,
+   654,
+   625,
+   "SPIcE",
+   0.53
+  ],
+  [
+   963,
+   546,
+   1071,
+   649,
+   "OFFEE",
+   0.98
+  ],
+  [
+   1099,
+   563,
+   1187,
+   647,
+   "SPICT",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

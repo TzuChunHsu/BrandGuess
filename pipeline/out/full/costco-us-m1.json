@@ -1,0 +1,30 @@
+{
+ "key": "costco-us-m1",
+ "id": "costco",
+ "rg": "us",
+ "title": "File:Costco - Irvine, CA, USA (2013) 02.JPG",
+ "w": 1600,
+ "h": 1064,
+ "artist": "Nandaro",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Costco_-_Irvine,_CA,_USA_(2013)_02.JPG",
+ "boxes": [
+  [
+   825,
+   285,
+   1203,
+   426,
+   "co5ce",
+   0.38
+  ],
+  [
+   1291,
+   625,
+   1408,
+   648,
+   "EtRANCE",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

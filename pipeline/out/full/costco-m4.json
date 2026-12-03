@@ -1,0 +1,30 @@
+{
+ "key": "costco-m4",
+ "id": "costco",
+ "rg": "tw",
+ "title": "File:Costco Xizhi Store 20140315.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "羽諾 YUNO",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Costco_Xizhi_Store_20140315.jpg",
+ "boxes": [
+  [
+   1088,
+   495,
+   1151,
+   528,
+   "入口",
+   0.53
+  ],
+  [
+   1038,
+   515,
+   1196,
+   558,
+   "ENTRANCE",
+   0.48
+  ]
+ ],
+ "src": "commons"
+}

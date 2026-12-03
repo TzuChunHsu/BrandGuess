@@ -1,0 +1,46 @@
+{
+ "key": "bafang-m1",
+ "id": "bafang",
+ "rg": "tw",
+ "title": "File:Bafang Yunji Banqiao Siwei Store 20170624.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Banqiao_Siwei_Store_20170624.jpg",
+ "boxes": [
+  [
+   613,
+   410,
+   883,
+   460,
+   "鍋貼水鮫專賣店",
+   0.41
+  ],
+  [
+   1225,
+   395,
+   1516,
+   446,
+   "訂購專線:2254-2426",
+   0.88
+  ],
+  [
+   630,
+   523,
+   801,
+   586,
+   "消暑新品",
+   0.88
+  ],
+  [
+   971,
+   518,
+   1248,
+   571,
+   "雙省套餐昵量推出",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

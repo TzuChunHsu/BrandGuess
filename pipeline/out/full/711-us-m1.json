@@ -1,0 +1,54 @@
+{
+ "key": "711-us-m1",
+ "id": "711",
+ "rg": "us",
+ "title": "File:Kwik-e-mart-7-11.jpg",
+ "w": 1143,
+ "h": 698,
+ "artist": "SchmuckyTheCat at English Wikipedia",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kwik-e-mart-7-11.jpg",
+ "boxes": [
+  [
+   100,
+   39,
+   182,
+   77,
+   "RWIR}",
+   0.24
+  ],
+  [
+   114,
+   66,
+   178,
+   133,
+   "5)",
+   0.22
+  ],
+  [
+   96,
+   119,
+   185,
+   165,
+   "MARI)",
+   0.61
+  ],
+  [
+   791,
+   282,
+   837,
+   301,
+   "RUI",
+   0.32
+  ],
+  [
+   785,
+   326,
+   842,
+   354,
+   "MEL",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

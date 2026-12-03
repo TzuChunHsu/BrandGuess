@@ -1,0 +1,30 @@
+{
+ "key": "asus-m1",
+ "id": "asus",
+ "rg": "tw",
+ "title": "File:ASUS Royal Club light box 20190629.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:ASUS_Royal_Club_light_box_20190629.jpg",
+ "boxes": [
+  [
+   86,
+   320,
+   1510,
+   490,
+   "華碩 腦皇家俱樂部",
+   0.23
+  ],
+  [
+   1296,
+   483,
+   1553,
+   526,
+   "ROYAL CLUB",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

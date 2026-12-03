@@ -1,0 +1,62 @@
+{
+ "key": "bww-m1",
+ "id": "bww",
+ "rg": "us",
+ "title": "File:BUFFALO WILD WINGS (362211403).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Jeff Wilcox from Seattle, WA, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:BUFFALO_WILD_WINGS_(362211403).jpg",
+ "boxes": [
+  [
+   758,
+   511,
+   821,
+   588,
+   "8",
+   0.27
+  ],
+  [
+   935,
+   168,
+   1429,
+   456,
+   "WINGS",
+   0.57
+  ],
+  [
+   685,
+   318,
+   984,
+   523,
+   "MILD",
+   0.97
+  ],
+  [
+   352,
+   404,
+   735,
+   639,
+   "BuFFALO",
+   0.55
+  ],
+  [
+   805,
+   448,
+   992,
+   586,
+   "BAR",
+   0.94
+  ],
+  [
+   586,
+   508,
+   777,
+   641,
+   "IRILL }",
+   0.28
+  ]
+ ],
+ "src": "commons"
+}

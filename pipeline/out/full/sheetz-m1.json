@@ -1,0 +1,38 @@
+{
+ "key": "sheetz-m1",
+ "id": "sheetz",
+ "rg": "us",
+ "title": "File:Sheetz in Kent.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sheetz_in_Kent.JPG",
+ "boxes": [
+  [
+   636,
+   360,
+   738,
+   400,
+   "FRESH",
+   0.52
+  ],
+  [
+   535,
+   381,
+   926,
+   505,
+   "SHEETZ",
+   0.31
+  ],
+  [
+   636,
+   490,
+   826,
+   530,
+   "MADE To ORDER",
+   0.69
+  ]
+ ],
+ "src": "commons"
+}

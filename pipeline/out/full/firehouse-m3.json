@@ -1,0 +1,22 @@
+{
+ "key": "firehouse-m3",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:Dunkin' and Firehouse Subs at Bannerman Crossings, Bradfordville, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dunkin%27_and_Firehouse_Subs_at_Bannerman_Crossings,_Bradfordville,_Florida.jpg",
+ "boxes": [
+  [
+   943,
+   381,
+   1295,
+   476,
+   "FREJBUsE)",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

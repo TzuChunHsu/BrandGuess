@@ -1,0 +1,30 @@
+{
+ "key": "traderjoes-m2",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe's at Oakway Center in Eugene, Oregon.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_at_Oakway_Center_in_Eugene,_Oregon.jpg",
+ "boxes": [
+  [
+   181,
+   231,
+   985,
+   401,
+   "TRADER JoE 5",
+   0.29
+  ],
+  [
+   177,
+   1000,
+   270,
+   1050,
+   "F47 cd",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

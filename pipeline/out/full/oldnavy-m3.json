@@ -1,0 +1,54 @@
+{
+ "key": "oldnavy-m3",
+ "id": "oldnavy",
+ "rg": "us",
+ "title": "File:Old Navy Outlet, Tanger Outlets Savannah.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Old_Navy_Outlet,_Tanger_Outlets_Savannah.jpg",
+ "boxes": [
+  [
+   395,
+   185,
+   793,
+   285,
+   "OLD NAVY",
+   0.92
+  ],
+  [
+   398,
+   320,
+   770,
+   408,
+   "0 UTL E T",
+   0.4
+  ],
+  [
+   235,
+   478,
+   411,
+   511,
+   "TangerOutlets",
+   0.73
+  ],
+  [
+   248,
+   651,
+   298,
+   678,
+   "BES",
+   1.0
+  ],
+  [
+   301,
+   636,
+   385,
+   686,
+   "PRicE",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

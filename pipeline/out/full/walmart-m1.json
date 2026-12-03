@@ -1,0 +1,46 @@
+{
+ "key": "walmart-m1",
+ "id": "walmart",
+ "rg": "us",
+ "title": "File:Walmart Neighborhood Market 5408.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "deathpallie325",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Neighborhood_Market_5408.jpg",
+ "boxes": [
+  [
+   1478,
+   220,
+   1579,
+   275,
+   "3805",
+   1.0
+  ],
+  [
+   430,
+   225,
+   689,
+   380,
+   "Walmart >",
+   0.54
+  ],
+  [
+   567,
+   336,
+   669,
+   403,
+   "IMarket)",
+   0.75
+  ],
+  [
+   434,
+   348,
+   590,
+   426,
+   "(eighborhood [",
+   0.62
+  ]
+ ],
+ "src": "commons"
+}

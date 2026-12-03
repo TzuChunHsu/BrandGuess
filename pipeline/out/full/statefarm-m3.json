@@ -1,0 +1,54 @@
+{
+ "key": "statefarm-m3",
+ "id": "statefarm",
+ "rg": "us",
+ "title": "File:State Farm® - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:State_Farm%C2%AE_-_panoramio.jpg",
+ "boxes": [
+  [
+   368,
+   435,
+   1055,
+   505,
+   "STATE FARM INSURAE",
+   0.64
+  ],
+  [
+   1373,
+   533,
+   1600,
+   583,
+   "CHURCHILL",
+   0.83
+  ],
+  [
+   1441,
+   581,
+   1548,
+   608,
+   "BUILDING",
+   1.0
+  ],
+  [
+   1445,
+   621,
+   1551,
+   641,
+   "16N canoll",
+   0.28
+  ],
+  [
+   405,
+   695,
+   545,
+   721,
+   "Patrlck Marsa",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

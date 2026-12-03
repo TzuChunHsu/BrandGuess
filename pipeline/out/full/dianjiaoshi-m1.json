@@ -1,0 +1,78 @@
+{
+ "key": "dianjiaoshi-m1",
+ "id": "dianjiaoshi",
+ "rg": "tw",
+ "title": "File:Tien Chiao Shih Zhongli Flagship Store 20240413.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tien_Chiao_Shih_Zhongli_Flagship_Store_20240413.jpg",
+ "boxes": [
+  [
+   76,
+   150,
+   1538,
+   385,
+   "墊腳石圖書文具百貨廣場",
+   0.85
+  ],
+  [
+   178,
+   375,
+   301,
+   408,
+   "TIE N",
+   0.32
+  ],
+  [
+   328,
+   375,
+   485,
+   408,
+   "C HI A O",
+   0.5
+  ],
+  [
+   508,
+   366,
+   640,
+   410,
+   "S H I H",
+   0.59
+  ],
+  [
+   660,
+   366,
+   836,
+   406,
+   "B o o K S",
+   0.33
+  ],
+  [
+   915,
+   368,
+   1231,
+   401,
+   "S T A T I O N E R Y",
+   0.33
+  ],
+  [
+   1255,
+   361,
+   1416,
+   405,
+   "PL A Z A",
+   0.69
+  ],
+  [
+   551,
+   446,
+   1070,
+   508,
+   "圖書 文具3C 流行百貨",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

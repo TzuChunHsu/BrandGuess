@@ -1,0 +1,30 @@
+{
+ "key": "carrefour-m3",
+ "id": "carrefour",
+ "rg": "tw",
+ "title": "File:Carrefour Hyper Markets Pingtung Xinping Store.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Lumery",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Pingtung_Xinping_Store.jpg",
+ "boxes": [
+  [
+   478,
+   290,
+   706,
+   360,
+   "Carrefour",
+   1.0
+  ],
+  [
+   411,
+   545,
+   458,
+   568,
+   "C",
+   0.58
+  ]
+ ],
+ "src": "commons"
+}

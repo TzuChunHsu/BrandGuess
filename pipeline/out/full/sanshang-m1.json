@@ -1,0 +1,46 @@
+{
+ "key": "sanshang-m1",
+ "id": "sanshang",
+ "rg": "tw",
+ "title": "File:3375 E-Mei Store, baby carriages and Lin Moniang 20171018.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:3375_E-Mei_Store,_baby_carriages_and_Lin_Moniang_20171018.jpg",
+ "boxes": [
+  [
+   455,
+   108,
+   1235,
+   336,
+   "三商巧福",
+   0.81
+  ],
+  [
+   821,
+   408,
+   1055,
+   468,
+   "汕頭牛肉麵",
+   0.68
+  ],
+  [
+   828,
+   458,
+   958,
+   518,
+   "# $95.",
+   0.8
+  ],
+  [
+   1398,
+   1016,
+   1481,
+   1060,
+   "587K5",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "whataburger-m1",
+ "id": "whataburger",
+ "rg": "us",
+ "title": "File:Whataburger (6387046025).jpg",
+ "w": 1375,
+ "h": 1031,
+ "artist": "frankieleon from Belgium",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_(6387046025).jpg",
+ "boxes": [
+  [
+   290,
+   749,
+   330,
+   774,
+   "6y",
+   0.59
+  ],
+  [
+   292,
+   773,
+   332,
+   784,
+   "Ed",
+   0.37
+  ],
+  [
+   860,
+   737,
+   1110,
+   792,
+   "WHATABURCER",
+   0.97
+  ],
+  [
+   236,
+   244,
+   331,
+   319,
+   "D4HR",
+   0.25
+  ],
+  [
+   233,
+   282,
+   327,
+   343,
+   "[SERVICE",
+   0.45
+  ]
+ ],
+ "src": "commons"
+}

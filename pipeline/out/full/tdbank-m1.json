@@ -1,0 +1,38 @@
+{
+ "key": "tdbank-m1",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "File:TD Bank, Chinatown, DC by Matthew Bisanz.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "MBisanz",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TD_Bank,_Chinatown,_DC_by_Matthew_Bisanz.JPG",
+ "boxes": [
+  [
+   250,
+   360,
+   570,
+   560,
+   "TDD",
+   0.64
+  ],
+  [
+   686,
+   335,
+   1353,
+   541,
+   "Batkk",
+   0.46
+  ],
+  [
+   700,
+   496,
+   853,
+   576,
+   "0",
+   0.76
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "circlek-m1",
+ "id": "circlek",
+ "rg": "us",
+ "title": "File:Circle K-Little Caesars, Inglis, Florida.jpg",
+ "w": 1600,
+ "h": 1230,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Circle_K-Little_Caesars,_Inglis,_Florida.jpg",
+ "boxes": [
+  [
+   166,
+   575,
+   326,
+   641,
+   "CIRCLE",
+   0.74
+  ],
+  [
+   615,
+   678,
+   751,
+   711,
+   "Littde Caesars",
+   0.48
+  ]
+ ],
+ "src": "commons"
+}

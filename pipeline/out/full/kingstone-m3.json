@@ -1,0 +1,22 @@
+{
+ "key": "kingstone-m3",
+ "id": "kingstone",
+ "rg": "tw",
+ "title": "File:Kingstone Zhongxiao Store 20130925.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kingstone_Zhongxiao_Store_20130925.jpg",
+ "boxes": [
+  [
+   1418,
+   441,
+   1481,
+   468,
+   ":0;-24",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

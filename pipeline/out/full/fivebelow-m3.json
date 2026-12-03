@@ -1,0 +1,46 @@
+{
+ "key": "fivebelow-m3",
+ "id": "fivebelow",
+ "rg": "us",
+ "title": "File:Five Below Miami (49414193061).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Below_Miami_(49414193061).jpg",
+ "boxes": [
+  [
+   393,
+   323,
+   1213,
+   496,
+   "five BELW",
+   0.8
+  ],
+  [
+   318,
+   801,
+   385,
+   821,
+   "Resct",
+   0.94
+  ],
+  [
+   1138,
+   801,
+   1201,
+   825,
+   "Reset",
+   1.0
+  ],
+  [
+   618,
+   828,
+   688,
+   855,
+   "FUSHL",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

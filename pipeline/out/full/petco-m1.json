@@ -1,0 +1,22 @@
+{
+ "key": "petco-m1",
+ "id": "petco",
+ "rg": "us",
+ "title": "File:Petco (Mansfield, Connecticut) (40390735474).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Petco_(Mansfield,_Connecticut)_(40390735474).jpg",
+ "boxes": [
+  [
+   440,
+   413,
+   1216,
+   700,
+   "petco\"",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "sinyi-m2",
+ "id": "sinyi",
+ "rg": "tw",
+ "title": "File:Minsheng Rotary Store, Sinyi Realty 20181204.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Minsheng_Rotary_Store,_Sinyi_Realty_20181204.jpg",
+ "boxes": [
+  [
+   455,
+   268,
+   1113,
+   463,
+   "信義房屋",
+   0.99
+  ],
+  [
+   0,
+   438,
+   65,
+   468,
+   "民主店",
+   0.84
+  ]
+ ],
+ "src": "commons"
+}

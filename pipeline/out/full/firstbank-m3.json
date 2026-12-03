@@ -1,0 +1,38 @@
+{
+ "key": "firstbank-m3",
+ "id": "firstbank",
+ "rg": "tw",
+ "title": "File:First Bank, Penghu Branch 04.jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "舟集 Boattoad",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:First_Bank,_Penghu_Branch_04.jpg",
+ "boxes": [
+  [
+   528,
+   505,
+   601,
+   565,
+   "Fist",
+   0.78
+  ],
+  [
+   1400,
+   305,
+   1504,
+   363,
+   "北辰筍",
+   0.55
+  ],
+  [
+   584,
+   487,
+   677,
+   559,
+   "Bank",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

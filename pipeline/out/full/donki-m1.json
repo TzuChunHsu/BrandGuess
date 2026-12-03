@@ -1,0 +1,38 @@
+{
+ "key": "donki-m1",
+ "id": "donki",
+ "rg": "tw",
+ "title": "File:2021-01-23 DON DON DONKI Ximen Store.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2021-01-23_DON_DON_DONKI_Ximen_Store.jpg",
+ "boxes": [
+  [
+   806,
+   93,
+   1035,
+   153,
+   "DoHDOH:",
+   0.28
+  ],
+  [
+   803,
+   126,
+   1040,
+   206,
+   "DoHKi",
+   0.32
+  ],
+  [
+   1095,
+   405,
+   1168,
+   428,
+   "39419-",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "cht-m2",
+ "id": "cht",
+ "rg": "tw",
+ "title": "File:Shilin Night Market Service Center, Chunghwa Telecom 20101227.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Service_Center,_Chunghwa_Telecom_20101227.jpg",
+ "boxes": [
+  [
+   768,
+   375,
+   801,
+   421,
+   "0",
+   0.64
+  ],
+  [
+   403,
+   706,
+   493,
+   756,
+   "MOD",
+   1.0
+  ],
+  [
+   553,
+   741,
+   721,
+   803,
+   "中華電信",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "tbb-m1",
+ "id": "tbb",
+ "rg": "tw",
+ "title": "File:TBB Keelung Branch and Taiwan Taxi 759-P2 20190406.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TBB_Keelung_Branch_and_Taiwan_Taxi_759-P2_20190406.jpg",
+ "boxes": [
+  [
+   133,
+   356,
+   1073,
+   443,
+   "售 屋主陳先生:0917-818-638 宅",
+   0.82
+  ],
+  [
+   1111,
+   365,
+   1401,
+   431,
+   "2428-0088",
+   0.54
+  ],
+  [
+   881,
+   468,
+   978,
+   501,
+   "基隆分行",
+   0.58
+  ],
+  [
+   556,
+   460,
+   853,
+   550,
+   "臺灣企銀",
+   0.94
+  ],
+  [
+   560,
+   533,
+   846,
+   573,
+   "Taiwan Business Bank",
+   0.67
+  ],
+  [
+   1276,
+   770,
+   1326,
+   810,
+   ";",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

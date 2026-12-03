@@ -1,0 +1,54 @@
+{
+ "key": "sihai-m1",
+ "id": "sihai",
+ "rg": "tw",
+ "title": "File:YuLoong Qidu Store 20150811.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:YuLoong_Qidu_Store_20150811.jpg",
+ "boxes": [
+  [
+   1471,
+   201,
+   1563,
+   235,
+   "12496:2555",
+   0.27
+  ],
+  [
+   344,
+   191,
+   688,
+   338,
+   "鍋貼專賣店",
+   0.98
+  ],
+  [
+   426,
+   273,
+   678,
+   349,
+   ":2456-2655(七堵店)",
+   0.6
+  ],
+  [
+   768,
+   285,
+   846,
+   328,
+   "YuLogng",
+   0.19
+  ],
+  [
+   1171,
+   281,
+   1404,
+   398,
+   "鍋貼專賣店",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

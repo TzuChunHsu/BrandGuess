@@ -1,0 +1,46 @@
+{
+ "key": "crackerbarrel-m1",
+ "id": "crackerbarrel",
+ "rg": "us",
+ "title": "File:2014 by Mike Mozart of TheToyChannel and JeepersMedia on YouTube -Cracker -Barrel - 15252436900.jpg",
+ "w": 1600,
+ "h": 969,
+ "artist": "Mike Mozart",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2014_by_Mike_Mozart_of_TheToyChannel_and_JeepersMedia_on_YouTube_-Cracker_-Barrel_-_15252436900.jpg",
+ "boxes": [
+  [
+   523,
+   645,
+   841,
+   746,
+   "'Old Country",
+   0.56
+  ],
+  [
+   693,
+   339,
+   1060,
+   500,
+   "RacheR",
+   0.45
+  ],
+  [
+   805,
+   423,
+   1101,
+   578,
+   "@RRe",
+   0.33
+  ],
+  [
+   829,
+   628,
+   985,
+   704,
+   "Store",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,110 @@
+{
+ "key": "carlsjr-m1",
+ "id": "carlsjr",
+ "rg": "us",
+ "title": "File:Carl's Jr. Charbroiled Burgers, City Center, Colorado Springs (54556929096).jpg",
+ "w": 1600,
+ "h": 1052,
+ "artist": "Lumen Wilde",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Carl%27s_Jr._Charbroiled_Burgers,_City_Center,_Colorado_Springs_(54556929096).jpg",
+ "boxes": [
+  [
+   683,
+   258,
+   1163,
+   465,
+   "CanlsJ",
+   0.4
+  ],
+  [
+   945,
+   458,
+   1053,
+   498,
+   "BURGERs",
+   0.67
+  ],
+  [
+   896,
+   640,
+   1361,
+   708,
+   "CHARBROILED BURGERS",
+   0.81
+  ],
+  [
+   43,
+   726,
+   90,
+   766,
+   "'Bdb",
+   0.23
+  ],
+  [
+   421,
+   718,
+   498,
+   778,
+   "E",
+   0.58
+  ],
+  [
+   1156,
+   726,
+   1216,
+   766,
+   "BYOB",
+   1.0
+  ],
+  [
+   1111,
+   761,
+   1168,
+   791,
+   "5599",
+   0.99
+  ],
+  [
+   258,
+   771,
+   358,
+   831,
+   "OPEN",
+   0.99
+  ],
+  [
+   973,
+   786,
+   1056,
+   836,
+   "BVOB",
+   0.91
+  ],
+  [
+   261,
+   818,
+   358,
+   881,
+   "LATE",
+   0.58
+  ],
+  [
+   763,
+   420,
+   954,
+   489,
+   "CHARBROILED",
+   0.98
+  ],
+  [
+   987,
+   829,
+   1055,
+   877,
+   "599",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

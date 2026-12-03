@@ -1,0 +1,38 @@
+{
+ "key": "aldi-m3",
+ "id": "aldi",
+ "rg": "us",
+ "title": "File:Exterior of an Aldi Süd supermarket in Franklin, North Carolina, US 01.jpg",
+ "w": 1600,
+ "h": 1000,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Exterior_of_an_Aldi_S%C3%BCd_supermarket_in_Franklin,_North_Carolina,_US_01.jpg",
+ "boxes": [
+  [
+   808,
+   321,
+   881,
+   391,
+   "Ile",
+   0.49
+  ],
+  [
+   796,
+   380,
+   894,
+   448,
+   "ALDI !",
+   0.56
+  ],
+  [
+   515,
+   384,
+   602,
+   450,
+   "ALDI ",
+   0.78
+  ]
+ ],
+ "src": "commons"
+}

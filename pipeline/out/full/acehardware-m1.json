@@ -1,0 +1,54 @@
+{
+ "key": "acehardware-m1",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Hermsen's Ace Hardware - City of Bloomington, Wisconsin (24555566231).jpg",
+ "w": 1600,
+ "h": 1092,
+ "artist": "Tony Webster from Portland, Oregon",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hermsen%27s_Ace_Hardware_-_City_of_Bloomington,_Wisconsin_(24555566231).jpg",
+ "boxes": [
+  [
+   0,
+   658,
+   61,
+   738,
+   "E",
+   0.99
+  ],
+  [
+   175,
+   663,
+   1210,
+   895,
+   "ACE HARDIVARE",
+   0.65
+  ],
+  [
+   1270,
+   756,
+   1396,
+   836,
+   "ACE",
+   0.97
+  ],
+  [
+   1288,
+   828,
+   1378,
+   855,
+   "HARDWARE",
+   0.53
+  ],
+  [
+   0,
+   945,
+   68,
+   1078,
+   "S",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

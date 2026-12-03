@@ -1,0 +1,46 @@
+{
+ "key": "footlocker-m1",
+ "id": "footlocker",
+ "rg": "us",
+ "title": "File:14th St 6th Av td (2018-03-22) 02 - Foot Locker (58 West 14th Street).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:14th_St_6th_Av_td_(2018-03-22)_02_-_Foot_Locker_(58_West_14th_Street).jpg",
+ "boxes": [
+  [
+   121,
+   168,
+   1053,
+   423,
+   "Foot Lecker",
+   0.56
+  ],
+  [
+   665,
+   475,
+   705,
+   498,
+   "50w",
+   0.16
+  ],
+  [
+   235,
+   491,
+   288,
+   518,
+   "VANS",
+   0.75
+  ],
+  [
+   1222,
+   781,
+   1337,
+   857,
+   "'NYPD",
+   0.72
+  ]
+ ],
+ "src": "commons"
+}

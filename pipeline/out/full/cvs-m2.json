@@ -1,0 +1,30 @@
+{
+ "key": "cvs-m2",
+ "id": "cvs",
+ "rg": "us",
+ "title": "File:CVS at Pensacola and Woodward from Pensacola Street, Tallahassee, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CVS_at_Pensacola_and_Woodward_from_Pensacola_Street,_Tallahassee,_Florida.jpg",
+ "boxes": [
+  [
+   920,
+   496,
+   1128,
+   610,
+   "CVS]",
+   0.87
+  ],
+  [
+   928,
+   578,
+   1113,
+   638,
+   "phanmacy",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

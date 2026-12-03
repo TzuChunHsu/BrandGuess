@@ -1,0 +1,30 @@
+{
+ "key": "tjmaxx-m3",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:T.J. Maxx (Killingly, Connecticut) (45956348154).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Killingly,_Connecticut)_(45956348154).jpg",
+ "boxes": [
+  [
+   851,
+   925,
+   891,
+   945,
+   "2065",
+   0.6
+  ],
+  [
+   513,
+   300,
+   1412,
+   758,
+   "TJmox",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,110 @@
+{
+ "key": "marathon-m1",
+ "id": "marathon",
+ "rg": "us",
+ "title": "File:Marathon gas station, Jet food store, Lakeland.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marathon_gas_station,_Jet_food_store,_Lakeland.jpg",
+ "boxes": [
+  [
+   1111,
+   395,
+   1148,
+   418,
+   "REG",
+   0.98
+  ],
+  [
+   1111,
+   428,
+   1198,
+   461,
+   "Premium",
+   1.0
+  ],
+  [
+   1185,
+   383,
+   1330,
+   475,
+   "'4743",
+   0.44
+  ],
+  [
+   335,
+   488,
+   395,
+   515,
+   "Jed",
+   0.67
+  ],
+  [
+   1190,
+   451,
+   1331,
+   538,
+   "50927",
+   0.22
+  ],
+  [
+   1118,
+   511,
+   1175,
+   535,
+   "DIESEL",
+   1.0
+  ],
+  [
+   1120,
+   125,
+   1268,
+   200,
+   "Marathon",
+   1.0
+  ],
+  [
+   1097,
+   236,
+   1316,
+   353,
+   "IJed",
+   0.36
+  ],
+  [
+   1184,
+   318,
+   1322,
+   411,
+   "139934",
+   0.36
+  ],
+  [
+   636,
+   341,
+   811,
+   413,
+   "Marathon",
+   0.75
+  ],
+  [
+   -25,
+   675,
+   140,
+   821,
+   "JURS",
+   0.5
+  ],
+  [
+   -42,
+   747,
+   167,
+   937,
+   "JNLY",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

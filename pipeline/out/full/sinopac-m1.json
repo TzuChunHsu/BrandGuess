@@ -1,0 +1,46 @@
+{
+ "key": "sinopac-m1",
+ "id": "sinopac",
+ "rg": "tw",
+ "title": "File:Hsihu Branch, Bank SinoPac 20200223.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hsihu_Branch,_Bank_SinoPac_20200223.jpg",
+ "boxes": [
+  [
+   501,
+   188,
+   1265,
+   300,
+   "永豐銀行 BankSinoPac",
+   0.85
+  ],
+  [
+   85,
+   518,
+   145,
+   551,
+   "410",
+   0.99
+  ],
+  [
+   1328,
+   518,
+   1388,
+   551,
+   "412",
+   0.72
+  ],
+  [
+   91,
+   601,
+   135,
+   625,
+   "410",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

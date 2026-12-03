@@ -1,0 +1,46 @@
+{
+ "key": "chipotle-m3",
+ "id": "chipotle",
+ "rg": "us",
+ "title": "File:Chipotle Mexican Grill (14904194989).jpg",
+ "w": 1600,
+ "h": 1292,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_(14904194989).jpg",
+ "boxes": [
+  [
+   146,
+   990,
+   236,
+   1043,
+   "FREE",
+   1.0
+  ],
+  [
+   481,
+   349,
+   928,
+   498,
+   "CHIPOTLE",
+   0.97
+  ],
+  [
+   765,
+   453,
+   922,
+   524,
+   "Grill",
+   0.53
+  ],
+  [
+   549,
+   470,
+   768,
+   552,
+   "MEXICAN",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}

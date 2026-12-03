@@ -1,0 +1,62 @@
+{
+ "key": "tatung3c-m3",
+ "id": "tatung3c",
+ "rg": "tw",
+ "title": "File:Xizhi Datong Store, Tatung 3C 20161008.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xizhi_Datong_Store,_Tatung_3C_20161008.jpg",
+ "boxes": [
+  [
+   491,
+   740,
+   1266,
+   870,
+   "大同3C展售中心",
+   0.59
+  ],
+  [
+   613,
+   913,
+   873,
+   960,
+   "大同2C展售中心",
+   0.31
+  ],
+  [
+   1073,
+   943,
+   1120,
+   956,
+   "pHli9",
+   0.18
+  ],
+  [
+   1210,
+   943,
+   1253,
+   956,
+   "11",
+   0.37
+  ],
+  [
+   218,
+   855,
+   260,
+   870,
+   "111",
+   0.42
+  ],
+  [
+   1250,
+   1012,
+   1294,
+   1030,
+   "T",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

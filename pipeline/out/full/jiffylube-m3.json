@@ -1,0 +1,54 @@
+{
+ "key": "jiffylube-m3",
+ "id": "jiffylube",
+ "rg": "us",
+ "title": "File:A modern Jiffy Lube oil change automotive shop in Knoxville, Tennessee.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_modern_Jiffy_Lube_oil_change_automotive_shop_in_Knoxville,_Tennessee.jpg",
+ "boxes": [
+  [
+   98,
+   498,
+   148,
+   525,
+   "IF",
+   0.29
+  ],
+  [
+   465,
+   436,
+   715,
+   538,
+   "jiffylube",
+   0.94
+  ],
+  [
+   98,
+   521,
+   161,
+   545,
+   "LoveT",
+   0.21
+  ],
+  [
+   101,
+   541,
+   161,
+   568,
+   "LuE IT",
+   0.22
+  ],
+  [
+   48,
+   120,
+   179,
+   194,
+   "jiffplube |",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

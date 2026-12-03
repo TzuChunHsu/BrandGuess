@@ -1,0 +1,22 @@
+{
+ "key": "hbhousing-m1",
+ "id": "hbhousing",
+ "rg": "tw",
+ "title": "File:An estate agent branch office in Taipei is replacing its old signages with new ones.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "ThomasYehYeh",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:An_estate_agent_branch_office_in_Taipei_is_replacing_its_old_signages_with_new_ones.jpg",
+ "boxes": [
+  [
+   1028,
+   450,
+   1096,
+   494,
+   "urlle",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

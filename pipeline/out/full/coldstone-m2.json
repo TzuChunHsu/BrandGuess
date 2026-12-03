@@ -1,0 +1,46 @@
+{
+ "key": "coldstone-m2",
+ "id": "coldstone",
+ "rg": "us",
+ "title": "File:Cold Stone Creamery (Venice, Los Angeles) July 2022.jpg",
+ "w": 1600,
+ "h": 1242,
+ "artist": "Benoît Prieur",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cold_Stone_Creamery_(Venice,_Los_Angeles)_July_2022.jpg",
+ "boxes": [
+  [
+   351,
+   138,
+   668,
+   325,
+   "CULLE",
+   0.3
+  ],
+  [
+   473,
+   280,
+   856,
+   323,
+   "C R E A M E R",
+   0.23
+  ],
+  [
+   641,
+   135,
+   1025,
+   315,
+   "SAL",
+   0.49
+  ],
+  [
+   470,
+   570,
+   523,
+   610,
+   "Sik",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "tasty-m1",
+ "id": "tasty",
+ "rg": "tw",
+ "title": "File:西堤 龍潭店 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%A0%A4_%E9%BE%8D%E6%BD%AD%E5%BA%97_-_panoramio.jpg",
+ "boxes": [
+  [
+   1023,
+   575,
+   1164,
+   664,
+   "1A$1",
+   0.68
+  ]
+ ],
+ "src": "commons"
+}
