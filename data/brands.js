@@ -48,6 +48,7 @@ export const BRANDS = [
   {"id": "dontyell", "n": "不要對我尖叫", "en": "Don't Yell At Me", "a": ["不要對我尖叫", "dont yell at me", "dontyellatme", "不要尖叫"], "rg": ["tw"], "th": ["drink"], "d": 3, "cat": "手搖飲", "cty": "台灣", "e": "🙅😱🫵", "ex": "不要（🙅）尖叫（😱）對我（🫵）", "k": "店名超長的手搖飲"},
   {"id": "sharetea", "n": "歇腳亭", "en": "Sharetea", "a": ["歇腳亭", "sharetea"], "rg": ["tw"], "th": ["drink"], "d": 3, "cat": "手搖飲", "cty": "台灣", "e": "😮‍💨🦶⛩️", "ex": "歇（休息 😮‍💨）腳（🦶）亭（亭子 ⛩️）", "k": "英文名叫 Sharetea"},
   {"id": "wunong", "n": "烏弄", "a": ["烏弄", "烏弄原生茶飲"], "rg": ["tw"], "th": ["drink"], "d": 3, "cat": "手搖飲", "cty": "台灣", "e": "🐦‍⬛🛤️", "ex": "烏（烏鴉 🐦‍⬛）弄（巷弄 🛤️）", "k": "店名兩個字，第一個字是烏龍茶的「烏」"},
+  {"id": "comebuy", "n": "COMEBUY", "en": "COMEBUY", "a": ["comebuy", "come buy"], "rg": ["tw"], "th": ["drink"], "d": 3, "cat": "手搖飲", "cty": "台灣", "e": "👋🛒", "ex": "Come（過來 👋）Buy（買 🛒）", "k": "台灣手搖飲，名字是一句英文"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・速食・餐廳 ─────────
   {"id": "mcd", "n": "麥當勞", "en": "McDonald's", "a": ["mcdonalds", "mcdonald", "mcd", "麥當當", "麥當勞叔叔", "m記", "麥記", "麥當老"], "rg": ["tw", "us"], "th": ["food"], "d": 1, "cat": "速食", "cty": "美國", "c": [["#DA291C", 3], ["#FFC72C", 3]], "pal": 1, "s": "I'm lovin' it", "e": "🌾🔔👴", "ex": "麥（🌾）當（噹噹 🔔）勞（老 lǎo 👴）", "eu": "🤡🍟", "exu": "Ronald McDonald（🤡）", "k": "大麥克、薯條", "f": "台灣第一家麥當勞 1984 年開在台北民生東路。"},
@@ -90,6 +91,8 @@ export const BRANDS = [
   {"id": "mzc", "n": "早安美芝城", "a": ["美芝城", "早安美芝城"], "rg": ["tw"], "th": ["food"], "d": 3, "cat": "早餐店", "cty": "台灣", "e": "🌅👋🇺🇸🧀🏯", "ex": "早安（🌅👋）美（美國 🇺🇸）芝（芝士 🧀）城（🏯）", "k": "早餐店"},
   {"id": "mywoo", "n": "我家牛排", "a": ["我家牛排"], "rg": ["tw"], "th": ["food"], "d": 3, "cat": "牛排", "cty": "台灣", "e": "🙋🏠🐮", "ex": "我（🙋）家（🏠）牛（🐮）排", "k": "平價牛排"},
   {"id": "chishang", "n": "悟饕池上飯包", "a": ["悟饕", "池上飯包", "悟饕池上飯包"], "rg": ["tw"], "th": ["food"], "d": 3, "cat": "便當", "cty": "台灣", "e": "🏊⬆️🍱", "ex": "池（泳池 🏊）上（⬆️）飯包（🍱）", "k": "池上米做的便當"},
+  {"id": "laosichuan", "n": "老四川", "a": ["老四川", "老四川麻辣鍋"], "rg": ["tw"], "th": ["food"], "d": 3, "cat": "麻辣鍋", "cty": "台灣", "e": "👴4️⃣🏞️", "ex": "老（👴）四（4️⃣）川（河川 🏞️）", "k": "麻辣鍋"},
+  {"id": "hsintungyang", "n": "新東陽", "en": "Hsin Tung Yang", "a": ["新東陽", "hsin tung yang"], "rg": ["tw"], "th": ["food"], "d": 3, "cat": "伴手禮", "cty": "台灣", "e": "🆕🌅☀️", "ex": "新（🆕）東（日出的東邊 🌅）陽（太陽 ☀️）", "k": "肉乾、肉鬆的老字號"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・咖啡・甜點 ─────────
   {"id": "starbucks", "n": "星巴克", "en": "Starbucks", "a": ["starbucks", "starbuck", "星巴克咖啡", "星爸爸"], "rg": ["tw", "us"], "th": ["cafe"], "d": 1, "cat": "咖啡", "cty": "美國", "c": [["#00704A", 4], ["#FFFFFF", 2]], "e": "⭐🚌⚖️", "ex": "星（⭐）巴（巴士 🚌）克（公克 ⚖️）", "eu": "⭐🦌", "exu": "Star（⭐）＋bucks（公鹿 🦌）", "k": "星冰樂、雙尾美人魚", "f": "名字來自小說《白鯨記》裡的大副 Starbuck。"},
@@ -149,6 +152,12 @@ export const BRANDS = [
   {"id": "showtime", "n": "秀泰影城", "en": "Showtime Cinemas", "a": ["秀泰", "秀泰影城"], "rg": ["tw"], "th": ["life"], "d": 3, "cat": "電影院", "cty": "台灣", "e": "💃🇹🇭🎞️🏯", "ex": "秀（表演 💃）泰（泰國 🇹🇭）影（🎞️）城（🏯）", "k": "電影院"},
   {"id": "cashbox", "n": "錢櫃", "en": "Cashbox", "a": ["錢櫃", "錢櫃ktv", "cashbox"], "rg": ["tw"], "th": ["life"], "d": 2, "cat": "KTV", "cty": "台灣", "e": "💰🗄️", "ex": "錢（💰）櫃（櫃子 🗄️）", "k": "KTV"},
   {"id": "holiday", "n": "好樂迪", "en": "Holiday KTV", "a": ["好樂迪", "好樂迪ktv"], "rg": ["tw"], "th": ["life"], "d": 2, "cat": "KTV", "cty": "台灣", "e": "👍🎵🪈", "ex": "好（👍）樂（🎵）迪（笛 dí 🪈）", "k": "KTV"},
+  {"id": "utrust", "n": "有巢氏房屋", "a": ["有巢氏", "有巢氏房屋"], "rg": ["tw"], "th": ["life"], "d": 3, "cat": "房仲", "cty": "台灣", "e": "🪺🧔🏠", "ex": "有巢（鳥巢 🪺）氏（古人 🧔）房屋（🏠）", "k": "房屋仲介，店名是傳說中教人蓋房子的人"},
+  {"id": "twhouse", "n": "台灣房屋", "en": "Taiwan Realty", "a": ["台灣房屋", "臺灣房屋"], "rg": ["tw"], "th": ["life"], "d": 2, "cat": "房仲", "cty": "台灣", "e": "🇹🇼🏠", "ex": "台灣（🇹🇼）房屋（🏠）", "k": "房屋仲介"},
+  {"id": "renai", "n": "仁愛眼鏡", "a": ["仁愛眼鏡", "仁愛"], "rg": ["tw"], "th": ["life"], "d": 3, "cat": "眼鏡", "cty": "台灣", "e": "❤️🤝👓", "ex": "仁（仁慈 🤝）愛（❤️）眼鏡（👓）", "k": "連鎖眼鏡行"},
+  {"id": "nichiyaku", "n": "日藥本舖", "en": "Nichiyaku", "a": ["日藥本舖", "日藥本鋪", "日藥"], "rg": ["tw"], "th": ["life"], "d": 3, "cat": "藥妝", "cty": "台灣", "e": "☀️💊📖🏪", "ex": "日（☀️）藥（💊）本（書本 📖）舖（店 🏪）", "k": "日系藥妝店"},
+  {"id": "sportslottery", "n": "台灣運彩", "en": "Taiwan Sports Lottery", "a": ["運彩", "台灣運彩", "運動彩券", "sports lottery"], "rg": ["tw"], "th": ["life"], "d": 3, "cat": "彩券行", "cty": "台灣", "e": "🇹🇼⚽🎟️", "ex": "台灣（🇹🇼）運（運動 ⚽）彩（彩券 🎟️）", "k": "買球賽彩券的地方"},
+  {"id": "pacific", "n": "太平洋房屋", "a": ["太平洋房屋"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "房仲", "cty": "台灣", "e": "🌏🌊🏠", "ex": "太平洋（地球上最大的海 🌏🌊）房屋（🏠）", "k": "名字是世界最大的海洋"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・3C・App ─────────
   {"id": "apple", "n": "Apple", "en": "Apple", "a": ["apple", "蘋果", "apple store", "蘋果電腦"], "rg": ["tw", "us"], "th": ["tech"], "d": 1, "cat": "3C", "cty": "美國", "c": [["#A2AAAD", 3], ["#FFFFFF", 2]], "s": "Think Different", "e": "🍎", "ex": "蘋果（🍎）"},
@@ -208,6 +217,18 @@ export const BRANDS = [
   {"id": "tbb", "n": "台灣企銀", "en": "Taiwan Business Bank", "a": ["台灣企銀", "臺灣企銀", "台企銀", "台灣中小企業銀行"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "🇹🇼🐧🪙", "ex": "台灣（🇹🇼）企（企鵝 🐧）銀（🪙）", "k": "銀行"},
   {"id": "scsb", "n": "上海商銀", "en": "Shanghai Commercial & Savings Bank", "a": ["上海商銀", "上海商業儲蓄銀行", "上海銀行"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "⬆️🌊🏪🪙", "ex": "上（⬆️）海（🌊）商（🏪）銀（🪙）", "k": "銀行，名字裡有一個中國的城市"},
   {"id": "kgi", "n": "凱基銀行", "en": "KGI Bank", "a": ["凱基", "凱基銀行", "kgi"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "🏆🐔🪙🚶", "ex": "凱（凱旋 🏆）基（雞 jī 🐔）銀（🪙）行（🚶）", "k": "銀行"},
+  {"id": "tcbank", "n": "台中銀行", "en": "Taichung Bank", "a": ["台中銀行", "臺中銀行", "台中商銀", "taichung bank", "taichung commercial bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "🇹🇼🎯🪙🚶", "ex": "台（🇹🇼）中（正中間 🎯）銀（🪙）行（🚶）", "k": "名字是一個城市"},
+  {"id": "ktb", "n": "京城銀行", "en": "King's Town Bank", "a": ["京城銀行", "京城商銀", "king's town bank", "kings town bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "👑🏯🪙🚶", "ex": "京（京城，有皇帝 👑）城（🏯）銀（🪙）行（🚶）", "k": "台南起家的銀行"},
+  {"id": "entie", "n": "安泰銀行", "en": "EnTie Bank", "a": ["安泰銀行", "安泰商銀", "entie", "entie bank", "entie commercial bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "😌🇹🇭🪙🚶", "ex": "安（安心 😌）泰（泰國 🇹🇭）銀（🪙）行（🚶）", "k": "銀行"},
+  {"id": "feib", "n": "遠東商銀", "en": "Far Eastern International Bank", "a": ["遠東商銀", "遠東銀行", "遠銀", "far eastern international bank", "far eastern bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "🔭🌅🏪🪙", "ex": "遠（遠方 🔭）東（日出的東邊 🌅）商（🏪）銀（🪙）", "k": "遠東集團的銀行"},
+  {"id": "ubot", "n": "聯邦銀行", "en": "Union Bank of Taiwan", "a": ["聯邦銀行", "聯邦商銀", "union bank of taiwan"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "🤝🌏🪙🚶", "ex": "聯（聯合 🤝）邦（國家 🌏）銀（🪙）行（🚶）", "k": "銀行"},
+  {"id": "sunny", "n": "陽信銀行", "en": "Sunny Bank", "a": ["陽信銀行", "陽信商銀", "sunny bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "台灣", "e": "☀️✉️🪙🚶", "ex": "陽（太陽 ☀️）信（信件 ✉️）銀（🪙）行（🚶）", "k": "銀行"},
+  {"id": "hsbc", "n": "匯豐銀行", "en": "HSBC", "a": ["匯豐", "匯豐銀行", "hsbc"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "銀行", "cty": "英國", "e": "💧🌾🪙🚶", "ex": "滙（匯，水流聚集 💧）豐（豐收 🌾）銀（🪙）行（🚶）", "k": "紅白六角形 logo"},
+  {"id": "dbs", "n": "星展銀行", "en": "DBS Bank", "a": ["星展", "星展銀行", "dbs", "dbs bank"], "rg": ["tw"], "th": ["bank"], "d": 3, "cat": "銀行", "cty": "新加坡", "e": "⭐🏗️🪙🚶", "ex": "星（⭐）展（展開、建設 🏗️）銀（🪙）行（🚶）", "k": "新加坡來的銀行"},
+  {"id": "tcat", "n": "黑貓宅急便", "en": "T-CAT", "a": ["黑貓", "宅急便", "黑貓宅急便", "統一速達", "t-cat"], "rg": ["tw"], "th": ["bank"], "d": 1, "cat": "宅配", "cty": "台灣", "e": "🐈‍⬛🏠⚡📦", "ex": "黑貓（🐈‍⬛）宅（🏠）急（⚡）便（📦）", "k": "宅配，logo 是一隻貓"},
+  {"id": "scbtw", "n": "渣打銀行", "en": "Standard Chartered", "a": ["渣打", "渣打銀行", "standard chartered"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "銀行", "cty": "英國", "e": "🫖🥊🪙🚶", "ex": "渣（茶渣 🫖）打（🥊）銀（🪙）行（🚶）", "k": "英國來的銀行"},
+  {"id": "panhsin", "n": "板信商銀", "en": "Bank of Panhsin", "a": ["板信", "板信商銀", "板信銀行", "panhsin"], "rg": ["tw"], "th": ["bank"], "d": 4, "cat": "銀行", "cty": "台灣", "e": "🪵✉️🏪🪙", "ex": "板（木板 🪵）信（✉️）商（🏪）銀（🪙）", "k": "板橋起家的銀行"},
+  {"id": "bok", "n": "高雄銀行", "en": "Bank of Kaohsiung", "a": ["高雄銀行", "高銀", "bank of kaohsiung"], "rg": ["tw"], "th": ["bank"], "d": 4, "cat": "銀行", "cty": "台灣", "e": "⬆️🐻🪙🚶", "ex": "高（⬆️）雄（熊 xióng 🐻）銀（🪙）行（🚶）", "k": "南部港都的市營銀行起家"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・交通・加油 ─────────
   {"id": "gogoro", "n": "Gogoro", "en": "Gogoro", "a": ["gogoro", "狗狗肉"], "rg": ["tw"], "th": ["move"], "d": 1, "cat": "電動機車", "cty": "台灣", "e": "🟢🟢🔋", "ex": "Go（綠燈 🟢）Go（🟢）＋換電池（🔋）", "k": "換電站 GoStation"},
@@ -230,6 +251,10 @@ export const BRANDS = [
   {"id": "starlux", "n": "星宇航空", "en": "STARLUX", "a": ["星宇", "starlux", "starlux airlines"], "rg": ["tw"], "th": ["move"], "d": 2, "cat": "航空", "cty": "台灣", "e": "⭐🌌", "ex": "星（⭐）宇（宇宙 🌌）"},
   {"id": "giant", "n": "捷安特", "en": "Giant", "a": ["giant", "捷安特", "巨大"], "rg": ["tw"], "th": ["move"], "d": 1, "cat": "自行車", "cty": "台灣", "e": "🧌🚲", "ex": "Giant（巨人 🧌）", "f": "母公司就叫「巨大機械」。"},
   {"id": "taxi", "n": "台灣大車隊", "en": "Taiwan Taxi", "a": ["大車隊", "55688", "taiwan taxi", "臺灣大車隊"], "rg": ["tw"], "th": ["move"], "d": 2, "cat": "計程車", "cty": "台灣", "e": "🇹🇼🚕🚕🚕", "ex": "台灣＋一大隊計程車", "k": "叫車專線 55688"},
+  {"id": "npc", "n": "全國加油站", "en": "National Petroleum", "a": ["全國加油站", "全國加油", "全國石油", "national petroleum"], "rg": ["tw"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "台灣", "e": "🌐🇹🇼⛽", "ex": "全（全部 🌐）國（🇹🇼）加油站（⛽）", "k": "民營加油站"},
+  {"id": "formosagas", "n": "福懋加油站", "en": "Formosa Gas Station", "a": ["福懋", "福懋加油站", "福懋油品"], "rg": ["tw"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "台灣", "e": "🍀🌿⛽", "ex": "福（🍀）懋（茂 mào 🌿）加油站（⛽）", "k": "台塑集團旗下的民營加油站"},
+  {"id": "hotai", "n": "和運租車", "en": "Hotai Leasing", "a": ["和運", "和運租車", "hotai"], "rg": ["tw"], "th": ["move"], "d": 4, "cat": "租車", "cty": "台灣", "e": "☮️🍀🚗", "ex": "和（和平 ☮️）運（好運 🍀）租車（🚗）", "k": "Toyota 代理商和泰集團的租車公司"},
+  {"id": "carplus", "n": "格上租車", "en": "Car-Plus", "a": ["格上", "格上租車", "car plus", "carplus", "car-plus"], "rg": ["tw"], "th": ["move"], "d": 4, "cat": "租車", "cty": "台灣", "e": "#️⃣⬆️🚗", "ex": "格（格子 #️⃣）上（⬆️）租車（🚗）", "k": "裕隆集團的租車公司"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・國際名牌 ─────────
   {"id": "nike", "n": "Nike", "en": "Nike", "a": ["nike", "耐吉", "耐克"], "rg": ["tw", "us"], "th": ["world"], "d": 1, "cat": "運動品牌", "cty": "美國", "s": "Just Do It.", "e": "🏛️👼🏆", "ex": "Nike 是希臘神話（🏛️）的勝利（🏆）女神（👼）", "f": "名字來自希臘神話的勝利女神。"},
@@ -281,7 +306,7 @@ export const BRANDS = [
   {"id": "aldi", "n": "Aldi", "en": "Aldi", "a": ["aldi"], "rg": ["us"], "th": ["cvs"], "d": 2, "cat": "超市", "cty": "德國", "k": "德國來的平價超市"},
   {"id": "publix", "n": "Publix", "en": "Publix", "a": ["publix"], "rg": ["us"], "th": ["cvs"], "d": 2, "cat": "超市", "cty": "美國", "k": "美國東南部的超市"},
   {"id": "samsclub", "n": "Sam's Club", "en": "Sam's Club", "a": ["sam's club", "sams club", "samsclub", "山姆會員店"], "rg": ["us"], "th": ["cvs"], "d": 1, "cat": "會員制量販店", "cty": "美國", "e": "🧔♣️", "ex": "Sam's（山姆大叔 🧔）＋Club（梅花 ♣️）", "k": "Walmart 旗下的會員制量販店"},
-  {"id": "wawa", "n": "Wawa", "en": "Wawa", "a": ["wawa"], "rg": ["us"], "th": ["cvs"], "d": 2, "cat": "便利商店", "cty": "美國", "k": "美國東岸的便利商店，logo 是一隻鵝"},
+  {"id": "wawa", "n": "Wawa", "en": "Wawa", "a": ["wawa"], "rg": ["us"], "th": ["cvs"], "d": 2, "cat": "便利商店", "cty": "美國", "e": "🪿🥪⛽", "ex": "Wawa 是加拿大雁（🪿）的原住民語名字，三明治（🥪）加油站（⛽）", "k": "美國東岸的便利商店，logo 是一隻鵝"},
   {"id": "sheetz", "n": "Sheetz", "en": "Sheetz", "a": ["sheetz"], "rg": ["us"], "th": ["cvs"], "d": 3, "cat": "便利商店", "cty": "美國", "e": "📄📄", "ex": "Sheetz 念起來像 sheets（一張張紙 📄📄）", "k": "賓州起家的便利商店加油站"},
   {"id": "circlek", "n": "Circle K", "en": "Circle K", "a": ["circle k", "circlek", "ok便利店"], "rg": ["us"], "th": ["cvs"], "d": 1, "cat": "便利商店", "cty": "美國", "k": "紅色圓圈裡一個 K"},
   {"id": "familydollar", "n": "Family Dollar", "en": "Family Dollar", "a": ["family dollar", "familydollar"], "rg": ["us"], "th": ["cvs"], "d": 2, "cat": "平價商店", "cty": "美國", "e": "👨‍👩‍👧💵", "ex": "Family（家庭 👨‍👩‍👧）＋Dollar（💵）", "k": "平價商店"},
@@ -310,7 +335,7 @@ export const BRANDS = [
   {"id": "whataburger", "n": "Whataburger", "en": "Whataburger", "a": ["whataburger"], "rg": ["us"], "th": ["food"], "d": 2, "cat": "漢堡", "cty": "美國", "e": "❓🍔", "ex": "What a（❓）＋burger（🍔）", "k": "德州的漢堡店，橘白條紋屋頂"},
   {"id": "culvers", "n": "Culver's", "en": "Culver's", "a": ["culver's", "culvers"], "rg": ["us"], "th": ["food"], "d": 3, "cat": "漢堡", "cty": "美國", "k": "ButterBurger 和冰淇淋"},
   {"id": "carlsjr", "n": "Carl's Jr.", "en": "Carl's Jr.", "a": ["carl's jr", "carls jr", "carlsjr"], "rg": ["us"], "th": ["food"], "d": 2, "cat": "漢堡", "cty": "美國", "k": "logo 是一顆星星"},
-  {"id": "hardees", "n": "Hardee's", "en": "Hardee's", "a": ["hardee's", "hardees"], "rg": ["us"], "th": ["food"], "d": 3, "cat": "漢堡", "cty": "美國", "k": "和 Carl's Jr. 用同一顆星星"},
+  {"id": "hardees", "n": "Hardee's", "en": "Hardee's", "a": ["hardee's", "hardees"], "rg": ["us"], "th": ["food"], "d": 3, "cat": "漢堡", "cty": "美國", "e": "⭐😀🍔", "ex": "笑臉星星 logo（⭐😀）的漢堡（🍔）店", "k": "和 Carl's Jr. 用同一顆星星"},
   {"id": "wafflehouse", "n": "Waffle House", "en": "Waffle House", "a": ["waffle house", "wafflehouse"], "rg": ["us"], "th": ["food"], "d": 2, "cat": "家庭餐廳", "cty": "美國", "e": "🧇🏠", "ex": "Waffle（鬆餅 🧇）＋House（🏠）", "k": "24 小時營業的鬆餅店，黃色方塊招牌"},
   {"id": "crackerbarrel", "n": "Cracker Barrel", "en": "Cracker Barrel", "a": ["cracker barrel", "crackerbarrel"], "rg": ["us"], "th": ["food"], "d": 3, "cat": "家庭餐廳", "cty": "美國", "e": "🍘🛢️", "ex": "Cracker（餅乾 🍘）＋Barrel（木桶 🛢️）", "k": "鄉村風餐廳，門口有搖椅"},
   {"id": "chilis", "n": "Chili's", "en": "Chili's", "a": ["chili's", "chilis"], "rg": ["us"], "th": ["food"], "d": 2, "cat": "美式餐廳", "cty": "美國", "e": "🥶", "ex": "Chili's 念起來像 chilly（好冷 🥶）", "k": "logo 是一根辣椒"},
@@ -385,7 +410,7 @@ export const BRANDS = [
   {"id": "advanceauto", "n": "Advance Auto Parts", "en": "Advance Auto Parts", "a": ["advance auto parts", "advance auto"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "汽車零件", "cty": "美國", "e": "⏩🚗", "ex": "Advance（前進 ⏩）＋Auto（汽車 🚗）", "k": "汽車零件"},
   {"id": "mobil", "n": "Mobil", "en": "Mobil", "a": ["mobil", "美孚"], "rg": ["us"], "th": ["move"], "d": 2, "cat": "加油站", "cty": "美國", "e": "📱", "ex": "Mobil 念起來像 mobile（手機 📱）", "k": "logo 是一匹飛馬"},
   {"id": "sunoco", "n": "Sunoco", "en": "Sunoco", "a": ["sunoco"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "k": "加油站"},
-  {"id": "valero", "n": "Valero", "en": "Valero", "a": ["valero"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "k": "加油站"},
+  {"id": "valero", "n": "Valero", "en": "Valero", "a": ["valero"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "e": "Ⓥ⛽", "ex": "大寫 V（Ⓥ）的加油站（⛽）", "k": "加油站"},
   {"id": "citgo", "n": "Citgo", "en": "Citgo", "a": ["citgo"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "k": "紅色三角形 logo"},
   {"id": "speedway", "n": "Speedway", "en": "Speedway", "a": ["speedway"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "e": "⚡🛣️", "ex": "Speed（速度 ⚡）＋way（路 🛣️）", "k": "加油站便利商店"},
   {"id": "marathon", "n": "Marathon", "en": "Marathon", "a": ["marathon"], "rg": ["us"], "th": ["move"], "d": 3, "cat": "加油站", "cty": "美國", "e": "🏃🏅", "ex": "Marathon（馬拉松 🏃🏅）", "k": "加油站"},
