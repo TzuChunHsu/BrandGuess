@@ -1,0 +1,22 @@
+{
+ "key": "marriott-us-v1",
+ "id": "marriott",
+ "rg": "us",
+ "title": "US-101",
+ "w": 1336,
+ "h": 752,
+ "artist": "emergence.imis.com",
+ "license": "授權使用",
+ "desc": "https://emergence.imis.com/",
+ "boxes": [
+  [
+   1111,
+   354,
+   1294,
+   410,
+   "MARRIOTT",
+   0.7
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "daydaytea-v1",
+ "id": "daydaytea",
+ "rg": "tw",
+ "title": "TW-300",
+ "w": 850,
+ "h": 567,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/271231",
+ "boxes": [
+  [
+   379,
+   102,
+   497,
+   126,
+   "iaie",
+   0.16
+  ],
+  [
+   412,
+   194,
+   739,
+   268,
+   "COMING SOON",
+   0.97
+  ],
+  [
+   219,
+   259,
+   277,
+   273,
+   "Dinly Oac",
+   0.2
+  ],
+  [
+   0,
+   343,
+   83,
+   387,
+   "Dihpo",
+   0.26
+  ],
+  [
+   494,
+   390,
+   520,
+   396,
+   "]",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

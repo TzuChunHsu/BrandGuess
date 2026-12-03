@@ -1,0 +1,38 @@
+{
+ "key": "tommy-v1",
+ "id": "tommy",
+ "rg": "tw",
+ "title": "TW-213",
+ "w": 1600,
+ "h": 1067,
+ "artist": "tsaijie229.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://tsaijie229.pixnet.net/blog/posts/10355199617",
+ "boxes": [
+  [
+   1160,
+   996,
+   1566,
+   1040,
+   "高雄生活美食(阿傑&楊楊)",
+   0.91
+  ],
+  [
+   91,
+   65,
+   478,
+   233,
+   "To MMY",
+   0.34
+  ],
+  [
+   473,
+   171,
+   751,
+   298,
+   "HlLF|GER",
+   0.25
+  ]
+ ],
+ "src": "file"
+}

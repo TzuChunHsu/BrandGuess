@@ -1,0 +1,22 @@
+{
+ "key": "madewell-us-v1",
+ "id": "madewell",
+ "rg": "us",
+ "title": "US-293",
+ "w": 960,
+ "h": 720,
+ "artist": "forbes.com",
+ "license": "授權使用",
+ "desc": "https://www.forbes.com/sites/meimeifox/2022/10/27/madewell-doubles-down-on-its-commitment-to-sustainability/",
+ "boxes": [
+  [
+   100,
+   472,
+   232,
+   520,
+   "258 OfFE",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

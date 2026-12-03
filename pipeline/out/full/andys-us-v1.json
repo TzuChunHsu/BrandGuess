@@ -1,0 +1,22 @@
+{
+ "key": "andys-us-v1",
+ "id": "andys",
+ "rg": "us",
+ "title": "US-335",
+ "w": 1200,
+ "h": 851,
+ "artist": "tripadvisor.es",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.es/Restaurant_Review-g44926-d3375157-Reviews-Andy_s_Frozen_Custard-Springfield_Missouri.html",
+ "boxes": [
+  [
+   186,
+   371,
+   358,
+   451,
+   "Andys",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "yishunxuan-v1",
+ "id": "yishunxuan",
+ "rg": "tw",
+ "title": "TW-333",
+ "w": 1024,
+ "h": 683,
+ "artist": "janetchen0707.com",
+ "license": "授權使用",
+ "desc": "https://janetchen0707.com/yishunxuan-yilan-bread-gifts-guide/",
+ "boxes": [
+  [
+   222,
+   162,
+   377,
+   195,
+   "宜蘭竽路領尊品牌",
+   0.25
+  ],
+  [
+   883,
+   201,
+   989,
+   233,
+   "03-987631",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

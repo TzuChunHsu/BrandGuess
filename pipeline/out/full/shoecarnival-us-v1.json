@@ -1,0 +1,30 @@
+{
+ "key": "shoecarnival-us-v1",
+ "id": "shoecarnival",
+ "rg": "us",
+ "title": "US-305",
+ "w": 1600,
+ "h": 1060,
+ "artist": "empire-contractors.com",
+ "license": "授權使用",
+ "desc": "https://www.empire-contractors.com/retail",
+ "boxes": [
+  [
+   703,
+   413,
+   1016,
+   533,
+   "SHOE",
+   1.0
+  ],
+  [
+   605,
+   510,
+   1126,
+   633,
+   "CARNNAL",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

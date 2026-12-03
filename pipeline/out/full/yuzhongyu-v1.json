@@ -1,0 +1,22 @@
+{
+ "key": "yuzhongyu-v1",
+ "id": "yuzhongyu",
+ "rg": "tw",
+ "title": "TW-362",
+ "w": 600,
+ "h": 400,
+ "artist": "ccair.nchu.edu.tw",
+ "license": "授權使用",
+ "desc": "https://www.ccair.nchu.edu.tw/article3_detail/60",
+ "boxes": [
+  [
+   196,
+   52,
+   429,
+   154,
+   "貓狗水族大賣場",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

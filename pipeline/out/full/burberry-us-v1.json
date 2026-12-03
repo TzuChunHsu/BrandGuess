@@ -1,0 +1,22 @@
+{
+ "key": "burberry-us-v1",
+ "id": "burberry",
+ "rg": "us",
+ "title": "US-113",
+ "w": 1600,
+ "h": 2001,
+ "artist": "vmagazine.com",
+ "license": "授權使用",
+ "desc": "https://vmagazine.com/article/burberry-unveils-new-fifth-ave-store/",
+ "boxes": [
+  [
+   1538,
+   1461,
+   1600,
+   1531,
+   "69",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "quickchek-us-v1",
+ "id": "quickchek",
+ "rg": "us",
+ "title": "US-329",
+ "w": 1200,
+ "h": 886,
+ "artist": "yahoo.com",
+ "license": "授權使用",
+ "desc": "https://www.yahoo.com/news/articles/3m-mega-millions-lottery-ticket-154215374.html",
+ "boxes": [
+  [
+   173,
+   227,
+   1041,
+   573,
+   "Quiddike",
+   0.6
+  ]
+ ],
+ "src": "file"
+}

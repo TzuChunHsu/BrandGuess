@@ -1,0 +1,46 @@
+{
+ "key": "chunshang-v1",
+ "id": "chunshang",
+ "rg": "tw",
+ "title": "TW-340",
+ "w": 800,
+ "h": 570,
+ "artist": "chunsun-cake.com",
+ "license": "授權使用",
+ "desc": "https://www.chunsun-cake.com/location/",
+ "boxes": [
+  [
+   283,
+   57,
+   628,
+   135,
+   "春上布丁蛋糕",
+   0.99
+  ],
+  [
+   307,
+   128,
+   595,
+   166,
+   "Sunpyup Sponge Cake",
+   0.7
+  ],
+  [
+   147,
+   355,
+   169,
+   369,
+   "188",
+   0.86
+  ],
+  [
+   311,
+   389,
+   327,
+   453,
+   "*",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "cottonfield-v1",
+ "id": "cottonfield",
+ "rg": "tw",
+ "title": "TW-288",
+ "w": 960,
+ "h": 500,
+ "artist": "wishmobile.com",
+ "license": "授權使用",
+ "desc": "https://www.wishmobile.com/blogs/others/sun-organism_app",
+ "boxes": [
+  [
+   293,
+   95,
+   487,
+   159,
+   "棉花田",
+   1.0
+  ],
+  [
+   87,
+   393,
+   107,
+   427,
+   "泄",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

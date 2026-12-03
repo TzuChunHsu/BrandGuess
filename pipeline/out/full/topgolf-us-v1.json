@@ -1,0 +1,22 @@
+{
+ "key": "topgolf-us-v1",
+ "id": "topgolf",
+ "rg": "us",
+ "title": "US-173",
+ "w": 906,
+ "h": 455,
+ "artist": "virginia.org",
+ "license": "授權使用",
+ "desc": "https://www.virginia.org/listing/topgolf/27053/",
+ "boxes": [
+  [
+   625,
+   125,
+   730,
+   164,
+   "TOPGOLF",
+   0.57
+  ]
+ ],
+ "src": "file"
+}

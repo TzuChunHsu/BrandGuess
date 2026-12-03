@@ -1,0 +1,30 @@
+{
+ "key": "springhill-us-v1",
+ "id": "springhill",
+ "rg": "us",
+ "title": "US-359",
+ "w": 1200,
+ "h": 941,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Hotel_Feature-g33450-d2151459-zft9166-SpringHill_Suites_by_Marriott_Grand_Junction_Downtown_Historic_Main_Street.html",
+ "boxes": [
+  [
+   223,
+   56,
+   987,
+   226,
+   "SPRINGHILL",
+   0.82
+  ],
+  [
+   466,
+   201,
+   761,
+   286,
+   "SUITES",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

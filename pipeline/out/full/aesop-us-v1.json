@@ -1,0 +1,22 @@
+{
+ "key": "aesop-us-v1",
+ "id": "aesop",
+ "rg": "us",
+ "title": "US-191",
+ "w": 1600,
+ "h": 900,
+ "artist": "settingmind.com",
+ "license": "授權使用",
+ "desc": "https://settingmind.com/aesop-nolita/",
+ "boxes": [
+  [
+   915,
+   420,
+   1010,
+   463,
+   "Aesop",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

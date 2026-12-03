@@ -1,0 +1,46 @@
+{
+ "key": "firestone-us-v1",
+ "id": "firestone",
+ "rg": "us",
+ "title": "US-185",
+ "w": 1200,
+ "h": 900,
+ "artist": "orovalleyaz.gov",
+ "license": "授權使用",
+ "desc": "https://www.orovalleyaz.gov/Government/Departments/Community-and-Economic-Development/Business-Navigator/Firestone-Complete-Auto-Care",
+ "boxes": [
+  [
+   283,
+   215,
+   1025,
+   340,
+   "Flrestone",
+   0.25
+  ],
+  [
+   180,
+   335,
+   312,
+   365,
+   "since 1926",
+   0.79
+  ],
+  [
+   333,
+   315,
+   1002,
+   380,
+   "COMPLETE AUto CARE",
+   0.29
+  ],
+  [
+   27,
+   407,
+   265,
+   502,
+   "7980",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

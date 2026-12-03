@@ -1,0 +1,22 @@
+{
+ "key": "sanrio-v1",
+ "id": "sanrio",
+ "rg": "tw",
+ "title": "TW-207",
+ "w": 768,
+ "h": 1024,
+ "artist": "x.com",
+ "license": "授權使用",
+ "desc": "https://x.com/sanrioshop_info/status/1042937171349368833",
+ "boxes": [
+  [
+   662,
+   561,
+   768,
+   588,
+   "羽絨製品排汗衣#",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

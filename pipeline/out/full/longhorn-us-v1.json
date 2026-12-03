@@ -1,0 +1,38 @@
+{
+ "key": "longhorn-us-v1",
+ "id": "longhorn",
+ "rg": "us",
+ "title": "US-137",
+ "w": 1200,
+ "h": 900,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurants-g46736-Piscataway_New_Jersey.html",
+ "boxes": [
+  [
+   503,
+   135,
+   918,
+   300,
+   "LONGHDRN ",
+   0.31
+  ],
+  [
+   665,
+   283,
+   787,
+   315,
+   "Kho U s E",
+   0.5
+  ],
+  [
+   595,
+   291,
+   670,
+   322,
+   "STE A",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

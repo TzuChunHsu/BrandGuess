@@ -1,0 +1,54 @@
+{
+ "key": "cinnabon-us-v1",
+ "id": "cinnabon",
+ "rg": "us",
+ "title": "US-089",
+ "w": 650,
+ "h": 390,
+ "artist": "todaysorlando.com",
+ "license": "授權使用",
+ "desc": "https://www.todaysorlando.com/restaurant/cinnabon-universal-citywalk",
+ "boxes": [
+  [
+   412,
+   154,
+   450,
+   178,
+   "IOLLS",
+   0.41
+  ],
+  [
+   261,
+   209,
+   389,
+   249,
+   "Jce Cneam",
+   0.33
+  ],
+  [
+   288,
+   260,
+   346,
+   292,
+   "745A",
+   0.71
+  ],
+  [
+   229,
+   303,
+   361,
+   341,
+   "CNNABON",
+   0.93
+  ],
+  [
+   231,
+   41,
+   528,
+   173,
+   "CINNABON",
+   0.83
+  ]
+ ],
+ "src": "file"
+}

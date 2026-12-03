@@ -1,0 +1,70 @@
+{
+ "key": "burlington-us-v1",
+ "id": "burlington",
+ "rg": "us",
+ "title": "US-161",
+ "w": 767,
+ "h": 633,
+ "artist": "law.com",
+ "license": "授權使用",
+ "desc": "https://www.law.com/njlawjournal/2024/03/01/judge-rejects-claims-that-worker-was-fired-for-being-transgender/",
+ "boxes": [
+  [
+   136,
+   272,
+   216,
+   303,
+   "LADIES",
+   0.74
+  ],
+  [
+   236,
+   284,
+   296,
+   308,
+   "MENS",
+   1.0
+  ],
+  [
+   595,
+   311,
+   649,
+   331,
+   "COATS",
+   1.0
+  ],
+  [
+   223,
+   569,
+   249,
+   583,
+   "EXIT |",
+   0.35
+  ],
+  [
+   349,
+   569,
+   371,
+   583,
+   "ExIt",
+   0.45
+  ],
+  [
+   449,
+   571,
+   475,
+   583,
+   "ENItEI",
+   0.18
+  ],
+  [
+   312,
+   286,
+   364,
+   314,
+   "KIDs",
+   0.69
+  ]
+ ],
+ "src": "file"
+}

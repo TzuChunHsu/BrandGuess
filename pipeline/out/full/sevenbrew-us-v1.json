@@ -1,0 +1,54 @@
+{
+ "key": "sevenbrew-us-v1",
+ "id": "sevenbrew",
+ "rg": "us",
+ "title": "US-257",
+ "w": 1280,
+ "h": 720,
+ "artist": "wmar2news.com",
+ "license": "授權使用",
+ "desc": "https://www.wmar2news.com/news/region/anne-arundel-county/7-brew-opening-new-location-in-glen-burnie-the-first-one-in-anne-arundel-county",
+ "boxes": [
+  [
+   597,
+   246,
+   705,
+   351,
+   "BREw",
+   0.18
+  ],
+  [
+   544,
+   264,
+   623,
+   343,
+   "VeN",
+   0.5
+  ],
+  [
+   615,
+   398,
+   693,
+   513,
+   "1",
+   0.37
+  ],
+  [
+   525,
+   440,
+   589,
+   522,
+   "9",
+   0.54
+  ],
+  [
+   568,
+   482,
+   632,
+   529,
+   "'THRU\"",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

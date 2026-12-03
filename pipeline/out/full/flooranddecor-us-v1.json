@@ -1,0 +1,22 @@
+{
+ "key": "flooranddecor-us-v1",
+ "id": "flooranddecor",
+ "rg": "us",
+ "title": "US-275",
+ "w": 1500,
+ "h": 2000,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/washington/tukwila/floor-and-decor/5056170/",
+ "boxes": [
+  [
+   590,
+   765,
+   992,
+   967,
+   "BPE1",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

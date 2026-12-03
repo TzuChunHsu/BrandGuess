@@ -1,0 +1,22 @@
+{
+ "key": "publicstorage-us-v1",
+ "id": "publicstorage",
+ "rg": "us",
+ "title": "US-269",
+ "w": 800,
+ "h": 533,
+ "artist": "publicstorage.com",
+ "license": "授權使用",
+ "desc": "https://www.publicstorage.com/self-storage-tx-georgetown/2513.html",
+ "boxes": [
+  [
+   199,
+   179,
+   651,
+   272,
+   "Public Storage",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

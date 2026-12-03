@@ -1,0 +1,38 @@
+{
+ "key": "peets-us-v1",
+ "id": "peets",
+ "rg": "us",
+ "title": "US-149",
+ "w": 1024,
+ "h": 752,
+ "artist": "happycow.net",
+ "license": "授權使用",
+ "desc": "https://www.happycow.net/reviews/peets-coffee-portland-372024",
+ "boxes": [
+  [
+   419,
+   38,
+   616,
+   162,
+   "Peets",
+   0.99
+  ],
+  [
+   329,
+   393,
+   376,
+   414,
+   "1441",
+   0.74
+  ],
+  [
+   440,
+   374,
+   603,
+   438,
+   "Peets Coffee",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

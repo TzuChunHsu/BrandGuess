@@ -1,0 +1,70 @@
+{
+ "key": "ralphlauren-us-v1",
+ "id": "ralphlauren",
+ "rg": "us",
+ "title": "US-107",
+ "w": 1152,
+ "h": 1152,
+ "artist": "weddlegilmore.com",
+ "license": "授權使用",
+ "desc": "https://www.weddlegilmore.com/work/ralph-lauren-womens-and-home-flagship/",
+ "boxes": [
+  [
+   230,
+   60,
+   518,
+   127,
+   "RA L P H",
+   0.65
+  ],
+  [
+   562,
+   56,
+   913,
+   128,
+   "LAA UR E N",
+   0.61
+  ],
+  [
+   537,
+   376,
+   595,
+   410,
+   "888",
+   1.0
+  ],
+  [
+   0,
+   758,
+   96,
+   787,
+   "RALPH",
+   0.85
+  ],
+  [
+   103,
+   758,
+   216,
+   787,
+   "LAUREN",
+   0.83
+  ],
+  [
+   932,
+   759,
+   1023,
+   783,
+   "RAL PH",
+   0.69
+  ],
+  [
+   1033,
+   759,
+   1143,
+   783,
+   "LAURBN",
+   0.84
+  ]
+ ],
+ "src": "file"
+}

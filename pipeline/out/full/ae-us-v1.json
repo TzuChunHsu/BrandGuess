@@ -1,0 +1,54 @@
+{
+ "key": "ae-us-v1",
+ "id": "ae",
+ "rg": "us",
+ "title": "US-095",
+ "w": 1200,
+ "h": 800,
+ "artist": "hoodline.com",
+ "license": "授權使用",
+ "desc": "https://hoodline.com/2026/05/soho-stunner-as-599-broadway-storefront-slashes-asking-price-by-80-percent/",
+ "boxes": [
+  [
+   101,
+   152,
+   292,
+   218,
+   "AMBRICAN `",
+   0.17
+  ],
+  [
+   157,
+   261,
+   455,
+   308,
+   "AMERICAN EAGLE OUTFITTERS",
+   0.99
+  ],
+  [
+   323,
+   503,
+   418,
+   526,
+   "MERICAN EagLe",
+   0.37
+  ],
+  [
+   461,
+   533,
+   493,
+   556,
+   "e",
+   0.54
+  ],
+  [
+   284,
+   141,
+   412,
+   198,
+   "EAGLEL",
+   0.49
+  ]
+ ],
+ "src": "file"
+}

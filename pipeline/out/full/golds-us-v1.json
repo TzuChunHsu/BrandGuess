@@ -1,0 +1,22 @@
+{
+ "key": "golds-us-v1",
+ "id": "golds",
+ "rg": "us",
+ "title": "US-155",
+ "w": 1200,
+ "h": 800,
+ "artist": "goldsgym.com",
+ "license": "授權使用",
+ "desc": "https://www.goldsgym.com/locations/va/midlothian-swift-creek/",
+ "boxes": [
+  [
+   747,
+   277,
+   1047,
+   342,
+   "GAM",
+   0.85
+  ]
+ ],
+ "src": "file"
+}

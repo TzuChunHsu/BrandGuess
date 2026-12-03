@@ -1,0 +1,22 @@
+{
+ "key": "salomon-us-v1",
+ "id": "salomon",
+ "rg": "us",
+ "title": "US-197",
+ "w": 1280,
+ "h": 853,
+ "artist": "heatfactory.vn",
+ "license": "授權使用",
+ "desc": "https://heatfactory.vn/blogs/news/salomon-thiet-lap-cua-hang-moi-tai-soho",
+ "boxes": [
+  [
+   309,
+   356,
+   1006,
+   540,
+   "SALOMON",
+   0.66
+  ]
+ ],
+ "src": "file"
+}

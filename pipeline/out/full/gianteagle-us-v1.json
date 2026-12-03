@@ -1,0 +1,30 @@
+{
+ "key": "gianteagle-us-v1",
+ "id": "gianteagle",
+ "rg": "us",
+ "title": "US-221",
+ "w": 1200,
+ "h": 675,
+ "artist": "wtae.com",
+ "license": "授權使用",
+ "desc": "https://www.wtae.com/article/giant-eagle-theft-scan-pay-go-shaler/60953743",
+ "boxes": [
+  [
+   517,
+   233,
+   921,
+   431,
+   "feagle",
+   0.39
+  ],
+  [
+   189,
+   215,
+   549,
+   427,
+   "giantt",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

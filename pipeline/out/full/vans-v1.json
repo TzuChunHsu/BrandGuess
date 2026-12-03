@@ -1,0 +1,22 @@
+{
+ "key": "vans-v1",
+ "id": "vans",
+ "rg": "tw",
+ "title": "TW-226",
+ "w": 650,
+ "h": 450,
+ "artist": "wecantw.com",
+ "license": "授權使用",
+ "desc": "https://wecantw.com/cases_item/173",
+ "boxes": [
+  [
+   383,
+   117,
+   517,
+   179,
+   "VNS",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

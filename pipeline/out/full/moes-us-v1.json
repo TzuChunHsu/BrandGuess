@@ -1,0 +1,54 @@
+{
+ "key": "moes-us-v1",
+ "id": "moes",
+ "rg": "us",
+ "title": "US-233",
+ "w": 1000,
+ "h": 562,
+ "artist": "moe-s-southwest-grill-76.wheree.com",
+ "license": "授權使用",
+ "desc": "https://moe-s-southwest-grill-76.wheree.com/",
+ "boxes": [
+  [
+   309,
+   26,
+   576,
+   169,
+   "MB",
+   0.92
+  ],
+  [
+   427,
+   243,
+   479,
+   277,
+   "To",
+   0.7
+  ],
+  [
+   407,
+   436,
+   434,
+   451,
+   "217 01",
+   0.16
+  ],
+  [
+   266,
+   236,
+   427,
+   292,
+   "WELCOME",
+   1.0
+  ],
+  [
+   478,
+   239,
+   586,
+   290,
+   "MOE'S",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

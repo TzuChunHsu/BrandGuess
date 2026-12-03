@@ -1,0 +1,30 @@
+{
+ "key": "pintian-v1",
+ "id": "pintian",
+ "rg": "tw",
+ "title": "TW-232",
+ "w": 400,
+ "h": 400,
+ "artist": "518.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.518.com.tw/company-1ZB7db.html",
+ "boxes": [
+  [
+   99,
+   87,
+   283,
+   131,
+   "品田牧場",
+   0.31
+  ],
+  [
+   142,
+   128,
+   244,
+   152,
+   "旦1式1瀦1排",
+   0.15
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "arcteryx-v1",
+ "id": "arcteryx",
+ "rg": "tw",
+ "title": "TW-267",
+ "w": 800,
+ "h": 533,
+ "artist": "hiking.biji.co",
+ "license": "授權使用",
+ "desc": "https://hiking.biji.co/index.php?act=info&id=9328&q=news",
+ "boxes": [
+  [
+   368,
+   44,
+   500,
+   76,
+   "ARCTERYX",
+   0.98
+  ],
+  [
+   9,
+   245,
+   39,
+   259,
+   "174",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

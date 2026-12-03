@@ -1,0 +1,22 @@
+{
+ "key": "hermes-v1",
+ "id": "hermes",
+ "rg": "tw",
+ "title": "TW-220",
+ "w": 1200,
+ "h": 630,
+ "artist": "retailasia.com",
+ "license": "授權使用",
+ "desc": "https://retailasia.com/fashion/news/hermes-unveils-city-inspired-retail-concept-taipei-sogo-fuxing",
+ "boxes": [
+  [
+   125,
+   201,
+   818,
+   511,
+   "HERMES",
+   0.62
+  ]
+ ],
+ "src": "file"
+}

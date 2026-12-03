@@ -1,0 +1,38 @@
+{
+ "key": "buildabear-us-v1",
+ "id": "buildabear",
+ "rg": "us",
+ "title": "US-167",
+ "w": 760,
+ "h": 442,
+ "artist": "hoodline.com",
+ "license": "授權使用",
+ "desc": "https://hoodline.com/2026/02/fur-flies-in-st-louis-as-build-a-bear-axes-staff-after-union-win/",
+ "boxes": [
+  [
+   292,
+   301,
+   383,
+   346,
+   "BEAR",
+   0.99
+  ],
+  [
+   458,
+   294,
+   490,
+   328,
+   "W",
+   0.65
+  ],
+  [
+   159,
+   308,
+   305,
+   359,
+   "BuildA-L",
+   0.25
+  ]
+ ],
+ "src": "file"
+}

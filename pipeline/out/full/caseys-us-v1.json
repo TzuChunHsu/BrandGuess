@@ -1,0 +1,22 @@
+{
+ "key": "caseys-us-v1",
+ "id": "caseys",
+ "rg": "us",
+ "title": "US-215",
+ "w": 696,
+ "h": 391,
+ "artist": "corridorbusiness.com",
+ "license": "授權使用",
+ "desc": "https://corridorbusiness.com/caseys-now-offering-thin-crust-pizza/",
+ "boxes": [
+  [
+   264,
+   112,
+   525,
+   305,
+   "Caseus",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

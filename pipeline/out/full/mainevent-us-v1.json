@@ -1,0 +1,54 @@
+{
+ "key": "mainevent-us-v1",
+ "id": "mainevent",
+ "rg": "us",
+ "title": "US-299",
+ "w": 1600,
+ "h": 900,
+ "artist": "localmemphis.com",
+ "license": "授權使用",
+ "desc": "https://www.localmemphis.com/article/news/local/main-event-shooting-leaves-2-injured-investigation-underway/522-eae0db2c-7e9a-4d9a-813d-8cd586924157",
+ "boxes": [
+  [
+   390,
+   -3,
+   876,
+   294,
+   "MAIN",
+   1.0
+  ],
+  [
+   836,
+   111,
+   1338,
+   398,
+   "EVENIT",
+   0.19
+  ],
+  [
+   835,
+   266,
+   1151,
+   391,
+   "Eentertain",
+   0.31
+  ],
+  [
+   1115,
+   331,
+   1273,
+   418,
+   "mmeit",
+   0.39
+  ],
+  [
+   -19,
+   335,
+   177,
+   461,
+   "A",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

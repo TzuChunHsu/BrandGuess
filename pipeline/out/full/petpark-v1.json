@@ -1,0 +1,30 @@
+{
+ "key": "petpark-v1",
+ "id": "petpark",
+ "rg": "tw",
+ "title": "TW-354",
+ "w": 940,
+ "h": 420,
+ "artist": "yourator.co",
+ "license": "授權使用",
+ "desc": "https://www.yourator.co/companies/wonderpet",
+ "boxes": [
+  [
+   365,
+   190,
+   663,
+   328,
+   "寵物公園",
+   0.87
+  ],
+  [
+   671,
+   290,
+   766,
+   334,
+   "PetPorRs",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

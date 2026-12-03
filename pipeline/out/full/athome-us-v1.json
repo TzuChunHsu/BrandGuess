@@ -1,0 +1,22 @@
+{
+ "key": "athome-us-v1",
+ "id": "athome",
+ "rg": "us",
+ "title": "US-281",
+ "w": 1280,
+ "h": 960,
+ "artist": "athome.com",
+ "license": "授權使用",
+ "desc": "https://www.athome.com/store/missouri-fenton/",
+ "boxes": [
+  [
+   737,
+   940,
+   766,
+   958,
+   "665",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

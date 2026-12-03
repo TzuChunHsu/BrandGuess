@@ -1,0 +1,38 @@
+{
+ "key": "chicos-us-v1",
+ "id": "chicos",
+ "rg": "us",
+ "title": "US-347",
+ "w": 567,
+ "h": 715,
+ "artist": "surfcityusa.com",
+ "license": "授權使用",
+ "desc": "https://www.surfcityusa.com/listing/chicos/567/",
+ "boxes": [
+  [
+   492,
+   576,
+   526,
+   600,
+   "(50&",
+   0.24
+  ],
+  [
+   141,
+   207,
+   495,
+   387,
+   "ChicDS",
+   0.18
+  ],
+  [
+   322,
+   457,
+   392,
+   494,
+   "chicos",
+   0.57
+  ]
+ ],
+ "src": "file"
+}

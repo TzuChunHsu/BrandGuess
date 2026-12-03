@@ -1,0 +1,62 @@
+{
+ "key": "marcos-us-v1",
+ "id": "marcos",
+ "rg": "us",
+ "title": "US-239",
+ "w": 1200,
+ "h": 820,
+ "artist": "visitbentonville.com",
+ "license": "授權使用",
+ "desc": "https://www.visitbentonville.com/listing/marcos-pizza/3948/",
+ "boxes": [
+  [
+   251,
+   216,
+   365,
+   253,
+   "marzos",
+   0.39
+  ],
+  [
+   392,
+   175,
+   957,
+   275,
+   "Norce3Ctzzq",
+   0.16
+  ],
+  [
+   1047,
+   405,
+   1137,
+   442,
+   "2502",
+   1.0
+  ],
+  [
+   868,
+   475,
+   962,
+   507,
+   "CARRYOUT",
+   0.96
+  ],
+  [
+   883,
+   498,
+   968,
+   523,
+   "DELiveRV",
+   0.21
+  ],
+  [
+   888,
+   523,
+   948,
+   543,
+   "68-542",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

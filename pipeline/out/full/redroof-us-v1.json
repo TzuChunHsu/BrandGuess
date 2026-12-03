@@ -1,0 +1,30 @@
+{
+ "key": "redroof-us-v1",
+ "id": "redroof",
+ "rg": "us",
+ "title": "US-317",
+ "w": 1600,
+ "h": 1067,
+ "artist": "redroof.com",
+ "license": "授權使用",
+ "desc": "https://www.redroof.com/property/nc/raleigh/rri1090",
+ "boxes": [
+  [
+   1316,
+   373,
+   1376,
+   416,
+   "Imm",
+   0.35
+  ],
+  [
+   1247,
+   268,
+   1439,
+   403,
+   "ReaRorf |",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

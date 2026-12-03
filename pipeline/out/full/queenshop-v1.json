@@ -1,0 +1,30 @@
+{
+ "key": "queenshop-v1",
+ "id": "queenshop",
+ "rg": "tw",
+ "title": "TW-348",
+ "w": 1600,
+ "h": 2396,
+ "artist": "queenshop.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.queenshop.com.tw/EN/Store?srsltid=AfmBOorzTdcHl2bVfAlW0OOpYVilV8jesfQh02S8IrDsxytPLGG__TGw",
+ "boxes": [
+  [
+   1386,
+   1753,
+   1540,
+   1846,
+   "SEl",
+   0.47
+  ],
+  [
+   1425,
+   1835,
+   1530,
+   1881,
+   "condh",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

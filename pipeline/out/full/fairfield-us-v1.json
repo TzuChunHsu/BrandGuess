@@ -1,0 +1,38 @@
+{
+ "key": "fairfield-us-v1",
+ "id": "fairfield",
+ "rg": "us",
+ "title": "US-323",
+ "w": 1336,
+ "h": 751,
+ "artist": "marriott.com",
+ "license": "授權使用",
+ "desc": "https://www.marriott.com/en-us/hotels/sacxp-fairfield-inn-sacramento-cal-expo/photos/",
+ "boxes": [
+  [
+   182,
+   413,
+   516,
+   502,
+   "FAIRFIELD",
+   1.0
+  ],
+  [
+   320,
+   487,
+   406,
+   531,
+   "INN",
+   1.0
+  ],
+  [
+   269,
+   537,
+   465,
+   616,
+   "Marriott",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

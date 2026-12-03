@@ -1,0 +1,22 @@
+{
+ "key": "bucees-us-v1",
+ "id": "bucees",
+ "rg": "us",
+ "title": "US-125",
+ "w": 1600,
+ "h": 1200,
+ "artist": "mysanantonio.com",
+ "license": "授權使用",
+ "desc": "https://www.mysanantonio.com/food/article/bucees-texas-17468048.php",
+ "boxes": [
+  [
+   160,
+   373,
+   1428,
+   853,
+   "DUC ces",
+   0.27
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "reebok-us-v1",
+ "id": "reebok",
+ "rg": "us",
+ "title": "US-209",
+ "w": 1000,
+ "h": 750,
+ "artist": "reebok.wheree.com",
+ "license": "授權使用",
+ "desc": "https://reebok.wheree.com/",
+ "boxes": [
+  [
+   269,
+   90,
+   676,
+   186,
+   "Reebek",
+   0.91
+  ],
+  [
+   238,
+   411,
+   273,
+   430,
+   "602",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

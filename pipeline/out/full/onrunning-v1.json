@@ -1,0 +1,38 @@
+{
+ "key": "onrunning-v1",
+ "id": "onrunning",
+ "rg": "tw",
+ "title": "TW-280",
+ "w": 1090,
+ "h": 719,
+ "artist": "niusnews.com",
+ "license": "授權使用",
+ "desc": "https://www.niusnews.com/=P1alalr30",
+ "boxes": [
+  [
+   311,
+   308,
+   392,
+   492,
+   "0",
+   0.72
+  ],
+  [
+   706,
+   550,
+   770,
+   573,
+   "DnClouds",
+   0.61
+  ],
+  [
+   549,
+   592,
+   621,
+   627,
+   "DrClouds",
+   0.64
+  ]
+ ],
+ "src": "file"
+}

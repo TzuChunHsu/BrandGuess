@@ -1,0 +1,30 @@
+{
+ "key": "cookout-us-v1",
+ "id": "cookout",
+ "rg": "us",
+ "title": "US-251",
+ "w": 1600,
+ "h": 900,
+ "artist": "wbtv.com",
+ "license": "授權使用",
+ "desc": "https://www.wbtv.com/2025/10/27/police-officer-bystander-hurt-knife-attack-cook-out-restaurant-rowan-county/",
+ "boxes": [
+  [
+   393,
+   385,
+   711,
+   553,
+   "FrESH",
+   0.37
+  ],
+  [
+   670,
+   430,
+   1208,
+   643,
+   "HAMBURCERS",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

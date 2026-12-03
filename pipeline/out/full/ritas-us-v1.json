@@ -1,0 +1,54 @@
+{
+ "key": "ritas-us-v1",
+ "id": "ritas",
+ "rg": "us",
+ "title": "US-263",
+ "w": 1200,
+ "h": 1600,
+ "artist": "yesco.com",
+ "license": "授權使用",
+ "desc": "https://www.yesco.com/phoenix/bringing-back-the-bright-at-ritas-italian-ice/",
+ "boxes": [
+  [
+   231,
+   1251,
+   298,
+   1276,
+   "STE.57",
+   0.7
+  ],
+  [
+   208,
+   1371,
+   298,
+   1418,
+   "Ritas",
+   1.0
+  ],
+  [
+   393,
+   447,
+   861,
+   772,
+   "Rae",
+   0.35
+  ],
+  [
+   846,
+   655,
+   917,
+   713,
+   "Acc",
+   0.25
+  ],
+  [
+   805,
+   711,
+   984,
+   808,
+   "Aappiness",
+   0.33
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "steaknshake-us-v1",
+ "id": "steaknshake",
+ "rg": "us",
+ "title": "US-131",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/7205-S-Broadway-Ave-Tyler-TX/27096197/",
+ "boxes": [
+  [
+   378,
+   266,
+   1050,
+   461,
+   "Steak hShako",
+   0.56
+  ],
+  [
+   560,
+   476,
+   638,
+   511,
+   "Frtea",
+   0.31
+  ],
+  [
+   856,
+   490,
+   1013,
+   530,
+   "MCk Shaked",
+   0.42
+  ],
+  [
+   1201,
+   508,
+   1261,
+   535,
+   "Chilt",
+   0.41
+  ],
+  [
+   106,
+   445,
+   311,
+   506,
+   "Steakbungera",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

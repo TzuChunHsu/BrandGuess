@@ -1,0 +1,22 @@
+{
+ "key": "benihana-us-v1",
+ "id": "benihana",
+ "rg": "us",
+ "title": "US-143",
+ "w": 1024,
+ "h": 577,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/florida/orange_county/orlando/benihana",
+ "boxes": [
+  [
+   316,
+   96,
+   620,
+   180,
+   "BETTNM",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

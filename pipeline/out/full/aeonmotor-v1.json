@@ -1,0 +1,46 @@
+{
+ "key": "aeonmotor-v1",
+ "id": "aeonmotor",
+ "rg": "tw",
+ "title": "TW-369",
+ "w": 1200,
+ "h": 800,
+ "artist": "carstuff.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.carstuff.com.tw/motocycle/item/31269-2020-03-23-09-38-12.html",
+ "boxes": [
+  [
+   665,
+   39,
+   746,
+   99,
+   "croxEnA",
+   0.22
+  ],
+  [
+   781,
+   53,
+   854,
+   104,
+   "too",
+   0.4
+  ],
+  [
+   712,
+   70,
+   752,
+   98,
+   "Tuo-",
+   0.17
+  ],
+  [
+   650,
+   130,
+   699,
+   168,
+   "1",
+   0.95
+  ]
+ ],
+ "src": "file"
+}

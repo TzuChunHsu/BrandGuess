@@ -1,0 +1,30 @@
+{
+ "key": "zara-us-v1",
+ "id": "zara",
+ "rg": "us",
+ "title": "US-083",
+ "w": 787,
+ "h": 525,
+ "artist": "taipeitimes.com",
+ "license": "授權使用",
+ "desc": "https://www.taipeitimes.com/News/biz/archives/2023/03/16/2003796165",
+ "boxes": [
+  [
+   167,
+   0,
+   183,
+   47,
+   "8",
+   0.99
+  ],
+  [
+   613,
+   225,
+   693,
+   267,
+   "ZNA",
+   0.47
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "katespade-us-v1",
+ "id": "katespade",
+ "rg": "us",
+ "title": "US-203",
+ "w": 1600,
+ "h": 900,
+ "artist": "abc7ny.com",
+ "license": "授權使用",
+ "desc": "https://abc7ny.com/post/the-fashion-business-of-kate-spade/3564769/",
+ "boxes": [
+  [
+   211,
+   335,
+   278,
+   395,
+   "454",
+   0.98
+  ],
+  [
+   243,
+   41,
+   384,
+   143,
+   "kate",
+   0.99
+  ],
+  [
+   351,
+   90,
+   504,
+   188,
+   "spade",
+   1.0
+  ],
+  [
+   647,
+   194,
+   761,
+   290,
+   "0454",
+   0.35
+  ]
+ ],
+ "src": "file"
+}
