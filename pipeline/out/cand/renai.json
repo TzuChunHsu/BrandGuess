@@ -38,20 +38,6 @@
   "i": 1
  },
  {
-  "title": "File:仁愛樓.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%E4%BB%81%E6%84%9B%E6%A8%93.JPG/960px-%E4%BB%81%E6%84%9B%E6%A8%93.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "Reke",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%BB%81%E6%84%9B%E6%A8%93.JPG",
-  "pre": 3,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 3,
-  "i": 2
- },
- {
   "title": "File:200, Taiwan, 基隆市仁愛區林泉里 - panoramio (2).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/200%2C_Taiwan%2C_%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%9E%97%E6%B3%89%E9%87%8C_-_panoramio_%282%29.jpg/960px-200%2C_Taiwan%2C_%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%9E%97%E6%B3%89%E9%87%8C_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4608,
@@ -59,6 +45,20 @@
   "artist": "Woodford Yang",
   "license": "CC BY 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:200,_Taiwan,_%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%9E%97%E6%B3%89%E9%87%8C_-_panoramio_(2).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:仁愛樓.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%E4%BB%81%E6%84%9B%E6%A8%93.JPG/960px-%E4%BB%81%E6%84%9B%E6%A8%93.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Reke",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%BB%81%E6%84%9B%E6%A8%93.JPG",
   "pre": 3,
   "ocr": [],
   "mh": 0.0,
@@ -142,75 +142,6 @@
   "i": 7
  },
  {
-  "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken 20220626.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20220626.jpg/960px-Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20220626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1800,
-  "h": 2400,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_20220626.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.122,
-    0.442,
-    0.375,
-    0.523,
-    "胖老爹",
-    0.69,
-    0
-   ],
-   [
-    0.482,
-    0.444,
-    0.8,
-    0.528,
-    "美式炸雞",
-    0.99,
-    0
-   ],
-   [
-    0.189,
-    0.511,
-    0.74,
-    0.557,
-    "訂購專線:0966-222259",
-    0.96,
-    0
-   ],
-   [
-    0.374,
-    0.55,
-    0.562,
-    0.57,
-    "11##:0933-533322",
-    0.37,
-    0
-   ],
-   [
-    0.861,
-    0.71,
-    0.906,
-    0.746,
-    "機",
-    0.94,
-    0
-   ],
-   [
-    0.864,
-    0.756,
-    0.906,
-    0.79,
-    "車",
-    0.99,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 8
- },
- {
   "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken 20190504.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20190504.jpg/960px-Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20190504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2310,
@@ -277,6 +208,197 @@
   ],
   "mh": 0.0,
   "score": 2,
+  "i": 8
+ },
+ {
+  "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken 20230304.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20230304.jpg/960px-Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_20230304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_20230304.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.156,
+    0.392,
+    0.406,
+    0.473,
+    "胖老爹",
+    0.87,
+    0
+   ],
+   [
+    0.514,
+    0.384,
+    0.86,
+    0.474,
+    "美式炸雞",
+    1.0,
+    0
+   ],
+   [
+    0.219,
+    0.461,
+    0.79,
+    0.507,
+    "訂購專線:0966-222259",
+    0.9,
+    0
+   ],
+   [
+    0.339,
+    0.631,
+    0.419,
+    0.64,
+    "1",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
   "i": 9
+ },
+ {
+  "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken closed 20240106.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_closed_20240106.jpg/960px-Keelung_Ren-ai_Store%2C_Fat_Daddy_American_Fried_Chicken_closed_20240106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2100,
+  "h": 2800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_closed_20240106.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.111,
+    0.423,
+    0.367,
+    0.502,
+    "胖老爹",
+    0.97,
+    0
+   ],
+   [
+    0.461,
+    0.423,
+    0.781,
+    0.502,
+    "美式炸雞",
+    1.0,
+    0
+   ],
+   [
+    0.176,
+    0.495,
+    0.721,
+    0.534,
+    "訂購專線: 0966-222259",
+    0.78,
+    0
+   ],
+   [
+    0.853,
+    0.688,
+    0.897,
+    0.727,
+    "機",
+    1.0,
+    0
+   ],
+   [
+    0.853,
+    0.731,
+    0.897,
+    0.769,
+    "車",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 10
+ },
+ {
+  "title": "File:Scene in Ren-ai Community in Hsinchu City 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Scene_in_Ren-ai_Community_in_Hsinchu_City_02.jpg/960px-Scene_in_Ren-ai_Community_in_Hsinchu_City_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Scene_in_Ren-ai_Community_in_Hsinchu_City_02.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 11
+ },
+ {
+  "title": "File:Lane 98, Ai 3rd Road, Keelung City 20121104.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Lane_98%2C_Ai_3rd_Road%2C_Keelung_City_20121104.jpg/960px-Lane_98%2C_Ai_3rd_Road%2C_Keelung_City_20121104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2618,
+  "h": 2618,
+  "artist": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lane_98,_Ai_3rd_Road,_Keelung_City_20121104.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.268,
+    0.349,
+    0.354,
+    0.365,
+    "121",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 12
+ },
+ {
+  "title": "File:Street in Ren-Ai Public House Community in Hsinchu.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Street_in_Ren-Ai_Public_House_Community_in_Hsinchu.jpg/960px-Street_in_Ren-Ai_Public_House_Community_in_Hsinchu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Street_in_Ren-Ai_Public_House_Community_in_Hsinchu.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 13
+ },
+ {
+  "title": "File:Scene in Ren-ai Community in Hsinchu City 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Scene_in_Ren-ai_Community_in_Hsinchu_City_03.jpg/960px-Scene_in_Ren-ai_Community_in_Hsinchu_City_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Scene_in_Ren-ai_Community_in_Hsinchu_City_03.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 14
+ },
+ {
+  "title": "File:Scene in Ren-ai Community in Hsinchu City 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Scene_in_Ren-ai_Community_in_Hsinchu_City_01.jpg/960px-Scene_in_Ren-ai_Community_in_Hsinchu_City_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Scene_in_Ren-ai_Community_in_Hsinchu_City_01.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 15
  }
 ]

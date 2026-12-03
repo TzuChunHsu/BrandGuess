@@ -42,7 +42,7 @@
     0.762,
     0.783,
     "NIGAIIA",
-    0.43,
+    0.42,
     0
    ],
    [
@@ -60,7 +60,7 @@
     0.406,
     1.0,
     "Hankyu Densha",
-    0.87,
+    0.88,
     0
    ]
   ],
@@ -154,7 +154,7 @@
     0.372,
     0.285,
     "阪 怠",
-    0.74,
+    0.75,
     0
    ],
    [
@@ -163,7 +163,7 @@
     0.454,
     0.313,
     "Hankyu Obayashi Station",
-    0.69,
+    0.72,
     0
    ]
   ],
@@ -212,5 +212,99 @@
   "mh": 0.0,
   "score": 3,
   "i": 9
+ },
+ {
+  "title": "File:小林幸子 53AF5644 (35361322025).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5644_%2835361322025%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5644_%2835361322025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3840,
+  "h": 5760,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5644_(35361322025).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 10
+ },
+ {
+  "title": "File:小林幸子 53AF5686 (34551347863).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5686_%2834551347863%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5686_%2834551347863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5760,
+  "h": 3840,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5686_(34551347863).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:小林幸子 53AF5498 (35322052666).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5498_%2835322052666%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5498_%2835322052666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3840,
+  "h": 5760,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5498_(35322052666).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.888,
+    0.666,
+    1.0,
+    0.779,
+    "0",
+    0.41,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 12
+ },
+ {
+  "title": "File:小林幸子 53AF5600 (34551360413).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5600_%2834551360413%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5600_%2834551360413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3840,
+  "h": 5760,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5600_(34551360413).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:小林幸子 53AF5640 (34974300760).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5640_%2834974300760%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5640_%2834974300760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5760,
+  "h": 3840,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5640_(34974300760).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:小林幸子 53AF5745 (35361313175).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5745_%2835361313175%29.jpg/960px-%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5745_%2835361313175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5760,
+  "h": 3840,
+  "artist": "Tomohiro Ohtake from Kawasaki, Japan",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E5%B9%B8%E5%AD%90_53AF5745_(35361313175).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]
