@@ -1,0 +1,62 @@
+{
+ "key": "churchs-r2",
+ "id": "churchs",
+ "rg": "us",
+ "title": "File:Churches Texas Chicken on Lake Bradford Road, Tallahassee.jpg",
+ "w": 1600,
+ "h": 1267,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Churches_Texas_Chicken_on_Lake_Bradford_Road,_Tallahassee.jpg",
+ "boxes": [
+  [
+   940,
+   573,
+   1180,
+   620,
+   "BOLD TEXAS FLAVOR",
+   1.0
+  ],
+  [
+   495,
+   648,
+   541,
+   675,
+   "PC",
+   0.96
+  ],
+  [
+   1365,
+   611,
+   1431,
+   671,
+   "#4",
+   0.26
+  ],
+  [
+   413,
+   663,
+   480,
+   716,
+   "92",
+   0.52
+  ],
+  [
+   503,
+   663,
+   550,
+   703,
+   "'499",
+   0.43
+  ],
+  [
+   1001,
+   685,
+   1058,
+   715,
+   "1952",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

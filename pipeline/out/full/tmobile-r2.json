@@ -1,0 +1,38 @@
+{
+ "key": "tmobile-r2",
+ "id": "tmobile",
+ "rg": "us",
+ "title": "File:Kings Hwy E 16th St td (2026-02-08) 10 - Kings Highway Savings Bank.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kings_Hwy_E_16th_St_td_(2026-02-08)_10_-_Kings_Highway_Savings_Bank.jpg",
+ "boxes": [
+  [
+   743,
+   393,
+   893,
+   436,
+   "TMobile",
+   0.56
+  ],
+  [
+   140,
+   510,
+   276,
+   550,
+   "SubWay",
+   0.21
+  ],
+  [
+   518,
+   508,
+   691,
+   531,
+   "PARIS BAGUETTE",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

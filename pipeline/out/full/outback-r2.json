@@ -1,0 +1,46 @@
+{
+ "key": "outback-r2",
+ "id": "outback",
+ "rg": "us",
+ "title": "File:Outback Steakhouse Lakewood Center.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "MrbignatedogYT",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse_Lakewood_Center.jpg",
+ "boxes": [
+  [
+   306,
+   1225,
+   1281,
+   1438,
+   "@OTHHBC",
+   0.16
+  ],
+  [
+   500,
+   1401,
+   1081,
+   1501,
+   "STEAKHOUSE",
+   1.0
+  ],
+  [
+   761,
+   1865,
+   868,
+   1888,
+   "ppoprietcr",
+   0.22
+  ],
+  [
+   928,
+   2101,
+   991,
+   2128,
+   "ACK",
+   0.75
+  ]
+ ],
+ "src": "commons"
+}

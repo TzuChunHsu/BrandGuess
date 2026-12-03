@@ -1,0 +1,46 @@
+{
+ "key": "fiveguys-r3",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:Five Guys, Capital Plaza, Thomasville Road, Tallahassee.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Capital_Plaza,_Thomasville_Road,_Tallahassee.JPG",
+ "boxes": [
+  [
+   0,
+   346,
+   248,
+   436,
+   "ORMS",
+   0.44
+  ],
+  [
+   548,
+   296,
+   1101,
+   406,
+   "FNE GUYS",
+   0.3
+  ],
+  [
+   633,
+   400,
+   1020,
+   450,
+   "BURGERS and FRIES",
+   0.72
+  ],
+  [
+   191,
+   565,
+   245,
+   585,
+   "O",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

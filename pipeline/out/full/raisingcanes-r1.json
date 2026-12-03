@@ -1,0 +1,46 @@
+{
+ "key": "raisingcanes-r1",
+ "id": "raisingcanes",
+ "rg": "us",
+ "title": "File:Raising Cane's (33435431591).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Mr. Blue MauMau",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_(33435431591).jpg",
+ "boxes": [
+  [
+   1343,
+   206,
+   1470,
+   286,
+   "Canes",
+   0.8
+  ],
+  [
+   865,
+   388,
+   1141,
+   568,
+   "Canes",
+   0.8
+  ],
+  [
+   965,
+   531,
+   1101,
+   555,
+   "CAICREN FINGERS",
+   0.75
+  ],
+  [
+   826,
+   563,
+   963,
+   603,
+   "HIGhLANDS",
+   0.48
+  ]
+ ],
+ "src": "commons"
+}

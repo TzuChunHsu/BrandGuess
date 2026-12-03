@@ -1,0 +1,62 @@
+{
+ "key": "firehouse-r2",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:The exterior of a Firehouse Subs restaurant in Greenville, South Carolina.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Firehouse_Subs_restaurant_in_Greenville,_South_Carolina.jpg",
+ "boxes": [
+  [
+   0,
+   340,
+   150,
+   423,
+   "VICH",
+   0.68
+  ],
+  [
+   1521,
+   315,
+   1600,
+   378,
+   "Av",
+   0.19
+  ],
+  [
+   0,
+   416,
+   150,
+   466,
+   "YE GROUP",
+   0.99
+  ],
+  [
+   1538,
+   601,
+   1591,
+   628,
+   "765C ",
+   0.39
+  ],
+  [
+   591,
+   618,
+   631,
+   641,
+   "B3",
+   0.95
+  ],
+  [
+   890,
+   623,
+   980,
+   663,
+   "I2UOHMI",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

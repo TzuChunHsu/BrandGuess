@@ -1,0 +1,30 @@
+{
+ "key": "wawa-r1",
+ "id": "wawa",
+ "rg": "us",
+ "title": "File:Wawa (53589295252).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "ajay_suresh",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wawa_(53589295252).jpg",
+ "boxes": [
+  [
+   246,
+   213,
+   566,
+   333,
+   "Wawa",
+   1.0
+  ],
+  [
+   838,
+   375,
+   891,
+   398,
+   "olng",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

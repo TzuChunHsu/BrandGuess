@@ -1,0 +1,38 @@
+{
+ "key": "valero-r3",
+ "id": "valero",
+ "rg": "us",
+ "title": "File:Valero Gas Station (54643875722).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "formulanone",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Valero_Gas_Station_(54643875722).jpg",
+ "boxes": [
+  [
+   693,
+   610,
+   806,
+   653,
+   "Valero",
+   0.93
+  ],
+  [
+   38,
+   748,
+   155,
+   781,
+   "DEMAUWIS",
+   0.24
+  ],
+  [
+   710,
+   873,
+   750,
+   886,
+   "Valero",
+   0.65
+  ]
+ ],
+ "src": "commons"
+}

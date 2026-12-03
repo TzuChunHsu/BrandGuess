@@ -1,0 +1,22 @@
+{
+ "key": "baskin-r2",
+ "id": "baskin",
+ "rg": "us",
+ "title": "File:Baskin-Robbins South Pasadena, California.jpg",
+ "w": 1600,
+ "h": 1374,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Baskin-Robbins_South_Pasadena,_California.jpg",
+ "boxes": [
+  [
+   577,
+   325,
+   887,
+   496,
+   "Lakil",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

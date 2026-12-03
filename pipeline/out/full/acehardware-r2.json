@@ -1,0 +1,22 @@
+{
+ "key": "acehardware-r2",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Ace Hardware at The Shoppes at Freeport, Freeport, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ace_Hardware_at_The_Shoppes_at_Freeport,_Freeport,_Florida.jpg",
+ "boxes": [
+  [
+   510,
+   456,
+   660,
+   536,
+   "ACE",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

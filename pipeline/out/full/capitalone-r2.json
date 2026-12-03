@@ -1,0 +1,70 @@
+{
+ "key": "capitalone-r2",
+ "id": "capitalone",
+ "rg": "us",
+ "title": "File:32nd St Park Av td (2018-11-20) 03 - Capital One (470 Park Avenue South).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:32nd_St_Park_Av_td_(2018-11-20)_03_-_Capital_One_(470_Park_Avenue_South).jpg",
+ "boxes": [
+  [
+   0,
+   860,
+   213,
+   926,
+   "J@Ui",
+   0.29
+  ],
+  [
+   271,
+   875,
+   403,
+   921,
+   "Dan:",
+   0.43
+  ],
+  [
+   945,
+   925,
+   1078,
+   998,
+   "24ATM ",
+   0.6
+  ],
+  [
+   1365,
+   1038,
+   1405,
+   1065,
+   "45",
+   0.52
+  ],
+  [
+   38,
+   265,
+   553,
+   543,
+   "capitalOne",
+   0.65
+  ],
+  [
+   355,
+   475,
+   553,
+   593,
+   "Bank",
+   1.0
+  ],
+  [
+   933,
+   861,
+   1073,
+   929,
+   "CapitalOie '",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

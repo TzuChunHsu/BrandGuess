@@ -1,0 +1,30 @@
+{
+ "key": "traderjoes-r1",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe's Modesto, California.jpg",
+ "w": 1600,
+ "h": 1218,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_Modesto,_California.jpg",
+ "boxes": [
+  [
+   300,
+   358,
+   1186,
+   545,
+   "TRADER JOE'$",
+   0.41
+  ],
+  [
+   986,
+   850,
+   1030,
+   863,
+   "Houng",
+   0.46
+  ]
+ ],
+ "src": "commons"
+}

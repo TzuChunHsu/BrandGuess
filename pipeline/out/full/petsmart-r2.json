@@ -1,0 +1,46 @@
+{
+ "key": "petsmart-r2",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "File:PetSmart, Griffin.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Griffin.JPG",
+ "boxes": [
+  [
+   546,
+   395,
+   1096,
+   536,
+   "BELSMART",
+   0.16
+  ],
+  [
+   1001,
+   581,
+   1101,
+   608,
+   "PetSmart",
+   0.52
+  ],
+  [
+   1025,
+   608,
+   1078,
+   631,
+   "Now",
+   0.86
+  ],
+  [
+   1025,
+   628,
+   1085,
+   655,
+   "Open",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}
