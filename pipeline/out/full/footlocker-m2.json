@@ -1,0 +1,62 @@
+{
+ "key": "footlocker-m2",
+ "id": "footlocker",
+ "rg": "us",
+ "title": "File:14th St Union Sq W td (2019-10-28) 20.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_W_td_(2019-10-28)_20.jpg",
+ "boxes": [
+  [
+   1393,
+   108,
+   1600,
+   250,
+   "Gan",
+   0.58
+  ],
+  [
+   1571,
+   238,
+   1598,
+   275,
+   "T",
+   0.74
+  ],
+  [
+   735,
+   315,
+   1266,
+   458,
+   "Fool Locker'",
+   0.48
+  ],
+  [
+   1523,
+   366,
+   1576,
+   406,
+   "5",
+   0.69
+  ],
+  [
+   308,
+   615,
+   455,
+   648,
+   "SAVE IFYOu DARE",
+   0.35
+  ],
+  [
+   929,
+   0,
+   1102,
+   66,
+   "APPROVED:",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

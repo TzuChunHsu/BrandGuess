@@ -1,0 +1,46 @@
+{
+ "key": "711-us-m2",
+ "id": "711",
+ "rg": "us",
+ "title": "File:7-Eleven Store in southwest Eugene, Oregon (52527810845).jpg",
+ "w": 1600,
+ "h": 1050,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Store_in_southwest_Eugene,_Oregon_(52527810845).jpg",
+ "boxes": [
+  [
+   558,
+   305,
+   675,
+   371,
+   "47193",
+   0.17
+  ],
+  [
+   588,
+   365,
+   638,
+   388,
+   "DIESE",
+   0.45
+  ],
+  [
+   550,
+   371,
+   678,
+   446,
+   "5,7193",
+   0.47
+  ],
+  [
+   713,
+   331,
+   824,
+   382,
+   "ELEVEn",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

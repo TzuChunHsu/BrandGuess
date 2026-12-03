@@ -1,0 +1,46 @@
+{
+ "key": "dollargeneral-m1",
+ "id": "dollargeneral",
+ "rg": "us",
+ "title": "File:Dollar general store union Grove wi.jpg",
+ "w": 1600,
+ "h": 1003,
+ "artist": "Ceeren",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dollar_general_store_union_Grove_wi.jpg",
+ "boxes": [
+  [
+   1191,
+   316,
+   1471,
+   411,
+   "DOLLAR",
+   0.99
+  ],
+  [
+   1176,
+   373,
+   1488,
+   465,
+   "GENERAL",
+   1.0
+  ],
+  [
+   221,
+   516,
+   340,
+   581,
+   "DOLLAR €",
+   0.29
+  ],
+  [
+   320,
+   525,
+   438,
+   591,
+   "CENERAL ",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

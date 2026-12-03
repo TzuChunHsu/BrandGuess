@@ -1,0 +1,94 @@
+{
+ "key": "coldstone-m3",
+ "id": "coldstone",
+ "rg": "us",
+ "title": "File:Cold Stone Creamery along Backlick Road.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Ser Amantio di Nicolao",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cold_Stone_Creamery_along_Backlick_Road.jpg",
+ "boxes": [
+  [
+   451,
+   371,
+   618,
+   471,
+   "COLD=",
+   0.8
+  ],
+  [
+   515,
+   445,
+   565,
+   468,
+   "CR",
+   0.26
+  ],
+  [
+   600,
+   373,
+   796,
+   466,
+   "STONE",
+   1.0
+  ],
+  [
+   625,
+   445,
+   705,
+   468,
+   "MB R",
+   0.24
+  ],
+  [
+   1060,
+   456,
+   1156,
+   496,
+   "DRIVE",
+   1.0
+  ],
+  [
+   1063,
+   486,
+   1156,
+   530,
+   "THRU",
+   1.0
+  ],
+  [
+   448,
+   575,
+   495,
+   598,
+   "8681-",
+   0.94
+  ],
+  [
+   91,
+   611,
+   168,
+   638,
+   "ILEASINGI",
+   0.19
+  ],
+  [
+   108,
+   638,
+   151,
+   661,
+   "(585)",
+   0.99
+  ],
+  [
+   95,
+   658,
+   161,
+   681,
+   "359-3000",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "haodada-m2",
+ "id": "haodada",
+ "rg": "tw",
+ "title": "File:Zhongli Zhanqian Store, Hot-Star Large Fried Chicken 20211107.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Zhongli_Zhanqian_Store,_Hot-Star_Large_Fried_Chicken_20211107.jpg",
+ "boxes": [
+  [
+   658,
+   265,
+   823,
+   313,
+   "大雞排創始者",
+   1.0
+  ],
+  [
+   1065,
+   281,
+   1196,
+   328,
+   "中壢站前店",
+   0.98
+  ],
+  [
+   995,
+   703,
+   1145,
+   746,
+   "暠脆皮甦排",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

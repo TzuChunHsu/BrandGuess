@@ -1,0 +1,22 @@
+{
+ "key": "familydollar-m1",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "File:Family Dollar® Sauk City - panoramio.jpg",
+ "w": 1600,
+ "h": 1120,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar%C2%AE_Sauk_City_-_panoramio.jpg",
+ "boxes": [
+  [
+   30,
+   176,
+   1433,
+   426,
+   "FAMILYDJIAR",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

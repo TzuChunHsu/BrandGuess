@@ -1,0 +1,38 @@
+{
+ "key": "ambassador-m2",
+ "id": "ambassador",
+ "rg": "tw",
+ "title": "File:Ambassador Theatre at Ximending 20131113.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ambassador_Theatre_at_Ximending_20131113.jpg",
+ "boxes": [
+  [
+   551,
+   108,
+   761,
+   238,
+   "國賓",
+   0.18
+  ],
+  [
+   531,
+   918,
+   671,
+   948,
+   "全冢 Familyhart",
+   0.67
+  ],
+  [
+   62,
+   690,
+   99,
+   774,
+   "8",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

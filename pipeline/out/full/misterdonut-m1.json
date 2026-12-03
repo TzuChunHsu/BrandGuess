@@ -1,0 +1,46 @@
+{
+ "key": "misterdonut-m1",
+ "id": "misterdonut",
+ "rg": "tw",
+ "title": "File:Mister Donut New Minquan West Store 20161106.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_New_Minquan_West_Store_20161106.jpg",
+ "boxes": [
+  [
+   308,
+   150,
+   628,
+   324,
+   "Mister",
+   0.77
+  ],
+  [
+   205,
+   678,
+   276,
+   727,
+   "51",
+   0.68
+  ],
+  [
+   713,
+   871,
+   844,
+   948,
+   "Fresh",
+   0.94
+  ],
+  [
+   818,
+   876,
+   1038,
+   983,
+   "DONUTS",
+   0.87
+  ]
+ ],
+ "src": "commons"
+}

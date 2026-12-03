@@ -1,0 +1,38 @@
+{
+ "key": "sinyi-m3",
+ "id": "sinyi",
+ "rg": "tw",
+ "title": "File:Xinyi 101 Store, Sinyi Realty 20220102.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xinyi_101_Store,_Sinyi_Realty_20220102.jpg",
+ "boxes": [
+  [
+   310,
+   278,
+   678,
+   348,
+   "SINYI REALT",
+   0.96
+  ],
+  [
+   910,
+   276,
+   1341,
+   376,
+   "信義房屋 羆8",
+   0.28
+  ],
+  [
+   953,
+   750,
+   1026,
+   760,
+   "=",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

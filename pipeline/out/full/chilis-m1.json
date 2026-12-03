@@ -1,0 +1,22 @@
+{
+ "key": "chilis-m1",
+ "id": "chilis",
+ "rg": "us",
+ "title": "File:Chili's Modesto, California.jpg",
+ "w": 1600,
+ "h": 1198,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chili%27s_Modesto,_California.jpg",
+ "boxes": [
+  [
+   720,
+   208,
+   1291,
+   644,
+   "Sechilis",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

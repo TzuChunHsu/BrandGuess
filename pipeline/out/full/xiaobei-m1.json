@@ -1,0 +1,38 @@
+{
+ "key": "xiaobei-m1",
+ "id": "xiaobei",
+ "rg": "tw",
+ "title": "File:Showba Gongyuan Store at night (25051516357).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "(Mark Red)",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Showba_Gongyuan_Store_at_night_(25051516357).jpg",
+ "boxes": [
+  [
+   378,
+   428,
+   411,
+   481,
+   "貨",
+   0.27
+  ],
+  [
+   133,
+   481,
+   398,
+   596,
+   "小",
+   0.99
+  ],
+  [
+   478,
+   456,
+   793,
+   598,
+   "小北百賀",
+   0.49
+  ]
+ ],
+ "src": "commons"
+}

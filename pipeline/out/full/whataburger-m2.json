@@ -1,0 +1,30 @@
+{
+ "key": "whataburger-m2",
+ "id": "whataburger",
+ "rg": "us",
+ "title": "File:Whataburger 41st St Tulsa OK 2024-11-10 12-12-26.jpg",
+ "w": 1600,
+ "h": 800,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_41st_St_Tulsa_OK_2024-11-10_12-12-26.jpg",
+ "boxes": [
+  [
+   1461,
+   415,
+   1555,
+   438,
+   "WhATABURGER",
+   0.31
+  ],
+  [
+   781,
+   390,
+   899,
+   448,
+   "Cd",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "circlek-m2",
+ "id": "circlek",
+ "rg": "us",
+ "title": "File:Circle K Brentwood, Tennessee.jpg",
+ "w": 1600,
+ "h": 1030,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Circle_K_Brentwood,_Tennessee.jpg",
+ "boxes": [
+  [
+   858,
+   561,
+   931,
+   585,
+   "CiRclIQ",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

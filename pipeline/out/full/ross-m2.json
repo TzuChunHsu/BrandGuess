@@ -1,0 +1,46 @@
+{
+ "key": "ross-m2",
+ "id": "ross",
+ "rg": "us",
+ "title": "File:Ross Store 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Miosotis Jade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ross_Store_01.jpg",
+ "boxes": [
+  [
+   636,
+   205,
+   1144,
+   509,
+   "Coss",
+   0.31
+  ],
+  [
+   495,
+   358,
+   864,
+   549,
+   "Dizess",
+   0.17
+  ],
+  [
+   833,
+   436,
+   1044,
+   584,
+   "For -",
+   0.27
+  ],
+  [
+   1010,
+   480,
+   1221,
+   616,
+   "Less",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

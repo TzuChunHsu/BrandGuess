@@ -1,0 +1,30 @@
+{
+ "key": "dennys-m2",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:Denny's (1822 S Las Vegas Blvd) (2).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Niels Hoogvliet",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(1822_S_Las_Vegas_Blvd)_(2).jpg",
+ "boxes": [
+  [
+   136,
+   423,
+   483,
+   575,
+   "Dennys",
+   0.8
+  ],
+  [
+   850,
+   613,
+   1066,
+   660,
+   "america\"s diner",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

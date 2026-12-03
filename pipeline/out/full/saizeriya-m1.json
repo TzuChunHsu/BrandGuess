@@ -1,0 +1,62 @@
+{
+ "key": "saizeriya-m1",
+ "id": "saizeriya",
+ "rg": "tw",
+ "title": "File:HK North Point 錦屏街 Kam Ping Street 薩莉亞 Saizeriya Restaurant shop sign Jan-2013.JPG",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Makaipinsoa",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HK_North_Point_%E9%8C%A6%E5%B1%8F%E8%A1%97_Kam_Ping_Street_%E8%96%A9%E8%8E%89%E4%BA%9E_Saizeriya_Restaurant_shop_sign_Jan-2013.JPG",
+ "boxes": [
+  [
+   101,
+   808,
+   175,
+   835,
+   "24 hrs",
+   1.0
+  ],
+  [
+   886,
+   790,
+   1078,
+   851,
+   "幸福 辦",
+   0.81
+  ],
+  [
+   100,
+   830,
+   170,
+   870,
+   "全日",
+   0.97
+  ],
+  [
+   535,
+   1035,
+   591,
+   1058,
+   "TAXI",
+   0.51
+  ],
+  [
+   755,
+   80,
+   988,
+   189,
+   "意大利餐廳",
+   1.0
+  ],
+  [
+   1146,
+   158,
+   1418,
+   304,
+   "薩莉臣",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

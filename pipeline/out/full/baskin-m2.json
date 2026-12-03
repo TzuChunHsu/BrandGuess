@@ -1,0 +1,54 @@
+{
+ "key": "baskin-m2",
+ "id": "baskin",
+ "rg": "us",
+ "title": "File:Baskin Robbins, Maclay Ave, San Fernando 20250611 174127.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "AragonChristopherR17Z",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Baskin_Robbins,_Maclay_Ave,_San_Fernando_20250611_174127.jpg",
+ "boxes": [
+  [
+   461,
+   598,
+   555,
+   625,
+   "Scoopup",
+   1.0
+  ],
+  [
+   443,
+   615,
+   575,
+   645,
+   "your rewards",
+   0.99
+  ],
+  [
+   1098,
+   621,
+   1181,
+   641,
+   "creature",
+   0.4
+  ],
+  [
+   475,
+   781,
+   575,
+   805,
+   "welcome ccop",
+   0.23
+  ],
+  [
+   1,
+   1065,
+   45,
+   1088,
+   "BIB",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

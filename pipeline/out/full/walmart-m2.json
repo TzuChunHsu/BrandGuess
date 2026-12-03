@@ -1,0 +1,46 @@
+{
+ "key": "walmart-m2",
+ "id": "walmart",
+ "rg": "us",
+ "title": "File:Walmart 05.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Miosotis Jade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Walmart_05.JPG",
+ "boxes": [
+  [
+   578,
+   530,
+   716,
+   600,
+   "Market",
+   1.0
+  ],
+  [
+   1086,
+   851,
+   1155,
+   881,
+   "Pickup",
+   1.0
+  ],
+  [
+   350,
+   403,
+   732,
+   578,
+   "Walmart ",
+   0.75
+  ],
+  [
+   358,
+   539,
+   591,
+   627,
+   "Neighborhood L",
+   0.79
+  ]
+ ],
+ "src": "commons"
+}

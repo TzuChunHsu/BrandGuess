@@ -1,0 +1,62 @@
+{
+ "key": "tbb-m2",
+ "id": "tbb",
+ "rg": "tw",
+ "title": "File:TBB Nan Kang Branch closed 20260208.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TBB_Nan_Kang_Branch_closed_20260208.jpg",
+ "boxes": [
+  [
+   775,
+   301,
+   855,
+   328,
+   "Taan",
+   0.94
+  ],
+  [
+   911,
+   295,
+   1005,
+   328,
+   "南茫分行",
+   0.66
+  ],
+  [
+   433,
+   286,
+   768,
+   390,
+   "耋灣企銀",
+   0.66
+  ],
+  [
+   773,
+   323,
+   870,
+   376,
+   "Baniness",
+   0.63
+  ],
+  [
+   1256,
+   553,
+   1360,
+   600,
+   "ATM",
+   1.0
+  ],
+  [
+   411,
+   695,
+   515,
+   715,
+   "02-2655-1771",
+   0.28
+  ]
+ ],
+ "src": "commons"
+}

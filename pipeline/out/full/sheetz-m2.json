@@ -1,0 +1,30 @@
+{
+ "key": "sheetz-m2",
+ "id": "sheetz",
+ "rg": "us",
+ "title": "File:Sheetz in Breezewood, Pennsylvania (50220301918).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Ben Schumin",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sheetz_in_Breezewood,_Pennsylvania_(50220301918).jpg",
+ "boxes": [
+  [
+   525,
+   185,
+   808,
+   295,
+   "Sheetz",
+   0.8
+  ],
+  [
+   838,
+   205,
+   1128,
+   271,
+   "open 24 hours",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

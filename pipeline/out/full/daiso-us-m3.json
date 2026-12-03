@@ -1,0 +1,54 @@
+{
+ "key": "daiso-us-m3",
+ "id": "daiso",
+ "rg": "us",
+ "title": "File:20140907-0212 Lake Forest Daiso.JPG",
+ "w": 1600,
+ "h": 1117,
+ "artist": "Nandaro",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:20140907-0212_Lake_Forest_Daiso.JPG",
+ "boxes": [
+  [
+   455,
+   698,
+   505,
+   731,
+   "Accvan",
+   0.28
+  ],
+  [
+   733,
+   763,
+   833,
+   803,
+   "236488",
+   0.32
+  ],
+  [
+   465,
+   46,
+   1079,
+   336,
+   "DAISO C",
+   0.27
+  ],
+  [
+   1006,
+   243,
+   1203,
+   361,
+   "eA",
+   0.18
+  ],
+  [
+   765,
+   256,
+   1019,
+   393,
+   "JARAN",
+   0.68
+  ]
+ ],
+ "src": "commons"
+}

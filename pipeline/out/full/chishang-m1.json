@@ -1,0 +1,46 @@
+{
+ "key": "chishang-m1",
+ "id": "chishang",
+ "rg": "tw",
+ "title": "File:Taipei Nangang Store, Woo Ricebox 20210821.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Nangang_Store,_Woo_Ricebox_20210821.jpg",
+ "boxes": [
+  [
+   481,
+   180,
+   1100,
+   353,
+   "悟饕池上飯包",
+   0.98
+  ],
+  [
+   586,
+   576,
+   630,
+   590,
+   "兀",
+   0.58
+  ],
+  [
+   848,
+   981,
+   931,
+   1015,
+   "GHHGO6",
+   0.17
+  ],
+  [
+   481,
+   408,
+   766,
+   533,
+   "韓式瘋.",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

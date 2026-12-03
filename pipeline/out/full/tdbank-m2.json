@@ -1,0 +1,78 @@
+{
+ "key": "tdbank-m2",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "File:TD Bank Ballpark, Bridgewater Township, NJ.jpg",
+ "w": 1600,
+ "h": 1065,
+ "artist": "Zeete",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TD_Bank_Ballpark,_Bridgewater_Township,_NJ.jpg",
+ "boxes": [
+  [
+   691,
+   481,
+   803,
+   528,
+   "Bank",
+   0.76
+  ],
+  [
+   1350,
+   520,
+   1446,
+   573,
+   "5",
+   0.66
+  ],
+  [
+   650,
+   576,
+   766,
+   626,
+   "FArK",
+   0.39
+  ],
+  [
+   795,
+   748,
+   828,
+   855,
+   "1",
+   0.84
+  ],
+  [
+   1304,
+   725,
+   1377,
+   866,
+   "1",
+   0.78
+  ],
+  [
+   309,
+   770,
+   359,
+   866,
+   "1",
+   0.79
+  ],
+  [
+   337,
+   873,
+   385,
+   969,
+   "1",
+   0.61
+  ],
+  [
+   1339,
+   871,
+   1399,
+   1001,
+   "J",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "valero-m1",
+ "id": "valero",
+ "rg": "us",
+ "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 02.jpg",
+ "w": 1600,
+ "h": 1088,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_02.jpg",
+ "boxes": [
+  [
+   1100,
+   591,
+   1195,
+   640,
+   "Valero ",
+   0.83
+  ],
+  [
+   948,
+   765,
+   995,
+   791,
+   "2591",
+   0.6
+  ],
+  [
+   948,
+   795,
+   995,
+   818,
+   "2691",
+   0.32
+  ],
+  [
+   203,
+   257,
+   458,
+   412,
+   "Valero",
+   0.6
+  ],
+  [
+   513,
+   648,
+   604,
+   693,
+   "Valero ",
+   0.76
+  ]
+ ],
+ "src": "commons"
+}

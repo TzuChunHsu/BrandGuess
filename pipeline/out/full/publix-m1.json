@@ -1,0 +1,46 @@
+{
+ "key": "publix-m1",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:Publix MetroWest Village at night.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Publix_MetroWest_Village_at_night.jpg",
+ "boxes": [
+  [
+   588,
+   201,
+   1123,
+   415,
+   "Publix",
+   0.95
+  ],
+  [
+   618,
+   381,
+   805,
+   445,
+   "FOOD &",
+   0.72
+  ],
+  [
+   796,
+   348,
+   1093,
+   435,
+   "PHARMACY",
+   1.0
+  ],
+  [
+   683,
+   573,
+   995,
+   673,
+   "#CLCONE",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

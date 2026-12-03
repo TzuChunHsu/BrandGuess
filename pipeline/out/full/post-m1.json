@@ -1,0 +1,46 @@
+{
+ "key": "post-m1",
+ "id": "post",
+ "rg": "tw",
+ "title": "File:Wunshan Gouzihkou Post Office 20110604.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wunshan_Gouzihkou_Post_Office_20110604.jpg",
+ "boxes": [
+  [
+   225,
+   295,
+   493,
+   450,
+   "郵局",
+   0.99
+  ],
+  [
+   576,
+   251,
+   1273,
+   431,
+   "pOST_85116",
+   0.15
+  ],
+  [
+   701,
+   608,
+   745,
+   631,
+   "119",
+   1.0
+  ],
+  [
+   1495,
+   618,
+   1541,
+   641,
+   "119",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

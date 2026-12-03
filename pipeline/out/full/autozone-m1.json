@@ -1,0 +1,54 @@
+{
+ "key": "autozone-m1",
+ "id": "autozone",
+ "rg": "us",
+ "title": "File:AutoZone store 1280 after Hurricane Ian.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "PCHS-NJROTC",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:AutoZone_store_1280_after_Hurricane_Ian.jpg",
+ "boxes": [
+  [
+   930,
+   536,
+   996,
+   580,
+   "NOw",
+   0.55
+  ],
+  [
+   913,
+   561,
+   1008,
+   613,
+   "HIRING",
+   0.99
+  ],
+  [
+   1208,
+   561,
+   1298,
+   628,
+   "83680",
+   0.34
+  ],
+  [
+   1045,
+   618,
+   1091,
+   651,
+   "067",
+   0.75
+  ],
+  [
+   1043,
+   200,
+   1564,
+   554,
+   "@utczoe",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "cht-m3",
+ "id": "cht",
+ "rg": "tw",
+ "title": "File:Chunghwa Telecom Anle Service Center 20160521.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_Anle_Service_Center_20160521.jpg",
+ "boxes": [
+  [
+   505,
+   255,
+   571,
+   288,
+   "HD",
+   0.39
+  ],
+  [
+   570,
+   246,
+   700,
+   300,
+   "電視機",
+   0.91
+  ],
+  [
+   525,
+   295,
+   595,
+   325,
+   "F",
+   0.26
+  ],
+  [
+   786,
+   340,
+   830,
+   350,
+   "1",
+   0.21
+  ],
+  [
+   895,
+   681,
+   1005,
+   715,
+   "中華電信",
+   0.65
+  ],
+  [
+   926,
+   710,
+   990,
+   720,
+   "1",
+   0.88
+  ],
+  [
+   692,
+   239,
+   822,
+   300,
+   "全面開賣",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

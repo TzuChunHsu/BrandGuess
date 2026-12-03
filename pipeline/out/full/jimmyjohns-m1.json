@@ -1,0 +1,62 @@
+{
+ "key": "jimmyjohns-m1",
+ "id": "jimmyjohns",
+ "rg": "us",
+ "title": "File:Jimmy John's in Gillette, Wyoming.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mr. Satterly",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jimmy_John%27s_in_Gillette,_Wyoming.jpg",
+ "boxes": [
+  [
+   385,
+   251,
+   451,
+   318,
+   "OI",
+   0.16
+  ],
+  [
+   480,
+   226,
+   1211,
+   335,
+   "JIMMY JOHNIS",
+   0.7
+  ],
+  [
+   638,
+   581,
+   698,
+   601,
+   "deliveRI",
+   0.21
+  ],
+  [
+   788,
+   581,
+   958,
+   601,
+   "Mama Aperoved Cateringi",
+   0.22
+  ],
+  [
+   873,
+   643,
+   933,
+   690,
+   "ZE",
+   0.52
+  ],
+  [
+   840,
+   676,
+   963,
+   716,
+   "SMMELLS",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,78 @@
+{
+ "key": "oreilly-m2",
+ "id": "oreilly",
+ "rg": "us",
+ "title": "File:Jefferson Hwy, Old Jefferson Louisiana March 2026 - O'Reilly Auto Parts.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Infrogmation",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jefferson_Hwy,_Old_Jefferson_Louisiana_March_2026_-_O%27Reilly_Auto_Parts.jpg",
+ "boxes": [
+  [
+   333,
+   218,
+   1490,
+   420,
+   "Relli AUTO PARTS",
+   0.33
+  ],
+  [
+   338,
+   648,
+   395,
+   681,
+   "3619",
+   1.0
+  ],
+  [
+   520,
+   670,
+   610,
+   723,
+   "3693\"\"",
+   0.44
+  ],
+  [
+   951,
+   681,
+   1065,
+   745,
+   "27058}",
+   0.17
+  ],
+  [
+   1196,
+   686,
+   1313,
+   740,
+   "FREE",
+   0.99
+  ],
+  [
+   1201,
+   731,
+   1305,
+   758,
+   "BRAKEPADS",
+   0.27
+  ],
+  [
+   95,
+   795,
+   171,
+   818,
+   "autoparts",
+   0.23
+  ],
+  [
+   43,
+   708,
+   227,
+   816,
+   "@rwj",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

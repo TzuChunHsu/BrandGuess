@@ -1,0 +1,46 @@
+{
+ "key": "dicks-m3",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Dick's Sporting Goods.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Anthony92931",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods.jpg",
+ "boxes": [
+  [
+   575,
+   181,
+   988,
+   335,
+   "DICK$",
+   0.89
+  ],
+  [
+   585,
+   311,
+   973,
+   360,
+   "SPORTING GOODs",
+   0.61
+  ],
+  [
+   681,
+   481,
+   761,
+   511,
+   "taspoi",
+   0.17
+  ],
+  [
+   751,
+   465,
+   819,
+   521,
+   "lineS",
+   0.32
+  ]
+ ],
+ "src": "commons"
+}

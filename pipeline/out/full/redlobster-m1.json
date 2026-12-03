@@ -1,0 +1,54 @@
+{
+ "key": "redlobster-m1",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:A Red Lobster seafood restaurant sign in Chattanooga, Tennessee 02.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Red_Lobster_seafood_restaurant_sign_in_Chattanooga,_Tennessee_02.jpg",
+ "boxes": [
+  [
+   388,
+   351,
+   751,
+   538,
+   "RED",
+   1.0
+  ],
+  [
+   570,
+   505,
+   838,
+   573,
+   "FRESH FISH ",
+   0.69
+  ],
+  [
+   845,
+   518,
+   1118,
+   578,
+   "LIVE LOBSTER",
+   0.69
+  ],
+  [
+   796,
+   596,
+   953,
+   676,
+   "1260",
+   0.27
+  ],
+  [
+   723,
+   333,
+   1313,
+   583,
+   "LOBSTER",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "hardees-m3",
+ "id": "hardees",
+ "rg": "us",
+ "title": "File:Hardees. Melbourne, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Pokemonprime",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hardees._Melbourne,_Florida.jpg",
+ "boxes": [
+  [
+   966,
+   330,
+   1145,
+   393,
+   "Uandees]",
+   0.2
+  ],
+  [
+   976,
+   383,
+   1046,
+   396,
+   "Chardacict",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

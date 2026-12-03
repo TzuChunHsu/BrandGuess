@@ -1,0 +1,30 @@
+{
+ "key": "advanceauto-m1",
+ "id": "advanceauto",
+ "rg": "us",
+ "title": "File:Advance Auto Parts (14949365511).jpg",
+ "w": 1600,
+ "h": 985,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Advance_Auto_Parts_(14949365511).jpg",
+ "boxes": [
+  [
+   461,
+   226,
+   1531,
+   458,
+   "Advance AutoPartsk:",
+   0.33
+  ],
+  [
+   1146,
+   740,
+   1230,
+   790,
+   "F",
+   0.58
+  ]
+ ],
+ "src": "commons"
+}

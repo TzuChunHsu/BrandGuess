@@ -1,0 +1,22 @@
+{
+ "key": "chipotle-m4",
+ "id": "chipotle",
+ "rg": "us",
+ "title": "File:Chipotle Mexican Grill Restaurant.jpg",
+ "w": 1000,
+ "h": 687,
+ "artist": "MiosotisJade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Restaurant.jpg",
+ "boxes": [
+  [
+   408,
+   161,
+   632,
+   229,
+   "CHIPOTLE",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

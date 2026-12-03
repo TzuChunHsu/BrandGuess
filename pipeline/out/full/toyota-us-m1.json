@@ -1,0 +1,30 @@
+{
+ "key": "toyota-us-m1",
+ "id": "toyota",
+ "rg": "us",
+ "title": "File:Bill Estes Toyota.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "deathpallie325",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bill_Estes_Toyota.jpg",
+ "boxes": [
+  [
+   293,
+   273,
+   626,
+   388,
+   "TOYOTA",
+   0.98
+  ],
+  [
+   740,
+   340,
+   985,
+   421,
+   "BILL ESTES ",
+   0.66
+  ]
+ ],
+ "src": "commons"
+}

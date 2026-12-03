@@ -1,0 +1,54 @@
+{
+ "key": "fengkang-m1",
+ "id": "fengkang",
+ "rg": "tw",
+ "title": "File:Fun Come Fresh Supermarket Pujiu and TTL Convenience Store Puli 20170819.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Fun_Come_Fresh_Supermarket_Pujiu_and_TTL_Convenience_Store_Puli_20170819.jpg",
+ "boxes": [
+  [
+   175,
+   485,
+   221,
+   518,
+   "iTL",
+   0.56
+  ],
+  [
+   1048,
+   488,
+   1191,
+   551,
+   "超市",
+   0.71
+  ],
+  [
+   808,
+   64,
+   1150,
+   195,
+   "楓康超市",
+   0.93
+  ],
+  [
+   238,
+   215,
+   444,
+   323,
+   "埔酒店",
+   1.0
+  ],
+  [
+   121,
+   235,
+   474,
+   423,
+   "楓康超市",
+   0.87
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "lanew-m1",
+ "id": "lanew",
+ "rg": "tw",
+ "title": "File:Keelung Ai 3rd Store, La New International 20220102.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ai_3rd_Store,_La_New_International_20220102.jpg",
+ "boxes": [
+  [
+   589,
+   402,
+   938,
+   558,
+   "宵心抗疫",
+   0.38
+  ],
+  [
+   772,
+   471,
+   1112,
+   622,
+   "台灣加油",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "traderjoes-m3",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Henderson, Nevada - Green Valley Plaza, Trader Joe's.jpg",
+ "w": 1600,
+ "h": 912,
+ "artist": "Alexis Jazz",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Henderson,_Nevada_-_Green_Valley_Plaza,_Trader_Joe%27s.jpg",
+ "boxes": [
+  [
+   811,
+   209,
+   1067,
+   344,
+   "JoBS",
+   0.29
+  ],
+  [
+   530,
+   253,
+   827,
+   388,
+   "TRADBR",
+   0.9
+  ],
+  [
+   -9,
+   419,
+   97,
+   503,
+   "Reg",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "ashoe-m2",
+ "id": "ashoe",
+ "rg": "tw",
+ "title": "File:阿瘦皮鞋(天母店) - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E7%98%A6%E7%9A%AE%E9%9E%8B(%E5%A4%A9%E6%AF%8D%E5%BA%97)_-_panoramio.jpg",
+ "boxes": [
+  [
+   1418,
+   148,
+   1491,
+   218,
+   "光",
+   1.0
+  ],
+  [
+   1356,
+   216,
+   1561,
+   283,
+   "新光金控",
+   1.0
+  ],
+  [
+   880,
+   623,
+   930,
+   676,
+   "8",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

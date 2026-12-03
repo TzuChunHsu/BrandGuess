@@ -1,0 +1,62 @@
+{
+ "key": "seattlecoffee-m1",
+ "id": "seattlecoffee",
+ "rg": "tw",
+ "title": "File:Barista Coffee Zhongxiao Beili Store 20180505.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Barista_Coffee_Zhongxiao_Beili_Store_20180505.jpg",
+ "boxes": [
+  [
+   353,
+   273,
+   430,
+   316,
+   "IS",
+   0.87
+  ],
+  [
+   546,
+   250,
+   1228,
+   370,
+   "BhRiS1A CoFFEE",
+   0.42
+  ],
+  [
+   360,
+   396,
+   423,
+   436,
+   "日",
+   0.29
+  ],
+  [
+   696,
+   390,
+   1080,
+   443,
+   "西雅圖極品咖啡",
+   0.28
+  ],
+  [
+   1038,
+   1025,
+   1115,
+   1055,
+   ":/[[3[91",
+   0.15
+  ],
+  [
+   1508,
+   1045,
+   1571,
+   1075,
+   "98393",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "yungching-m1",
+ "id": "yungching",
+ "rg": "tw",
+ "title": "File:Dazhi Store, Yung Ching Rehouse 20201010.jpg",
+ "w": 1600,
+ "h": 1063,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dazhi_Store,_Yung_Ching_Rehouse_20201010.jpg",
+ "boxes": [
+  [
+   358,
+   75,
+   980,
+   316,
+   "永慶房屋",
+   0.26
+  ],
+  [
+   1176,
+   175,
+   1326,
+   241,
+   "大直直營店",
+   0.9
+  ],
+  [
+   1175,
+   226,
+   1393,
+   313,
+   "7704-0135",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "fpcc-m1",
+ "id": "fpcc",
+ "rg": "tw",
+ "title": "File:Formosa Oil Xizhi Costco Station 20181201.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Xizhi_Costco_Station_20181201.jpg",
+ "boxes": [
+  [
+   186,
+   510,
+   240,
+   523,
+   "七1石",
+   0.23
+  ],
+  [
+   130,
+   186,
+   278,
+   241,
+   "FodnosA",
+   0.19
+  ],
+  [
+   761,
+   178,
+   1044,
+   316,
+   "台塑石油",
+   0.81
+  ],
+  [
+   231,
+   230,
+   435,
+   392,
+   "Toul0s4|",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

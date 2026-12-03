@@ -1,0 +1,70 @@
+{
+ "key": "petsmart-m1",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "File:PetSmart Miracle Marketplace, November 2022.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Miracle_Marketplace,_November_2022.jpg",
+ "boxes": [
+  [
+   1186,
+   573,
+   1425,
+   640,
+   "PetsHotel",
+   1.0
+  ],
+  [
+   375,
+   685,
+   431,
+   708,
+   "PLEASR]",
+   0.23
+  ],
+  [
+   1098,
+   668,
+   1118,
+   708,
+   "0",
+   0.42
+  ],
+  [
+   985,
+   695,
+   1085,
+   718,
+   "FEts WELCOME",
+   0.27
+  ],
+  [
+   488,
+   835,
+   568,
+   861,
+   "PetsHotel",
+   0.95
+  ],
+  [
+   478,
+   865,
+   568,
+   885,
+   "Book Today",
+   0.21
+  ],
+  [
+   540,
+   278,
+   1026,
+   526,
+   "SMART",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

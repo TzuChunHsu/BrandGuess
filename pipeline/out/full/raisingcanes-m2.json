@@ -1,0 +1,30 @@
+{
+ "key": "raisingcanes-m2",
+ "id": "raisingcanes",
+ "rg": "us",
+ "title": "File:Raising Cane's - Davenport, Iowa.jpg",
+ "w": 1600,
+ "h": 1066,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_-_Davenport,_Iowa.jpg",
+ "boxes": [
+  [
+   1361,
+   405,
+   1481,
+   475,
+   "Canes",
+   0.97
+  ],
+  [
+   1425,
+   571,
+   1461,
+   591,
+   "2125",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

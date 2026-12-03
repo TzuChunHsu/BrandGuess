@@ -1,0 +1,46 @@
+{
+ "key": "fami-m1",
+ "id": "fami",
+ "rg": "tw",
+ "title": "File:CKVS staff, Costco staff and FamilyMart Xinde Store 20251004.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CKVS_staff,_Costco_staff_and_FamilyMart_Xinde_Store_20251004.jpg",
+ "boxes": [
+  [
+   770,
+   153,
+   1346,
+   285,
+   "全家 FamilyMart",
+   0.95
+  ],
+  [
+   260,
+   480,
+   493,
+   560,
+   "關東煮炒*",
+   0.34
+  ],
+  [
+   596,
+   583,
+   636,
+   626,
+   "淋",
+   0.3
+  ],
+  [
+   23,
+   630,
+   148,
+   680,
+   "智光商工",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

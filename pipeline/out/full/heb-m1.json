@@ -1,0 +1,22 @@
+{
+ "key": "heb-m1",
+ "id": "heb",
+ "rg": "us",
+ "title": "File:HEBBellaireold.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "WhisperToMe",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HEBBellaireold.jpg",
+ "boxes": [
+  [
+   371,
+   411,
+   488,
+   441,
+   "quautt Fooos\"",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

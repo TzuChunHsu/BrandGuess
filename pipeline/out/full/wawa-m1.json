@@ -1,0 +1,30 @@
+{
+ "key": "wawa-m1",
+ "id": "wawa",
+ "rg": "us",
+ "title": "File:Wawa Gas Station Wildwood New Jersey 2023 (53117194641).jpg",
+ "w": 1600,
+ "h": 952,
+ "artist": "Anthony Quintano from Mount Laurel, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Gas_Station_Wildwood_New_Jersey_2023_(53117194641).jpg",
+ "boxes": [
+  [
+   880,
+   563,
+   1035,
+   638,
+   "WAI",
+   0.35
+  ],
+  [
+   225,
+   381,
+   469,
+   504,
+   "WAWA",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

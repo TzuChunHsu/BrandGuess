@@ -1,0 +1,38 @@
+{
+ "key": "kgi-m1",
+ "id": "kgi",
+ "rg": "tw",
+ "title": "File:Keelung Branch, KGI Bank 20150124.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Branch,_KGI_Bank_20150124.jpg",
+ "boxes": [
+  [
+   511,
+   138,
+   880,
+   271,
+   "凱基銀行",
+   1.0
+  ],
+  [
+   893,
+   200,
+   1050,
+   250,
+   "KGI BANK",
+   1.0
+  ],
+  [
+   0,
+   296,
+   13,
+   333,
+   ")",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

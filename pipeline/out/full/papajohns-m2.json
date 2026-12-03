@@ -1,0 +1,46 @@
+{
+ "key": "papajohns-m2",
+ "id": "papajohns",
+ "rg": "us",
+ "title": "File:Papa John's San José de la Estrella, La Florida, Santiago 20250813.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Carlos Figueroa Rojas",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_San_Jos%C3%A9_de_la_Estrella,_La_Florida,_Santiago_20250813.jpg",
+ "boxes": [
+  [
+   741,
+   108,
+   815,
+   141,
+   "PIZZA",
+   0.78
+  ],
+  [
+   748,
+   145,
+   941,
+   248,
+   "JoHN",
+   0.24
+  ],
+  [
+   443,
+   415,
+   820,
+   463,
+   "NEJORESINGREDIENIES MEJORPIZZA",
+   0.57
+  ],
+  [
+   1075,
+   383,
+   1316,
+   456,
+   "papajohnscl",
+   0.79
+  ]
+ ],
+ "src": "commons"
+}

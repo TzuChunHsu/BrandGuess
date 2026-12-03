@@ -1,0 +1,22 @@
+{
+ "key": "petco-m2",
+ "id": "petco",
+ "rg": "us",
+ "title": "File:Petco Millenia Plaza 02.jpg",
+ "w": 1000,
+ "h": 667,
+ "artist": "MiosotisJade",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Petco_Millenia_Plaza_02.jpg",
+ "boxes": [
+  [
+   253,
+   185,
+   566,
+   318,
+   "PeTC@",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

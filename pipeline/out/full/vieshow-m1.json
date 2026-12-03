@@ -1,0 +1,54 @@
+{
+ "key": "vieshow-m1",
+ "id": "vieshow",
+ "rg": "tw",
+ "title": "File:新光三越台北信義新天地 - panoramio - susan curry (25).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "susan curry",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%8F%B0%E5%8C%97%E4%BF%A1%E7%BE%A9%E6%96%B0%E5%A4%A9%E5%9C%B0_-_panoramio_-_susan_curry_(25).jpg",
+ "boxes": [
+  [
+   1185,
+   285,
+   1248,
+   345,
+   "$0",
+   0.8
+  ],
+  [
+   731,
+   455,
+   771,
+   475,
+   ">al[",
+   0.16
+  ],
+  [
+   135,
+   14,
+   281,
+   124,
+   "49",
+   0.39
+  ],
+  [
+   755,
+   132,
+   984,
+   234,
+   "VIESHDW",
+   0.55
+  ],
+  [
+   815,
+   205,
+   909,
+   248,
+   "HNEM:5",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

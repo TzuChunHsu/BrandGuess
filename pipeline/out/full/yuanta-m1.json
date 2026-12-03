@@ -1,0 +1,70 @@
+{
+ "key": "yuanta-m1",
+ "id": "yuanta",
+ "rg": "tw",
+ "title": "File:TW 台灣 Taiwan 台北 Taipei 中山區 Zhongshan 松江路 Songjiang Road March 2024 R12S 35.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "DONGIE 829 EFUOA",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E4%B8%AD%E5%B1%B1%E5%8D%80_Zhongshan_%E6%9D%BE%E6%B1%9F%E8%B7%AF_Songjiang_Road_March_2024_R12S_35.jpg",
+ "boxes": [
+  [
+   596,
+   56,
+   1141,
+   221,
+   "元大銀行",
+   0.99
+  ],
+  [
+   878,
+   188,
+   1021,
+   221,
+   "大眾的專",
+   0.53
+  ],
+  [
+   1258,
+   201,
+   1308,
+   228,
+   "杻江",
+   0.23
+  ],
+  [
+   151,
+   665,
+   215,
+   698,
+   "ATM",
+   0.86
+  ],
+  [
+   523,
+   963,
+   580,
+   976,
+   "7",
+   0.33
+  ],
+  [
+   1243,
+   1116,
+   1440,
+   1156,
+   "2024.03.14",
+   0.77
+  ],
+  [
+   1501,
+   1121,
+   1551,
+   1155,
+   "36",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

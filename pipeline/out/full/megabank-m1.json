@@ -1,0 +1,38 @@
+{
+ "key": "megabank-m1",
+ "id": "megabank",
+ "rg": "tw",
+ "title": "File:Mega Bank Tianmu Branch and Lexus 3960-J2 20170219.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tzuhsun Hsu",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mega_Bank_Tianmu_Branch_and_Lexus_3960-J2_20170219.jpg",
+ "boxes": [
+  [
+   355,
+   201,
+   776,
+   328,
+   "兆豐國際商銀",
+   1.0
+  ],
+  [
+   780,
+   195,
+   985,
+   283,
+   "Mega ar",
+   0.19
+  ],
+  [
+   1151,
+   181,
+   1470,
+   296,
+   "天母分行",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}
