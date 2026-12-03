@@ -1,395 +1,500 @@
 [
  {
-  "title": "File:14th St 6th Av td (2018-03-22) 02 - Foot Locker (58 West 14th Street).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/14th_St_6th_Av_td_%282018-03-22%29_02_-_Foot_Locker_%2858_West_14th_Street%29.jpg/960px-14th_St_6th_Av_td_%282018-03-22%29_02_-_Foot_Locker_%2858_West_14th_Street%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Foot Locker Weberstown Mall Stockton, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Foot_Locker_Weberstown_Mall_Stockton%2C_California.jpg/960px-Foot_Locker_Weberstown_Mall_Stockton%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3651,
+  "h": 2842,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_Weberstown_Mall_Stockton,_California.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.158,
+    0.164,
+    0.851,
+    0.336,
+    "Foo_ Lecker",
+    0.39,
+    0.84
+   ]
+  ],
+  "mh": 0.172,
+  "score": 29.200000000000003,
+  "i": 0
+ },
+ {
+  "title": "File:Bucks vs Bulls - January 6th, 2006 (93440932).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bucks_vs_Bulls_-_January_6th%2C_2006_%2893440932%29.jpg/960px-Bucks_vs_Bulls_-_January_6th%2C_2006_%2893440932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Jeramey Jannene from Milwaukee, WI, United States of America",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bucks_vs_Bulls_-_January_6th,_2006_(93440932).jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.121,
+    0.533,
+    0.361,
+    0.722,
+    "Dot",
+    0.95,
+    0
+   ],
+   [
+    0.544,
+    0.535,
+    0.828,
+    0.717,
+    "(ker",
+    0.84,
+    1.0
+   ]
+  ],
+  "mh": 0.182,
+  "score": 29.199999999999996,
+  "i": 1
+ },
+ {
+  "title": "File:Lady Foot Locker - York Galleria (7708705452).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lady_Foot_Locker_-_York_Galleria_%287708705452%29.jpg/960px-Lady_Foot_Locker_-_York_Galleria_%287708705452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 1394,
+  "artist": "Mike Kalasnik from Charlotte, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lady_Foot_Locker_-_York_Galleria_(7708705452).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.226,
+    0.195,
+    0.628,
+    0.354,
+    "lady foot Locker",
+    0.63,
+    1.0
+   ],
+   [
+    0.518,
+    0.363,
+    0.554,
+    0.402,
+    "FrEE",
+    0.41,
+    0
+   ],
+   [
+    0.233,
+    0.546,
+    0.278,
+    0.634,
+    "502",
+    0.54,
+    0
+   ],
+   [
+    0.238,
+    0.676,
+    0.279,
+    0.724,
+    "S44",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.159,
+  "score": 27.9,
+  "i": 2
+ },
+ {
+  "title": "File:Foot Locker in Willow Grove Park Mall.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Foot_Locker_in_Willow_Grove_Park_Mall.jpeg/960px-Foot_Locker_in_Willow_Grove_Park_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_in_Willow_Grove_Park_Mall.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.222,
+    0.43,
+    0.375,
+    0.474,
+    "[Foot Locker",
+    0.53,
+    1.0
+   ],
+   [
+    0.519,
+    0.422,
+    0.658,
+    0.47,
+    "Foot Locker",
+    0.64,
+    1.0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 3
+ },
+ {
+  "title": "File:14th St 6th Av td (2018-03-22) 01 - 58 West 14th Street, 65 West 13th Street.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/14th_St_6th_Av_td_%282018-03-22%29_01_-_58_West_14th_Street%2C_65_West_13th_Street.jpg/960px-14th_St_6th_Av_td_%282018-03-22%29_01_-_58_West_14th_Street%2C_65_West_13th_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_6th_Av_td_(2018-03-22)_01_-_58_West_14th_Street,_65_West_13th_Street.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.165,
+    0.712,
+    0.431,
+    0.769,
+    "Footlocker",
+    0.26,
+    1.0
+   ]
+  ],
+  "mh": 0.057,
+  "score": 18.700000000000003,
+  "i": 4
+ },
+ {
+  "title": "File:Bay Terrace Shopping Center td (2022-02-16) 31 - Foot Locker.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bay_Terrace_Shopping_Center_td_%282022-02-16%29_31_-_Foot_Locker.jpg/960px-Bay_Terrace_Shopping_Center_td_%282022-02-16%29_31_-_Foot_Locker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 5472,
   "h": 3648,
   "artist": "Tdorante10",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_6th_Av_td_(2018-03-22)_02_-_Foot_Locker_(58_West_14th_Street).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bay_Terrace_Shopping_Center_td_(2022-02-16)_31_-_Foot_Locker.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.079,
-    0.156,
-    0.66,
-    0.398,
-    "Foet Locker",
-    0.57,
-    0.9
+    0.629,
+    0.519,
+    0.674,
+    0.56,
+    "BEDJ",
+    0.38,
+    0
    ],
    [
-    0.949,
-    0.235,
+    0.149,
+    0.56,
+    0.199,
+    0.59,
+    "dlaires",
+    0.78,
+    0
+   ],
+   [
+    0.31,
+    0.54,
+    0.432,
+    0.581,
+    "Foot Locker",
     1.0,
-    0.344,
-    "T46",
-    0.39,
-    0
+    1.0
    ],
    [
-    0.146,
-    0.46,
-    0.182,
-    0.49,
-    "S",
-    0.64,
-    0
-   ],
-   [
-    0.763,
-    0.729,
-    0.836,
-    0.804,
-    "NYPD",
-    0.98,
+    0.531,
+    0.544,
+    0.607,
+    0.573,
+    "RESTAUAANT'",
+    0.4,
     0
    ]
   ],
-  "mh": 0.242,
-  "score": 38.2,
-  "i": 0
+  "mh": 0.041,
+  "score": 18.099999999999994,
+  "i": 5
  },
  {
-  "title": "File:2025-05-14 19 10 16 Foot Locker within Oxford Valley Mall in Middletown Township, Bucks County, Pennsylvania.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2025-05-14_19_10_16_Foot_Locker_within_Oxford_Valley_Mall_in_Middletown_Township%2C_Bucks_County%2C_Pennsylvania.jpg/960px-2025-05-14_19_10_16_Foot_Locker_within_Oxford_Valley_Mall_in_Middletown_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Famartin",
+  "title": "File:14th St Union Sq W td (2019-10-28) 14.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/14th_St_Union_Sq_W_td_%282019-10-28%29_14.jpg/960px-14th_St_Union_Sq_W_td_%282019-10-28%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2025-05-14_19_10_16_Foot_Locker_within_Oxford_Valley_Mall_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_W_td_(2019-10-28)_14.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.226,
-    0.1,
-    0.781,
-    0.256,
-    "FootLecRE",
-    0.21,
-    0.74
+    0.489,
+    0.3,
+    0.636,
+    0.369,
+    "A.DuiePYLE",
+    0.87,
+    0
+   ],
+   [
+    0.413,
+    0.115,
+    0.481,
+    0.16,
+    "Faot Lotker",
+    0.28,
+    0.8
    ]
   ],
-  "mh": 0.156,
-  "score": 29.6,
-  "i": 1
+  "mh": 0.045,
+  "score": 17.5,
+  "i": 6
  },
  {
-  "title": "File:Foot Locker store tower city center cleveland.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Foot_Locker_store_tower_city_center_cleveland.JPG/960px-Foot_Locker_store_tower_city_center_cleveland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4752,
-  "h": 3168,
-  "artist": "Dwight Burdette",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_store_tower_city_center_cleveland.JPG",
-  "pre": 4,
+  "title": "File:14th St Union Sq W td (2019-10-28) 23 - 8 Union Square South.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/14th_St_Union_Sq_W_td_%282019-10-28%29_23_-_8_Union_Square_South.jpg/960px-14th_St_Union_Sq_W_td_%282019-10-28%29_23_-_8_Union_Square_South.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_W_td_(2019-10-28)_23_-_8_Union_Square_South.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.396,
-    0.258,
-    0.622,
-    0.408,
-    "locker",
+    0.549,
+    0.692,
+    0.585,
+    0.708,
+    "Foot",
+    1.0,
+    1.0
+   ],
+   [
+    0.865,
+    0.771,
+    0.975,
+    0.794,
+    "THINKI333",
+    0.35,
+    0
+   ],
+   [
+    0.856,
+    0.862,
+    0.968,
+    0.877,
+    "#selectbusservce:",
+    0.49,
+    0
+   ],
+   [
+    0.578,
+    0.685,
+    0.642,
+    0.705,
+    "Locker",
     0.94,
     1.0
    ],
    [
-    0.31,
-    0.465,
-    0.343,
-    0.494,
-    "MII",
-    0.22,
-    0
-   ],
-   [
-    0.284,
-    0.25,
-    0.415,
-    0.383,
-    "Foot",
-    0.86,
-    1.0
-   ]
-  ],
-  "mh": 0.15,
-  "score": 28.999999999999996,
-  "i": 2
- },
- {
-  "title": "File:14th St Union Sq W td (2019-10-28) 20.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/14th_St_Union_Sq_W_td_%282019-10-28%29_20.jpg/960px-14th_St_Union_Sq_W_td_%282019-10-28%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5472,
-  "h": 3648,
-  "artist": "Tdorante10",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_W_td_(2019-10-28)_20.jpg",
-  "pre": 3,
-  "ocr": [
-   [
-    0.579,
-    0.0,
-    0.615,
-    0.023,
-    "To_",
-    0.3,
-    0
-   ],
-   [
-    0.878,
-    0.121,
-    1.0,
-    0.225,
-    "Qa",
-    0.8,
-    0
-   ],
-   [
-    0.458,
-    0.288,
-    0.796,
-    0.438,
-    "Rool locker",
-    0.21,
-    0.8
-   ],
-   [
-    0.58,
-    0.001,
-    0.689,
-    0.064,
+    0.553,
+    0.702,
+    0.631,
+    0.722,
     "APPROVED:",
     0.69,
     0
    ]
   ],
-  "mh": 0.15,
-  "score": 28.0,
-  "i": 3
- },
- {
-  "title": "File:Foot Locker in Christiana Mall.jpeg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Foot_Locker_in_Christiana_Mall.jpeg/960px-Foot_Locker_in_Christiana_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5712,
-  "h": 4284,
-  "artist": "Dough4872",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_in_Christiana_Mall.jpeg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.167,
-    0.315,
-    0.471,
-    0.443,
-    "Toot Locker",
-    0.78,
-    0.9
-   ]
-  ],
-  "mh": 0.128,
-  "score": 26.8,
-  "i": 4
- },
- {
-  "title": "File:Foot Locker (54572069011).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Foot_Locker_%2854572069011%29.jpg/960px-Foot_Locker_%2854572069011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 9504,
-  "h": 6336,
-  "artist": "ajay_suresh",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_(54572069011).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.2,
-    0.179,
-    0.593,
-    0.306,
-    "Foot locker",
-    0.91,
-    1.0
-   ]
-  ],
-  "mh": 0.127,
-  "score": 26.7,
-  "i": 5
- },
- {
-  "title": "File:34th St 6th Av td 01 - Foot Locker Sephora.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/34th_St_6th_Av_td_01_-_Foot_Locker_Sephora.jpg/960px-34th_St_6th_Av_td_01_-_Foot_Locker_Sephora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "Tdorante10",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:34th_St_6th_Av_td_01_-_Foot_Locker_Sephora.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.343,
-    0.317,
-    0.754,
-    0.431,
-    "Foot-Locker",
-    0.63,
-    1.0
-   ],
-   [
-    0.907,
-    0.365,
-    0.962,
-    0.387,
-    "Six:c2",
-    0.21,
-    0
-   ],
-   [
-    0.183,
-    0.456,
-    0.314,
-    0.5,
-    "foot Locke",
-    0.69,
-    1.0
-   ],
-   [
-    0.433,
-    0.443,
-    0.699,
-    0.519,
-    "SEPHORA",
-    0.99,
-    0
-   ]
-  ],
-  "mh": 0.114,
-  "score": 25.4,
-  "i": 6
- },
- {
-  "title": "File:A Foot Locker shoe store chain location at West Town Mall in Knoxville, Tennessee.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/A_Foot_Locker_shoe_store_chain_location_at_West_Town_Mall_in_Knoxville%2C_Tennessee.jpg/960px-A_Foot_Locker_shoe_store_chain_location_at_West_Town_Mall_in_Knoxville%2C_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3930,
-  "h": 2921,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:A_Foot_Locker_shoe_store_chain_location_at_West_Town_Mall_in_Knoxville,_Tennessee.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.376,
-    0.3,
-    0.657,
-    0.379,
-    "Foot Locker",
-    0.84,
-    1.0
-   ],
-   [
-    0.757,
-    0.528,
-    0.815,
-    0.554,
-    "Hoops",
-    0.85,
-    0
-   ],
-   [
-    0.754,
-    0.565,
-    0.815,
-    0.603,
-    "HERE",
-    0.99,
-    0
-   ],
-   [
-    0.76,
-    0.789,
-    0.818,
-    0.815,
-    "I0hz",
-    0.22,
-    0
-   ]
-  ],
-  "mh": 0.079,
-  "score": 21.900000000000002,
+  "mh": 0.02,
+  "score": 14.999999999999991,
   "i": 7
  },
  {
-  "title": "File:Foot Locker in King of Prussia Mall.jpeg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Foot_Locker_in_King_of_Prussia_Mall.jpeg/960px-Foot_Locker_in_King_of_Prussia_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Dough4872",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_in_King_of_Prussia_Mall.jpeg",
+  "title": "File:06 11 20 Foot Locker, East Lake Street (50490855442).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/06_11_20_Foot_Locker%2C_East_Lake_Street_%2850490855442%29.jpg/960px-06_11_20_Foot_Locker%2C_East_Lake_Street_%2850490855442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7952,
+  "h": 5301,
+  "artist": "Chad Davis",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:06_11_20_Foot_Locker,_East_Lake_Street_(50490855442).jpg",
   "pre": 4,
-  "ocr": [
-   [
-    0.135,
-    0.398,
-    0.39,
-    0.472,
-    "Foot locker",
-    0.66,
-    1.0
-   ],
-   [
-    0.125,
-    0.796,
-    0.158,
-    0.841,
-    "6",
-    0.39,
-    0
-   ],
-   [
-    0.069,
-    0.811,
-    0.131,
-    0.87,
-    "Kare",
-    0.96,
-    0
-   ],
-   [
-    0.617,
-    0.017,
-    0.726,
-    0.097,
-    "aeuie",
-    0.58,
-    0
-   ]
-  ],
-  "mh": 0.074,
-  "score": 21.399999999999995,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 8
  },
  {
-  "title": "File:14th St Union Sq W td (2019-10-28) 27.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/14th_St_Union_Sq_W_td_%282019-10-28%29_27.jpg/960px-14th_St_Union_Sq_W_td_%282019-10-28%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5472,
-  "h": 3648,
-  "artist": "Tdorante10",
+  "title": "File:Foot Locker - panoramio (1).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Foot_Locker_-_panoramio_%281%29.jpg/960px-Foot_Locker_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3672,
+  "artist": "Corey Coyle",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_-_panoramio_(1).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.524,
+    0.274,
+    0.655,
+    0.413,
+    "(edll",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
+ },
+ {
+  "title": "File:Foot Locker - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Foot_Locker_-_panoramio.jpg/960px-Foot_Locker_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 2920,
+  "artist": "Corey Coyle",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.411,
+    0.328,
+    0.5,
+    0.429,
+    "Ice'",
+    0.29,
+    0
+   ],
+   [
+    0.393,
+    0.414,
+    0.519,
+    0.512,
+    "Mccker",
+    0.49,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 10
+ },
+ {
+  "title": "File:Foot Locker at East Towne Mall - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Foot_Locker_at_East_Towne_Mall_-_panoramio.jpg/960px-Foot_Locker_at_East_Towne_Mall_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Corey Coyle",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_at_East_Towne_Mall_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.454,
+    0.309,
+    0.576,
+    0.387,
+    "Goot",
+    0.5,
+    0
+   ],
+   [
+    0.426,
+    0.387,
+    0.604,
+    0.465,
+    "[ecker",
+    0.28,
+    0
+   ],
+   [
+    0.0,
+    0.513,
+    0.09,
+    0.55,
+    "Jautimai",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:Foot Locker Store Barton Creek Mall Austin Texas.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foot_Locker_Store_Barton_Creek_Mall_Austin_Texas.jpg/960px-Foot_Locker_Store_Barton_Creek_Mall_Austin_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4048,
+  "h": 3036,
+  "artist": "Kurt Kaiser",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_Store_Barton_Creek_Mall_Austin_Texas.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.341,
+    0.141,
+    0.502,
+    0.276,
+    "Reet[",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:29th Street Mall Boulder CO.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/29th_Street_Mall_Boulder_CO.jpg/960px-29th_Street_Mall_Boulder_CO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3868,
+  "h": 2428,
+  "artist": "Hustvedt",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:29th_Street_Mall_Boulder_CO.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:Downtown Brooklyn December 2021 010.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Brooklyn_December_2021_010.jpg/960px-Downtown_Brooklyn_December_2021_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Kidfly182",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:14th_St_Union_Sq_W_td_(2019-10-28)_27.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Downtown_Brooklyn_December_2021_010.jpg",
   "pre": 3,
   "ocr": [
    [
-    0.475,
-    0.558,
-    0.658,
-    0.625,
-    "roo} locker",
-    0.23,
-    0.84
+    0.247,
+    0.693,
+    0.89,
+    0.881,
+    "Kids Foot Locked",
+    0.41,
+    0
    ]
   ],
-  "mh": 0.067,
-  "score": 19.699999999999996,
-  "i": 9
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:Hoffman (4149943805).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hoffman_%284149943805%29.jpg/960px-Hoffman_%284149943805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "David Hoffman from Chicago, IL, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hoffman_(4149943805).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]

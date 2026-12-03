@@ -1,350 +1,602 @@
 [
  {
-  "title": "File:Denny's in Pacific Beach, California (26172653162).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Denny%27s_in_Pacific_Beach%2C_California_%2826172653162%29.jpg/960px-Denny%27s_in_Pacific_Beach%2C_California_%2826172653162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3888,
-  "h": 2592,
-  "artist": "chrisinphilly5448 from San Diego, United States",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_in_Pacific_Beach,_California_(26172653162).jpg",
+  "title": "File:Denny's Sign in Ontario, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Denny%27s_Sign_in_Ontario%2C_Oregon.jpg/960px-Denny%27s_Sign_in_Ontario%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4562,
+  "h": 2584,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Sign_in_Ontario,_Oregon.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.0,
-    0.452,
-    0.049,
-    0.481,
-    "NEL Av]",
-    0.24,
-    0
-   ],
-   [
-    0.131,
-    0.221,
-    0.322,
-    0.446,
+    0.167,
+    0.206,
+    0.869,
+    0.686,
     "Dennys",
-    0.63,
-    1.0
-   ],
-   [
-    0.51,
-    0.548,
-    0.6,
-    0.618,
-    "Dennys",
-    0.86,
+    1.0,
     1.0
    ]
   ],
-  "mh": 0.225,
-  "score": 36.5,
+  "mh": 0.48,
+  "score": 62.00000000000001,
   "i": 0
  },
  {
-  "title": "File:Denny's (New London, Connecticut) (36973831044).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Denny%27s_%28New_London%2C_Connecticut%29_%2836973831044%29.jpg/960px-Denny%27s_%28New_London%2C_Connecticut%29_%2836973831044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(New_London,_Connecticut)_(36973831044).jpg",
+  "title": "File:Denny's Restaurant Sign in Ontario, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Denny%27s_Restaurant_Sign_in_Ontario%2C_Oregon.jpg/960px-Denny%27s_Restaurant_Sign_in_Ontario%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 2584,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Restaurant_Sign_in_Ontario,_Oregon.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.315,
-    0.417,
-    0.601,
-    0.572,
+    0.167,
+    0.198,
+    0.786,
+    0.617,
     "Dennys",
     0.99,
     1.0
    ]
   ],
-  "mh": 0.155,
-  "score": 29.499999999999996,
+  "mh": 0.419,
+  "score": 55.9,
   "i": 1
  },
  {
-  "title": "File:Las Vegas Denny's, Fremont Street, Las Vegas, Nevada (15462425911).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Las_Vegas_Denny%27s%2C_Fremont_Street%2C_Las_Vegas%2C_Nevada_%2815462425911%29.jpg/960px-Las_Vegas_Denny%27s%2C_Fremont_Street%2C_Las_Vegas%2C_Nevada_%2815462425911%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Ken Lund from Reno, Nevada, USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Denny%27s,_Fremont_Street,_Las_Vegas,_Nevada_(15462425911).jpg",
+  "title": "File:Denny's Diner, Cordele.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Denny%27s_Diner%2C_Cordele.JPG/960px-Denny%27s_Diner%2C_Cordele.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Diner,_Cordele.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.347,
-    0.172,
-    0.624,
-    0.322,
-    "pennys)",
-    0.3,
-    0.83
-   ],
-   [
-    0.162,
-    0.265,
-    0.185,
-    0.435,
-    "6",
-    0.29,
+    0.585,
+    0.48,
+    0.651,
+    0.517,
+    "Der",
+    0.24,
     0
    ],
    [
-    0.525,
-    0.367,
-    0.642,
-    0.422,
-    "DINER",
-    0.93,
-    0
+    0.075,
+    0.067,
+    0.297,
+    0.294,
+    "ennys}",
+    0.8,
+    1.0
    ],
    [
-    0.36,
-    0.439,
-    0.612,
-    0.519,
-    "ALWAYS OPEN",
-    0.96,
-    0
-   ],
-   [
-    0.421,
-    0.561,
-    0.462,
-    0.591,
-    "Gu",
-    0.26,
+    0.125,
+    0.189,
+    0.217,
+    0.272,
+    "Dino",
+    0.61,
     0
    ]
   ],
-  "mh": 0.15,
-  "score": 29.0,
+  "mh": 0.227,
+  "score": 36.7,
   "i": 2
  },
  {
-  "title": "File:Denny's (1822 S Las Vegas Blvd) (2).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Denny%27s_%281822_S_Las_Vegas_Blvd%29_%282%29.jpg/960px-Denny%27s_%281822_S_Las_Vegas_Blvd%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4128,
-  "h": 3096,
-  "artist": "Niels Hoogvliet",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(1822_S_Las_Vegas_Blvd)_(2).jpg",
+  "title": "File:Denny's Motel 6 (Southington, Connecticut) (41306285904).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Denny%27s_Motel_6_%28Southington%2C_Connecticut%29_%2841306285904%29.jpg/960px-Denny%27s_Motel_6_%28Southington%2C_Connecticut%29_%2841306285904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Motel_6_(Southington,_Connecticut)_(41306285904).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.082,
-    0.348,
-    0.307,
-    0.489,
+    0.676,
+    0.513,
+    0.749,
+    0.583,
+    "WI FL",
+    0.63,
+    0
+   ],
+   [
+    0.245,
+    0.393,
+    0.508,
+    0.617,
     "Dennys)",
-    0.46,
+    0.43,
     1.0
+   ],
+   [
+    0.547,
+    0.437,
+    0.567,
+    0.517,
+    "1",
+    0.67,
+    0
+   ],
+   [
+    0.671,
+    0.561,
+    0.761,
+    0.648,
+    "HERE",
+    0.91,
+    0
    ]
   ],
-  "mh": 0.141,
-  "score": 28.1,
+  "mh": 0.224,
+  "score": 36.4,
   "i": 3
  },
  {
-  "title": "File:Denny's (1822 S Las Vegas Blvd).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Denny%27s_%281822_S_Las_Vegas_Blvd%29.jpg/960px-Denny%27s_%281822_S_Las_Vegas_Blvd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4128,
-  "h": 3096,
-  "artist": "Niels Hoogvliet",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(1822_S_Las_Vegas_Blvd).jpg",
+  "title": "File:Denny's, Valdosta.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Denny%27s%2C_Valdosta.JPG/960px-Denny%27s%2C_Valdosta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s,_Valdosta.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.054,
-    0.639,
-    0.14,
-    0.676,
-    "De 1nys",
-    0.72,
-    0.83
-   ],
-   [
-    0.706,
-    0.215,
-    0.855,
-    0.333,
-    "eennys}",
-    0.36,
+    0.797,
+    0.213,
+    0.88,
+    0.325,
+    "Demnys",
+    0.29,
     0.83
    ]
   ],
-  "mh": 0.118,
-  "score": 25.800000000000004,
+  "mh": 0.112,
+  "score": 25.200000000000003,
   "i": 4
  },
  {
-  "title": "File:Denny's Sylmar, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Denny%27s_Sylmar%2C_California.jpg/960px-Denny%27s_Sylmar%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 2688,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Sylmar,_California.jpg",
+  "title": "File:Denny's (4684870994).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Denny%27s_%284684870994%29.jpg/960px-Denny%27s_%284684870994%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "inazakira",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(4684870994).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.471,
-    0.258,
-    0.635,
-    0.358,
+    0.547,
+    0.281,
+    0.753,
+    0.378,
     "Dennys",
     0.99,
     1.0
    ],
    [
     0.401,
-    0.394,
-    0.708,
-    0.462,
-    "AMERICA $ DINER",
-    0.47,
+    0.517,
+    0.44,
+    0.543,
+    "255",
+    1.0,
     0
    ]
   ],
-  "mh": 0.1,
-  "score": 24.0,
+  "mh": 0.097,
+  "score": 23.699999999999996,
   "i": 5
  },
  {
-  "title": "File:Denny's (New London, Connecticut) (36973835694).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Denny%27s_%28New_London%2C_Connecticut%29_%2836973835694%29.jpg/960px-Denny%27s_%28New_London%2C_Connecticut%29_%2836973835694%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Days Inn, Denny's, Madison County.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Days_Inn%2C_Denny%27s%2C_Madison_County.jpg/960px-Days_Inn%2C_Denny%27s%2C_Madison_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Days_Inn,_Denny%27s,_Madison_County.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.677,
+    0.057,
+    0.875,
+    0.253,
+    "DaysInn",
+    1.0,
+    0
+   ],
+   [
+    0.731,
+    0.174,
+    0.814,
+    0.259,
+    "Dennys",
+    0.55,
+    1.0
+   ]
+  ],
+  "mh": 0.085,
+  "score": 22.5,
+  "i": 6
+ },
+ {
+  "title": "File:2015-03-16 15 09 22 Denny's restaurant at the Elko Junction Shopping Center in Elko, Nevada.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2015-03-16_15_09_22_Denny%27s_restaurant_at_the_Elko_Junction_Shopping_Center_in_Elko%2C_Nevada.JPG/960px-2015-03-16_15_09_22_Denny%27s_restaurant_at_the_Elko_Junction_Shopping_Center_in_Elko%2C_Nevada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2015-03-16_15_09_22_Denny%27s_restaurant_at_the_Elko_Junction_Shopping_Center_in_Elko,_Nevada.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.701,
+    0.198,
+    0.746,
+    0.224,
+    "Fresh",
+    0.86,
+    0
+   ],
+   [
+    0.465,
+    0.631,
+    0.532,
+    0.661,
+    "Dennys",
+    0.97,
+    1.0
+   ],
+   [
+    0.691,
+    0.079,
+    0.893,
+    0.211,
+    "Ralerss",
+    0.27,
+    0
+   ],
+   [
+    0.807,
+    0.168,
+    0.889,
+    0.204,
+    "Pharmacy",
+    0.45,
+    0
+   ],
+   [
+    0.74,
+    0.184,
+    0.803,
+    0.216,
+    "Mutket",
+    0.43,
+    0
+   ],
+   [
+    0.724,
+    0.24,
+    0.88,
+    0.325,
+    "Dennys",
+    0.51,
+    1.0
+   ],
+   [
+    0.727,
+    0.395,
+    0.823,
+    0.434,
+    "SHOPPING",
+    0.42,
+    0
+   ]
+  ],
+  "mh": 0.085,
+  "score": 22.5,
+  "i": 7
+ },
+ {
+  "title": "File:Denny’s Restaurant - Fast Food (50632312361).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Denny%E2%80%99s_Restaurant_-_Fast_Food_%2850632312361%29.jpg/960px-Denny%E2%80%99s_Restaurant_-_Fast_Food_%2850632312361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Rob Olivera",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%E2%80%99s_Restaurant_-_Fast_Food_(50632312361).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.443,
+    0.446,
+    0.579,
+    0.524,
+    "Dennys",
+    0.72,
+    1.0
+   ]
+  ],
+  "mh": 0.078,
+  "score": 21.8,
+  "i": 8
+ },
+ {
+  "title": "File:Denny's - Tallahassee - North Monroe Street.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Denny%27s_-_Tallahassee_-_North_Monroe_Street.jpg/960px-Denny%27s_-_Tallahassee_-_North_Monroe_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2130,
+  "h": 1901,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_-_Tallahassee_-_North_Monroe_Street.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.522,
+    0.299,
+    0.668,
+    0.373,
+    "Dennys",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.074,
+  "score": 21.400000000000002,
+  "i": 9
+ },
+ {
+  "title": "File:Denny's (New London, Connecticut) (27826332757).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Denny%27s_%28New_London%2C_Connecticut%29_%2827826332757%29.jpg/960px-Denny%27s_%28New_London%2C_Connecticut%29_%2827826332757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 5152,
   "h": 3864,
   "artist": "JJBers from Willimantic, Connecticut, USA",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(New_London,_Connecticut)_(36973835694).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(New_London,_Connecticut)_(27826332757).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.614,
-    0.385,
-    0.739,
-    0.465,
+    0.475,
+    0.47,
+    0.594,
+    0.53,
     "Dennys",
-    0.75,
+    0.61,
     1.0
    ],
    [
-    0.583,
-    0.533,
-    0.75,
-    0.581,
-    "aherica'$ diher",
-    0.23,
+    0.449,
+    0.598,
+    0.612,
+    0.635,
+    "AmericA\"s DINER",
+    0.21,
+    0
+   ],
+   [
+    0.056,
+    0.644,
+    0.1,
+    0.689,
+    "19.99",
+    0.34,
     0
    ]
   ],
-  "mh": 0.08,
-  "score": 22.0,
-  "i": 6
+  "mh": 0.06,
+  "score": 20.000000000000007,
+  "i": 10
  },
  {
-  "title": "File:Denny's (14672944139).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Denny%27s_%2814672944139%29.jpg/960px-Denny%27s_%2814672944139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1257,
-  "artist": "Mike Mozart from Funny YouTube, USA",
+  "title": "File:Denny's is everywhere.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Denny%27s_is_everywhere.jpg/960px-Denny%27s_is_everywhere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1931,
+  "h": 2707,
+  "artist": "Rhett Sutphin",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(14672944139).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_is_everywhere.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.371,
-    0.166,
-    0.45,
-    0.245,
-    "[Dennys]",
-    0.32,
-    1.0
-   ]
-  ],
-  "mh": 0.079,
-  "score": 21.9,
-  "i": 7
- },
- {
-  "title": "File:Denny's in Vegas (54342379767).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Denny%27s_in_Vegas_%2854342379767%29.jpg/960px-Denny%27s_in_Vegas_%2854342379767%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8056,
-  "h": 6336,
-  "artist": "Sergiy Galyonkin from Raleigh, USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_in_Vegas_(54342379767).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.54,
-    0.482,
-    0.685,
-    0.553,
-    "[Dennvs",
-    0.22,
+    0.772,
+    0.612,
+    0.946,
+    0.671,
+    "pennys)",
+    0.63,
     0.83
    ],
    [
-    0.839,
-    0.142,
-    0.943,
-    0.185,
-    "HAMMERED",
-    0.91,
+    0.14,
+    0.813,
+    0.188,
+    0.833,
+    "IL",
+    0.27,
     0
    ],
    [
-    0.808,
-    0.157,
-    0.938,
-    0.242,
-    "HARE",
-    0.57,
+    0.186,
+    0.144,
+    0.433,
+    0.239,
+    "Hanat",
+    0.98,
+    0
+   ],
+   [
+    0.853,
+    0.568,
+    0.951,
+    0.606,
+    "ROYALE",
+    1.0,
+    0
+   ],
+   [
+    0.763,
+    0.569,
+    0.862,
+    0.616,
+    "CASINO",
+    0.85,
     0
    ]
   ],
-  "mh": 0.071,
-  "score": 21.10000000000001,
-  "i": 8
+  "mh": 0.059,
+  "score": 19.900000000000006,
+  "i": 11
  },
  {
-  "title": "File:Denny's Coffee Shop (3974).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Denny%27s_Coffee_Shop_%283974%29.jpg/960px-Denny%27s_Coffee_Shop_%283974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2111,
-  "h": 1358,
-  "artist": "Tichnor Brothers, Publisher",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Coffee_Shop_(3974).jpg",
+  "title": "File:Denny's, Lake Park, Georgia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Denny%27s%2C_Lake_Park%2C_Georgia.jpg/960px-Denny%27s%2C_Lake_Park%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s,_Lake_Park,_Georgia.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.775,
-    0.353,
-    0.867,
-    0.418,
+    0.386,
+    0.242,
+    0.597,
+    0.3,
+    "Dennys;",
+    0.34,
+    1.0
+   ]
+  ],
+  "mh": 0.058,
+  "score": 19.8,
+  "i": 12
+ },
+ {
+  "title": "File:Denny's in Ashland, Ohio - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Denny%27s_in_Ashland%2C_Ohio_-_panoramio.jpg/960px-Denny%27s_in_Ashland%2C_Ohio_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2866,
+  "h": 2101,
+  "artist": "Kirk Allen",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_in_Ashland,_Ohio_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.675,
+    0.33,
+    0.757,
+    0.388,
+    "Ipennys ",
+    0.48,
+    0.77
+   ]
+  ],
+  "mh": 0.058,
+  "score": 19.8,
+  "i": 13
+ },
+ {
+  "title": "File:Denny's Ripon, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Denny%27s_Ripon%2C_California.jpg/960px-Denny%27s_Ripon%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2089,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Ripon,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.247,
+    0.365,
+    0.342,
+    0.422,
     "Dennys",
-    0.43,
+    0.98,
     1.0
    ],
    [
-    0.2,
-    0.228,
-    0.4,
-    0.634,
-    "7",
-    0.28,
+    0.714,
+    0.378,
+    0.814,
+    0.43,
+    "Dennys",
+    0.74,
+    1.0
+   ]
+  ],
+  "mh": 0.057,
+  "score": 19.7,
+  "i": 14
+ },
+ {
+  "title": "File:Denny's Miami 1968 (17380297573).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Denny%27s_Miami_1968_%2817380297573%29.jpg/960px-Denny%27s_Miami_1968_%2817380297573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4970,
+  "h": 3313,
+  "artist": "Phillip Pessar from Miami, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Miami_1968_(17380297573).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.361,
+    0.373,
+    0.433,
+    0.429,
+    "@pennjy] ",
+    0.26,
+    0.67
+   ],
+   [
+    0.533,
+    0.596,
+    0.575,
+    0.658,
+    "58",
+    0.89,
+    0
+   ],
+   [
+    0.526,
+    0.654,
+    0.578,
+    0.698,
+    "WWLUE",
+    0.25,
+    0
+   ],
+   [
+    0.104,
+    0.175,
+    0.21,
+    0.258,
+    "REGIONs",
+    0.64,
+    0
+   ],
+   [
+    0.089,
+    0.209,
+    0.156,
+    0.275,
+    "3550",
+    0.85,
     0
    ]
   ],
-  "mh": 0.065,
-  "score": 20.5,
-  "i": 9
+  "mh": 0.056,
+  "score": 19.6,
+  "i": 15
  }
 ]
