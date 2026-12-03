@@ -1,80 +1,35 @@
 [
  {
-  "title": "File:錢櫃Sogo店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg/960px-%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:錢櫃林森店 火災後的現況.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97_%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg/960px-%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97_%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3024,
   "h": 4032,
   "artist": "Cjackh",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97_%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.0,
-    0.24,
-    0.067,
-    0.273,
-    "日5;",
-    0.87,
-    0
-   ],
-   [
-    0.108,
-    0.5,
-    0.225,
-    0.577,
-    "P",
-    1.0,
-    0
-   ],
-   [
-    0.186,
-    0.577,
-    0.253,
-    0.602,
-    "801",
-    0.57,
-    0
-   ],
-   [
-    0.082,
-    0.636,
-    0.268,
-    0.674,
-    "忠孝停車場",
-    0.45,
-    0
-   ],
-   [
-    -0.01,
-    0.029,
-    0.097,
-    0.079,
-    "_300",
-    0.28,
-    0
-   ],
-   [
-    0.115,
-    0.064,
-    0.214,
-    0.112,
-    "-500",
-    0.38,
-    0
-   ],
-   [
-    0.224,
-    0.188,
-    1.051,
-    0.462,
-    "錢櫃P=RTYWORD",
-    0.29,
+    0.507,
+    0.459,
+    0.668,
+    0.547,
+    "錢櫃",
+    0.99,
     1.0
+   ],
+   [
+    0.411,
+    0.532,
+    0.768,
+    0.591,
+    "p RTYWORLD",
+    0.84,
+    0
    ]
   ],
-  "mh": 0.274,
-  "score": 41.400000000000006,
+  "mh": 0.088,
+  "score": 22.800000000000004,
   "i": 0
  },
  {
@@ -191,7 +146,7 @@
     0.576,
     0.587,
     "只有可口可樂!",
-    0.71,
+    0.69,
     0
    ]
   ],
@@ -233,39 +188,6 @@
   "i": 5
  },
  {
-  "title": "File:Cashbox Partyworld Taipei Zhonghua New Hall 20160701.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_20160701.jpg/960px-Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_20160701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4896,
-  "h": 2752,
-  "artist": "C.L. Kao (eddie5150)",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_20160701.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.59,
-    0.417,
-    0.635,
-    0.452,
-    "立莊",
-    0.95,
-    0
-   ],
-   [
-    0.439,
-    0.585,
-    0.499,
-    0.63,
-    "天兩將歪",
-    0.72,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 6
- },
- {
   "title": "File:Cashbox Partyworld Taipei Zhonghua New Hall main entrance 20190414.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_main_entrance_20190414.jpg/960px-Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_main_entrance_20190414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4352,
@@ -277,7 +199,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 7
+  "i": 6
  },
  {
   "title": "File:Cashbox Partyworld Taipei Zhonghua New Hall, Ximen Station and Hanzhong Street sign 20080805.jpg",
@@ -310,7 +232,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 8
+  "i": 7
  },
  {
   "title": "File:Cashbox Partyworld Zhonghua New Hall 20190308a.jpg",
@@ -337,7 +259,7 @@
     0.776,
     0.489,
     "IcePaP",
-    0.24,
+    0.23,
     0
    ],
    [
@@ -361,6 +283,244 @@
   ],
   "mh": 0.0,
   "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Cashbox Partyworld Zhonghua New Hall and Shin Sheng Daily News Plaza 20190309 night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cashbox_Partyworld_Zhonghua_New_Hall_and_Shin_Sheng_Daily_News_Plaza_20190309_night.jpg/960px-Cashbox_Partyworld_Zhonghua_New_Hall_and_Shin_Sheng_Daily_News_Plaza_20190309_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "nakashi",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cashbox_Partyworld_Zhonghua_New_Hall_and_Shin_Sheng_Daily_News_Plaza_20190309_night.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.726,
+    0.403,
+    0.757,
+    0.422,
+    "21",
+    0.52,
+    0
+   ],
+   [
+    0.292,
+    0.417,
+    0.367,
+    0.442,
+    "正在路",
+    0.71,
+    0
+   ],
+   [
+    0.747,
+    0.615,
+    0.8,
+    0.64,
+    "立莊",
+    0.93,
+    0
+   ],
+   [
+    0.75,
+    0.64,
+    0.806,
+    0.667,
+    "霸王",
+    0.61,
+    0
+   ],
+   [
+    0.615,
+    0.137,
+    0.77,
+    0.241,
+    "德立莊",
+    1.0,
+    0
+   ],
+   [
+    0.67,
+    0.278,
+    0.814,
+    0.354,
+    "極速超跑",
+    0.94,
+    0
+   ],
+   [
+    0.655,
+    0.359,
+    0.805,
+    0.425,
+    "匝速超跑女排隊",
+    0.34,
+    0
+   ],
+   [
+    0.684,
+    0.406,
+    0.736,
+    0.436,
+    ";1019.",
+    0.27,
+    0
+   ],
+   [
+    0.233,
+    0.526,
+    0.319,
+    0.554,
+    " ilaxing",
+    0.29,
+    0
+   ],
+   [
+    0.693,
+    0.584,
+    0.825,
+    0.621,
+    "rallDTowN",
+    0.72,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 9
+ },
+ {
+  "title": "File:From J&G Fried Chicken to Cashbox Partyworld at night 20170730.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20170730.jpg/960px-From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20170730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3376,
+  "artist": "Felix Filnkoessl",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20170730.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.544,
+    0.173,
+    0.586,
+    0.247,
+    "挑.",
+    0.52,
+    0
+   ],
+   [
+    0.7,
+    0.166,
+    0.779,
+    0.224,
+    "TORLD",
+    0.85,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 10
+ },
+ {
+  "title": "File:From J&G Fried Chicken to Cashbox Partyworld at night 20181115.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20181115.jpg/960px-From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20181115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4043,
+  "h": 2364,
+  "artist": "Dennis Sylvester Hurd",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:From_J%26G_Fried_Chicken_to_Cashbox_Partyworld_at_night_20181115.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:From Moe Hime Maid Café to Cashbox Partyworld 20170629.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/From_Moe_Hime_Maid_Caf%C3%A9_to_Cashbox_Partyworld_20170629.jpg/960px-From_Moe_Hime_Maid_Caf%C3%A9_to_Cashbox_Partyworld_20170629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3376,
+  "artist": "Felix Filnkoessl",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:From_Moe_Hime_Maid_Caf%C3%A9_to_Cashbox_Partyworld_20170629.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.518,
+    0.323,
+    0.565,
+    0.363,
+    "OFD",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:From TSC Teng-Yung Building to Cashbox Partyworld 20070923.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/From_TSC_Teng-Yung_Building_to_Cashbox_Partyworld_20070923.jpg/960px-From_TSC_Teng-Yung_Building_to_Cashbox_Partyworld_20070923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2331,
+  "h": 1500,
+  "artist": "Alan Sung",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:From_TSC_Teng-Yung_Building_to_Cashbox_Partyworld_20070923.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.872,
+    0.211,
+    0.917,
+    0.272,
+    "超",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:MRT Ximen Station and Cashbox Partyworld at night 20171018.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg/960px-MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3840,
+  "h": 2160,
+  "artist": "eugene_o",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:View of Cashbox Partyworld Taipei Zhonghua New Hall from the exit of metro Ximen Station.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/View_of_Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_from_the_exit_of_metro_Ximen_Station.jpg/960px-View_of_Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_from_the_exit_of_metro_Ximen_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6016,
+  "h": 4016,
+  "artist": "Lokseng01",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:View_of_Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_from_the_exit_of_metro_Ximen_Station.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.352,
+    0.114,
+    0.514,
+    0.221,
+    "HpRTYWORLD",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
