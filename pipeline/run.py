@@ -214,6 +214,7 @@ def candidates():
 
 STORE = re.compile(r'店|門市|分店|分行|加油站|門口|外觀|招牌|街|路|store|shop|branch|outlet|restaurant|storefront|location|station|cafe|café|bank|pharmacy|market|mart|facade|façade|entrance|exterior|building', re.I)
 TWRE = re.compile(r'taiwan|taipei|kaohsiung|taichung|tainan|taoyuan|hsinchu|keelung|chiayi|changhua|yilan|hualien|taitung|pingtung|miaoli|nantou|yunlin|penghu|kinmen|新北|台北|臺北|台中|臺中|台南|臺南|高雄|桃園|新竹|基隆|嘉義|彰化|宜蘭|花蓮|台東|臺東|屏東|苗栗|南投|雲林|澎湖|金門|台灣|臺灣|區|市|縣', re.I)
+FOREIGN = re.compile(r'hong kong|\bHK\b|香港|kowloon|九龍|macau|澳門|japan|日本|tokyo|osaka|kyoto|東京|大阪|京都|prefecture|\bchina\b|中國|中国|shanghai|beijing|shenzhen|guangzhou|上海|北京|深圳|广州|廣州|singapore|malaysia|kuala lumpur|philippines|manila|thailand|bangkok|korea|seoul|vietnam|australia|canada|united kingdom|london|indonesia|jakarta', re.I)
 USRE = re.compile(r'united states|\busa\b|\bu\.s\.|alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia \(u|georgia$|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming|\bd\.c\.|chicago|los angeles|san francisco|seattle|boston|houston|dallas|atlanta|miami|philadelphia|manhattan|brooklyn|queens', re.I)
 BADCAT = re.compile(r'logo|products?\b|packag|vehicles?|trucks?|vans?\b|aircraft|receipts?|uniforms?|advertis|people|employees|interiors?|menus?|food\b|drinks?\b|beverages?|cups?\b|bottles?|cans?\b|cards?\b|tickets?|maps?\b|documents?|charts?|screenshots?|icons?|history|ships?|trains?|buses|mascot|events?|sponsor', re.I)
 
@@ -349,6 +350,8 @@ def cand2():
                 continue
             place = t + ' ' + catsm + ' ' + desc
             if rg == 'tw' and not TWRE.search(place) and not re.search(r'[一-鿿]', t):
+                continue
+            if rg == 'tw' and FOREIGN.search(place) and not re.search(r'taiwan|taipei|台灣|臺灣|台北|臺北', place, re.I):
                 continue
             if rg == 'us' and not USRE.search(place):
                 continue
