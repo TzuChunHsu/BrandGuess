@@ -582,7 +582,29 @@ def select():
         json.dump([m['key'] for m in done[s:s + 4]], open(f"{OUT}/comp/comp_{os.environ.get('SHARD', '0')}_{s // 4:02d}.json", 'w'))
 
 
+def lama():
+    """LaMa 抹字（Actions 的 CPU 比較多）。mode "var"：做 H／R 兩種變體給人挑；mode "build"：照 mask-review 做出最後的照片"""
+    import subprocess, shutil
+    if REQ.get('mode', 'var') == 'var':
+        subprocess.run([sys.executable, '-u', 'pipeline/lama/var.py'], check=True)
+        return
+    shard, nsh = int(os.environ.get('SHARD', '0')), int(os.environ.get('NSHARD', '1'))
+    keys = [k for i, k in enumerate(REQ['keys']) if i % nsh == shard]
+    if not keys:
+        return
+    subprocess.run([sys.executable, '-u', 'pipeline/lama/tools/build-photos.py', 'pipeline/out', 'pipeline/lama/tools/mask-review.json', *keys], check=True)
+    B = OUT + '/build'
+    os.makedirs(B + '/shots', exist_ok=True)
+    shutil.copy('pipeline/lama/data/photos.js', f'{B}/photos_{shard}.js')
+    for rg in os.listdir('pipeline/lama/img'):
+        os.makedirs(f'{B}/img/{rg}', exist_ok=True)
+        for f in os.listdir(f'pipeline/lama/img/{rg}'):
+            shutil.copy(f'pipeline/lama/img/{rg}/{f}', f'{B}/img/{rg}/{f}')
+    for f in os.listdir('pipeline/lama/tests/shots/masked'):
+        shutil.copy(f'pipeline/lama/tests/shots/masked/{f}', f'{B}/shots/{f}')
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    {'candidates': candidates, 'select': select, 'cand2': cand2}[REQ['phase']]()
+    {'candidates': candidates, 'select': select, 'cand2': cand2, 'lama': lama}[REQ['phase']]()
     print('done')

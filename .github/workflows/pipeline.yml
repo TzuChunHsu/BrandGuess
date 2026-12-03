@@ -39,7 +39,13 @@ jobs:
             pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
             pip install --quiet easyocr opencv-python-headless
           fi
-          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 || true
+          if grep -q '"phase": *"lama"' pipeline/request.json; then
+            pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+            pip install --quiet opencv-python-headless
+            mkdir -p ~/.cache/brandguess
+            curl -sSL -o ~/.cache/brandguess/big-lama.pt https://github.com/enesmsahin/simple-lama-inpainting/releases/download/v0.1.0/big-lama.pt
+          fi
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-dejavu-core > /dev/null 2>&1 || true
       - name: run
         env:
           SHARD: ${{ matrix.shard }}
