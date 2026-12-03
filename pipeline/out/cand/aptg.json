@@ -1,74 +1,265 @@
 [
  {
-  "title": "File:Fuxing Road Section 1 in South District, Taichung 20140409.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fuxing_Road_Section_1_in_South_District%2C_Taichung_20140409.jpg/330px-Fuxing_Road_Section_1_in_South_District%2C_Taichung_20140409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 2048,
-  "mime": "image/jpeg",
-  "artist": "玄史生",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuxing_Road_Section_1_in_South_District,_Taichung_20140409.jpg",
-  "date": "2014-04-09 13:25:58",
+  "title": "File:85度C士林中正店 謝宏基耳鼻喉科診所 亞太電信台北士林直營店 20080511.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/85%E5%BA%A6C%E5%A3%AB%E6%9E%97%E4%B8%AD%E6%AD%A3%E5%BA%97_%E8%AC%9D%E5%AE%8F%E5%9F%BA%E8%80%B3%E9%BC%BB%E5%96%89%E7%A7%91%E8%A8%BA%E6%89%80_%E4%BA%9E%E5%A4%AA%E9%9B%BB%E4%BF%A1%E5%8F%B0%E5%8C%97%E5%A3%AB%E6%9E%97%E7%9B%B4%E7%87%9F%E5%BA%97_20080511.jpg/960px-85%E5%BA%A6C%E5%A3%AB%E6%9E%97%E4%B8%AD%E6%AD%A3%E5%BA%97_%E8%AC%9D%E5%AE%8F%E5%9F%BA%E8%80%B3%E9%BC%BB%E5%96%89%E7%A7%91%E8%A8%BA%E6%89%80_%E4%BA%9E%E5%A4%AA%E9%9B%BB%E4%BF%A1%E5%8F%B0%E5%8C%97%E5%A3%AB%E6%9E%97%E7%9B%B4%E7%87%9F%E5%BA%97_20080511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:85%E5%BA%A6C%E5%A3%AB%E6%9E%97%E4%B8%AD%E6%AD%A3%E5%BA%97_%E8%AC%9D%E5%AE%8F%E5%9F%BA%E8%80%B3%E9%BC%BB%E5%96%89%E7%A7%91%E8%A8%BA%E6%89%80_%E4%BA%9E%E5%A4%AA%E9%9B%BB%E4%BF%A1%E5%8F%B0%E5%8C%97%E5%A3%AB%E6%9E%97%E7%9B%B4%E7%87%9F%E5%BA%97_20080511.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 0
  },
  {
-  "title": "File:Asia Pacific Telecom Taipei Nangang payment seal 20120831.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg/330px-Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1000,
-  "h": 1000,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg",
-  "date": "2012-08-31 07:45",
-  "i": 1
- },
- {
-  "title": "File:Asia Pacific Telecom landline tag.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Asia_Pacific_Telecom_landline_tag.jpg/330px-Asia_Pacific_Telecom_landline_tag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 2048,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Asia_Pacific_Telecom_landline_tag.jpg",
-  "date": "2010-12-04 09:23",
-  "i": 2
- },
- {
-  "title": "File:Asia Pacific Broadband Wireless Communications tag 20150811.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Asia_Pacific_Broadband_Wireless_Communications_tag_20150811.jpg/330px-Asia_Pacific_Broadband_Wireless_Communications_tag_20150811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2200,
-  "h": 1650,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Asia_Pacific_Broadband_Wireless_Communications_tag_20150811.jpg",
-  "date": "2015-08-11 10:44",
-  "i": 3
- },
- {
   "title": "File:Aptg telecom co.ltd.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Aptg_telecom_co.ltd.jpg/330px-Aptg_telecom_co.ltd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Aptg_telecom_co.ltd.jpg/960px-Aptg_telecom_co.ltd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4128,
   "h": 2322,
-  "mime": "image/jpeg",
   "artist": "Kevinhenry",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Aptg_telecom_co.ltd.jpg",
-  "date": "Taken on 20 July 201",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:APT AXH-2095 in Keelung 20190928.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/APT_AXH-2095_in_Keelung_20190928.jpg/960px-APT_AXH-2095_in_Keelung_20190928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_AXH-2095_in_Keelung_20190928.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.922,
+    0.004,
+    1.0,
+    0.035,
+    "ontinenta",
+    0.45,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:APT Changhua Jhongjheng Store 20210425.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/APT_Changhua_Jhongjheng_Store_20210425.jpg/960px-APT_Changhua_Jhongjheng_Store_20210425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_Changhua_Jhongjheng_Store_20210425.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.149,
+    0.0,
+    0.207,
+    0.023,
+    "=]",
+    0.3,
+    0
+   ],
+   [
+    0.301,
+    0.061,
+    0.479,
+    0.241,
+    "C",
+    0.45,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:APT Taipei Shilin Flagship Store 20130928.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/APT_Taipei_Shilin_Flagship_Store_20130928.jpg/960px-APT_Taipei_Shilin_Flagship_Store_20130928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2216,
+  "h": 1662,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_Taipei_Shilin_Flagship_Store_20130928.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.528,
+    0.281,
+    0.575,
+    0.333,
+    "GAL",
+    0.32,
+    0
+   ],
+   [
+    0.382,
+    0.669,
+    0.401,
+    0.709,
+    "三",
+    0.69,
+    0
+   ],
+   [
+    0.551,
+    0.159,
+    0.674,
+    0.272,
+    "國際電話",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 4
  },
  {
-  "title": "File:APT booth, Taipei IT Month 20171209.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/APT_booth%2C_Taipei_IT_Month_20171209.jpg/330px-APT_booth%2C_Taipei_IT_Month_20171209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "mime": "image/jpeg",
+  "title": "File:APT Taipei Syntrend Store 20160830.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/APT_Taipei_Syntrend_Store_20160830.jpg/960px-APT_Taipei_Syntrend_Store_20160830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2112,
+  "h": 1408,
+  "artist": "Wpcpey",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_Taipei_Syntrend_Store_20160830.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.306,
+    0.383,
+    0.497,
+    0.44,
+    "Gt SUPERCHARGER",
+    0.69,
+    0
+   ],
+   [
+    0.757,
+    0.594,
+    0.79,
+    0.623,
+    "399",
+    0.93,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 5
+ },
+ {
+  "title": "File:APT Taipei Syntrend Store 20190112.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/APT_Taipei_Syntrend_Store_20190112.jpg/960px-APT_Taipei_Syntrend_Store_20190112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 2400,
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:APT_booth,_Taipei_IT_Month_20171209.jpg",
-  "date": "2017-12-09 16:37:51",
-  "i": 5
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_Taipei_Syntrend_Store_20190112.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.307,
+    0.157,
+    0.382,
+    0.231,
+    "Life",
+    0.68,
+    0
+   ],
+   [
+    0.215,
+    0.169,
+    0.321,
+    0.291,
+    "C",
+    0.96,
+    0
+   ],
+   [
+    0.793,
+    0.598,
+    0.851,
+    0.635,
+    "iHhones",
+    0.32,
+    0
+   ],
+   [
+    0.893,
+    0.691,
+    0.962,
+    0.717,
+    "HTDRAHT",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:Fuxing Road Section 1 in South District, Taichung 20140409.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fuxing_Road_Section_1_in_South_District%2C_Taichung_20140409.jpg/960px-Fuxing_Road_Section_1_in_South_District%2C_Taichung_20140409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fuxing_Road_Section_1_in_South_District,_Taichung_20140409.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:Taipei Guangfu Service Center, Ambit Corporation 20150912.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Taipei_Guangfu_Service_Center%2C_Ambit_Corporation_20150912.jpg/960px-Taipei_Guangfu_Service_Center%2C_Ambit_Corporation_20150912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Guangfu_Service_Center,_Ambit_Corporation_20150912.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.907,
+    0.543,
+    0.943,
+    0.576,
+    "86",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:亞太國際棒球訓練中心少棒主球場.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg/960px-%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "阿文",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]

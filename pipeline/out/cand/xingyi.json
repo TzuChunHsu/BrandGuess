@@ -1,74 +1,476 @@
 [
  {
-  "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 08.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_08.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_08.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 900,
-  "h": 753,
-  "mime": "image/png",
-  "artist": "The Chong Xing Yi (崇興義) Bank.",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_08.png",
-  "date": "Republic of China 14",
+  "title": "File:臺北市立聯合醫院仁愛院區側門外 杏一醫療用品臺北仁愛店 大安水果禮品 20081101.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E8%81%AF%E5%90%88%E9%86%AB%E9%99%A2%E4%BB%81%E6%84%9B%E9%99%A2%E5%8D%80%E5%81%B4%E9%96%80%E5%A4%96_%E6%9D%8F%E4%B8%80%E9%86%AB%E7%99%82%E7%94%A8%E5%93%81%E8%87%BA%E5%8C%97%E4%BB%81%E6%84%9B%E5%BA%97_%E5%A4%A7%E5%AE%89%E6%B0%B4%E6%9E%9C%E7%A6%AE%E5%93%81_20081101.jpg/960px-%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E8%81%AF%E5%90%88%E9%86%AB%E9%99%A2%E4%BB%81%E6%84%9B%E9%99%A2%E5%8D%80%E5%81%B4%E9%96%80%E5%A4%96_%E6%9D%8F%E4%B8%80%E9%86%AB%E7%99%82%E7%94%A8%E5%93%81%E8%87%BA%E5%8C%97%E4%BB%81%E6%84%9B%E5%BA%97_%E5%A4%A7%E5%AE%89%E6%B0%B4%E6%9E%9C%E7%A6%AE%E5%93%81_20081101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E8%81%AF%E5%90%88%E9%86%AB%E9%99%A2%E4%BB%81%E6%84%9B%E9%99%A2%E5%8D%80%E5%81%B4%E9%96%80%E5%A4%96_%E6%9D%8F%E4%B8%80%E9%86%AB%E7%99%82%E7%94%A8%E5%93%81%E8%87%BA%E5%8C%97%E4%BB%81%E6%84%9B%E5%BA%97_%E5%A4%A7%E5%AE%89%E6%B0%B4%E6%9E%9C%E7%A6%AE%E5%93%81_20081101.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.554,
+    0.309,
+    0.574,
+    0.354,
+    "圍",
+    0.49,
+    0
+   ],
+   [
+    0.396,
+    0.498,
+    0.517,
+    0.552,
+    "杏-醫療用品",
+    0.32,
+    0.83
+   ],
+   [
+    0.203,
+    0.778,
+    0.244,
+    0.822,
+    "側門",
+    0.34,
+    0
+   ]
+  ],
+  "mh": 0.054,
+  "score": 18.400000000000006,
   "i": 0
  },
  {
   "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 04.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_04.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a3/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "w": 900,
   "h": 852,
-  "mime": "image/png",
   "artist": "The Chong Xing Yi (崇興義) Bank.",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_04.png",
-  "date": "Republic of China 14",
+  "pre": 4,
+  "ocr": [
+   [
+    0.356,
+    0.035,
+    0.629,
+    0.13,
+    "鎮 兜 拐",
+    0.58,
+    0
+   ],
+   [
+    0.335,
+    0.142,
+    0.639,
+    0.261,
+    "義興崇",
+    0.26,
+    0
+   ],
+   [
+    0.322,
+    0.695,
+    0.367,
+    0.757,
+    "月",
+    1.0,
+    0
+   ],
+   [
+    0.608,
+    0.821,
+    0.686,
+    0.891,
+    "號",
+    0.8,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 1
  },
  {
-  "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 03.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_03.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 881,
-  "h": 900,
-  "mime": "image/png",
+  "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 05.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_05.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 900,
+  "h": 868,
   "artist": "The Chong Xing Yi (崇興義) Bank.",
   "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_03.png",
-  "date": "Republic of China 14",
+  "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_05.png",
+  "pre": 4,
+  "ocr": [
+   [
+    0.321,
+    0.189,
+    0.371,
+    0.255,
+    "月",
+    1.0,
+    0
+   ],
+   [
+    0.612,
+    0.316,
+    0.682,
+    0.379,
+    "號",
+    0.41,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 2
  },
  {
   "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 06.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_06.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_06.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_06.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "w": 900,
   "h": 873,
-  "mime": "image/png",
   "artist": "The Chong Xing Yi (崇興義) Bank.",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_06.png",
-  "date": "Republic of China 14",
+  "pre": 4,
+  "ocr": [
+   [
+    0.283,
+    0.381,
+    0.724,
+    0.554,
+    "看細神留",
+    0.78,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 05.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_05.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_05.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 900,
-  "h": 868,
-  "mime": "image/png",
-  "artist": "The Chong Xing Yi (崇興義) Bank.",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_05.png",
-  "date": "Republic of China 14",
-  "i": 4
- },
- {
   "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 07.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_07.png/330px-100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_07.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_07.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "w": 900,
   "h": 779,
-  "mime": "image/png",
   "artist": "The Chong Xing Yi (崇興義) Bank.",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_07.png",
-  "date": "Republic of China 14",
+  "pre": 4,
+  "ocr": [
+   [
+    0.354,
+    0.291,
+    0.612,
+    0.637,
+    "壹",
+    0.46,
+    0
+   ],
+   [
+    0.729,
+    0.268,
+    0.788,
+    0.547,
+    "*",
+    0.54,
+    0
+   ],
+   [
+    0.739,
+    0.594,
+    0.783,
+    0.674,
+    "管",
+    1.0,
+    0
+   ],
+   [
+    0.71,
+    0.913,
+    0.762,
+    0.981,
+    "興",
+    0.74,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ },
+ {
+  "title": "File:100 Copper coins - Chong Xing Yi (崇興義) - Republic 14 (1925) Stcollection 08.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/100_Copper_coins_-_Chong_Xing_Yi_%28%E5%B4%87%E8%88%88%E7%BE%A9%29_-_Republic_14_%281925%29_Stcollection_08.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 900,
+  "h": 753,
+  "artist": "The Chong Xing Yi (崇興義) Bank.",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:100_Copper_coins_-_Chong_Xing_Yi_(%E5%B4%87%E8%88%88%E7%BE%A9)_-_Republic_14_(1925)_Stcollection_08.png",
+  "pre": 4,
+  "ocr": [
+   [
+    0.182,
+    0.0,
+    0.232,
+    0.078,
+    "不",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:SZ 深圳 Shenzhen 光明新區 Guangming District N 次方公園商場 N Square Park Shopping Mall shop 中影星奕電影城 Zhongying Xing Yi Cinemas City November 2025 R12S 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_01.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "OPSQ MMSYEEO HAO 528",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_01.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.526,
+    0.469,
+    0.865,
+    0.546,
+    "售莢區 Salesamaa",
+    0.26,
+    0
+   ],
+   [
+    0.033,
+    0.53,
+    0.161,
+    0.585,
+    "力取票區",
+    0.86,
+    0
+   ],
+   [
+    0.031,
+    0.57,
+    0.183,
+    0.615,
+    "SRVICETICKET",
+    0.28,
+    0
+   ],
+   [
+    0.776,
+    0.931,
+    0.938,
+    0.965,
+    "2025.11.13 15",
+    0.46,
+    0
+   ],
+   [
+    0.85,
+    0.335,
+    1.008,
+    0.485,
+    "CINEMA",
+    0.81,
+    0
+   ],
+   [
+    0.116,
+    0.692,
+    0.169,
+    0.723,
+    "\"",
+    0.58,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:SZ 深圳 Shenzhen 光明新區 Guangming District N 次方公園商場 N Square Park Shopping Mall shop 中影星奕電影城 Zhongying Xing Yi Cinemas City November 2025 R12S 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_02.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "OPSQ MMSYEEO HAO 528",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_02.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.776,
+    0.931,
+    0.971,
+    0.965,
+    "2025.11.13_15;59",
+    0.49,
+    0
+   ],
+   [
+    0.781,
+    0.226,
+    0.937,
+    0.33,
+    "助取票區",
+    0.88,
+    0
+   ],
+   [
+    0.742,
+    0.28,
+    0.965,
+    0.368,
+    " SELFSERICETICKF",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:SZ 深圳 Shenzhen 光明新區 Guangming District N 次方公園商場 N Square Park Shopping Mall shop 中影星奕電影城 Zhongying Xing Yi Cinemas City November 2025 R12S 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_03.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "OPSQ MMSYEEO HAO 528",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Shopping_Mall_shop_%E4%B8%AD%E5%BD%B1%E6%98%9F%E5%A5%95%E9%9B%BB%E5%BD%B1%E5%9F%8E_Zhongying_Xing_Yi_Cinemas_City_November_2025_R12S_03.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.293,
+    0.028,
+    0.965,
+    0.187,
+    "售賣區 Sales area",
+    0.59,
+    0
+   ],
+   [
+    0.776,
+    0.931,
+    0.971,
+    0.965,
+    "2025.11.13 15:59",
+    0.65,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:SZ 深圳 Shenzhen 光明新區 Guangming District N 次方公園商場 N Square Park mall void n hanging banners cinemas April 2026 N13P 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_mall_void_n_hanging_banners_cinemas_April_2026_N13P_01.jpg/960px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_mall_void_n_hanging_banners_cinemas_April_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3060,
+  "h": 4080,
+  "artist": "Hdawh dOWNG LUNGO",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_District_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_mall_void_n_hanging_banners_cinemas_April_2026_N13P_01.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.383,
+    0.227,
+    0.447,
+    0.256,
+    "期玩",
+    0.43,
+    0
+   ],
+   [
+    0.389,
+    0.25,
+    0.453,
+    0.279,
+    "肚地",
+    0.93,
+    0
+   ],
+   [
+    0.185,
+    0.364,
+    0.243,
+    0.411,
+    "星",
+    0.97,
+    0
+   ],
+   [
+    0.193,
+    0.409,
+    0.254,
+    0.459,
+    "奕",
+    0.82,
+    0
+   ],
+   [
+    0.215,
+    0.493,
+    0.274,
+    0.539,
+    "際",
+    0.92,
+    0
+   ],
+   [
+    0.224,
+    0.532,
+    0.282,
+    0.574,
+    "影",
+    1.0,
+    0
+   ],
+   [
+    0.232,
+    0.566,
+    0.29,
+    0.609,
+    "城",
+    1.0,
+    0
+   ],
+   [
+    0.039,
+    0.948,
+    0.333,
+    0.973,
+    "REDMI NOTE 13 PRO",
+    0.3,
+    0
+   ],
+   [
+    0.7,
+    0.948,
+    0.869,
+    0.973,
+    "2026.04.09",
+    1.0,
+    0
+   ],
+   [
+    0.881,
+    0.948,
+    0.961,
+    0.973,
+    "13:57",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]

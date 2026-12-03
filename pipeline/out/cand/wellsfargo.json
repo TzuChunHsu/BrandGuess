@@ -1,74 +1,386 @@
 [
  {
-  "title": "File:Wells Fargo & Company building, North San Juan, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Wells_Fargo_%26_Company_building%2C_North_San_Juan%2C_California.jpg/330px-Wells_Fargo_%26_Company_building%2C_North_San_Juan%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3936,
-  "h": 2770,
-  "mime": "image/jpeg",
-  "artist": "Cullen328",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_%26_Company_building,_North_San_Juan,_California.jpg",
-  "date": "16 August 2026 (acco",
+  "title": "File:Wells Fargo ATM - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wells_Fargo_ATM_-_panoramio.jpg/960px-Wells_Fargo_ATM_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2432,
+  "h": 1366,
+  "artist": "Gabriel Vanslette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_ATM_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.05,
+    0.02,
+    0.932,
+    0.53,
+    "WELLS",
+    1.0,
+    1.0
+   ],
+   [
+    0.051,
+    0.369,
+    0.935,
+    0.829,
+    "FARGO",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.51,
+  "score": 65.0,
   "i": 0
  },
  {
-  "title": "File:Wells Fargo ATM Riverbank, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wells_Fargo_ATM_Riverbank%2C_California.jpg/330px-Wells_Fargo_ATM_Riverbank%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3279,
-  "h": 2945,
-  "mime": "image/jpeg",
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_ATM_Riverbank,_California.jpg",
-  "date": "2025-10-26 18:33:20",
+  "title": "File:Wells Fargo Vons Redondo Beach CA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Wells_Fargo_Vons_Redondo_Beach_CA.jpg/960px-Wells_Fargo_Vons_Redondo_Beach_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 2268,
+  "artist": "Tkefan29",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Vons_Redondo_Beach_CA.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.768,
+    0.279,
+    0.975,
+    0.41,
+    "JARGO",
+    0.21,
+    0
+   ],
+   [
+    0.245,
+    0.04,
+    0.416,
+    0.236,
+    "'BARGO",
+    0.51,
+    0
+   ],
+   [
+    0.148,
+    0.134,
+    0.281,
+    0.288,
+    "WELLS]",
+    0.34,
+    1.0
+   ]
+  ],
+  "mh": 0.154,
+  "score": 29.4,
   "i": 1
  },
  {
-  "title": "File:Timbuctoo, California – Stewart Brothers Store - Wells Fargo Office.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Timbuctoo%2C_California_%E2%80%93_Stewart_Brothers_Store_-_Wells_Fargo_Office.jpg/330px-Timbuctoo%2C_California_%E2%80%93_Stewart_Brothers_Store_-_Wells_Fargo_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6000,
-  "h": 4000,
-  "mime": "image/jpeg",
-  "artist": "Frank Schulenburg",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Timbuctoo,_California_%E2%80%93_Stewart_Brothers_Store_-_Wells_Fargo_Office.jpg",
-  "date": "2021-01-03 12:53:54",
+  "title": "File:Wells Fargo - Maplewood, MN - panoramio (1).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Wells_Fargo_-_Maplewood%2C_MN_-_panoramio_%281%29.jpg/960px-Wells_Fargo_-_Maplewood%2C_MN_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3156,
+  "h": 2253,
+  "artist": "Gabriel Vanslette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_-_Maplewood,_MN_-_panoramio_(1).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.218,
+    0.165,
+    0.489,
+    0.298,
+    "WELLS",
+    1.0,
+    1.0
+   ],
+   [
+    0.224,
+    0.274,
+    0.485,
+    0.391,
+    "FARGO",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.133,
+  "score": 27.299999999999997,
   "i": 2
  },
  {
-  "title": "File:Sassafrass General Store and Post Office since 1729.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sassafrass_General_Store_and_Post_Office_since_1729.jpg/330px-Sassafrass_General_Store_and_Post_Office_since_1729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5184,
-  "h": 3456,
-  "mime": "image/jpeg",
-  "artist": "Djembayz",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Sassafrass_General_Store_and_Post_Office_since_1729.jpg",
-  "date": "2014-04-26",
+  "title": "File:Wells Fargo - Maplewood, MN - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wells_Fargo_-_Maplewood%2C_MN_-_panoramio.jpg/960px-Wells_Fargo_-_Maplewood%2C_MN_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 2322,
+  "artist": "Gabriel Vanslette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_-_Maplewood,_MN_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.288,
+    0.319,
+    0.488,
+    0.422,
+    "WELLS",
+    0.93,
+    1.0
+   ],
+   [
+    0.288,
+    0.405,
+    0.486,
+    0.528,
+    "FARGO",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.123,
+  "score": 26.3,
   "i": 3
  },
  {
-  "title": "File:Raytheon Hawker 800XP, Wells Fargo Bank Northwest (WFBN) JP7603946.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Raytheon_Hawker_800XP%2C_Wells_Fargo_Bank_Northwest_%28WFBN%29_JP7603946.jpg/330px-Raytheon_Hawker_800XP%2C_Wells_Fargo_Bank_Northwest_%28WFBN%29_JP7603946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1200,
-  "h": 800,
-  "mime": "image/jpeg",
-  "artist": "Aktug Ates",
-  "license": "GFDL 1.2",
-  "desc": "https://commons.wikimedia.org/wiki/File:Raytheon_Hawker_800XP,_Wells_Fargo_Bank_Northwest_(WFBN)_JP7603946.jpg",
-  "date": "26 April 2013",
+  "title": "File:Wells Fargo Bank at Sunset - Los Angeles - California (52943228128).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Wells_Fargo_Bank_at_Sunset_-_Los_Angeles_-_California_%2852943228128%29.jpg/960px-Wells_Fargo_Bank_at_Sunset_-_Los_Angeles_-_California_%2852943228128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4550,
+  "h": 3092,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Bank_at_Sunset_-_Los_Angeles_-_California_(52943228128).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.448,
+    0.431,
+    0.629,
+    0.55,
+    "WELLS",
+    1.0,
+    1.0
+   ],
+   [
+    0.45,
+    0.507,
+    0.624,
+    0.622,
+    "FARGO",
+    0.65,
+    1.0
+   ]
+  ],
+  "mh": 0.119,
+  "score": 25.900000000000006,
   "i": 4
  },
  {
-  "title": "File:Dassault Falcon 900EX, Wells Fargo Bank Northwest (WFBN) JP7434659.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Dassault_Falcon_900EX%2C_Wells_Fargo_Bank_Northwest_%28WFBN%29_JP7434659.jpg/330px-Dassault_Falcon_900EX%2C_Wells_Fargo_Bank_Northwest_%28WFBN%29_JP7434659.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1024,
-  "h": 734,
-  "mime": "image/jpeg",
-  "artist": "André Du-pont (Mexico Air Spotters)",
-  "license": "GFDL 1.2",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_900EX,_Wells_Fargo_Bank_Northwest_(WFBN)_JP7434659.jpg",
-  "date": "20 May 2012",
+  "title": "File:Wells Fargo Bank in Cheyenne Wyoming (54000011678).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Wells_Fargo_Bank_in_Cheyenne_Wyoming_%2854000011678%29.jpg/960px-Wells_Fargo_Bank_in_Cheyenne_Wyoming_%2854000011678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 9504,
+  "h": 6336,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Bank_in_Cheyenne_Wyoming_(54000011678).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.152,
+    0.41,
+    0.261,
+    0.502,
+    "WELLS |",
+    0.88,
+    1.0
+   ],
+   [
+    0.319,
+    0.415,
+    0.44,
+    0.512,
+    "WELLS",
+    1.0,
+    1.0
+   ],
+   [
+    0.155,
+    0.464,
+    0.255,
+    0.54,
+    "{FARGO",
+    0.39,
+    1.0
+   ],
+   [
+    0.321,
+    0.461,
+    0.439,
+    0.558,
+    "FARGO",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.097,
+  "score": 23.700000000000003,
   "i": 5
+ },
+ {
+  "title": "File:Wells Fargo ATM Machine, Colorado Springs (54556930636).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Wells_Fargo_ATM_Machine%2C_Colorado_Springs_%2854556930636%29.jpg/960px-Wells_Fargo_ATM_Machine%2C_Colorado_Springs_%2854556930636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2998,
+  "h": 1988,
+  "artist": "Lumen Wilde",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_ATM_Machine,_Colorado_Springs_(54556930636).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.969,
+    0.238,
+    1.0,
+    0.293,
+    "DO",
+    0.84,
+    0
+   ],
+   [
+    0.525,
+    0.272,
+    0.664,
+    0.322,
+    "WELIS FARGO",
+    0.85,
+    0.9
+   ],
+   [
+    0.596,
+    0.462,
+    0.626,
+    0.504,
+    "00",
+    0.57,
+    0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 19.0,
+  "i": 6
+ },
+ {
+  "title": "File:Wells Fargo ATM Riverbank, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wells_Fargo_ATM_Riverbank%2C_California.jpg/960px-Wells_Fargo_ATM_Riverbank%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3279,
+  "h": 2945,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_ATM_Riverbank,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.244,
+    0.409,
+    0.35,
+    0.446,
+    "WELLS",
+    0.52,
+    1.0
+   ],
+   [
+    0.572,
+    0.409,
+    0.675,
+    0.449,
+    "WELLS",
+    0.6,
+    1.0
+   ],
+   [
+    0.247,
+    0.437,
+    0.347,
+    0.477,
+    "FARGO",
+    1.0,
+    1.0
+   ],
+   [
+    0.575,
+    0.44,
+    0.675,
+    0.477,
+    "FARGO",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.04,
+  "score": 18.000000000000004,
+  "i": 7
+ },
+ {
+  "title": "File:Wells Fargo Building Built 2010.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Wells_Fargo_Building_Built_2010.jpg/960px-Wells_Fargo_Building_Built_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2907,
+  "h": 3876,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Building_Built_2010.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.422,
+    0.106,
+    0.56,
+    0.137,
+    "WELES FARGO",
+    0.91,
+    0.9
+   ]
+  ],
+  "mh": 0.031,
+  "score": 17.1,
+  "i": 8
+ },
+ {
+  "title": "File:Wells Fargo & Company building, North San Juan, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Wells_Fargo_%26_Company_building%2C_North_San_Juan%2C_California.jpg/960px-Wells_Fargo_%26_Company_building%2C_North_San_Juan%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3936,
+  "h": 2770,
+  "artist": "Cullen328",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_%26_Company_building,_North_San_Juan,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.097,
+    0.529,
+    0.172,
+    0.576,
+    "MAMAyS",
+    0.32,
+    0
+   ],
+   [
+    0.206,
+    0.521,
+    0.275,
+    0.572,
+    "PIZZA",
+    0.99,
+    0
+   ],
+   [
+    0.207,
+    0.399,
+    0.312,
+    0.469,
+    "PIZZA",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

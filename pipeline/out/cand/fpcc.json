@@ -1,74 +1,437 @@
 [
  {
-  "title": "File:Formosa Plastics Transport 983-Q6 and W4-51 on Shijian Road 20150320.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Formosa_Plastics_Transport_983-Q6_and_W4-51_on_Shijian_Road_20150320.jpg/330px-Formosa_Plastics_Transport_983-Q6_and_W4-51_on_Shijian_Road_20150320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1200,
-  "h": 675,
-  "mime": "image/jpeg",
+  "title": "File:Formosa Oil Xizhi Costco Station 20181201.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Formosa_Oil_Xizhi_Costco_Station_20181201.jpg/960px-Formosa_Oil_Xizhi_Costco_Station_20181201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 2592,
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Plastics_Transport_983-Q6_and_W4-51_on_Shijian_Road_20150320.jpg",
-  "date": "2015-03-20 07:57:24",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Xizhi_Costco_Station_20181201.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.083,
+    0.208,
+    0.176,
+    0.274,
+    "Fowosi",
+    0.58,
+    0
+   ],
+   [
+    0.474,
+    0.198,
+    0.653,
+    0.35,
+    "台塑石油",
+    0.8,
+    1.0
+   ],
+   [
+    0.138,
+    0.25,
+    0.276,
+    0.439,
+    "TFoulos4(",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.152,
+  "score": 28.199999999999996,
   "i": 0
  },
  {
-  "title": "File:Formosa Petrochemical 38-BY.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Formosa_Petrochemical_38-BY.jpg/330px-Formosa_Petrochemical_38-BY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1920,
-  "h": 1080,
-  "mime": "image/jpeg",
+  "title": "File:Formosa Oil Banqiao Wenhua Road Station 20171028.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Formosa_Oil_Banqiao_Wenhua_Road_Station_20171028.jpg/960px-Formosa_Oil_Banqiao_Wenhua_Road_Station_20171028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 2400,
   "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_38-BY.jpg",
-  "date": "2012-06-16 12:35",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Banqiao_Wenhua_Road_Station_20171028.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.672,
+    0.257,
+    0.788,
+    0.361,
+    "塑石油",
+    0.93,
+    0
+   ],
+   [
+    0.067,
+    0.633,
+    0.125,
+    0.648,
+    "1",
+    0.36,
+    0
+   ],
+   [
+    0.288,
+    0.246,
+    0.458,
+    0.36,
+    "台塑石油",
+    0.97,
+    1.0
+   ],
+   [
+    0.578,
+    0.387,
+    0.757,
+    0.518,
+    "台塑石油",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.131,
+  "score": 26.1,
   "i": 1
  },
  {
-  "title": "File:Formosa Petrochemical fuel drum 20170813.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Formosa_Petrochemical_fuel_drum_20170813.jpg/330px-Formosa_Petrochemical_fuel_drum_20170813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1800,
-  "h": 2400,
-  "mime": "image/jpeg",
+  "title": "File:Formosa Oil Taian Southbound Station 20170819.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Formosa_Oil_Taian_Southbound_Station_20170819.jpg/960px-Formosa_Oil_Taian_Southbound_Station_20170819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 2592,
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_fuel_drum_20170813.jpg",
-  "date": "2017-08-13 09:56:22",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Taian_Southbound_Station_20170819.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.585,
+    0.16,
+    0.744,
+    0.272,
+    "台塑石油",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.112,
+  "score": 24.200000000000003,
   "i": 2
  },
  {
-  "title": "File:Formosa Petrochemical sample tag 20130720.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Formosa_Petrochemical_sample_tag_20130720.jpg/330px-Formosa_Petrochemical_sample_tag_20130720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1920,
-  "h": 1440,
-  "mime": "image/jpeg",
+  "title": "File:Sanmin West Road Station, Sure Petrol Station 20230611.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sanmin_West_Road_Station%2C_Sure_Petrol_Station_20230611.jpg/960px-Sanmin_West_Road_Station%2C_Sure_Petrol_Station_20230611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2250,
   "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_sample_tag_20130720.jpg",
-  "date": "2013-07-20",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sanmin_West_Road_Station,_Sure_Petrol_Station_20230611.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.344,
+    0.509,
+    0.453,
+    0.583,
+    "加油站",
+    0.95,
+    1.0
+   ],
+   [
+    0.592,
+    0.528,
+    0.731,
+    0.607,
+    "@_加油站",
+    0.68,
+    1.0
+   ],
+   [
+    0.069,
+    0.287,
+    0.172,
+    0.36,
+    "FOaosA",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.079,
+  "score": 20.899999999999995,
   "i": 3
  },
  {
-  "title": "File:Formosa Petrochemical FK-R1.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Formosa_Petrochemical_FK-R1.jpg/330px-Formosa_Petrochemical_FK-R1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1440,
-  "h": 1080,
-  "mime": "image/jpeg",
+  "title": "File:Formosa Oil Mingde Station 20181201.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Formosa_Oil_Mingde_Station_20181201.jpg/960px-Formosa_Oil_Mingde_Station_20181201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
   "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_FK-R1.jpg",
-  "date": "2010-12-27 13:07",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Mingde_Station_20181201.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.407,
+    0.408,
+    0.516,
+    0.483,
+    "台塑石油",
+    0.53,
+    1.0
+   ],
+   [
+    0.596,
+    0.411,
+    0.747,
+    0.502,
+    "FoaosA",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 20.5,
   "i": 4
  },
  {
-  "title": "File:Formosa Petrochemical W3-53 end.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Formosa_Petrochemical_W3-53_end.jpg/330px-Formosa_Petrochemical_W3-53_end.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1440,
-  "h": 1080,
-  "mime": "image/jpeg",
+  "title": "File:Formosa Petrochemical sample tag 20130720.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Formosa_Petrochemical_sample_tag_20130720.jpg/960px-Formosa_Petrochemical_sample_tag_20130720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1440,
   "artist": "Solomon203",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_W3-53_end.jpg",
-  "date": "2011-07-05 09:27",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Petrochemical_sample_tag_20130720.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.211,
+    0.063,
+    0.322,
+    0.167,
+    "暠$",
+    0.3,
+    0
+   ],
+   [
+    0.301,
+    0.217,
+    0.449,
+    0.283,
+    "樣品標籤",
+    0.97,
+    0
+   ],
+   [
+    0.131,
+    0.3,
+    0.211,
+    0.352,
+    "客戶:",
+    0.99,
+    0
+   ],
+   [
+    0.131,
+    0.419,
+    0.447,
+    0.48,
+    "取樣日期:_2年1月0日",
+    0.45,
+    0
+   ],
+   [
+    0.547,
+    0.415,
+    0.672,
+    0.467,
+    "取樣會簽:",
+    0.89,
+    0
+   ],
+   [
+    0.131,
+    0.478,
+    0.256,
+    0.526,
+    "油品名稱:",
+    0.98,
+    0
+   ],
+   [
+    0.294,
+    0.481,
+    0.442,
+    0.53,
+    "98羔鉛汽油",
+    0.3,
+    0
+   ],
+   [
+    0.564,
+    0.485,
+    0.703,
+    0.541,
+    "油罐車司機",
+    0.96,
+    0
+   ],
+   [
+    0.722,
+    0.481,
+    0.831,
+    0.537,
+    "客戶人員",
+    0.99,
+    0
+   ],
+   [
+    0.294,
+    0.53,
+    0.439,
+    0.578,
+    "95無鉛汽油",
+    0.75,
+    0
+   ],
+   [
+    0.294,
+    0.574,
+    0.439,
+    0.622,
+    "92無鉛汽油",
+    0.97,
+    0
+   ],
+   [
+    0.261,
+    0.619,
+    0.411,
+    0.67,
+    "口環保柴油",
+    0.91,
+    0
+   ],
+   [
+    0.258,
+    0.667,
+    0.436,
+    0.715,
+    "口低硫燃料油",
+    0.99,
+    0
+   ],
+   [
+    0.128,
+    0.744,
+    0.256,
+    0.796,
+    "油樣編號:",
+    0.96,
+    0
+   ],
+   [
+    0.128,
+    0.811,
+    0.256,
+    0.863,
+    "油槽編號:",
+    0.91,
+    0
+   ],
+   [
+    0.126,
+    0.878,
+    0.282,
+    0.926,
+    "油鏟車縞號:",
+    0.34,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:Taiwan Taxi Corp TDD-3361 20170624.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Taiwan_Taxi_Corp_TDD-3361_20170624.jpg/960px-Taiwan_Taxi_Corp_TDD-3361_20170624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Taxi_Corp_TDD-3361_20170624.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.604,
+    0.083,
+    0.679,
+    0.113,
+    "55688",
+    0.8,
+    0
+   ],
+   [
+    0.336,
+    0.281,
+    0.465,
+    0.372,
+    "4435",
+    0.98,
+    0
+   ],
+   [
+    0.215,
+    0.722,
+    0.426,
+    0.883,
+    "省擱有力",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:Formosa gas station in Qingfeng Village in Chishang April 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Formosa_gas_station_in_Qingfeng_Village_in_Chishang_April_2026.jpg/960px-Formosa_gas_station_in_Qingfeng_Village_in_Chishang_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8256,
+  "h": 5504,
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formosa_gas_station_in_Qingfeng_Village_in_Chishang_April_2026.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:R0013541 台亞石油萬里站.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/R0013541_%E5%8F%B0%E4%BA%9E%E7%9F%B3%E6%B2%B9%E8%90%AC%E9%87%8C%E7%AB%99.jpg/960px-R0013541_%E5%8F%B0%E4%BA%9E%E7%9F%B3%E6%B2%B9%E8%90%AC%E9%87%8C%E7%AB%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5376,
+  "h": 2688,
+  "artist": "Irvin Chen",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:R0013541_%E5%8F%B0%E4%BA%9E%E7%9F%B3%E6%B2%B9%E8%90%AC%E9%87%8C%E7%AB%99.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:Rende Station, Formosa Petroleum Station 20130608.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rende_Station%2C_Formosa_Petroleum_Station_20130608.jpg/960px-Rende_Station%2C_Formosa_Petroleum_Station_20130608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2052,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rende_Station,_Formosa_Petroleum_Station_20130608.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]
