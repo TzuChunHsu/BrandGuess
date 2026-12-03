@@ -1,0 +1,46 @@
+{
+ "key": "tdbank-r1",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "File:MTA Flatbush South 76 - TD Bank.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MTA_Flatbush_South_76_-_TD_Bank.jpg",
+ "boxes": [
+  [
+   285,
+   288,
+   408,
+   388,
+   "TD",
+   0.78
+  ],
+  [
+   785,
+   438,
+   1041,
+   511,
+   "TDBank",
+   0.35
+  ],
+  [
+   571,
+   581,
+   621,
+   605,
+   "2195",
+   1.0
+  ],
+  [
+   470,
+   693,
+   513,
+   733,
+   "B#",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

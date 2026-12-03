@@ -1,0 +1,30 @@
+{
+ "key": "publix-r1",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:A typical Publix grocery store exterior seen in Farragut, Tennessee 03.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_typical_Publix_grocery_store_exterior_seen_in_Farragut,_Tennessee_03.jpg",
+ "boxes": [
+  [
+   440,
+   298,
+   1148,
+   545,
+   "Publix",
+   0.9
+  ],
+  [
+   453,
+   478,
+   1130,
+   593,
+   "Food & PHARMACY",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

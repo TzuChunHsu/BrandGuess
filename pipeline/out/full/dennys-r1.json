@@ -1,0 +1,30 @@
+{
+ "key": "dennys-r1",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:Denny's (4684870994).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "inazakira",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_(4684870994).jpg",
+ "boxes": [
+  [
+   881,
+   341,
+   1205,
+   455,
+   "Dennys",
+   1.0
+  ],
+  [
+   638,
+   618,
+   701,
+   651,
+   "255",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "traderjoes-r3",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe’s, Chico (2026)-L1000834.jpg",
+ "w": 1600,
+ "h": 1062,
+ "artist": "Frank Schulenburg",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%E2%80%99s,_Chico_(2026)-L1000834.jpg",
+ "boxes": [
+  [
+   493,
+   265,
+   1085,
+   405,
+   "ARADER JoEs",
+   0.32
+  ],
+  [
+   0,
+   416,
+   50,
+   463,
+   "Ge",
+   0.76
+  ],
+  [
+   66,
+   413,
+   143,
+   460,
+   "Jpow",
+   0.55
+  ],
+  [
+   175,
+   390,
+   286,
+   458,
+   "chila",
+   0.71
+  ],
+  [
+   1210,
+   626,
+   1253,
+   640,
+   "Suite",
+   0.32
+  ],
+  [
+   665,
+   681,
+   711,
+   705,
+   "EXIT",
+   0.68
+  ],
+  [
+   1498,
+   685,
+   1541,
+   711,
+   "8-9",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

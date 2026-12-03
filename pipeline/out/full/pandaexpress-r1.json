@@ -1,0 +1,102 @@
+{
+ "key": "pandaexpress-r1",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Panda Express Storefront (48128044623).jpg",
+ "w": 1600,
+ "h": 1000,
+ "artist": "Ajay Suresh from New York, NY, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_Storefront_(48128044623).jpg",
+ "boxes": [
+  [
+   3,
+   170,
+   140,
+   290,
+   "BBO",
+   0.75
+  ],
+  [
+   353,
+   140,
+   833,
+   266,
+   "PANDA",
+   0.69
+  ],
+  [
+   381,
+   271,
+   821,
+   331,
+   "E X P R E $ $",
+   0.42
+  ],
+  [
+   1441,
+   468,
+   1481,
+   491,
+   "AR",
+   0.8
+  ],
+  [
+   91,
+   531,
+   131,
+   555,
+   "0 f F",
+   0.61
+  ],
+  [
+   1368,
+   518,
+   1461,
+   585,
+   "2 #",
+   0.29
+  ],
+  [
+   58,
+   565,
+   135,
+   588,
+   "Margaritis",
+   0.51
+  ],
+  [
+   1058,
+   96,
+   1259,
+   278,
+   "GPRESS",
+   0.34
+  ],
+  [
+   974,
+   127,
+   1086,
+   222,
+   "ANDA",
+   0.42
+  ],
+  [
+   1084,
+   281,
+   1230,
+   415,
+   "Kitchen",
+   0.83
+  ],
+  [
+   955,
+   283,
+   1108,
+   416,
+   "Chinese",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

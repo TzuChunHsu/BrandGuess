@@ -1,0 +1,38 @@
+{
+ "key": "crackerbarrel-r2",
+ "id": "crackerbarrel",
+ "rg": "us",
+ "title": "File:Cracker Barrel in San Antonio, TX IMG 0498.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Billy Hathorn at English Wikipedia",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cracker_Barrel_in_San_Antonio,_TX_IMG_0498.JPG",
+ "boxes": [
+  [
+   721,
+   305,
+   885,
+   365,
+   "(Racker",
+   0.24
+  ],
+  [
+   718,
+   348,
+   898,
+   421,
+   "ARRe)",
+   0.62
+  ],
+  [
+   658,
+   425,
+   848,
+   458,
+   "Old Country Store",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

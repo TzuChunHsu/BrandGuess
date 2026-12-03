@@ -1,0 +1,38 @@
+{
+ "key": "marshalls-r1",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Encino, Los Angeles, CA, USA - panoramio (338).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Clotee Pridgen Alloc…",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Encino,_Los_Angeles,_CA,_USA_-_panoramio_(338).jpg",
+ "boxes": [
+  [
+   50,
+   656,
+   146,
+   700,
+   "Gayiota Av",
+   0.41
+  ],
+  [
+   648,
+   341,
+   1600,
+   711,
+   "Marshalls",
+   0.95
+  ],
+  [
+   718,
+   674,
+   851,
+   733,
+   "415945 /",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

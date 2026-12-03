@@ -1,0 +1,30 @@
+{
+ "key": "ross-r2",
+ "id": "ross",
+ "rg": "us",
+ "title": "File:Ross Dress for Less building in Albany, Oregon.jpg",
+ "w": 1600,
+ "h": 1202,
+ "artist": "Rick Obst",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less_building_in_Albany,_Oregon.jpg",
+ "boxes": [
+  [
+   628,
+   251,
+   978,
+   375,
+   "ross",
+   0.31
+  ],
+  [
+   276,
+   776,
+   405,
+   803,
+   "772",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

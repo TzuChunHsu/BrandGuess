@@ -1,0 +1,54 @@
+{
+ "key": "dicks-r2",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Metropolitan Woodhaven Shopping Center td (2022-01-04) 05 - Dick's Sporting Goods.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Metropolitan_Woodhaven_Shopping_Center_td_(2022-01-04)_05_-_Dick%27s_Sporting_Goods.jpg",
+ "boxes": [
+  [
+   623,
+   310,
+   1456,
+   560,
+   "DICK'S",
+   0.33
+  ],
+  [
+   623,
+   550,
+   1130,
+   630,
+   "SPORTING",
+   1.0
+  ],
+  [
+   1166,
+   553,
+   1486,
+   626,
+   "GOOps",
+   0.4
+  ],
+  [
+   1315,
+   691,
+   1441,
+   725,
+   "FIVe GuyS",
+   0.19
+  ],
+  [
+   1316,
+   723,
+   1470,
+   776,
+   "NOW OPEN",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

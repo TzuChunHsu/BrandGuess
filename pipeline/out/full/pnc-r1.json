@@ -1,0 +1,38 @@
+{
+ "key": "pnc-r1",
+ "id": "pnc",
+ "rg": "us",
+ "title": "File:PNC Bank Mariemont OH USA.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Ed! (talk) (Hall of Fame)",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Mariemont_OH_USA.JPG",
+ "boxes": [
+  [
+   216,
+   520,
+   460,
+   573,
+   "PNCBANK",
+   0.96
+  ],
+  [
+   535,
+   688,
+   601,
+   718,
+   "'6902",
+   0.31
+  ],
+  [
+   1200,
+   670,
+   1465,
+   751,
+   "PNCBANK",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

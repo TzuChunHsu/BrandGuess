@@ -1,0 +1,22 @@
+{
+ "key": "oldnavy-r2",
+ "id": "oldnavy",
+ "rg": "us",
+ "title": "File:Old Navy - panoramio.jpg",
+ "w": 1600,
+ "h": 934,
+ "artist": "Kirk Allen",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Old_Navy_-_panoramio.jpg",
+ "boxes": [
+  [
+   583,
+   406,
+   963,
+   496,
+   "OLD NAVY",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

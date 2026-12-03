@@ -1,0 +1,30 @@
+{
+ "key": "familydollar-r2",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "File:Family Dollar, Madison.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar,_Madison.JPG",
+ "boxes": [
+  [
+   423,
+   413,
+   666,
+   493,
+   "FAMILY",
+   1.0
+  ],
+  [
+   726,
+   413,
+   970,
+   493,
+   "DJLLAR",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

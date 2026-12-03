@@ -1,0 +1,22 @@
+{
+ "key": "tjmaxx-r2",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:TJMaxx (Westerly, Rhode Island) (51483899461).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TJMaxx_(Westerly,_Rhode_Island)_(51483899461).jpg",
+ "boxes": [
+  [
+   576,
+   540,
+   1066,
+   690,
+   "tMox",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}
