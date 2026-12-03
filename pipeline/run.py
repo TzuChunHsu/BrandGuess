@@ -4,6 +4,8 @@ phase "candidates": search Commons for each brand's storefront photos, save meta
                     contact sheets (numbered thumbnails) so a person can pick the good ones.
 phase "select":     download the picked photos at 960px, run OCR (EasyOCR) to find text boxes,
                     and draw review composites with the text painted over in the sign's colour.
+                    A pick with "src": "file" reads a photo already in this branch (pipeline/user*/)
+                    instead of downloading it.
 Results go to pipeline/out/ and are committed back to this branch.
 """
 import io, json, os, re, sys, time, unicodedata
@@ -463,7 +465,23 @@ def select():
     MAXW = REQ.get('maxw', 1600)
 
     def fetch(p):
-        """回傳 (圖, 作者, 授權, 來源頁)。Commons 拿 1920 寬的縮圖，Openverse 拿原圖"""
+        """回傳 (圖, 作者, 授權, 來源頁)。Commons 拿 1920 寬的縮圖，Openverse 拿原圖，file 讀分支裡的檔案"""
+        if p.get('src') == 'file':
+            from PIL import ImageOps
+            try:
+                im = Image.open(p['path'])
+                im.load()
+            except Exception:
+                import subprocess
+                subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', p['path'], '/tmp/conv.png'], check=True)
+                im = Image.open('/tmp/conv.png')
+            im = ImageOps.exif_transpose(im)
+            if im.mode in ('RGBA', 'LA', 'P'):
+                im = im.convert('RGBA')
+                bg = Image.new('RGB', im.size, '#FFFFFF')
+                bg.paste(im, mask=im.split()[-1])
+                im = bg
+            return im.convert('RGB'), p.get('artist', ''), p.get('license', ''), p.get('desc', '')
         if p.get('src') == 'ov':
             raw = get(p['url'])
             return (Image.open(io.BytesIO(raw)).convert('RGB') if raw else None), p.get('artist', ''), p.get('license', ''), p.get('desc', '')
@@ -487,7 +505,7 @@ def select():
         except Exception as e:
             print('fetch fail', key, e); im = None
         if im is None:
-            print('MISSING', key, p['title'])
+            print('MISSING', key, p.get('title'))
             continue
         if im.width > MAXW:
             im = im.resize((MAXW, round(im.height * MAXW / im.width)), Image.LANCZOS)
@@ -506,7 +524,7 @@ def select():
                 boxes.append([int(min(xs)), int(min(ys)), int(max(xs)), int(max(ys)), text, round(float(conf), 2)])
         except Exception as e:
             print('ocr fail', key, e)
-        meta = {'key': key, 'id': p['id'], 'rg': p.get('rg'), 'title': p['title'], 'w': im.width, 'h': im.height,
+        meta = {'key': key, 'id': p['id'], 'rg': p.get('rg'), 'title': p.get('title', ''), 'w': im.width, 'h': im.height,
                 'artist': artist, 'license': lic, 'desc': desc, 'boxes': boxes, 'src': p.get('src', 'commons')}
         json.dump(meta, open(f"{OUT}/full/{key}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         done.append(meta)
