@@ -1,0 +1,54 @@
+{
+ "key": "imei-p6",
+ "id": "imei",
+ "rg": "tw",
+ "title": "File:I-Mei Foods Jingmei Store 20170624.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:I-Mei_Foods_Jingmei_Store_20170624.jpg",
+ "boxes": [
+  [
+   820,
+   193,
+   973,
+   246,
+   "瀚宇廣告",
+   0.92
+  ],
+  [
+   756,
+   235,
+   988,
+   305,
+   "2692-7373",
+   0.97
+  ],
+  [
+   515,
+   593,
+   1036,
+   715,
+   "蠱義美食品",
+   0.18
+  ],
+  [
+   115,
+   705,
+   188,
+   765,
+   "Hi",
+   0.33
+  ],
+  [
+   167,
+   680,
+   265,
+   755,
+   "ioods",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

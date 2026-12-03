@@ -1,0 +1,54 @@
+{
+ "key": "ubot-p2",
+ "id": "ubot",
+ "rg": "tw",
+ "title": "File:Taipei Branch, Union Bank of Taiwan 20161210.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Branch,_Union_Bank_of_Taiwan_20161210.jpg",
+ "boxes": [
+  [
+   655,
+   341,
+   1145,
+   481,
+   "聯邦銀行",
+   1.0
+  ],
+  [
+   1401,
+   365,
+   1468,
+   435,
+   "L",
+   0.38
+  ],
+  [
+   238,
+   448,
+   361,
+   475,
+   "UMION BANK",
+   0.64
+  ],
+  [
+   1388,
+   441,
+   1488,
+   465,
+   "UillOil BHiK",
+   0.15
+  ],
+  [
+   1338,
+   565,
+   1378,
+   591,
+   "105",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

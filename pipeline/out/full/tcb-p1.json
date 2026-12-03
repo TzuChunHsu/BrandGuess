@@ -1,0 +1,38 @@
+{
+ "key": "tcb-p1",
+ "id": "tcb",
+ "rg": "tw",
+ "title": "File:Taipei Taiwan Taiwan-Cooperative-Bank-02.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "CEphoto, Uwe Aranas",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taiwan-Cooperative-Bank-02.jpg",
+ "boxes": [
+  [
+   723,
+   543,
+   773,
+   590,
+   "合",
+   0.91
+  ],
+  [
+   1231,
+   831,
+   1271,
+   858,
+   "果汁",
+   1.0
+  ],
+  [
+   1375,
+   821,
+   1485,
+   855,
+   "現榨果汁",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

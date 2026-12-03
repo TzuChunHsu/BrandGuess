@@ -1,0 +1,38 @@
+{
+ "key": "feib-p3",
+ "id": "feib",
+ "rg": "tw",
+ "title": "File:Far Eastern International Bank Taipei Songshan Branch 20120131.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_Taipei_Songshan_Branch_20120131.jpg",
+ "boxes": [
+  [
+   91,
+   451,
+   175,
+   478,
+   "三民路|",
+   0.31
+  ],
+  [
+   740,
+   523,
+   1013,
+   563,
+   "遠東國際商業銀行",
+   0.39
+  ],
+  [
+   736,
+   553,
+   1030,
+   593,
+   "Far Eastern Infl Bank",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

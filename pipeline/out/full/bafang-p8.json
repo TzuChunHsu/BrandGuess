@@ -1,0 +1,54 @@
+{
+ "key": "bafang-p8",
+ "id": "bafang",
+ "rg": "tw",
+ "title": "File:Bafang Yunji Zhishan Store 20170405.jpg",
+ "w": 1600,
+ "h": 1600,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Zhishan_Store_20170405.jpg",
+ "boxes": [
+  [
+   528,
+   428,
+   975,
+   508,
+   "鍋貼水鮫專賣店",
+   0.48
+  ],
+  [
+   1041,
+   435,
+   1388,
+   501,
+   "訂購專線:2835-0022",
+   0.99
+  ],
+  [
+   316,
+   1500,
+   446,
+   1550,
+   "LL/ 569",
+   0.63
+  ],
+  [
+   606,
+   1493,
+   703,
+   1546,
+   "&HuH",
+   0.15
+  ],
+  [
+   311,
+   1546,
+   430,
+   1590,
+   "#11",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

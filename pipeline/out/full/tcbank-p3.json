@@ -1,0 +1,38 @@
+{
+ "key": "tcbank-p3",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:Taichung Commercial Bank Chushan Branch.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Shxpeng",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taichung_Commercial_Bank_Chushan_Branch.jpg",
+ "boxes": [
+  [
+   773,
+   66,
+   826,
+   153,
+   "0",
+   0.94
+  ],
+  [
+   255,
+   591,
+   571,
+   711,
+   "台中銀行",
+   0.86
+  ],
+  [
+   566,
+   640,
+   673,
+   680,
+   "竹山分行",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "renai-p1",
+ "id": "renai",
+ "rg": "tw",
+ "title": "File:斗六市 Doliou - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%96%97%E5%85%AD%E5%B8%82_Doliou_-_panoramio.jpg",
+ "boxes": [
+  [
+   848,
+   528,
+   951,
+   594,
+   "Berys",
+   0.79
+  ]
+ ],
+ "src": "commons"
+}

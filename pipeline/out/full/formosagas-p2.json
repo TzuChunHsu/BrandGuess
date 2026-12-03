@@ -1,0 +1,22 @@
+{
+ "key": "formosagas-p2",
+ "id": "formosagas",
+ "rg": "tw",
+ "title": "File:Formosa gas station in Qingfeng Village in Chishang April 2026.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "4300streetcar",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_gas_station_in_Qingfeng_Village_in_Chishang_April_2026.jpg",
+ "boxes": [
+  [
+   945,
+   288,
+   1046,
+   343,
+   "FOosA",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

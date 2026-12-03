@@ -1,0 +1,54 @@
+{
+ "key": "haodada-p1",
+ "id": "haodada",
+ "rg": "tw",
+ "title": "File:Ximen Store, Hot-Star Large Fried Chicken 20190525.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ximen_Store,_Hot-Star_Large_Fried_Chicken_20190525.jpg",
+ "boxes": [
+  [
+   1330,
+   256,
+   1473,
+   300,
+   "西門店",
+   0.99
+  ],
+  [
+   240,
+   290,
+   1335,
+   415,
+   "HOT-STAR 蒙大大雞排",
+   0.79
+  ],
+  [
+   1490,
+   653,
+   1536,
+   663,
+   "1",
+   0.58
+  ],
+  [
+   538,
+   805,
+   1273,
+   953,
+   "蒙大大雞排",
+   0.52
+  ],
+  [
+   625,
+   921,
+   1166,
+   1026,
+   "HOT-STAR",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "sunny-p1",
+ "id": "sunny",
+ "rg": "tw",
+ "title": "File:Sunny Bank Chang'an Branch 20131110.jpg",
+ "w": 1600,
+ "h": 901,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sunny_Bank_Chang%27an_Branch_20131110.jpg",
+ "boxes": [
+  [
+   461,
+   58,
+   1276,
+   181,
+   "陽信人身保險代理人",
+   0.63
+  ],
+  [
+   135,
+   411,
+   246,
+   473,
+   "Bw",
+   0.54
+  ],
+  [
+   276,
+   365,
+   750,
+   471,
+   "腸 信 銀 行",
+   0.2
+  ],
+  [
+   806,
+   416,
+   1066,
+   456,
+   "SUNNY BANK",
+   0.65
+  ]
+ ],
+ "src": "commons"
+}

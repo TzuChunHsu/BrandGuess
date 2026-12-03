@@ -1,0 +1,30 @@
+{
+ "key": "dbs-p2",
+ "id": "dbs",
+ "rg": "tw",
+ "title": "File:City Hall Branch, DBS Bank (Taiwan) 20231224.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:City_Hall_Branch,_DBS_Bank_(Taiwan)_20231224.jpg",
+ "boxes": [
+  [
+   886,
+   130,
+   1205,
+   295,
+   "DBS",
+   1.0
+  ],
+  [
+   0,
+   515,
+   278,
+   560,
+   "星展銀行 全球最佳銀行",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

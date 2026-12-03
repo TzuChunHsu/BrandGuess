@@ -1,0 +1,38 @@
+{
+ "key": "npc-p3",
+ "id": "npc",
+ "rg": "tw",
+ "title": "File:20251129 171502 NPC Shuwang Branch.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Saimmx",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:20251129_171502_NPC_Shuwang_Branch.jpg",
+ "boxes": [
+  [
+   230,
+   363,
+   313,
+   410,
+   "NPC",
+   1.0
+  ],
+  [
+   571,
+   491,
+   761,
+   551,
+   "全國加油站",
+   0.98
+  ],
+  [
+   861,
+   648,
+   925,
+   675,
+   "Eu0x0",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

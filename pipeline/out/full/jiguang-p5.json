@@ -1,0 +1,54 @@
+{
+ "key": "jiguang-p5",
+ "id": "jiguang",
+ "rg": "tw",
+ "title": "File:Mutucha Huaining Store and J&G Kaifeng Store 20240309.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mutucha_Huaining_Store_and_J%26G_Kaifeng_Store_20240309.jpg",
+ "boxes": [
+  [
+   1426,
+   493,
+   1476,
+   553,
+   "出",
+   0.21
+  ],
+  [
+   255,
+   758,
+   321,
+   785,
+   "沐茶寺",
+   0.29
+  ],
+  [
+   666,
+   736,
+   750,
+   776,
+   "Ua9",
+   0.17
+  ],
+  [
+   786,
+   733,
+   1053,
+   783,
+   "繼光香香雞",
+   0.93
+  ],
+  [
+   1301,
+   741,
+   1376,
+   773,
+   "%8",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "nichiyaku-p3",
+ "id": "nichiyaku",
+ "rg": "tw",
+ "title": "File:Japan Medical Jinzhou Shop 20150901.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Japan_Medical_Jinzhou_Shop_20150901.jpg",
+ "boxes": [
+  [
+   753,
+   360,
+   826,
+   403,
+   "咱",
+   0.27
+  ],
+  [
+   920,
+   338,
+   1183,
+   433,
+   "日藥本舖蠱",
+   0.57
+  ],
+  [
+   633,
+   480,
+   833,
+   523,
+   "哺千贈百大豐收",
+   0.21
+  ],
+  [
+   0,
+   883,
+   56,
+   918,
+   "/1619",
+   0.58
+  ],
+  [
+   154,
+   858,
+   227,
+   898,
+   "127-011",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

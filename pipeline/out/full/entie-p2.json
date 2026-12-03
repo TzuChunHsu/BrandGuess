@@ -1,0 +1,46 @@
+{
+ "key": "entie-p2",
+ "id": "entie",
+ "rg": "tw",
+ "title": "File:Song Shan Branch, EnTie Commercial Bank 20191013.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Song_Shan_Branch,_EnTie_Commercial_Bank_20191013.jpg",
+ "boxes": [
+  [
+   1571,
+   65,
+   1598,
+   131,
+   "1",
+   0.94
+  ],
+  [
+   463,
+   378,
+   1236,
+   466,
+   "EnTie Commercial Bank",
+   0.98
+  ],
+  [
+   1180,
+   671,
+   1253,
+   716,
+   "atm",
+   0.92
+  ],
+  [
+   50,
+   703,
+   126,
+   743,
+   "547",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}
