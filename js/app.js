@@ -1,5 +1,5 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
 import { judge, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { resolveQ } from './questions.js';
@@ -120,10 +120,16 @@ function renderMode() {
   const m = modeById.get(curMode), rg = RG(), R = regionOf(rg);
   $('#md-title').textContent = m.i + ' ' + m.n;
   $('#md-rg').textContent = R.flag + ' ' + R.n;
-  const total = poolFor(rg, m.id).length;
+  const lv = levelOf(prof.lv).id;
+  const total = poolFor(rg, m.id, 'all', lv).length;
   $('#md-hero').style.setProperty('--mc', m.col);
-  $('#md-hero').innerHTML = `<span class="mi">${m.i}</span><div><b>${esc(m.n)}</b><p>${esc(m.d)}</p><small>${R.flag} ${R.n}・${total} 個品牌</small></div>`;
-  const k = rg + '|' + m.id;
+  $('#md-hero').innerHTML = `<span class="mi">${m.i}</span><div><b>${esc(m.n)}</b><p>${esc(m.d)}</p><small>${R.flag} ${R.n}・${total} 個品牌${lv === 'all' ? '' : '（' + levelOf(lv).n + '）'}</small></div>`;
+  $('#md-lv').innerHTML = '<span class="lt">難度</span>' + LEVELS.map(L => {
+    const n = poolFor(rg, m.id, 'all', L.id).length;
+    return `<button data-lv="${L.id}" class="${L.id === lv ? 'on' : ''}"${n < 5 ? ' disabled' : ''}>${L.i} ${L.n}<small>${L.d}・${n}</small></button>`;
+  }).join('');
+  $$('#md-lv [data-lv]').forEach(b => b.onclick = () => { prof.lv = b.dataset.lv; saveProf(); renderMode(); });
+  const k = rg + '|' + m.id + recSuffix(lv);
   $('#md-surv').textContent = prof.surv[k] ? `最佳 ${prof.surv[k]} 題` : '3 條命，撐越久越好';
   $('#md-sprint').textContent = prof.sprint[k] ? `最佳 ${fmt(prof.sprint[k])} 分` : '60 秒能答對幾題？';
   $('#md-stars').textContent = `⭐ ${modeStars(m.id)}`;
@@ -131,8 +137,9 @@ function renderMode() {
   const seenU = new Set(store.get('seenUnlock', []));
   const list = [{ id: 'all', n: '全部主題', i: '🎲', col: m.col, u: 0 }, ...regionThemes(rg)];
   for (const t of list) {
-    const pool = poolFor(rg, m.id, t.id);
-    if (t.id !== 'all' && pool.length < 5) continue;
+    const full = poolFor(rg, m.id, t.id);
+    if (t.id !== 'all' && full.length < 5) continue;
+    const pool = poolFor(rg, m.id, t.id, lv);
     const tile = document.createElement('button');
     tile.className = 'tile'; tile.style.setProperty('--tc', t.col);
     const got = pool.filter(b => prof.col[b.id]).length;
@@ -143,18 +150,26 @@ function renderMode() {
       tile.onclick = () => { shake(tile); toast(`在${R.n}再拿 ${t.u - regionStars()} 顆星就能解鎖！`); };
     } else {
       const s = starsOf(m.id, t.id);
-      const pct = pool.length ? Math.round(100 * got / pool.length) : 0;
+      const pct = full.length ? Math.round(100 * full.filter(b => prof.col[b.id]).length / full.length) : 0;
       tile.innerHTML = `<div class="ring" style="--p:${pct}%" data-t="${pct}%"></div><div class="ti">${t.i}</div><div class="tn">${esc(name)}</div>` +
         `<div class="tcol">${pool.length} 個品牌・收集 ${got}</div>` +
         `<div class="tst">${[0, 1, 2].map(i => `<span class="${i < s ? '' : 'off'}">⭐</span>`).join('')}</div>`;
       const uk = rg + ':' + t.id;
       if ((t.u || 0) > 0 && !seenU.has(uk)) tile.classList.add('new');
-      tile.onclick = () => { seenU.add(uk); store.set('seenUnlock', [...seenU]); startGame('theme', { mode: m.id, theme: t.id }); };
+      if (pool.length < 5) {
+        tile.classList.add('thin');
+        tile.onclick = () => { shake(tile); toast(`「${levelOf(lv).n}」難度的題目不夠，換個難度試試`); };
+      } else tile.onclick = () => { seenU.add(uk); store.set('seenUnlock', [...seenU]); startGame('theme', { mode: m.id, theme: t.id }); };
     }
     g.appendChild(tile);
   }
 }
-$$('[data-play]').forEach(b => b.addEventListener('click', () => startGame(b.dataset.play, { mode: curMode })));
+$$('[data-play]').forEach(b => b.addEventListener('click', () => {
+  if (poolFor(RG(), curMode, 'all', levelOf(prof.lv).id).length < 5) { shake(b); toast('這個難度的題目不夠，換個難度試試'); return; }
+  startGame(b.dataset.play, { mode: curMode });
+}));
+/* 生存、衝刺的紀錄依難度分開記（不限＝原本的紀錄） */
+function recSuffix(lv) { return lv && lv !== 'all' ? '|' + lv : ''; }
 
 /* ───────── 單人遊戲 ───────── */
 const UI = {
@@ -171,8 +186,9 @@ const PLAY = {
   surv: { n: Infinity, rv: 2400, dur: 18 },
   sprint: { n: Infinity, rv: 900, maxDur: 12, total: 60 }
 };
-const playName = g => g.play === 'daily' ? `${regionOf(g.rg).flag} 每日一招` : g.play === 'surv' ? `${modeById.get(g.mode).n}・生存模式` : g.play === 'sprint' ? `${modeById.get(g.mode).n}・60 秒衝刺` :
-  `${modeById.get(g.mode).n}・${g.theme === 'all' ? '全部主題' : themeName(themeById.get(g.theme), g.rg)}`;
+const lvTag = g => g.lv && g.lv !== 'all' ? `・${levelOf(g.lv).i} ${levelOf(g.lv).n}` : '';
+const playName = g => g.play === 'daily' ? `${regionOf(g.rg).flag} 每日一招` : g.play === 'surv' ? `${modeById.get(g.mode).n}・生存模式${lvTag(g)}` : g.play === 'sprint' ? `${modeById.get(g.mode).n}・60 秒衝刺${lvTag(g)}` :
+  `${modeById.get(g.mode).n}・${g.theme === 'all' ? '全部主題' : themeName(themeById.get(g.theme), g.rg)}${lvTag(g)}`;
 
 export function comboMult(k) { return k >= 8 ? 2 : k >= 5 ? 1.5 : k >= 3 ? 1.2 : 1; }
 export function calcPoints(el, dur, combo, gold, hints, easy) {
@@ -186,12 +202,12 @@ function startGame(play, opt = {}) {
   const rg = RG(), P = PLAY[play];
   const r = rng(play === 'daily' ? `daily-${rg}-${twDate()}` : null);
   G = {
-    play, rg, mode: opt.mode || 'mix', theme: opt.theme || 'all', P, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0,
+    play, rg, mode: opt.mode || 'mix', theme: opt.theme || 'all', lv: play === 'daily' ? 'all' : levelOf(opt.lv || prof.lv).id, P, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0,
     lives: play === 'surv' ? 3 : 0, items: [], qs: [], res: [], newCol: [], used: new Set(),
     goldLeft: play === 'daily' ? 0 : 2, live: false, token: {}, times: [], starsBefore: regionStars(rg)
   };
   if (play === 'theme') {
-    const pool = poolFor(rg, G.mode, G.theme);
+    const pool = poolFor(rg, G.mode, G.theme, G.lv);
     G.items = planGame(pool, Math.min(P.n, pool.length), r, { mode: G.mode, rg });
   } else if (play === 'daily') {
     const pool = poolFor(rg, 'mix').filter(b => (b.d || 3) <= 3);
@@ -217,7 +233,7 @@ function startGame(play, opt = {}) {
 }
 
 function genItem() {                                  // 生存、衝刺：邊玩邊出題，越後面越難
-  const pool = poolFor(G.rg, G.mode);
+  const pool = poolFor(G.rg, G.mode, null, G.lv);
   const k = G.items.length, asked = new Set(G.items.map(x => x.b));
   const want = G.play === 'surv' ? Math.min(5, 1 + Math.floor(k / 4)) : 2;
   let cands = pool.filter(b => !asked.has(b.id) && Math.abs(diffOf(b) - want) <= 1.2);
@@ -369,7 +385,7 @@ function finishQ(res) {
   let pts = 0;
   if (res.ok) {
     G.combo++; G.bestCombo = Math.max(G.bestCombo, G.combo); G.correct++;
-    pts = calcPoints(el, q.dur, G.combo, q.gold, G.hints, prof.set.easy);
+    pts = Math.round(calcPoints(el, q.dur, G.combo, q.gold, G.hints, prof.set.easy) * levelOf(G.lv).x);
     G.score += pts; G.times.push(el);
     UI.score.textContent = fmt(G.score);
     UI.score.classList.remove('bump'); void UI.score.offsetWidth; UI.score.classList.add('bump');
@@ -450,7 +466,7 @@ function endGame() {
   const avg = g.times.length ? (g.times.reduce((a, b) => a + b, 0) / g.times.length).toFixed(1) : '-';
   const bits = [`✅ 答對 ${g.correct} / ${n}`, `🔥 最多連對 ${g.bestCombo}`, `⚡ 平均 ${avg} 秒`];
   let celebrate = g.correct >= Math.max(1, n * 0.7);
-  const mk = g.rg + '|' + g.mode;
+  const mk = g.rg + '|' + g.mode + recSuffix(g.lv);
   if (g.play === 'theme') {
     const s = stars(g.correct, n), k = key3(g.mode, g.theme, g.rg);
     if (s > (+prof.stars[k] || 0)) prof.stars[k] = s;
@@ -461,7 +477,7 @@ function endGame() {
     const after = regionStars(g.rg);
     const newly = regionThemes(g.rg).filter(t => (t.u || 0) > g.starsBefore && (t.u || 0) <= after);
     if (newly.length) { bits.push('🔓 解鎖：' + newly.map(t => themeName(t, g.rg)).join('、')); celebrate = true; }
-    const next = regionThemes(g.rg).filter(t => isUnlocked(t, g.rg) && t.id !== g.theme && poolFor(g.rg, g.mode, t.id).length >= 5)
+    const next = regionThemes(g.rg).filter(t => isUnlocked(t, g.rg) && t.id !== g.theme && poolFor(g.rg, g.mode, t.id, g.lv).length >= 5)
       .sort((a, b) => starsOf(g.mode, a.id, g.rg) - starsOf(g.mode, b.id, g.rg))[0];
     if (next) { const nb = $('#res-next'); nb.hidden = false; nb.textContent = `下一關：${next.i} ${themeName(next, g.rg)}`; nb.onclick = () => startGame('theme', { mode: g.mode, theme: next.id }); }
   } else if (g.play === 'daily') {

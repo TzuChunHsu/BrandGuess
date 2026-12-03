@@ -7,7 +7,7 @@ export const THEMES = [
   { id: 'life',  n: '藥妝・生活',   i: '🛍️', col: '#E255A1', u: 3 },
   { id: 'tech',  n: '3C・App',      i: '📱', col: '#3D7BFF', u: 5 },
   { id: 'bank',  n: { tw: '銀行・電信', us: '銀行・電信・物流' }, i: '🏦', col: '#1F9D74', u: 7 },
-  { id: 'move',  n: '交通・加油',   i: '🛵', col: '#14A3C7', u: 9 },
+  { id: 'move',  n: { tw: '交通・加油', us: '交通・加油・住宿' },   i: '🛵', col: '#14A3C7', u: 9 },
   { id: 'world', n: '國際名牌',     i: '👟', col: '#2B2B2B', u: 11 },
   { id: 'retro', n: '回憶殺',       i: '📼', col: '#6B5B95', u: 15, hidden: true, rg: ['tw'] }
 ];

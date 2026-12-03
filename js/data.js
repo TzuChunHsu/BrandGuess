@@ -51,8 +51,21 @@ export function canMode(b, mode, rg) {
   if (mode === 'mix') return true;
   return canType(b, mode, rg);
 }
-export function poolFor(rg, mode, theme) {
-  return brands.filter(b => canMode(b, mode, rg) && (!theme || theme === 'all' || b.th.includes(theme)));
+/* 難度：依品牌的 d（1 最常見～5 最冷門）挑題。x = 分數倍率 */
+export const LEVELS = [
+  { id: 'all', n: '不限', i: '🎲', d: '全部品牌', x: 1 },
+  { id: 'easy', n: '入門', i: '🌱', d: '最常見的', x: 0.8 },
+  { id: 'mid', n: '一般', i: '🙂', d: '常見為主', x: 1 },
+  { id: 'hard', n: '進階', i: '🔥', d: '冷門一點', x: 1.25 }
+];
+export const levelById = new Map(LEVELS.map(l => [l.id, l]));
+export const levelOf = id => levelById.get(id) || LEVELS[0];
+export function levelOk(b, lv) {
+  const d = b.d || 3;
+  return lv === 'easy' ? d <= 2 : lv === 'mid' ? d <= 3 : lv === 'hard' ? d >= 3 : true;
+}
+export function poolFor(rg, mode, theme, lv) {
+  return brands.filter(b => canMode(b, mode, rg) && (!theme || theme === 'all' || b.th.includes(theme)) && levelOk(b, lv));
 }
 
 /* 亂數：可以給種子（每日挑戰、多人同步） */

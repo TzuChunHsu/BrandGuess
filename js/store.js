@@ -10,7 +10,7 @@ const DEF = () => ({
   name: '', av: Math.floor(Math.random() * 12),
   stars: {}, best: {}, col: {}, seen: {},
   daily: {}, streak: { last: '', n: 0 },
-  surv: 0, survScore: 0, sprint: 0, plays: 0,
+  surv: 0, survScore: 0, sprint: 0, plays: 0, lv: 'all',
   set: { sound: true, vib: true, easy: false }
 });
 

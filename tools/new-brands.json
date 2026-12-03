@@ -1215,7 +1215,8 @@
    "zara"
   ],
   "rg": [
-   "tw"
+   "tw",
+   "us"
   ],
   "th": [
    "world"
@@ -1235,7 +1236,8 @@
    "h and m"
   ],
   "rg": [
-   "tw"
+   "tw",
+   "us"
   ],
   "th": [
    "world"
@@ -3781,7 +3783,8 @@
    "gyu kaku"
   ],
   "rg": [
-   "tw"
+   "tw",
+   "us"
   ],
   "th": [
    "food"
@@ -4075,5 +4078,7797 @@
   "cat": "銀行",
   "cty": "台灣",
   "k": "南部港都的市營銀行起家"
+ },
+ {
+  "id": "partyworldstar",
+  "n": "星聚點",
+  "en": "Partyworld Star",
+  "a": [
+   "星聚點",
+   "partyworld star",
+   "星聚點ktv"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "KTV",
+  "cty": "台灣",
+  "k": "錢櫃集團的 KTV"
+ },
+ {
+  "id": "anytime",
+  "n": "Anytime Fitness",
+  "a": [
+   "anytime fitness",
+   "anytime"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "健身房",
+  "cty": "美國",
+  "k": "紫色奔跑小人的 24 小時健身房"
+ },
+ {
+  "id": "curves",
+  "n": "Curves",
+  "a": [
+   "curves",
+   "可爾姿"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "女性健身房",
+  "cty": "美國",
+  "k": "女性專用的環狀運動"
+ },
+ {
+  "id": "blackwood",
+  "n": "黑沃咖啡",
+  "en": "Black Wood Coffee",
+  "a": [
+   "黑沃咖啡",
+   "black wood coffee",
+   "黑沃"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "台灣"
+ },
+ {
+  "id": "montbell",
+  "n": "mont-bell",
+  "a": [
+   "mont-bell",
+   "montbell",
+   "mont bell"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "登山用品",
+  "cty": "日本"
+ },
+ {
+  "id": "daming",
+  "n": "大茗本位製茶堂",
+  "en": "Da Ming",
+  "a": [
+   "大茗本位製茶堂",
+   "da ming",
+   "大茗"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 3,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "chunyang",
+  "n": "春陽茶事",
+  "en": "Chun Yang Tea",
+  "a": [
+   "春陽茶事",
+   "chun yang tea",
+   "春陽"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "secondfloor",
+  "n": "貳樓",
+  "en": "Second Floor",
+  "a": [
+   "貳樓",
+   "second floor",
+   "二樓",
+   "second floor cafe"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "早午餐",
+  "cty": "台灣"
+ },
+ {
+  "id": "verythai",
+  "n": "非常泰",
+  "en": "Very Thai",
+  "a": [
+   "非常泰",
+   "very thai"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "泰式料理",
+  "cty": "台灣",
+  "k": "瓦城集團的品牌"
+ },
+ {
+  "id": "siammore",
+  "n": "饗泰多",
+  "en": "Siam More",
+  "a": [
+   "饗泰多",
+   "siam more"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "泰式料理",
+  "cty": "台灣",
+  "k": "瓦城集團的品牌"
+ },
+ {
+  "id": "zhajidashi",
+  "n": "炸雞大獅",
+  "en": "Fried Chicken Master",
+  "a": [
+   "炸雞大獅",
+   "fried chicken master",
+   "大獅"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸雞",
+  "cty": "台灣",
+  "k": "三商餐飲的炸雞品牌"
+ },
+ {
+  "id": "xiaoquexing",
+  "n": "小確幸紅豆餅",
+  "en": "Xiao Que Xing",
+  "a": [
+   "小確幸紅豆餅",
+   "xiao que xing",
+   "小確幸"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "紅豆餅",
+  "cty": "台灣"
+ },
+ {
+  "id": "shinhuhui",
+  "n": "喜互惠",
+  "en": "Shin Hu Hui",
+  "a": [
+   "喜互惠",
+   "shin hu hui",
+   "喜互惠超市"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "台灣",
+  "k": "南部常見的超市"
+ },
+ {
+  "id": "dapu",
+  "n": "大埔鐵板燒",
+  "en": "Dapu Teppanyaki",
+  "a": [
+   "大埔鐵板燒",
+   "dapu teppanyaki",
+   "大埔"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "鐵板燒",
+  "cty": "台灣"
+ },
+ {
+  "id": "3coins",
+  "n": "3COINS",
+  "a": [
+   "3coins",
+   "three coins"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "雜貨",
+  "cty": "日本"
+ },
+ {
+  "id": "parker",
+  "n": "派克雞排",
+  "en": "Parker Chicken",
+  "a": [
+   "派克雞排",
+   "parker chicken",
+   "派克"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "雞排",
+  "cty": "台灣"
+ },
+ {
+  "id": "shoesfamily",
+  "n": "鞋全家福",
+  "en": "Shoes Family",
+  "a": [
+   "鞋全家福",
+   "shoes family"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "鞋店",
+  "cty": "台灣"
+ },
+ {
+  "id": "palsaik",
+  "n": "八色烤肉",
+  "en": "Palsaik",
+  "a": [
+   "八色烤肉",
+   "palsaik",
+   "八色"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "韓式烤肉",
+  "cty": "韓國",
+  "k": "八種口味的五花肉"
+ },
+ {
+  "id": "jiuntofu",
+  "n": "涓豆腐",
+  "en": "Jiun Tofu",
+  "a": [
+   "涓豆腐",
+   "jiun tofu"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "韓式豆腐鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "taiya",
+  "n": "台亞加油站",
+  "en": "Taiya",
+  "a": [
+   "台亞加油站",
+   "taiya",
+   "台亞"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "加油站",
+  "cty": "台灣"
+ },
+ {
+  "id": "shanlong",
+  "n": "山隆加油站",
+  "en": "Shan Long",
+  "a": [
+   "山隆加油站",
+   "shan long",
+   "山隆"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "加油站",
+  "cty": "台灣"
+ },
+ {
+  "id": "shangyulin",
+  "n": "上宇林",
+  "en": "Shang Yu Lin",
+  "a": [
+   "上宇林",
+   "shang yu lin"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "brian",
+  "n": "布萊恩紅茶",
+  "en": "Brian Black Tea",
+  "a": [
+   "布萊恩紅茶",
+   "brian black tea",
+   "布萊恩"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 5,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "blackteaco",
+  "n": "紅茶洋行",
+  "en": "Black Tea Company",
+  "a": [
+   "紅茶洋行",
+   "black tea company"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 5,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "kerrytj",
+  "n": "嘉里大榮",
+  "en": "Kerry TJ",
+  "a": [
+   "嘉里大榮",
+   "kerry tj",
+   "嘉里大榮物流",
+   "大榮貨運"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 4,
+  "cat": "物流",
+  "cty": "台灣"
+ },
+ {
+  "id": "amo",
+  "n": "阿默蛋糕",
+  "en": "Amo",
+  "a": [
+   "阿默蛋糕",
+   "amo",
+   "阿默"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蛋糕",
+  "cty": "台灣"
+ },
+ {
+  "id": "aurora",
+  "n": "震旦通訊",
+  "en": "Aurora",
+  "a": [
+   "震旦通訊",
+   "aurora",
+   "震旦"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "tech"
+  ],
+  "d": 4,
+  "cat": "通訊行",
+  "cty": "台灣"
+ },
+ {
+  "id": "cotabank",
+  "n": "三信商銀",
+  "en": "COTA Bank",
+  "a": [
+   "三信商銀",
+   "cota bank",
+   "三信",
+   "三信銀行"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 5,
+  "cat": "銀行",
+  "cty": "台灣",
+  "k": "台中的銀行"
+ },
+ {
+  "id": "obank",
+  "n": "王道銀行",
+  "en": "O-Bank",
+  "a": [
+   "王道銀行",
+   "o-bank",
+   "王道"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 5,
+  "cat": "銀行",
+  "cty": "台灣"
+ },
+ {
+  "id": "hwatai",
+  "n": "華泰銀行",
+  "en": "Hwatai Bank",
+  "a": [
+   "華泰銀行",
+   "hwatai bank",
+   "華泰"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 5,
+  "cat": "銀行",
+  "cty": "台灣"
+ },
+ {
+  "id": "bayao",
+  "n": "八曜和茶",
+  "en": "Bayao",
+  "a": [
+   "八曜和茶",
+   "bayao",
+   "八曜"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 3,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "johntea",
+  "n": "約翰紅茶公司",
+  "en": "John Tea Company",
+  "a": [
+   "約翰紅茶公司",
+   "john tea company",
+   "約翰紅茶"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "shieryun",
+  "n": "十二韻",
+  "a": [
+   "十二韻"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "shijiu",
+  "n": "拾汣茶屋",
+  "a": [
+   "拾汣茶屋",
+   "拾汣"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "mrwish",
+  "n": "Mr.Wish",
+  "a": [
+   "mr.wish",
+   "mr wish",
+   "鮮果茶玩家"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 3,
+  "cat": "手搖飲",
+  "cty": "台灣",
+  "k": "水果茶"
+ },
+ {
+  "id": "xianziran",
+  "n": "鮮自然",
+  "a": [
+   "鮮自然"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "yusicang",
+  "n": "御私藏",
+  "a": [
+   "御私藏"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "mazu",
+  "n": "馬祖新村",
+  "a": [
+   "馬祖新村"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "wanzuo",
+  "n": "丸作食茶",
+  "a": [
+   "丸作食茶",
+   "丸作"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "qichaxiaopu",
+  "n": "喫茶小舖",
+  "a": [
+   "喫茶小舖"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "fafa",
+  "n": "發發牧場",
+  "a": [
+   "發發牧場",
+   "發發"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "daydaytea",
+  "n": "黛黛茶",
+  "en": "DAYDAYTEA",
+  "a": [
+   "黛黛茶",
+   "daydaytea",
+   "黛黛"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "drink"
+  ],
+  "d": 4,
+  "cat": "手搖飲",
+  "cty": "台灣"
+ },
+ {
+  "id": "liushanmen",
+  "n": "六扇門",
+  "a": [
+   "六扇門",
+   "六扇門時尚湯鍋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "guizu",
+  "n": "貴族世家",
+  "a": [
+   "貴族世家",
+   "貴族世家牛排"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "牛排",
+  "cty": "台灣"
+ },
+ {
+  "id": "qianye",
+  "n": "千葉火鍋",
+  "a": [
+   "千葉火鍋",
+   "千葉"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "wulao",
+  "n": "無老鍋",
+  "a": [
+   "無老鍋",
+   "無老"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "qinghuajiao",
+  "n": "青花驕",
+  "a": [
+   "青花驕",
+   "青花驕麻辣鍋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "麻辣鍋",
+  "cty": "台灣",
+  "k": "王品集團的品牌"
+ },
+ {
+  "id": "juhotpot",
+  "n": "聚日式鍋物",
+  "a": [
+   "聚日式鍋物",
+   "聚",
+   "聚北海道昆布鍋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "火鍋",
+  "cty": "台灣",
+  "k": "王品集團的品牌"
+ },
+ {
+  "id": "kuangyiguo",
+  "n": "狂一鍋",
+  "a": [
+   "狂一鍋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "yakinikuzhong",
+  "n": "燒肉眾",
+  "a": [
+   "燒肉眾"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "燒肉",
+  "cty": "台灣"
+ },
+ {
+  "id": "chaliu",
+  "n": "茶六燒肉堂",
+  "a": [
+   "茶六燒肉堂",
+   "茶六"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "燒肉",
+  "cty": "台灣",
+  "k": "台中有名的燒肉店"
+ },
+ {
+  "id": "uma",
+  "n": "屋馬燒肉",
+  "a": [
+   "屋馬燒肉",
+   "屋馬"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "燒肉",
+  "cty": "台灣",
+  "k": "台中排隊燒肉"
+ },
+ {
+  "id": "wagyushabu",
+  "n": "和牛涮",
+  "a": [
+   "和牛涮"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "涮涮鍋",
+  "cty": "台灣",
+  "k": "王品集團的品牌"
+ },
+ {
+  "id": "roucifang",
+  "n": "肉次方",
+  "a": [
+   "肉次方"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "燒肉吃到飽",
+  "cty": "台灣",
+  "k": "王品集團的品牌"
+ },
+ {
+  "id": "gaguo",
+  "n": "尬鍋",
+  "a": [
+   "尬鍋",
+   "尬鍋台式潮鍋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "dahuguoyin",
+  "n": "大呼過癮",
+  "a": [
+   "大呼過癮"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "小火鍋",
+  "cty": "台灣"
+ },
+ {
+  "id": "zhengzhong",
+  "n": "正忠排骨飯",
+  "a": [
+   "正忠排骨飯",
+   "正忠"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "便當",
+  "cty": "台灣"
+ },
+ {
+  "id": "tomatovillage",
+  "n": "蕃茄村",
+  "a": [
+   "蕃茄村"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "早餐店",
+  "cty": "台灣"
+ },
+ {
+  "id": "morningrooster",
+  "n": "早安公雞",
+  "a": [
+   "早安公雞"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "早餐店",
+  "cty": "台灣"
+ },
+ {
+  "id": "weike",
+  "n": "濰克早午餐",
+  "a": [
+   "濰克早午餐",
+   "濰克"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "早午餐",
+  "cty": "台灣"
+ },
+ {
+  "id": "fushengting",
+  "n": "福勝亭",
+  "a": [
+   "福勝亭"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸豬排",
+  "cty": "台灣"
+ },
+ {
+  "id": "pintian",
+  "n": "品田牧場",
+  "a": [
+   "品田牧場",
+   "品田"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "日式豬排",
+  "cty": "台灣",
+  "k": "王品集團的品牌"
+ },
+ {
+  "id": "katsuya",
+  "n": "吉豚屋",
+  "en": "Katsuya",
+  "a": [
+   "吉豚屋",
+   "katsuya",
+   "かつや"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸豬排",
+  "cty": "日本"
+ },
+ {
+  "id": "saboten",
+  "n": "勝博殿",
+  "en": "Saboten",
+  "a": [
+   "勝博殿",
+   "saboten",
+   "さぼてん"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸豬排",
+  "cty": "日本"
+ },
+ {
+  "id": "laohujiang",
+  "n": "老虎醬溫州大餛飩",
+  "a": [
+   "老虎醬溫州大餛飩",
+   "老虎醬"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "餛飩",
+  "cty": "台灣"
+ },
+ {
+  "id": "onyasai",
+  "n": "溫野菜",
+  "en": "Onyasai",
+  "a": [
+   "溫野菜",
+   "onyasai"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "涮涮鍋",
+  "cty": "日本"
+ },
+ {
+  "id": "liangcan",
+  "n": "兩餐",
+  "a": [
+   "兩餐"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "韓式年糕鍋",
+  "cty": "韓國"
+ },
+ {
+  "id": "jiaozile",
+  "n": "餃子樂",
+  "a": [
+   "餃子樂"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "水餃",
+  "cty": "台灣"
+ },
+ {
+  "id": "xianwudon",
+  "n": "鮮五丼",
+  "a": [
+   "鮮五丼",
+   "三商鮮五丼"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "丼飯",
+  "cty": "台灣",
+  "k": "三商餐飲的品牌"
+ },
+ {
+  "id": "lening",
+  "n": "樂檸漢堡",
+  "a": [
+   "樂檸漢堡",
+   "樂檸"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "台灣"
+ },
+ {
+  "id": "kaifan",
+  "n": "開飯川食堂",
+  "a": [
+   "開飯川食堂",
+   "開飯"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "川菜",
+  "cty": "台灣"
+ },
+ {
+  "id": "shishixiang",
+  "n": "時時香",
+  "a": [
+   "時時香"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "中式餐廳",
+  "cty": "台灣",
+  "k": "瓦城集團的品牌"
+ },
+ {
+  "id": "xiang1010",
+  "n": "1010湘",
+  "a": [
+   "1010湘",
+   "1010"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "湘菜",
+  "cty": "台灣",
+  "k": "瓦城集團的品牌"
+ },
+ {
+  "id": "kaneko",
+  "n": "金子半之助",
+  "en": "Kaneko Hannosuke",
+  "a": [
+   "金子半之助",
+   "kaneko hannosuke"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "天丼",
+  "cty": "日本"
+ },
+ {
+  "id": "yayoi",
+  "n": "彌生軒",
+  "en": "Yayoi",
+  "a": [
+   "彌生軒",
+   "yayoi",
+   "やよい軒"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "日式定食",
+  "cty": "日本"
+ },
+ {
+  "id": "kagetsu",
+  "n": "花月嵐",
+  "en": "Kagetsu Arashi",
+  "a": [
+   "花月嵐",
+   "kagetsu arashi",
+   "花月"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "拉麵",
+  "cty": "日本"
+ },
+ {
+  "id": "musashi",
+  "n": "麵屋武藏",
+  "en": "Menya Musashi",
+  "a": [
+   "麵屋武藏",
+   "menya musashi",
+   "武藏"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "拉麵",
+  "cty": "日本"
+ },
+ {
+  "id": "nagi",
+  "n": "豚骨拉麵凪",
+  "en": "Nagi",
+  "a": [
+   "豚骨拉麵凪",
+   "nagi",
+   "凪",
+   "ramen nagi"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "拉麵",
+  "cty": "日本"
+ },
+ {
+  "id": "tonkin",
+  "n": "屯京拉麵",
+  "en": "Tonkin",
+  "a": [
+   "屯京拉麵",
+   "tonkin",
+   "屯京"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "拉麵",
+  "cty": "日本"
+ },
+ {
+  "id": "santouka",
+  "n": "山頭火",
+  "en": "Santouka",
+  "a": [
+   "山頭火",
+   "santouka"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "拉麵",
+  "cty": "日本"
+ },
+ {
+  "id": "sanwa",
+  "n": "雞三和",
+  "en": "Sanwa",
+  "a": [
+   "雞三和",
+   "sanwa",
+   "三和"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "親子丼",
+  "cty": "日本"
+ },
+ {
+  "id": "grazie",
+  "n": "古拉爵",
+  "en": "Grazie",
+  "a": [
+   "古拉爵",
+   "grazie"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "義式餐廳",
+  "cty": "台灣"
+ },
+ {
+  "id": "bite2eat",
+  "n": "薄多義",
+  "en": "Bite 2 Eat",
+  "a": [
+   "薄多義",
+   "bite 2 eat"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "義式餐廳",
+  "cty": "台灣"
+ },
+ {
+  "id": "hoshino",
+  "n": "星乃珈琲店",
+  "en": "Hoshino Coffee",
+  "a": [
+   "星乃珈琲店",
+   "hoshino coffee",
+   "星乃咖啡",
+   "星乃"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "日本",
+  "k": "舒芙蕾鬆餅"
+ },
+ {
+  "id": "komeda",
+  "n": "客美多咖啡",
+  "en": "Komeda's Coffee",
+  "a": [
+   "客美多咖啡",
+   "komeda's coffee",
+   "客美多",
+   "komeda"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "日本"
+ },
+ {
+  "id": "chengzhen",
+  "n": "成真咖啡",
+  "a": [
+   "成真咖啡",
+   "成真"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "台灣"
+ },
+ {
+  "id": "hongyecake",
+  "n": "紅葉蛋糕",
+  "a": [
+   "紅葉蛋糕",
+   "紅葉"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蛋糕",
+  "cty": "台灣"
+ },
+ {
+  "id": "kuoyuanye",
+  "n": "郭元益",
+  "en": "Kuo Yuan Ye",
+  "a": [
+   "郭元益",
+   "kuo yuan ye"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "餅店",
+  "cty": "台灣",
+  "k": "喜餅、綠豆椪"
+ },
+ {
+  "id": "bidehao",
+  "n": "彼得好咖啡",
+  "a": [
+   "彼得好咖啡",
+   "彼得好"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "咖啡",
+  "cty": "台灣"
+ },
+ {
+  "id": "kafeinong",
+  "n": "咖啡弄",
+  "a": [
+   "咖啡弄"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "咖啡",
+  "cty": "台灣"
+ },
+ {
+  "id": "chunshang",
+  "n": "春上布丁蛋糕",
+  "a": [
+   "春上布丁蛋糕",
+   "春上"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蛋糕",
+  "cty": "台灣"
+ },
+ {
+  "id": "shuncheng",
+  "n": "順成蛋糕",
+  "a": [
+   "順成蛋糕",
+   "順成"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "麵包店",
+  "cty": "台灣"
+ },
+ {
+  "id": "fulibakery",
+  "n": "福利麵包",
+  "a": [
+   "福利麵包",
+   "福利"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "麵包店",
+  "cty": "台灣"
+ },
+ {
+  "id": "sugarspice",
+  "n": "糖村",
+  "en": "Sugar & Spice",
+  "a": [
+   "糖村",
+   "sugar & spice"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "伴手禮",
+  "cty": "台灣",
+  "k": "法式牛軋糖"
+ },
+ {
+  "id": "yuzhenxin",
+  "n": "裕珍馨",
+  "a": [
+   "裕珍馨"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "伴手禮",
+  "cty": "台灣",
+  "k": "大甲奶油酥餅"
+ },
+ {
+  "id": "yishunxuan",
+  "n": "奕順軒",
+  "a": [
+   "奕順軒"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "伴手禮",
+  "cty": "台灣"
+ },
+ {
+  "id": "shiteli",
+  "n": "詩特莉",
+  "a": [
+   "詩特莉"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "手工餅乾",
+  "cty": "台灣"
+ },
+ {
+  "id": "hongruizhen",
+  "n": "洪瑞珍",
+  "a": [
+   "洪瑞珍"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "三明治",
+  "cty": "台灣"
+ },
+ {
+  "id": "kimuraya",
+  "n": "木村屋",
+  "en": "Kimuraya",
+  "a": [
+   "木村屋",
+   "kimuraya"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "麵包店",
+  "cty": "日本"
+ },
+ {
+  "id": "bac",
+  "n": "BAC",
+  "a": [
+   "bac"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蛋糕",
+  "cty": "台灣"
+ },
+ {
+  "id": "miacbon",
+  "n": "Mia C'bon",
+  "a": [
+   "mia c'bon",
+   "mia cbon"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "台灣"
+ },
+ {
+  "id": "cottonfield",
+  "n": "棉花田",
+  "a": [
+   "棉花田",
+   "棉花田生機園地"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "有機商店",
+  "cty": "台灣"
+ },
+ {
+  "id": "leezen",
+  "n": "里仁",
+  "a": [
+   "里仁"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "有機商店",
+  "cty": "台灣"
+ },
+ {
+  "id": "shengdekesi",
+  "n": "聖德科斯",
+  "a": [
+   "聖德科斯"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "有機商店",
+  "cty": "台灣"
+ },
+ {
+  "id": "shimamura",
+  "n": "思夢樂",
+  "en": "Shimamura",
+  "a": [
+   "思夢樂",
+   "shimamura",
+   "しまむら"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "日本"
+ },
+ {
+  "id": "lativ",
+  "n": "lativ",
+  "a": [
+   "lativ",
+   "米格"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "台灣"
+ },
+ {
+  "id": "sonice",
+  "n": "SO NICE",
+  "a": [
+   "so nice"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "台灣"
+ },
+ {
+  "id": "g2000",
+  "n": "G2000",
+  "a": [
+   "g2000"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "香港"
+ },
+ {
+  "id": "edwin",
+  "n": "EDWIN",
+  "a": [
+   "edwin"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "牛仔褲",
+  "cty": "日本"
+ },
+ {
+  "id": "roots",
+  "n": "Roots",
+  "a": [
+   "roots"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "加拿大",
+  "k": "海狸 logo"
+ },
+ {
+  "id": "fiftypercent",
+  "n": "50% FIFTY PERCENT",
+  "en": "FIFTY PERCENT",
+  "a": [
+   "50% fifty percent",
+   "fifty percent",
+   "50%"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "台灣"
+ },
+ {
+  "id": "pazzo",
+  "n": "PAZZO",
+  "a": [
+   "pazzo"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "台灣"
+ },
+ {
+  "id": "queenshop",
+  "n": "QUEEN SHOP",
+  "a": [
+   "queen shop"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "台灣"
+ },
+ {
+  "id": "meierq",
+  "n": "MEIER.Q",
+  "a": [
+   "meier.q",
+   "meierq"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "台灣"
+ },
+ {
+  "id": "plainme",
+  "n": "plain-me",
+  "a": [
+   "plain-me",
+   "plainme"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "台灣"
+ },
+ {
+  "id": "daf",
+  "n": "D+AF",
+  "a": [
+   "d+af",
+   "daf"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女鞋",
+  "cty": "台灣"
+ },
+ {
+  "id": "gracegift",
+  "n": "Grace Gift",
+  "a": [
+   "grace gift"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女鞋",
+  "cty": "台灣"
+ },
+ {
+  "id": "anns",
+  "n": "Ann'S",
+  "a": [
+   "ann's",
+   "anns"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女鞋",
+  "cty": "台灣"
+ },
+ {
+  "id": "saime",
+  "n": "S'AIME 東京企劃",
+  "en": "S'AIME",
+  "a": [
+   "s'aime 東京企劃",
+   "s'aime",
+   "saime",
+   "東京企劃"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女鞋",
+  "cty": "台灣"
+ },
+ {
+  "id": "miniso",
+  "n": "名創優品",
+  "en": "MINISO",
+  "a": [
+   "名創優品",
+   "miniso"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "雜貨",
+  "cty": "中國"
+ },
+ {
+  "id": "jins",
+  "n": "JINS",
+  "a": [
+   "jins"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "眼鏡",
+  "cty": "日本"
+ },
+ {
+  "id": "owndays",
+  "n": "OWNDAYS",
+  "a": [
+   "owndays"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "眼鏡",
+  "cty": "日本"
+ },
+ {
+  "id": "yuquan",
+  "n": "佑全保健藥妝",
+  "a": [
+   "佑全保健藥妝",
+   "佑全"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "藥局",
+  "cty": "台灣"
+ },
+ {
+  "id": "weikang",
+  "n": "維康醫療用品",
+  "a": [
+   "維康醫療用品",
+   "維康"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "醫療用品",
+  "cty": "台灣"
+ },
+ {
+  "id": "jinyutang",
+  "n": "金玉堂",
+  "a": [
+   "金玉堂",
+   "金玉堂文具"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "文具",
+  "cty": "台灣"
+ },
+ {
+  "id": "wenju101",
+  "n": "101文具天堂",
+  "a": [
+   "101文具天堂",
+   "101文具"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "文具",
+  "cty": "台灣"
+ },
+ {
+  "id": "jiuda",
+  "n": "久大文具",
+  "a": [
+   "久大文具",
+   "久大"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "文具",
+  "cty": "台灣"
+ },
+ {
+  "id": "poyahome",
+  "n": "寶家",
+  "en": "POYA HOME",
+  "a": [
+   "寶家",
+   "poya home"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "五金居家",
+  "cty": "台灣",
+  "k": "寶雅的五金居家店"
+ },
+ {
+  "id": "deentang",
+  "n": "得恩堂眼鏡",
+  "a": [
+   "得恩堂眼鏡",
+   "得恩堂"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "眼鏡",
+  "cty": "台灣"
+ },
+ {
+  "id": "yuzhongyu",
+  "n": "魚中魚",
+  "a": [
+   "魚中魚"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "水族寵物",
+  "cty": "台灣"
+ },
+ {
+  "id": "petpark",
+  "n": "寵物公園",
+  "en": "Pet Park",
+  "a": [
+   "寵物公園",
+   "pet park"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "寵物用品",
+  "cty": "台灣"
+ },
+ {
+  "id": "etpet",
+  "n": "東森寵物雲",
+  "a": [
+   "東森寵物雲",
+   "東森寵物"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "寵物用品",
+  "cty": "台灣"
+ },
+ {
+  "id": "wanda",
+  "n": "萬達寵物",
+  "a": [
+   "萬達寵物",
+   "萬達"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "寵物用品",
+  "cty": "台灣"
+ },
+ {
+  "id": "tombear",
+  "n": "湯姆熊",
+  "en": "Tom's World",
+  "a": [
+   "湯姆熊",
+   "tom's world",
+   "湯姆熊歡樂世界",
+   "toms world"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "遊樂場",
+  "cty": "台灣"
+ },
+ {
+  "id": "beingsport",
+  "n": "BEING sport",
+  "a": [
+   "being sport",
+   "being"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身房",
+  "cty": "台灣"
+ },
+ {
+  "id": "mandu",
+  "n": "曼都",
+  "a": [
+   "曼都",
+   "曼都髮型"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "髮廊",
+  "cty": "台灣"
+ },
+ {
+  "id": "xiaolinhair",
+  "n": "小林髮廊",
+  "a": [
+   "小林髮廊"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "髮廊",
+  "cty": "台灣"
+ },
+ {
+  "id": "qbhouse",
+  "n": "QB HOUSE",
+  "a": [
+   "qb house"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "快剪",
+  "cty": "日本"
+ },
+ {
+  "id": "kuokuang",
+  "n": "國光客運",
+  "en": "Kuo-Kuang Bus",
+  "a": [
+   "國光客運",
+   "kuo-kuang bus",
+   "國光"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "客運",
+  "cty": "台灣"
+ },
+ {
+  "id": "ubus",
+  "n": "統聯客運",
+  "en": "U-Bus",
+  "a": [
+   "統聯客運",
+   "u-bus",
+   "統聯"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "客運",
+  "cty": "台灣"
+ },
+ {
+  "id": "pgo",
+  "n": "PGO",
+  "a": [
+   "pgo",
+   "摩特動力"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "機車",
+  "cty": "台灣"
+ },
+ {
+  "id": "aeonmotor",
+  "n": "宏佳騰",
+  "en": "Aeon Motor",
+  "a": [
+   "宏佳騰",
+   "aeon motor"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "機車",
+  "cty": "台灣"
+ },
+ {
+  "id": "mitsubishi",
+  "n": "三菱汽車",
+  "en": "Mitsubishi Motors",
+  "a": [
+   "三菱汽車",
+   "mitsubishi motors",
+   "三菱"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車",
+  "cty": "日本"
+ },
+ {
+  "id": "luxgen",
+  "n": "納智捷",
+  "en": "Luxgen",
+  "a": [
+   "納智捷",
+   "luxgen"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車",
+  "cty": "台灣"
+ },
+ {
+  "id": "carlife",
+  "n": "車麗屋",
+  "a": [
+   "車麗屋"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車百貨",
+  "cty": "台灣"
+ },
+ {
+  "id": "antuohua",
+  "n": "安托華",
+  "a": [
+   "安托華"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車百貨",
+  "cty": "台灣"
+ },
+ {
+  "id": "chijia",
+  "n": "馳加汽車",
+  "a": [
+   "馳加汽車",
+   "馳加"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車保養",
+  "cty": "台灣"
+ },
+ {
+  "id": "studioa",
+  "n": "Studio A",
+  "a": [
+   "studio a"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "tech"
+  ],
+  "d": 3,
+  "cat": "蘋果經銷",
+  "cty": "台灣"
+ },
+ {
+  "id": "deyi",
+  "n": "德誼數位",
+  "a": [
+   "德誼數位",
+   "德誼"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "tech"
+  ],
+  "d": 4,
+  "cat": "蘋果經銷",
+  "cty": "台灣"
+ },
+ {
+  "id": "thenorthface",
+  "n": "The North Face",
+  "a": [
+   "the north face",
+   "北臉",
+   "tnf",
+   "north face"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "戶外服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "levis",
+  "n": "Levi's",
+  "a": [
+   "levi's",
+   "levis",
+   "李維斯"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "牛仔褲",
+  "cty": "美國"
+ },
+ {
+  "id": "lululemon",
+  "n": "lululemon",
+  "a": [
+   "lululemon",
+   "露露檸檬"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "運動服飾",
+  "cty": "加拿大"
+ },
+ {
+  "id": "ck",
+  "n": "Calvin Klein",
+  "a": [
+   "calvin klein",
+   "ck"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "tommy",
+  "n": "Tommy Hilfiger",
+  "a": [
+   "tommy hilfiger",
+   "tommy"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "ralphlauren",
+  "n": "Ralph Lauren",
+  "a": [
+   "ralph lauren",
+   "polo ralph lauren"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "lv",
+  "n": "Louis Vuitton",
+  "a": [
+   "louis vuitton",
+   "lv",
+   "路易威登"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 1,
+  "cat": "精品",
+  "cty": "法國"
+ },
+ {
+  "id": "gucci",
+  "n": "GUCCI",
+  "en": "Gucci",
+  "a": [
+   "gucci",
+   "古馳"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 1,
+  "cat": "精品",
+  "cty": "義大利"
+ },
+ {
+  "id": "chanel",
+  "n": "CHANEL",
+  "en": "Chanel",
+  "a": [
+   "chanel",
+   "香奈兒"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 1,
+  "cat": "精品",
+  "cty": "法國"
+ },
+ {
+  "id": "dior",
+  "n": "Dior",
+  "a": [
+   "dior",
+   "迪奧"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "精品",
+  "cty": "法國"
+ },
+ {
+  "id": "hermes",
+  "n": "Hermès",
+  "en": "Hermes",
+  "a": [
+   "hermès",
+   "hermes",
+   "愛馬仕"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "精品",
+  "cty": "法國"
+ },
+ {
+  "id": "prada",
+  "n": "PRADA",
+  "en": "Prada",
+  "a": [
+   "prada",
+   "普拉達"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "精品",
+  "cty": "義大利"
+ },
+ {
+  "id": "burberry",
+  "n": "Burberry",
+  "a": [
+   "burberry",
+   "巴寶莉"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "精品",
+  "cty": "英國"
+ },
+ {
+  "id": "coach",
+  "n": "COACH",
+  "en": "Coach",
+  "a": [
+   "coach",
+   "蔻馳"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "皮件",
+  "cty": "美國"
+ },
+ {
+  "id": "fendi",
+  "n": "FENDI",
+  "en": "Fendi",
+  "a": [
+   "fendi",
+   "芬迪"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "精品",
+  "cty": "義大利"
+ },
+ {
+  "id": "mk",
+  "n": "Michael Kors",
+  "a": [
+   "michael kors",
+   "mk"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "皮件",
+  "cty": "美國"
+ },
+ {
+  "id": "katespade",
+  "n": "kate spade",
+  "en": "Kate Spade",
+  "a": [
+   "kate spade",
+   "kate spade new york"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "皮件",
+  "cty": "美國"
+ },
+ {
+  "id": "longchamp",
+  "n": "Longchamp",
+  "a": [
+   "longchamp",
+   "瓏驤"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "皮件",
+  "cty": "法國"
+ },
+ {
+  "id": "patagonia",
+  "n": "Patagonia",
+  "a": [
+   "patagonia"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "戶外服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "columbia",
+  "n": "Columbia",
+  "a": [
+   "columbia",
+   "哥倫比亞"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "戶外服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "arcteryx",
+  "n": "Arc'teryx",
+  "a": [
+   "arc'teryx",
+   "始祖鳥",
+   "arcteryx"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "戶外服飾",
+  "cty": "加拿大"
+ },
+ {
+  "id": "vans",
+  "n": "VANS",
+  "en": "Vans",
+  "a": [
+   "vans"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "鞋",
+  "cty": "美國"
+ },
+ {
+  "id": "skechers",
+  "n": "SKECHERS",
+  "en": "Skechers",
+  "a": [
+   "skechers",
+   "斯凱奇"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "鞋",
+  "cty": "美國"
+ },
+ {
+  "id": "underarmour",
+  "n": "Under Armour",
+  "a": [
+   "under armour",
+   "ua"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "運動品牌",
+  "cty": "美國"
+ },
+ {
+  "id": "asics",
+  "n": "ASICS",
+  "a": [
+   "asics",
+   "亞瑟士"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "運動品牌",
+  "cty": "日本"
+ },
+ {
+  "id": "crocs",
+  "n": "crocs",
+  "en": "Crocs",
+  "a": [
+   "crocs",
+   "卡駱馳",
+   "布希鞋"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "鞋",
+  "cty": "美國"
+ },
+ {
+  "id": "timberland",
+  "n": "Timberland",
+  "a": [
+   "timberland",
+   "踢不爛"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "鞋",
+  "cty": "美國"
+ },
+ {
+  "id": "birkenstock",
+  "n": "BIRKENSTOCK",
+  "en": "Birkenstock",
+  "a": [
+   "birkenstock",
+   "勃肯"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "鞋",
+  "cty": "德國"
+ },
+ {
+  "id": "hoka",
+  "n": "HOKA",
+  "a": [
+   "hoka",
+   "hoka one one"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "跑鞋",
+  "cty": "法國"
+ },
+ {
+  "id": "onrunning",
+  "n": "On",
+  "en": "On Running",
+  "a": [
+   "on",
+   "on running",
+   "昂跑"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "跑鞋",
+  "cty": "瑞士"
+ },
+ {
+  "id": "salomon",
+  "n": "Salomon",
+  "a": [
+   "salomon",
+   "薩洛蒙"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "戶外鞋",
+  "cty": "法國"
+ },
+ {
+  "id": "fila",
+  "n": "FILA",
+  "a": [
+   "fila",
+   "斐樂"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "運動品牌",
+  "cty": "義大利"
+ },
+ {
+  "id": "mizuno",
+  "n": "MIZUNO",
+  "en": "Mizuno",
+  "a": [
+   "mizuno",
+   "美津濃"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "運動品牌",
+  "cty": "日本"
+ },
+ {
+  "id": "drmartens",
+  "n": "Dr. Martens",
+  "a": [
+   "dr. martens",
+   "馬汀",
+   "dr martens"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "靴",
+  "cty": "英國"
+ },
+ {
+  "id": "ugg",
+  "n": "UGG",
+  "a": [
+   "ugg"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "雪靴",
+  "cty": "美國"
+ },
+ {
+  "id": "tiffany",
+  "n": "Tiffany & Co.",
+  "a": [
+   "tiffany & co.",
+   "tiffany",
+   "蒂芙尼"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "珠寶",
+  "cty": "美國"
+ },
+ {
+  "id": "cartier",
+  "n": "Cartier",
+  "a": [
+   "cartier",
+   "卡地亞"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "珠寶",
+  "cty": "法國"
+ },
+ {
+  "id": "omega",
+  "n": "OMEGA",
+  "en": "Omega",
+  "a": [
+   "omega",
+   "歐米茄"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "名錶",
+  "cty": "瑞士"
+ },
+ {
+  "id": "gshock",
+  "n": "G-SHOCK",
+  "a": [
+   "g-shock",
+   "casio",
+   "卡西歐",
+   "gshock"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "手錶",
+  "cty": "日本"
+ },
+ {
+  "id": "swatch",
+  "n": "Swatch",
+  "a": [
+   "swatch"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "手錶",
+  "cty": "瑞士"
+ },
+ {
+  "id": "swarovski",
+  "n": "SWAROVSKI",
+  "en": "Swarovski",
+  "a": [
+   "swarovski",
+   "施華洛世奇"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "水晶飾品",
+  "cty": "奧地利"
+ },
+ {
+  "id": "pandora",
+  "n": "PANDORA",
+  "en": "Pandora",
+  "a": [
+   "pandora",
+   "潘朵拉"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "飾品",
+  "cty": "丹麥"
+ },
+ {
+  "id": "lush",
+  "n": "LUSH",
+  "a": [
+   "lush"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "手工香皂",
+  "cty": "英國"
+ },
+ {
+  "id": "aesop",
+  "n": "Aesop",
+  "a": [
+   "aesop",
+   "伊索"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "保養品",
+  "cty": "澳洲"
+ },
+ {
+  "id": "loccitane",
+  "n": "L'OCCITANE",
+  "en": "L'Occitane",
+  "a": [
+   "l'occitane",
+   "歐舒丹",
+   "loccitane"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "保養品",
+  "cty": "法國"
+ },
+ {
+  "id": "kiehls",
+  "n": "Kiehl's",
+  "a": [
+   "kiehl's",
+   "契爾氏",
+   "kiehls"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "保養品",
+  "cty": "美國"
+ },
+ {
+  "id": "godiva",
+  "n": "GODIVA",
+  "en": "Godiva",
+  "a": [
+   "godiva"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 2,
+  "cat": "巧克力",
+  "cty": "比利時"
+ },
+ {
+  "id": "arabica",
+  "n": "% Arabica",
+  "a": [
+   "% arabica",
+   "arabica",
+   "percent arabica"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "日本"
+ },
+ {
+  "id": "bbq",
+  "n": "bb.q Chicken",
+  "a": [
+   "bb.q chicken",
+   "bbq chicken"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "韓式炸雞",
+  "cty": "韓國"
+ },
+ {
+  "id": "pepperlunch",
+  "n": "胡椒廚房",
+  "en": "Pepper Lunch",
+  "a": [
+   "胡椒廚房",
+   "pepper lunch"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "鐵板飯",
+  "cty": "日本"
+ },
+ {
+  "id": "popmart",
+  "n": "泡泡瑪特",
+  "en": "POP MART",
+  "a": [
+   "泡泡瑪特",
+   "pop mart",
+   "泡泡馬特"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "潮玩",
+  "cty": "中國"
+ },
+ {
+  "id": "sanrio",
+  "n": "三麗鷗",
+  "en": "Sanrio",
+  "a": [
+   "三麗鷗",
+   "sanrio"
+  ],
+  "rg": [
+   "tw",
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "角色商品",
+  "cty": "日本"
+ },
+ {
+  "id": "thebodyshop",
+  "n": "THE BODY SHOP",
+  "en": "The Body Shop",
+  "a": [
+   "the body shop",
+   "美體小舖"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "保養品",
+  "cty": "英國"
+ },
+ {
+  "id": "twg",
+  "n": "TWG Tea",
+  "a": [
+   "twg tea",
+   "twg"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "茶",
+  "cty": "新加坡"
+ },
+ {
+  "id": "toysrus",
+  "n": "玩具反斗城",
+  "en": "Toys\"R\"Us",
+  "a": [
+   "玩具反斗城",
+   "toys\"r\"us",
+   "toys r us",
+   "toysrus"
+  ],
+  "rg": [
+   "tw"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "玩具",
+  "cty": "美國"
+ },
+ {
+  "id": "planetfitness",
+  "n": "Planet Fitness",
+  "a": [
+   "planet fitness"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "健身房",
+  "cty": "美國",
+  "k": "紫黃配色的平價健身房"
+ },
+ {
+  "id": "rei",
+  "n": "REI",
+  "a": [
+   "rei",
+   "rei co-op"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "戶外用品",
+  "cty": "美國"
+ },
+ {
+  "id": "hobbylobby",
+  "n": "Hobby Lobby",
+  "a": [
+   "hobby lobby"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "手工藝",
+  "cty": "美國"
+ },
+ {
+  "id": "michaels",
+  "n": "Michaels",
+  "a": [
+   "michaels"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "手工藝",
+  "cty": "美國"
+ },
+ {
+  "id": "uhaul",
+  "n": "U-Haul",
+  "a": [
+   "u-haul",
+   "uhaul"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "搬家租車",
+  "cty": "美國"
+ },
+ {
+  "id": "officedepot",
+  "n": "Office Depot",
+  "a": [
+   "office depot",
+   "officemax",
+   "office max"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "文具",
+  "cty": "美國"
+ },
+ {
+  "id": "gap",
+  "n": "Gap",
+  "a": [
+   "gap"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "texasroadhouse",
+  "n": "Texas Roadhouse",
+  "a": [
+   "texas roadhouse"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "牛排",
+  "cty": "美國"
+ },
+ {
+  "id": "qdoba",
+  "n": "Qdoba",
+  "a": [
+   "qdoba"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "墨西哥捲餅",
+  "cty": "美國"
+ },
+ {
+  "id": "quiktrip",
+  "n": "QuikTrip",
+  "a": [
+   "quiktrip"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "lidl",
+  "n": "Lidl",
+  "a": [
+   "lidl"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "超市",
+  "cty": "德國"
+ },
+ {
+  "id": "albertsons",
+  "n": "Albertsons",
+  "a": [
+   "albertsons"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "sprouts",
+  "n": "Sprouts Farmers Market",
+  "en": "Sprouts",
+  "a": [
+   "sprouts farmers market",
+   "sprouts"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "foodlion",
+  "n": "Food Lion",
+  "a": [
+   "food lion"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "stopandshop",
+  "n": "Stop & Shop",
+  "a": [
+   "stop & shop",
+   "stop and shop"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "wegmans",
+  "n": "Wegmans",
+  "a": [
+   "wegmans"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "meijer",
+  "n": "Meijer",
+  "a": [
+   "meijer"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "量販店",
+  "cty": "美國"
+ },
+ {
+  "id": "bjs",
+  "n": "BJ's Wholesale Club",
+  "en": "BJ's",
+  "a": [
+   "bj's wholesale club",
+   "bj's",
+   "bjs wholesale"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "會員量販",
+  "cty": "美國"
+ },
+ {
+  "id": "enterprise",
+  "n": "Enterprise Rent-A-Car",
+  "en": "Enterprise",
+  "a": [
+   "enterprise rent-a-car",
+   "enterprise"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "租車",
+  "cty": "美國"
+ },
+ {
+  "id": "hertz",
+  "n": "Hertz",
+  "a": [
+   "hertz"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "租車",
+  "cty": "美國"
+ },
+ {
+  "id": "bathbody",
+  "n": "Bath & Body Works",
+  "a": [
+   "bath & body works",
+   "bath and body works"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "香氛",
+  "cty": "美國"
+ },
+ {
+  "id": "academy",
+  "n": "Academy Sports + Outdoors",
+  "en": "Academy Sports",
+  "a": [
+   "academy sports + outdoors",
+   "academy sports",
+   "academy"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "運動用品",
+  "cty": "美國"
+ },
+ {
+  "id": "amc",
+  "n": "AMC Theatres",
+  "en": "AMC",
+  "a": [
+   "amc theatres",
+   "amc"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "電影院",
+  "cty": "美國"
+ },
+ {
+  "id": "regal",
+  "n": "Regal Cinemas",
+  "en": "Regal",
+  "a": [
+   "regal cinemas",
+   "regal"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "電影院",
+  "cty": "美國"
+ },
+ {
+  "id": "cheesecake",
+  "n": "The Cheesecake Factory",
+  "a": [
+   "the cheesecake factory",
+   "cheesecake factory"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 2,
+  "cat": "餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "whitecastle",
+  "n": "White Castle",
+  "a": [
+   "white castle"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "漢堡",
+  "cty": "美國",
+  "k": "迷你方形漢堡"
+ },
+ {
+  "id": "cava",
+  "n": "CAVA",
+  "a": [
+   "cava"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "地中海料理",
+  "cty": "美國"
+ },
+ {
+  "id": "sweetgreen",
+  "n": "sweetgreen",
+  "a": [
+   "sweetgreen"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "沙拉",
+  "cty": "美國"
+ },
+ {
+  "id": "daveshot",
+  "n": "Dave's Hot Chicken",
+  "a": [
+   "dave's hot chicken"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "辣雞柳",
+  "cty": "美國"
+ },
+ {
+  "id": "zaxbys",
+  "n": "Zaxby's",
+  "a": [
+   "zaxby's",
+   "zaxbys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸雞",
+  "cty": "美國"
+ },
+ {
+  "id": "bojangles",
+  "n": "Bojangles",
+  "a": [
+   "bojangles"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "炸雞",
+  "cty": "美國"
+ },
+ {
+  "id": "longhorn",
+  "n": "LongHorn Steakhouse",
+  "a": [
+   "longhorn steakhouse",
+   "longhorn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "牛排",
+  "cty": "美國"
+ },
+ {
+  "id": "redrobin",
+  "n": "Red Robin",
+  "a": [
+   "red robin"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "漢堡餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "tgifridays",
+  "n": "TGI Fridays",
+  "a": [
+   "tgi fridays",
+   "fridays"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "美式餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "hooters",
+  "n": "Hooters",
+  "a": [
+   "hooters"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "雞翅餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "goldencorral",
+  "n": "Golden Corral",
+  "a": [
+   "golden corral"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "自助餐",
+  "cty": "美國"
+ },
+ {
+  "id": "jollibee",
+  "n": "Jollibee",
+  "a": [
+   "jollibee",
+   "快樂蜂"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "速食",
+  "cty": "菲律賓"
+ },
+ {
+  "id": "cookout",
+  "n": "Cook Out",
+  "a": [
+   "cook out"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "速食",
+  "cty": "美國"
+ },
+ {
+  "id": "checkers",
+  "n": "Checkers",
+  "a": [
+   "checkers",
+   "rally's",
+   "rallys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "smashburger",
+  "n": "Smashburger",
+  "a": [
+   "smashburger"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "fatburger",
+  "n": "Fatburger",
+  "a": [
+   "fatburger"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "freddys",
+  "n": "Freddy's",
+  "en": "Freddy's Frozen Custard & Steakburgers",
+  "a": [
+   "freddy's",
+   "freddy's frozen custard & steakburgers",
+   "freddys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "steaknshake",
+  "n": "Steak 'n Shake",
+  "a": [
+   "steak 'n shake",
+   "steak n shake"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "aw",
+  "n": "A&W",
+  "en": "A&W Restaurants",
+  "a": [
+   "a&w",
+   "a&w restaurants",
+   "a&w root beer"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "速食",
+  "cty": "美國"
+ },
+ {
+  "id": "moes",
+  "n": "Moe's Southwest Grill",
+  "en": "Moe's",
+  "a": [
+   "moe's southwest grill",
+   "moe's",
+   "moes"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "墨西哥捲餅",
+  "cty": "美國"
+ },
+ {
+  "id": "noodlesco",
+  "n": "Noodles & Company",
+  "a": [
+   "noodles & company",
+   "noodles and company"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "麵食",
+  "cty": "美國"
+ },
+ {
+  "id": "potbelly",
+  "n": "Potbelly",
+  "a": [
+   "potbelly"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "三明治",
+  "cty": "美國"
+ },
+ {
+  "id": "mcalisters",
+  "n": "McAlister's Deli",
+  "en": "McAlister's",
+  "a": [
+   "mcalister's deli",
+   "mcalister's",
+   "mcalisters"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "三明治",
+  "cty": "美國"
+ },
+ {
+  "id": "jasonsdeli",
+  "n": "Jason's Deli",
+  "a": [
+   "jason's deli"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "三明治",
+  "cty": "美國"
+ },
+ {
+  "id": "marcos",
+  "n": "Marco's Pizza",
+  "a": [
+   "marco's pizza",
+   "marcos"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "papamurphys",
+  "n": "Papa Murphy's",
+  "a": [
+   "papa murphy's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "modpizza",
+  "n": "MOD Pizza",
+  "a": [
+   "mod pizza"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "blaze",
+  "n": "Blaze Pizza",
+  "a": [
+   "blaze pizza"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "sbarro",
+  "n": "Sbarro",
+  "a": [
+   "sbarro"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "roundtable",
+  "n": "Round Table Pizza",
+  "a": [
+   "round table pizza"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "benihana",
+  "n": "Benihana",
+  "a": [
+   "benihana"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "鐵板燒",
+  "cty": "美國"
+ },
+ {
+  "id": "pfchangs",
+  "n": "P.F. Chang's",
+  "a": [
+   "p.f. chang's",
+   "pf changs"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "中式餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "bjsrestaurant",
+  "n": "BJ's Restaurant & Brewhouse",
+  "en": "BJ's Restaurant",
+  "a": [
+   "bj's restaurant & brewhouse",
+   "bj's restaurant",
+   "bjs restaurant"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "美式餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "cpk",
+  "n": "California Pizza Kitchen",
+  "a": [
+   "california pizza kitchen",
+   "cpk"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 3,
+  "cat": "披薩",
+  "cty": "美國"
+ },
+ {
+  "id": "yardhouse",
+  "n": "Yard House",
+  "a": [
+   "yard house"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "美式餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "fogo",
+  "n": "Fogo de Chão",
+  "en": "Fogo de Chao",
+  "a": [
+   "fogo de chão",
+   "fogo de chao"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "巴西窯烤",
+  "cty": "巴西"
+ },
+ {
+  "id": "portillos",
+  "n": "Portillo's",
+  "a": [
+   "portillo's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "熱狗",
+  "cty": "美國",
+  "k": "芝加哥熱狗"
+ },
+ {
+  "id": "habit",
+  "n": "The Habit Burger Grill",
+  "en": "The Habit",
+  "a": [
+   "the habit burger grill",
+   "the habit",
+   "habit burger"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "漢堡",
+  "cty": "美國"
+ },
+ {
+  "id": "tacojohns",
+  "n": "Taco John's",
+  "a": [
+   "taco john's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 5,
+  "cat": "墨西哥速食",
+  "cty": "美國"
+ },
+ {
+  "id": "ljs",
+  "n": "Long John Silver's",
+  "a": [
+   "long john silver's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "炸魚",
+  "cty": "美國"
+ },
+ {
+  "id": "captainds",
+  "n": "Captain D's",
+  "a": [
+   "captain d's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 5,
+  "cat": "炸魚",
+  "cty": "美國"
+ },
+ {
+  "id": "bobevans",
+  "n": "Bob Evans",
+  "a": [
+   "bob evans"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "家庭餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "perkins",
+  "n": "Perkins",
+  "a": [
+   "perkins"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "家庭餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "bonchon",
+  "n": "Bonchon",
+  "a": [
+   "bonchon"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "food"
+  ],
+  "d": 4,
+  "cat": "韓式炸雞",
+  "cty": "韓國"
+ },
+ {
+  "id": "dutchbros",
+  "n": "Dutch Bros Coffee",
+  "en": "Dutch Bros",
+  "a": [
+   "dutch bros coffee",
+   "dutch bros"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 2,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "crumbl",
+  "n": "Crumbl",
+  "en": "Crumbl Cookies",
+  "a": [
+   "crumbl",
+   "crumbl cookies"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 2,
+  "cat": "餅乾",
+  "cty": "美國",
+  "k": "粉紅色盒子的大餅乾"
+ },
+ {
+  "id": "auntieannes",
+  "n": "Auntie Anne's",
+  "a": [
+   "auntie anne's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 2,
+  "cat": "蝴蝶餅",
+  "cty": "美國"
+ },
+ {
+  "id": "cinnabon",
+  "n": "Cinnabon",
+  "a": [
+   "cinnabon",
+   "肉桂捲"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 2,
+  "cat": "肉桂捲",
+  "cty": "美國"
+ },
+ {
+  "id": "jamba",
+  "n": "Jamba",
+  "a": [
+   "jamba",
+   "jamba juice"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "果汁",
+  "cty": "美國"
+ },
+ {
+  "id": "insomnia",
+  "n": "Insomnia Cookies",
+  "a": [
+   "insomnia cookies"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "餅乾",
+  "cty": "美國"
+ },
+ {
+  "id": "peets",
+  "n": "Peet's Coffee",
+  "en": "Peet's",
+  "a": [
+   "peet's coffee",
+   "peet's",
+   "peets"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "coffeebean",
+  "n": "The Coffee Bean & Tea Leaf",
+  "en": "Coffee Bean",
+  "a": [
+   "the coffee bean & tea leaf",
+   "coffee bean",
+   "香啡繽"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "scooters",
+  "n": "Scooter's Coffee",
+  "en": "Scooter's",
+  "a": [
+   "scooter's coffee",
+   "scooter's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "caribou",
+  "n": "Caribou Coffee",
+  "en": "Caribou",
+  "a": [
+   "caribou coffee",
+   "caribou"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "sevenbrew",
+  "n": "7 Brew",
+  "a": [
+   "7 brew"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "bluebottle",
+  "n": "Blue Bottle Coffee",
+  "en": "Blue Bottle",
+  "a": [
+   "blue bottle coffee",
+   "blue bottle",
+   "藍瓶咖啡"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "tropical",
+  "n": "Tropical Smoothie Cafe",
+  "en": "Tropical Smoothie",
+  "a": [
+   "tropical smoothie cafe",
+   "tropical smoothie"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "果昔",
+  "cty": "美國"
+ },
+ {
+  "id": "smoothieking",
+  "n": "Smoothie King",
+  "a": [
+   "smoothie king"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "果昔",
+  "cty": "美國"
+ },
+ {
+  "id": "bundt",
+  "n": "Nothing Bundt Cakes",
+  "a": [
+   "nothing bundt cakes"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蛋糕",
+  "cty": "美國"
+ },
+ {
+  "id": "wetzels",
+  "n": "Wetzel's Pretzels",
+  "en": "Wetzel's",
+  "a": [
+   "wetzel's pretzels",
+   "wetzel's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "蝴蝶餅",
+  "cty": "美國"
+ },
+ {
+  "id": "ritas",
+  "n": "Rita's Italian Ice",
+  "en": "Rita's",
+  "a": [
+   "rita's italian ice",
+   "rita's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "義式冰沙",
+  "cty": "美國"
+ },
+ {
+  "id": "pinkberry",
+  "n": "Pinkberry",
+  "a": [
+   "pinkberry"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "優格冰",
+  "cty": "美國"
+ },
+ {
+  "id": "menchies",
+  "n": "Menchie's",
+  "a": [
+   "menchie's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "優格冰",
+  "cty": "美國"
+ },
+ {
+  "id": "yogurtland",
+  "n": "Yogurtland",
+  "a": [
+   "yogurtland"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "優格冰",
+  "cty": "美國"
+ },
+ {
+  "id": "andys",
+  "n": "Andy's Frozen Custard",
+  "en": "Andy's",
+  "a": [
+   "andy's frozen custard",
+   "andy's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "冰淇淋",
+  "cty": "美國"
+ },
+ {
+  "id": "brusters",
+  "n": "Bruster's Real Ice Cream",
+  "en": "Bruster's",
+  "a": [
+   "bruster's real ice cream",
+   "bruster's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "冰淇淋",
+  "cty": "美國"
+ },
+ {
+  "id": "marbleslab",
+  "n": "Marble Slab Creamery",
+  "en": "Marble Slab",
+  "a": [
+   "marble slab creamery",
+   "marble slab"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "冰淇淋",
+  "cty": "美國"
+ },
+ {
+  "id": "biggby",
+  "n": "Biggby Coffee",
+  "en": "Biggby",
+  "a": [
+   "biggby coffee",
+   "biggby"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "blackrock",
+  "n": "Black Rock Coffee Bar",
+  "en": "Black Rock",
+  "a": [
+   "black rock coffee bar",
+   "black rock"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "咖啡",
+  "cty": "美國"
+ },
+ {
+  "id": "duckdonuts",
+  "n": "Duck Donuts",
+  "a": [
+   "duck donuts"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "甜甜圈",
+  "cty": "美國"
+ },
+ {
+  "id": "shipley",
+  "n": "Shipley Do-Nuts",
+  "en": "Shipley",
+  "a": [
+   "shipley do-nuts",
+   "shipley"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "甜甜圈",
+  "cty": "美國"
+ },
+ {
+  "id": "swig",
+  "n": "Swig",
+  "a": [
+   "swig"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 5,
+  "cat": "飲料",
+  "cty": "美國"
+ },
+ {
+  "id": "parisbaguette",
+  "n": "巴黎貝甜",
+  "en": "Paris Baguette",
+  "a": [
+   "巴黎貝甜",
+   "paris baguette"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 3,
+  "cat": "麵包店",
+  "cty": "韓國"
+ },
+ {
+  "id": "mochinut",
+  "n": "Mochinut",
+  "a": [
+   "mochinut"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cafe"
+  ],
+  "d": 4,
+  "cat": "甜甜圈",
+  "cty": "美國"
+ },
+ {
+  "id": "hmart",
+  "n": "H Mart",
+  "a": [
+   "h mart",
+   "hmart"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "亞洲超市",
+  "cty": "美國"
+ },
+ {
+  "id": "bucees",
+  "n": "Buc-ee's",
+  "a": [
+   "buc-ee's",
+   "bucees"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "加油站超商",
+  "cty": "美國",
+  "k": "海狸 logo"
+ },
+ {
+  "id": "shoprite",
+  "n": "ShopRite",
+  "a": [
+   "shoprite"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "giantfood",
+  "n": "Giant Food",
+  "a": [
+   "giant food"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "gianteagle",
+  "n": "Giant Eagle",
+  "a": [
+   "giant eagle"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "vons",
+  "n": "Vons",
+  "a": [
+   "vons"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "ralphs",
+  "n": "Ralphs",
+  "a": [
+   "ralphs"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "fredmeyer",
+  "n": "Fred Meyer",
+  "a": [
+   "fred meyer"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "量販店",
+  "cty": "美國"
+ },
+ {
+  "id": "hannaford",
+  "n": "Hannaford",
+  "a": [
+   "hannaford"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "winco",
+  "n": "WinCo Foods",
+  "en": "WinCo",
+  "a": [
+   "winco foods",
+   "winco"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "pigglywiggly",
+  "n": "Piggly Wiggly",
+  "a": [
+   "piggly wiggly"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "winndixie",
+  "n": "Winn-Dixie",
+  "a": [
+   "winn-dixie"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "marketbasket",
+  "n": "Market Basket",
+  "a": [
+   "market basket"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "ranch99",
+  "n": "99 Ranch Market",
+  "en": "99 Ranch",
+  "a": [
+   "99 ranch market",
+   "99 ranch",
+   "大華超市",
+   "99大華"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 3,
+  "cat": "亞洲超市",
+  "cty": "美國"
+ },
+ {
+  "id": "mitsuwa",
+  "n": "Mitsuwa Marketplace",
+  "en": "Mitsuwa",
+  "a": [
+   "mitsuwa marketplace",
+   "mitsuwa"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "日系超市",
+  "cty": "美國"
+ },
+ {
+  "id": "groceryoutlet",
+  "n": "Grocery Outlet",
+  "a": [
+   "grocery outlet"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "折扣超市",
+  "cty": "美國"
+ },
+ {
+  "id": "savealot",
+  "n": "Save A Lot",
+  "a": [
+   "save a lot"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "折扣超市",
+  "cty": "美國"
+ },
+ {
+  "id": "harristeeter",
+  "n": "Harris Teeter",
+  "a": [
+   "harris teeter"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "超市",
+  "cty": "美國"
+ },
+ {
+  "id": "racetrac",
+  "n": "RaceTrac",
+  "a": [
+   "racetrac"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "caseys",
+  "n": "Casey's",
+  "a": [
+   "casey's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "cumberland",
+  "n": "Cumberland Farms",
+  "a": [
+   "cumberland farms"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "royalfarms",
+  "n": "Royal Farms",
+  "a": [
+   "royal farms"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "quickchek",
+  "n": "QuickChek",
+  "a": [
+   "quickchek"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 5,
+  "cat": "超商",
+  "cty": "美國"
+ },
+ {
+  "id": "ampm",
+  "n": "ampm",
+  "a": [
+   "ampm",
+   "am pm"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "cvs"
+  ],
+  "d": 4,
+  "cat": "加油站超商",
+  "cty": "美國"
+ },
+ {
+  "id": "ae",
+  "n": "American Eagle",
+  "a": [
+   "american eagle",
+   "american eagle outfitters"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "abercrombie",
+  "n": "Abercrombie & Fitch",
+  "a": [
+   "abercrombie & fitch",
+   "a&f",
+   "abercrombie"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "hollister",
+  "n": "Hollister",
+  "a": [
+   "hollister",
+   "海鷗"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "aerie",
+  "n": "Aerie",
+  "a": [
+   "aerie"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "aeropostale",
+  "n": "Aéropostale",
+  "en": "Aeropostale",
+  "a": [
+   "aéropostale",
+   "aeropostale"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "bananarepublic",
+  "n": "Banana Republic",
+  "a": [
+   "banana republic"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "jcrew",
+  "n": "J.Crew",
+  "a": [
+   "j.crew",
+   "j crew"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "urbanoutfitters",
+  "n": "Urban Outfitters",
+  "a": [
+   "urban outfitters"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "anthropologie",
+  "n": "Anthropologie",
+  "a": [
+   "anthropologie"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "freepeople",
+  "n": "Free People",
+  "a": [
+   "free people"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "buckle",
+  "n": "Buckle",
+  "a": [
+   "buckle"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "burlington",
+  "n": "Burlington",
+  "a": [
+   "burlington"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "折扣服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "nordstromrack",
+  "n": "Nordstrom Rack",
+  "a": [
+   "nordstrom rack"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "折扣服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "dsw",
+  "n": "DSW",
+  "en": "DSW Designer Shoe Warehouse",
+  "a": [
+   "dsw",
+   "dsw designer shoe warehouse"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "鞋店",
+  "cty": "美國"
+ },
+ {
+  "id": "famousfootwear",
+  "n": "Famous Footwear",
+  "a": [
+   "famous footwear"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "鞋店",
+  "cty": "美國"
+ },
+ {
+  "id": "shoecarnival",
+  "n": "Shoe Carnival",
+  "a": [
+   "shoe carnival"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "鞋店",
+  "cty": "美國"
+ },
+ {
+  "id": "journeys",
+  "n": "Journeys",
+  "a": [
+   "journeys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "鞋店",
+  "cty": "美國"
+ },
+ {
+  "id": "finishline",
+  "n": "Finish Line",
+  "a": [
+   "finish line"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "運動鞋店",
+  "cty": "美國"
+ },
+ {
+  "id": "jdsports",
+  "n": "JD Sports",
+  "a": [
+   "jd sports"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "運動鞋店",
+  "cty": "英國"
+ },
+ {
+  "id": "zumiez",
+  "n": "Zumiez",
+  "a": [
+   "zumiez"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "滑板服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "pacsun",
+  "n": "PacSun",
+  "a": [
+   "pacsun"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "hottopic",
+  "n": "Hot Topic",
+  "a": [
+   "hot topic"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "express",
+  "n": "Express",
+  "a": [
+   "express"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "madewell",
+  "n": "Madewell",
+  "a": [
+   "madewell"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "tillys",
+  "n": "Tillys",
+  "a": [
+   "tillys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "服飾",
+  "cty": "美國"
+ },
+ {
+  "id": "chicos",
+  "n": "Chico's",
+  "a": [
+   "chico's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "女裝",
+  "cty": "美國"
+ },
+ {
+  "id": "loft",
+  "n": "LOFT",
+  "a": [
+   "loft",
+   "ann taylor loft"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "美國"
+ },
+ {
+  "id": "anntaylor",
+  "n": "Ann Taylor",
+  "a": [
+   "ann taylor"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "女裝",
+  "cty": "美國"
+ },
+ {
+  "id": "francescas",
+  "n": "Francesca's",
+  "a": [
+   "francesca's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "女裝",
+  "cty": "美國"
+ },
+ {
+  "id": "reebok",
+  "n": "Reebok",
+  "a": [
+   "reebok",
+   "銳跑"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "world"
+  ],
+  "d": 3,
+  "cat": "運動品牌",
+  "cty": "美國"
+ },
+ {
+  "id": "victoriassecret",
+  "n": "Victoria's Secret",
+  "a": [
+   "victoria's secret",
+   "維多利亞的秘密"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "內衣",
+  "cty": "美國"
+ },
+ {
+  "id": "basspro",
+  "n": "Bass Pro Shops",
+  "a": [
+   "bass pro shops"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "戶外用品",
+  "cty": "美國"
+ },
+ {
+  "id": "buildabear",
+  "n": "Build-A-Bear Workshop",
+  "en": "Build-A-Bear",
+  "a": [
+   "build-a-bear workshop",
+   "build-a-bear"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "玩具",
+  "cty": "美國"
+ },
+ {
+  "id": "disneystore",
+  "n": "Disney Store",
+  "a": [
+   "disney store",
+   "迪士尼商店"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "角色商品",
+  "cty": "美國"
+ },
+ {
+  "id": "menards",
+  "n": "Menards",
+  "a": [
+   "menards"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "五金",
+  "cty": "美國"
+ },
+ {
+  "id": "harborfreight",
+  "n": "Harbor Freight",
+  "a": [
+   "harbor freight"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "工具",
+  "cty": "美國"
+ },
+ {
+  "id": "tractorsupply",
+  "n": "Tractor Supply Co.",
+  "en": "Tractor Supply",
+  "a": [
+   "tractor supply co.",
+   "tractor supply"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "農牧用品",
+  "cty": "美國"
+ },
+ {
+  "id": "cabelas",
+  "n": "Cabela's",
+  "a": [
+   "cabela's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "戶外用品",
+  "cty": "美國"
+ },
+ {
+  "id": "ashley",
+  "n": "Ashley",
+  "en": "Ashley Furniture",
+  "a": [
+   "ashley",
+   "ashley furniture",
+   "ashley homestore"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "家具",
+  "cty": "美國"
+ },
+ {
+  "id": "cratebarrel",
+  "n": "Crate & Barrel",
+  "a": [
+   "crate & barrel"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家居",
+  "cty": "美國"
+ },
+ {
+  "id": "potterybarn",
+  "n": "Pottery Barn",
+  "a": [
+   "pottery barn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家居",
+  "cty": "美國"
+ },
+ {
+  "id": "westelm",
+  "n": "West Elm",
+  "a": [
+   "west elm"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家具",
+  "cty": "美國"
+ },
+ {
+  "id": "homegoods",
+  "n": "HomeGoods",
+  "a": [
+   "homegoods"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "家居",
+  "cty": "美國"
+ },
+ {
+  "id": "homesense",
+  "n": "Homesense",
+  "a": [
+   "homesense"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "家居",
+  "cty": "美國"
+ },
+ {
+  "id": "worldmarket",
+  "n": "World Market",
+  "en": "Cost Plus World Market",
+  "a": [
+   "world market",
+   "cost plus world market"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家居雜貨",
+  "cty": "美國"
+ },
+ {
+  "id": "athome",
+  "n": "At Home",
+  "a": [
+   "at home"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家居",
+  "cty": "美國"
+ },
+ {
+  "id": "roomstogo",
+  "n": "Rooms To Go",
+  "a": [
+   "rooms to go"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家具",
+  "cty": "美國"
+ },
+ {
+  "id": "bobsfurniture",
+  "n": "Bob's Discount Furniture",
+  "a": [
+   "bob's discount furniture"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "家具",
+  "cty": "美國"
+ },
+ {
+  "id": "raymour",
+  "n": "Raymour & Flanigan",
+  "a": [
+   "raymour & flanigan"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "家具",
+  "cty": "美國"
+ },
+ {
+  "id": "mattressfirm",
+  "n": "Mattress Firm",
+  "a": [
+   "mattress firm"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "床墊",
+  "cty": "美國"
+ },
+ {
+  "id": "containerstore",
+  "n": "The Container Store",
+  "a": [
+   "the container store"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "收納用品",
+  "cty": "美國"
+ },
+ {
+  "id": "flooranddecor",
+  "n": "Floor & Decor",
+  "a": [
+   "floor & decor"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "地板建材",
+  "cty": "美國"
+ },
+ {
+  "id": "sallybeauty",
+  "n": "Sally Beauty",
+  "a": [
+   "sally beauty"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "美容用品",
+  "cty": "美國"
+ },
+ {
+  "id": "petsuppliesplus",
+  "n": "Pet Supplies Plus",
+  "a": [
+   "pet supplies plus"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "寵物用品",
+  "cty": "美國"
+ },
+ {
+  "id": "publicstorage",
+  "n": "Public Storage",
+  "a": [
+   "public storage"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "倉儲",
+  "cty": "美國"
+ },
+ {
+  "id": "extraspace",
+  "n": "Extra Space Storage",
+  "en": "Extra Space",
+  "a": [
+   "extra space storage",
+   "extra space"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "倉儲",
+  "cty": "美國"
+ },
+ {
+  "id": "lafitness",
+  "n": "LA Fitness",
+  "a": [
+   "la fitness"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "hour24",
+  "n": "24 Hour Fitness",
+  "a": [
+   "24 hour fitness"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "cinemark",
+  "n": "Cinemark",
+  "a": [
+   "cinemark"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "電影院",
+  "cty": "美國"
+ },
+ {
+  "id": "davebusters",
+  "n": "Dave & Buster's",
+  "a": [
+   "dave & buster's"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "遊樂餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "chuckecheese",
+  "n": "Chuck E. Cheese",
+  "a": [
+   "chuck e. cheese"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 2,
+  "cat": "兒童遊樂餐廳",
+  "cty": "美國"
+ },
+ {
+  "id": "crunch",
+  "n": "Crunch Fitness",
+  "en": "Crunch",
+  "a": [
+   "crunch fitness",
+   "crunch"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "golds",
+  "n": "Gold's Gym",
+  "a": [
+   "gold's gym"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "orangetheory",
+  "n": "Orangetheory Fitness",
+  "en": "Orangetheory",
+  "a": [
+   "orangetheory fitness",
+   "orangetheory"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "equinox",
+  "n": "Equinox",
+  "a": [
+   "equinox"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "lifetime",
+  "n": "Life Time",
+  "a": [
+   "life time"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身俱樂部",
+  "cty": "美國"
+ },
+ {
+  "id": "snapfitness",
+  "n": "Snap Fitness",
+  "a": [
+   "snap fitness"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "topgolf",
+  "n": "Topgolf",
+  "a": [
+   "topgolf"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 3,
+  "cat": "高爾夫娛樂",
+  "cty": "美國"
+ },
+ {
+  "id": "round1",
+  "n": "Round1",
+  "a": [
+   "round1"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "遊樂場",
+  "cty": "日本"
+ },
+ {
+  "id": "mainevent",
+  "n": "Main Event",
+  "a": [
+   "main event"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "遊樂場",
+  "cty": "美國"
+ },
+ {
+  "id": "bowlero",
+  "n": "Bowlero",
+  "a": [
+   "bowlero"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "保齡球",
+  "cty": "美國"
+ },
+ {
+  "id": "alamo",
+  "n": "Alamo Drafthouse",
+  "a": [
+   "alamo drafthouse"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "電影院",
+  "cty": "美國"
+ },
+ {
+  "id": "barrys",
+  "n": "Barry's",
+  "en": "Barry's Bootcamp",
+  "a": [
+   "barry's",
+   "barry's bootcamp"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "purebarre",
+  "n": "Pure Barre",
+  "a": [
+   "pure barre"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "clubpilates",
+  "n": "Club Pilates",
+  "a": [
+   "club pilates"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 4,
+  "cat": "皮拉提斯",
+  "cty": "美國"
+ },
+ {
+  "id": "cyclebar",
+  "n": "CycleBar",
+  "a": [
+   "cyclebar"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "飛輪",
+  "cty": "美國"
+ },
+ {
+  "id": "f45",
+  "n": "F45 Training",
+  "en": "F45",
+  "a": [
+   "f45 training",
+   "f45"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "健身房",
+  "cty": "澳洲"
+ },
+ {
+  "id": "hotworx",
+  "n": "HOTWORX",
+  "a": [
+   "hotworx"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "life"
+  ],
+  "d": 5,
+  "cat": "健身房",
+  "cty": "美國"
+ },
+ {
+  "id": "hilton",
+  "n": "Hilton",
+  "a": [
+   "hilton",
+   "希爾頓"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "marriott",
+  "n": "Marriott",
+  "a": [
+   "marriott",
+   "萬豪"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "holidayinn",
+  "n": "Holiday Inn",
+  "a": [
+   "holiday inn",
+   "假日酒店"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 2,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "hyatt",
+  "n": "Hyatt",
+  "a": [
+   "hyatt",
+   "凱悅"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "bestwestern",
+  "n": "Best Western",
+  "a": [
+   "best western"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "motel6",
+  "n": "Motel 6",
+  "a": [
+   "motel 6"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "super8",
+  "n": "Super 8",
+  "a": [
+   "super 8"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "hampton",
+  "n": "Hampton by Hilton",
+  "en": "Hampton Inn",
+  "a": [
+   "hampton by hilton",
+   "hampton inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "doubletree",
+  "n": "DoubleTree by Hilton",
+  "en": "DoubleTree",
+  "a": [
+   "doubletree by hilton",
+   "doubletree"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "embassysuites",
+  "n": "Embassy Suites",
+  "a": [
+   "embassy suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "courtyard",
+  "n": "Courtyard by Marriott",
+  "en": "Courtyard",
+  "a": [
+   "courtyard by marriott",
+   "courtyard"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "sheraton",
+  "n": "Sheraton",
+  "a": [
+   "sheraton",
+   "喜來登"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "westin",
+  "n": "Westin",
+  "a": [
+   "westin",
+   "威斯汀"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "residenceinn",
+  "n": "Residence Inn",
+  "a": [
+   "residence inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "fairfield",
+  "n": "Fairfield Inn",
+  "en": "Fairfield",
+  "a": [
+   "fairfield inn",
+   "fairfield"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "comfortinn",
+  "n": "Comfort Inn",
+  "a": [
+   "comfort inn",
+   "comfort suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "qualityinn",
+  "n": "Quality Inn",
+  "a": [
+   "quality inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "daysinn",
+  "n": "Days Inn",
+  "a": [
+   "days inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "laquinta",
+  "n": "La Quinta",
+  "en": "La Quinta Inn",
+  "a": [
+   "la quinta",
+   "la quinta inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "redroof",
+  "n": "Red Roof Inn",
+  "en": "Red Roof",
+  "a": [
+   "red roof inn",
+   "red roof"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "ramada",
+  "n": "Ramada",
+  "a": [
+   "ramada"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "econolodge",
+  "n": "Econo Lodge",
+  "a": [
+   "econo lodge"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "sleepinn",
+  "n": "Sleep Inn",
+  "a": [
+   "sleep inn"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "汽車旅館",
+  "cty": "美國"
+ },
+ {
+  "id": "homewood",
+  "n": "Homewood Suites",
+  "a": [
+   "homewood suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "home2",
+  "n": "Home2 Suites",
+  "a": [
+   "home2 suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "springhill",
+  "n": "SpringHill Suites",
+  "a": [
+   "springhill suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "towneplace",
+  "n": "TownePlace Suites",
+  "a": [
+   "towneplace suites"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 5,
+  "cat": "飯店",
+  "cty": "美國"
+ },
+ {
+  "id": "avis",
+  "n": "Avis",
+  "a": [
+   "avis"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "租車",
+  "cty": "美國"
+ },
+ {
+  "id": "budget",
+  "n": "Budget",
+  "en": "Budget Rent a Car",
+  "a": [
+   "budget",
+   "budget rent a car"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "租車",
+  "cty": "美國"
+ },
+ {
+  "id": "penske",
+  "n": "Penske",
+  "en": "Penske Truck Rental",
+  "a": [
+   "penske",
+   "penske truck rental"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "租卡車",
+  "cty": "美國"
+ },
+ {
+  "id": "arco",
+  "n": "ARCO",
+  "a": [
+   "arco"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "加油站",
+  "cty": "美國"
+ },
+ {
+  "id": "conoco",
+  "n": "Conoco",
+  "a": [
+   "conoco"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "加油站",
+  "cty": "美國"
+ },
+ {
+  "id": "gulf",
+  "n": "Gulf",
+  "a": [
+   "gulf"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "加油站",
+  "cty": "美國"
+ },
+ {
+  "id": "texaco",
+  "n": "Texaco",
+  "a": [
+   "texaco"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "加油站",
+  "cty": "美國"
+ },
+ {
+  "id": "sinclair",
+  "n": "Sinclair",
+  "a": [
+   "sinclair"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "加油站",
+  "cty": "美國",
+  "k": "恐龍 logo"
+ },
+ {
+  "id": "midas",
+  "n": "Midas",
+  "a": [
+   "midas"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車保養",
+  "cty": "美國"
+ },
+ {
+  "id": "meineke",
+  "n": "Meineke",
+  "a": [
+   "meineke"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "汽車保養",
+  "cty": "美國"
+ },
+ {
+  "id": "pepboys",
+  "n": "Pep Boys",
+  "a": [
+   "pep boys"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "汽車保養",
+  "cty": "美國"
+ },
+ {
+  "id": "discounttire",
+  "n": "Discount Tire",
+  "a": [
+   "discount tire"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 4,
+  "cat": "輪胎",
+  "cty": "美國"
+ },
+ {
+  "id": "firestone",
+  "n": "Firestone",
+  "en": "Firestone Complete Auto Care",
+  "a": [
+   "firestone",
+   "firestone complete auto care"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "輪胎",
+  "cty": "美國"
+ },
+ {
+  "id": "greyhound",
+  "n": "Greyhound",
+  "a": [
+   "greyhound",
+   "灰狗巴士"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "長途巴士",
+  "cty": "美國"
+ },
+ {
+  "id": "amtrak",
+  "n": "Amtrak",
+  "a": [
+   "amtrak"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "move"
+  ],
+  "d": 3,
+  "cat": "鐵路",
+  "cty": "美國"
+ },
+ {
+  "id": "xfinity",
+  "n": "Xfinity",
+  "a": [
+   "xfinity",
+   "comcast"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 3,
+  "cat": "電信",
+  "cty": "美國"
+ },
+ {
+  "id": "spectrum",
+  "n": "Spectrum",
+  "a": [
+   "spectrum"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 3,
+  "cat": "電信",
+  "cty": "美國"
+ },
+ {
+  "id": "cricket",
+  "n": "Cricket Wireless",
+  "en": "Cricket",
+  "a": [
+   "cricket wireless",
+   "cricket"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 4,
+  "cat": "電信",
+  "cty": "美國"
+ },
+ {
+  "id": "metrobytmobile",
+  "n": "Metro by T-Mobile",
+  "en": "Metro",
+  "a": [
+   "metro by t-mobile",
+   "metro",
+   "metropcs"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 4,
+  "cat": "電信",
+  "cty": "美國"
+ },
+ {
+  "id": "boost",
+  "n": "Boost Mobile",
+  "a": [
+   "boost mobile"
+  ],
+  "rg": [
+   "us"
+  ],
+  "th": [
+   "bank"
+  ],
+  "d": 4,
+  "cat": "電信",
+  "cty": "美國"
  }
 ]

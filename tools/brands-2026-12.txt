@@ -1,0 +1,474 @@
+# 2026-12 擴充：照片清單上的全新品牌＋外部建議裡適合「路邊招牌」的連鎖（不收百貨公司、購物中心、航空、保險、家電）
+# id|名稱|英文|別名(;分隔)|地區 tw/us/tu|主題|難度 1-5|類別|來自|提示
+# ── 台灣：照片清單上的全新品牌 ──
+partyworldstar|星聚點|Partyworld Star|星聚點ktv|tw|life|3|KTV|台灣|錢櫃集團的 KTV
+anytime|Anytime Fitness|Anytime Fitness|anytime|tw|life|3|健身房|美國|紫色奔跑小人的 24 小時健身房
+curves|Curves|Curves|可爾姿|tw|life|3|女性健身房|美國|女性專用的環狀運動
+blackwood|黑沃咖啡|Black Wood Coffee|黑沃|tw|cafe|3|咖啡|台灣|
+montbell|mont-bell|mont-bell|montbell;mont bell|tw|world|3|登山用品|日本|
+daming|大茗本位製茶堂|Da Ming|大茗|tw|drink|3|手搖飲|台灣|
+chunyang|春陽茶事|Chun Yang Tea|春陽|tw|drink|4|手搖飲|台灣|
+secondfloor|貳樓|Second Floor|二樓;second floor cafe|tw|food|3|早午餐|台灣|
+verythai|非常泰|Very Thai||tw|food|4|泰式料理|台灣|瓦城集團的品牌
+siammore|饗泰多|Siam More||tw|food|4|泰式料理|台灣|瓦城集團的品牌
+zhajidashi|炸雞大獅|Fried Chicken Master|大獅|tw|food|3|炸雞|台灣|三商餐飲的炸雞品牌
+xiaoquexing|小確幸紅豆餅|Xiao Que Xing|小確幸|tw|food|3|紅豆餅|台灣|
+shinhuhui|喜互惠|Shin Hu Hui|喜互惠超市|tw|cvs|4|超市|台灣|南部常見的超市
+dapu|大埔鐵板燒|Dapu Teppanyaki|大埔|tw|food|3|鐵板燒|台灣|
+3coins|3COINS|3COINS|three coins|tw|life|4|雜貨|日本|
+parker|派克雞排|Parker Chicken|派克|tw|food|3|雞排|台灣|
+shoesfamily|鞋全家福|Shoes Family||tw|life|3|鞋店|台灣|
+palsaik|八色烤肉|Palsaik|八色|tw|food|3|韓式烤肉|韓國|八種口味的五花肉
+jiuntofu|涓豆腐|Jiun Tofu||tw|food|3|韓式豆腐鍋|台灣|
+taiya|台亞加油站|Taiya|台亞|tw|move|5|加油站|台灣|
+shanlong|山隆加油站|Shan Long|山隆|tw|move|5|加油站|台灣|
+shangyulin|上宇林|Shang Yu Lin||tw|drink|4|手搖飲|台灣|
+brian|布萊恩紅茶|Brian Black Tea|布萊恩|tw|drink|5|手搖飲|台灣|
+blackteaco|紅茶洋行|Black Tea Company||tw|drink|5|手搖飲|台灣|
+kerrytj|嘉里大榮|Kerry TJ|嘉里大榮物流;大榮貨運|tw|bank|4|物流|台灣|
+amo|阿默蛋糕|Amo|阿默|tw|cafe|4|蛋糕|台灣|
+aurora|震旦通訊|Aurora|震旦|tw|tech|4|通訊行|台灣|
+cotabank|三信商銀|COTA Bank|三信;三信銀行|tw|bank|5|銀行|台灣|台中的銀行
+obank|王道銀行|O-Bank|王道|tw|bank|5|銀行|台灣|
+hwatai|華泰銀行|Hwatai Bank|華泰|tw|bank|5|銀行|台灣|
+# ── 台灣：手搖飲 ──
+bayao|八曜和茶|Bayao|八曜|tw|drink|3|手搖飲|台灣|
+johntea|約翰紅茶公司|John Tea Company|約翰紅茶|tw|drink|4|手搖飲|台灣|
+shieryun|十二韻||十二韻|tw|drink|4|手搖飲|台灣|
+shijiu|拾汣茶屋||拾汣|tw|drink|4|手搖飲|台灣|
+mrwish|Mr.Wish|Mr.Wish|mr wish;鮮果茶玩家|tw|drink|3|手搖飲|台灣|水果茶
+xianziran|鮮自然||鮮自然|tw|drink|4|手搖飲|台灣|
+yusicang|御私藏||御私藏|tw|drink|4|手搖飲|台灣|
+mazu|馬祖新村||馬祖新村|tw|drink|4|手搖飲|台灣|
+wanzuo|丸作食茶||丸作|tw|drink|4|手搖飲|台灣|
+qichaxiaopu|喫茶小舖||喫茶小舖|tw|drink|4|手搖飲|台灣|
+fafa|發發牧場||發發|tw|drink|4|手搖飲|台灣|
+daydaytea|黛黛茶|DAYDAYTEA|黛黛|tw|drink|4|手搖飲|台灣|
+# ── 台灣：火鍋、燒肉、牛排 ──
+liushanmen|六扇門||六扇門時尚湯鍋|tw|food|3|火鍋|台灣|
+guizu|貴族世家||貴族世家牛排|tw|food|3|牛排|台灣|
+qianye|千葉火鍋||千葉|tw|food|4|火鍋|台灣|
+wulao|無老鍋||無老|tw|food|4|火鍋|台灣|
+qinghuajiao|青花驕||青花驕麻辣鍋|tw|food|4|麻辣鍋|台灣|王品集團的品牌
+juhotpot|聚日式鍋物||聚;聚北海道昆布鍋|tw|food|3|火鍋|台灣|王品集團的品牌
+kuangyiguo|狂一鍋||狂一鍋|tw|food|4|火鍋|台灣|
+yakinikuzhong|燒肉眾||燒肉眾|tw|food|4|燒肉|台灣|
+chaliu|茶六燒肉堂||茶六|tw|food|4|燒肉|台灣|台中有名的燒肉店
+uma|屋馬燒肉||屋馬|tw|food|3|燒肉|台灣|台中排隊燒肉
+wagyushabu|和牛涮||和牛涮|tw|food|4|涮涮鍋|台灣|王品集團的品牌
+roucifang|肉次方||肉次方|tw|food|4|燒肉吃到飽|台灣|王品集團的品牌
+gaguo|尬鍋||尬鍋台式潮鍋|tw|food|4|火鍋|台灣|
+dahuguoyin|大呼過癮||大呼過癮|tw|food|4|小火鍋|台灣|
+# ── 台灣：早餐、便當、定食 ──
+zhengzhong|正忠排骨飯||正忠|tw|food|3|便當|台灣|
+tomatovillage|蕃茄村||蕃茄村|tw|food|4|早餐店|台灣|
+morningrooster|早安公雞||早安公雞|tw|food|4|早餐店|台灣|
+weike|濰克早午餐||濰克|tw|food|4|早午餐|台灣|
+fushengting|福勝亭||福勝亭|tw|food|3|炸豬排|台灣|
+pintian|品田牧場||品田|tw|food|3|日式豬排|台灣|王品集團的品牌
+katsuya|吉豚屋|Katsuya|かつや|tw|food|3|炸豬排|日本|
+saboten|勝博殿|Saboten|さぼてん|tw|food|3|炸豬排|日本|
+laohujiang|老虎醬溫州大餛飩||老虎醬|tw|food|4|餛飩|台灣|
+onyasai|溫野菜|Onyasai||tw|food|4|涮涮鍋|日本|
+liangcan|兩餐||兩餐|tw|food|4|韓式年糕鍋|韓國|
+jiaozile|餃子樂||餃子樂|tw|food|4|水餃|台灣|
+xianwudon|鮮五丼||三商鮮五丼|tw|food|4|丼飯|台灣|三商餐飲的品牌
+# ── 台灣：異國料理 ──
+lening|樂檸漢堡||樂檸|tw|food|4|漢堡|台灣|
+kaifan|開飯川食堂||開飯|tw|food|3|川菜|台灣|
+shishixiang|時時香||時時香|tw|food|4|中式餐廳|台灣|瓦城集團的品牌
+xiang1010|1010湘||1010|tw|food|4|湘菜|台灣|瓦城集團的品牌
+kaneko|金子半之助|Kaneko Hannosuke||tw|food|4|天丼|日本|
+yayoi|彌生軒|Yayoi|やよい軒|tw|food|4|日式定食|日本|
+kagetsu|花月嵐|Kagetsu Arashi|花月|tw|food|4|拉麵|日本|
+musashi|麵屋武藏|Menya Musashi|武藏|tw|food|4|拉麵|日本|
+nagi|豚骨拉麵凪|Nagi|凪;ramen nagi|tw|food|4|拉麵|日本|
+tonkin|屯京拉麵|Tonkin|屯京|tw|food|4|拉麵|日本|
+santouka|山頭火|Santouka||tw|food|4|拉麵|日本|
+sanwa|雞三和|Sanwa|三和|tw|food|4|親子丼|日本|
+grazie|古拉爵|Grazie||tw|food|4|義式餐廳|台灣|
+bite2eat|薄多義|Bite 2 Eat||tw|food|4|義式餐廳|台灣|
+# ── 台灣：咖啡、烘焙 ──
+hoshino|星乃珈琲店|Hoshino Coffee|星乃咖啡;星乃|tw|cafe|3|咖啡|日本|舒芙蕾鬆餅
+komeda|客美多咖啡|Komeda's Coffee|客美多;komeda|tw|cafe|3|咖啡|日本|
+chengzhen|成真咖啡||成真|tw|cafe|3|咖啡|台灣|
+hongyecake|紅葉蛋糕||紅葉|tw|cafe|4|蛋糕|台灣|
+kuoyuanye|郭元益|Kuo Yuan Ye||tw|cafe|3|餅店|台灣|喜餅、綠豆椪
+bidehao|彼得好咖啡||彼得好|tw|cafe|4|咖啡|台灣|
+kafeinong|咖啡弄||咖啡弄|tw|cafe|4|咖啡|台灣|
+chunshang|春上布丁蛋糕||春上|tw|cafe|4|蛋糕|台灣|
+shuncheng|順成蛋糕||順成|tw|cafe|4|麵包店|台灣|
+fulibakery|福利麵包||福利|tw|cafe|4|麵包店|台灣|
+sugarspice|糖村|Sugar & Spice||tw|cafe|3|伴手禮|台灣|法式牛軋糖
+yuzhenxin|裕珍馨||裕珍馨|tw|cafe|4|伴手禮|台灣|大甲奶油酥餅
+yishunxuan|奕順軒||奕順軒|tw|cafe|4|伴手禮|台灣|
+shiteli|詩特莉||詩特莉|tw|cafe|4|手工餅乾|台灣|
+hongruizhen|洪瑞珍||洪瑞珍|tw|cafe|4|三明治|台灣|
+kimuraya|木村屋|Kimuraya||tw|cafe|4|麵包店|日本|
+bac|BAC|BAC||tw|cafe|4|蛋糕|台灣|
+# ── 台灣：超市、有機商店 ──
+miacbon|Mia C'bon|Mia C'bon|mia cbon|tw|cvs|4|超市|台灣|
+cottonfield|棉花田||棉花田生機園地|tw|cvs|4|有機商店|台灣|
+leezen|里仁||里仁|tw|cvs|4|有機商店|台灣|
+shengdekesi|聖德科斯||聖德科斯|tw|cvs|5|有機商店|台灣|
+# ── 台灣：服飾、鞋店 ──
+shimamura|思夢樂|Shimamura|しまむら|tw|life|3|服飾|日本|
+lativ|lativ|lativ|米格|tw|life|3|服飾|台灣|
+sonice|SO NICE|SO NICE||tw|life|4|女裝|台灣|
+g2000|G2000|G2000||tw|life|4|服飾|香港|
+edwin|EDWIN|EDWIN||tw|life|3|牛仔褲|日本|
+roots|Roots|Roots||tw|world|3|服飾|加拿大|海狸 logo
+fiftypercent|50% FIFTY PERCENT|FIFTY PERCENT|50%;fifty percent|tw|life|4|服飾|台灣|
+pazzo|PAZZO|PAZZO||tw|life|4|女裝|台灣|
+queenshop|QUEEN SHOP|QUEEN SHOP||tw|life|4|女裝|台灣|
+meierq|MEIER.Q|MEIER.Q|meierq|tw|life|4|女裝|台灣|
+plainme|plain-me|plain-me|plainme|tw|life|4|服飾|台灣|
+daf|D+AF|D+AF|daf|tw|life|4|女鞋|台灣|
+gracegift|Grace Gift|Grace Gift||tw|life|4|女鞋|台灣|
+anns|Ann'S|Ann'S|anns|tw|life|4|女鞋|台灣|
+saime|S'AIME 東京企劃|S'AIME|saime;東京企劃|tw|life|4|女鞋|台灣|
+# ── 台灣：生活、眼鏡、文具、寵物 ──
+miniso|名創優品|MINISO||tw|life|3|雜貨|中國|
+jins|JINS|JINS||tw|life|3|眼鏡|日本|
+owndays|OWNDAYS|OWNDAYS||tw|life|3|眼鏡|日本|
+yuquan|佑全保健藥妝||佑全|tw|life|4|藥局|台灣|
+weikang|維康醫療用品||維康|tw|life|4|醫療用品|台灣|
+jinyutang|金玉堂||金玉堂文具|tw|life|4|文具|台灣|
+wenju101|101文具天堂||101文具|tw|life|4|文具|台灣|
+jiuda|久大文具||久大|tw|life|5|文具|台灣|
+poyahome|寶家|POYA HOME|poya home|tw|life|3|五金居家|台灣|寶雅的五金居家店
+deentang|得恩堂眼鏡||得恩堂|tw|life|4|眼鏡|台灣|
+yuzhongyu|魚中魚||魚中魚|tw|life|4|水族寵物|台灣|
+petpark|寵物公園|Pet Park||tw|life|4|寵物用品|台灣|
+etpet|東森寵物雲||東森寵物|tw|life|4|寵物用品|台灣|
+wanda|萬達寵物||萬達|tw|life|4|寵物用品|台灣|
+tombear|湯姆熊|Tom's World|湯姆熊歡樂世界;toms world|tw|life|3|遊樂場|台灣|
+beingsport|BEING sport|BEING sport|being|tw|life|4|健身房|台灣|
+mandu|曼都||曼都髮型|tw|life|3|髮廊|台灣|
+xiaolinhair|小林髮廊||小林髮廊|tw|life|4|髮廊|台灣|
+qbhouse|QB HOUSE|QB HOUSE||tw|life|3|快剪|日本|
+# ── 台灣：交通、3C、汽車 ──
+kuokuang|國光客運|Kuo-Kuang Bus|國光|tw|move|3|客運|台灣|
+ubus|統聯客運|U-Bus|統聯|tw|move|3|客運|台灣|
+pgo|PGO|PGO|摩特動力|tw|move|4|機車|台灣|
+aeonmotor|宏佳騰|Aeon Motor||tw|move|4|機車|台灣|
+mitsubishi|三菱汽車|Mitsubishi Motors|三菱|tw|move|3|汽車|日本|
+luxgen|納智捷|Luxgen||tw|move|3|汽車|台灣|
+carlife|車麗屋||車麗屋|tw|move|4|汽車百貨|台灣|
+antuohua|安托華||安托華|tw|move|4|汽車百貨|台灣|
+chijia|馳加汽車||馳加|tw|move|4|汽車保養|台灣|
+studioa|Studio A|Studio A||tw|tech|3|蘋果經銷|台灣|
+deyi|德誼數位||德誼|tw|tech|4|蘋果經銷|台灣|
+# ── 台灣、美國都有的國際品牌 ──
+thenorthface|The North Face|The North Face|北臉;tnf;north face|tu|world|2|戶外服飾|美國|
+levis|Levi's|Levi's|levis;李維斯|tu|world|2|牛仔褲|美國|
+lululemon|lululemon|lululemon|露露檸檬|tu|world|2|運動服飾|加拿大|
+ck|Calvin Klein|Calvin Klein|ck|tu|world|2|服飾|美國|
+tommy|Tommy Hilfiger|Tommy Hilfiger|tommy|tu|world|2|服飾|美國|
+ralphlauren|Ralph Lauren|Ralph Lauren|polo ralph lauren|tu|world|2|服飾|美國|
+lv|Louis Vuitton|Louis Vuitton|lv;路易威登|tu|world|1|精品|法國|
+gucci|GUCCI|Gucci|古馳|tu|world|1|精品|義大利|
+chanel|CHANEL|Chanel|香奈兒|tu|world|1|精品|法國|
+dior|Dior|Dior|迪奧|tu|world|2|精品|法國|
+hermes|Hermès|Hermes|愛馬仕|tu|world|2|精品|法國|
+prada|PRADA|Prada|普拉達|tu|world|2|精品|義大利|
+burberry|Burberry|Burberry|巴寶莉|tu|world|2|精品|英國|
+coach|COACH|Coach|蔻馳|tu|world|2|皮件|美國|
+fendi|FENDI|Fendi|芬迪|tu|world|3|精品|義大利|
+mk|Michael Kors|Michael Kors|mk|tu|world|3|皮件|美國|
+katespade|kate spade|Kate Spade|kate spade new york|tu|world|3|皮件|美國|
+longchamp|Longchamp|Longchamp|瓏驤|tu|world|3|皮件|法國|
+patagonia|Patagonia|Patagonia||tu|world|3|戶外服飾|美國|
+columbia|Columbia|Columbia|哥倫比亞|tu|world|3|戶外服飾|美國|
+arcteryx|Arc'teryx|Arc'teryx|始祖鳥;arcteryx|tu|world|3|戶外服飾|加拿大|
+vans|VANS|Vans||tu|world|2|鞋|美國|
+skechers|SKECHERS|Skechers|斯凱奇|tu|world|2|鞋|美國|
+underarmour|Under Armour|Under Armour|ua|tu|world|2|運動品牌|美國|
+asics|ASICS|ASICS|亞瑟士|tu|world|2|運動品牌|日本|
+crocs|crocs|Crocs|卡駱馳;布希鞋|tu|world|2|鞋|美國|
+timberland|Timberland|Timberland|踢不爛|tu|world|3|鞋|美國|
+birkenstock|BIRKENSTOCK|Birkenstock|勃肯|tu|world|3|鞋|德國|
+hoka|HOKA|HOKA|hoka one one|tu|world|3|跑鞋|法國|
+onrunning|On|On Running|on running;昂跑|tu|world|3|跑鞋|瑞士|
+salomon|Salomon|Salomon|薩洛蒙|tu|world|3|戶外鞋|法國|
+fila|FILA|FILA|斐樂|tu|world|3|運動品牌|義大利|
+mizuno|MIZUNO|Mizuno|美津濃|tu|world|3|運動品牌|日本|
+drmartens|Dr. Martens|Dr. Martens|馬汀;dr martens|tu|world|3|靴|英國|
+ugg|UGG|UGG||tu|world|3|雪靴|美國|
+tiffany|Tiffany & Co.|Tiffany & Co.|tiffany;蒂芙尼|tu|world|2|珠寶|美國|
+cartier|Cartier|Cartier|卡地亞|tu|world|2|珠寶|法國|
+omega|OMEGA|Omega|歐米茄|tu|world|2|名錶|瑞士|
+gshock|G-SHOCK|G-SHOCK|casio;卡西歐;gshock|tu|world|2|手錶|日本|
+swatch|Swatch|Swatch||tu|world|3|手錶|瑞士|
+swarovski|SWAROVSKI|Swarovski|施華洛世奇|tu|world|3|水晶飾品|奧地利|
+pandora|PANDORA|Pandora|潘朵拉|tu|world|3|飾品|丹麥|
+lush|LUSH|LUSH||tu|world|3|手工香皂|英國|
+aesop|Aesop|Aesop|伊索|tu|world|3|保養品|澳洲|
+loccitane|L'OCCITANE|L'Occitane|歐舒丹;loccitane|tu|world|3|保養品|法國|
+kiehls|Kiehl's|Kiehl's|契爾氏;kiehls|tu|world|3|保養品|美國|
+godiva|GODIVA|Godiva||tu|world|2|巧克力|比利時|
+arabica|% Arabica|% Arabica|arabica;percent arabica|tu|cafe|3|咖啡|日本|
+bbq|bb.q Chicken|bb.q Chicken|bbq chicken|tu|food|3|韓式炸雞|韓國|
+pepperlunch|胡椒廚房|Pepper Lunch|pepper lunch|tu|food|3|鐵板飯|日本|
+popmart|泡泡瑪特|POP MART|pop mart;泡泡馬特|tu|life|2|潮玩|中國|
+sanrio|三麗鷗|Sanrio||tu|life|2|角色商品|日本|
+thebodyshop|THE BODY SHOP|The Body Shop|美體小舖|tw|world|3|保養品|英國|
+twg|TWG Tea|TWG Tea|twg|tw|cafe|4|茶|新加坡|
+toysrus|玩具反斗城|Toys"R"Us|toys r us;toysrus|tw|life|2|玩具|美國|
+# ── 美國：照片清單上的全新品牌 ──
+planetfitness|Planet Fitness|Planet Fitness|planet fitness|us|life|2|健身房|美國|紫黃配色的平價健身房
+rei|REI|REI|rei co-op|us|life|3|戶外用品|美國|
+hobbylobby|Hobby Lobby|Hobby Lobby||us|life|3|手工藝|美國|
+michaels|Michaels|Michaels||us|life|3|手工藝|美國|
+uhaul|U-Haul|U-Haul|uhaul|us|move|2|搬家租車|美國|
+officedepot|Office Depot|Office Depot|officemax;office max|us|life|3|文具|美國|
+gap|Gap|Gap||us|life|2|服飾|美國|
+texasroadhouse|Texas Roadhouse|Texas Roadhouse||us|food|3|牛排|美國|
+qdoba|Qdoba|Qdoba||us|food|4|墨西哥捲餅|美國|
+quiktrip|QuikTrip|QuikTrip||us|cvs|4|加油站超商|美國|
+lidl|Lidl|Lidl||us|cvs|3|超市|德國|
+albertsons|Albertsons|Albertsons||us|cvs|3|超市|美國|
+sprouts|Sprouts Farmers Market|Sprouts|sprouts|us|cvs|3|超市|美國|
+foodlion|Food Lion|Food Lion||us|cvs|4|超市|美國|
+stopandshop|Stop & Shop|Stop & Shop|stop and shop|us|cvs|4|超市|美國|
+wegmans|Wegmans|Wegmans||us|cvs|3|超市|美國|
+meijer|Meijer|Meijer||us|cvs|4|量販店|美國|
+bjs|BJ's Wholesale Club|BJ's|bjs wholesale|us|cvs|3|會員量販|美國|
+enterprise|Enterprise Rent-A-Car|Enterprise||us|move|2|租車|美國|
+hertz|Hertz|Hertz||us|move|2|租車|美國|
+bathbody|Bath & Body Works|Bath & Body Works|bath and body works|us|life|2|香氛|美國|
+academy|Academy Sports + Outdoors|Academy Sports|academy|us|life|4|運動用品|美國|
+amc|AMC Theatres|AMC|amc theatres|us|life|2|電影院|美國|
+regal|Regal Cinemas|Regal||us|life|3|電影院|美國|
+# ── 美國：餐廳 ──
+cheesecake|The Cheesecake Factory|The Cheesecake Factory|cheesecake factory|us|food|2|餐廳|美國|
+whitecastle|White Castle|White Castle||us|food|3|漢堡|美國|迷你方形漢堡
+cava|CAVA|CAVA||us|food|3|地中海料理|美國|
+sweetgreen|sweetgreen|sweetgreen||us|food|3|沙拉|美國|
+daveshot|Dave's Hot Chicken|Dave's Hot Chicken||us|food|3|辣雞柳|美國|
+zaxbys|Zaxby's|Zaxby's|zaxbys|us|food|3|炸雞|美國|
+bojangles|Bojangles|Bojangles||us|food|3|炸雞|美國|
+longhorn|LongHorn Steakhouse|LongHorn Steakhouse|longhorn|us|food|3|牛排|美國|
+redrobin|Red Robin|Red Robin||us|food|3|漢堡餐廳|美國|
+tgifridays|TGI Fridays|TGI Fridays|fridays|us|food|3|美式餐廳|美國|
+hooters|Hooters|Hooters||us|food|3|雞翅餐廳|美國|
+goldencorral|Golden Corral|Golden Corral||us|food|3|自助餐|美國|
+jollibee|Jollibee|Jollibee|快樂蜂|us|food|3|速食|菲律賓|
+cookout|Cook Out|Cook Out||us|food|4|速食|美國|
+checkers|Checkers|Checkers|rally's;rallys|us|food|4|漢堡|美國|
+smashburger|Smashburger|Smashburger||us|food|4|漢堡|美國|
+fatburger|Fatburger|Fatburger||us|food|4|漢堡|美國|
+freddys|Freddy's|Freddy's Frozen Custard & Steakburgers|freddys|us|food|4|漢堡|美國|
+steaknshake|Steak 'n Shake|Steak 'n Shake|steak n shake|us|food|3|漢堡|美國|
+aw|A&W|A&W Restaurants|a&w root beer|us|food|3|速食|美國|
+moes|Moe's Southwest Grill|Moe's|moes|us|food|4|墨西哥捲餅|美國|
+noodlesco|Noodles & Company|Noodles & Company|noodles and company|us|food|4|麵食|美國|
+potbelly|Potbelly|Potbelly||us|food|4|三明治|美國|
+mcalisters|McAlister's Deli|McAlister's|mcalisters|us|food|4|三明治|美國|
+jasonsdeli|Jason's Deli|Jason's Deli||us|food|4|三明治|美國|
+marcos|Marco's Pizza|Marco's Pizza|marcos|us|food|4|披薩|美國|
+papamurphys|Papa Murphy's|Papa Murphy's||us|food|4|披薩|美國|
+modpizza|MOD Pizza|MOD Pizza||us|food|4|披薩|美國|
+blaze|Blaze Pizza|Blaze Pizza||us|food|4|披薩|美國|
+sbarro|Sbarro|Sbarro||us|food|3|披薩|美國|
+roundtable|Round Table Pizza|Round Table Pizza||us|food|4|披薩|美國|
+benihana|Benihana|Benihana||us|food|3|鐵板燒|美國|
+pfchangs|P.F. Chang's|P.F. Chang's|pf changs|us|food|3|中式餐廳|美國|
+bjsrestaurant|BJ's Restaurant & Brewhouse|BJ's Restaurant|bjs restaurant|us|food|4|美式餐廳|美國|
+cpk|California Pizza Kitchen|California Pizza Kitchen|cpk|us|food|3|披薩|美國|
+yardhouse|Yard House|Yard House||us|food|4|美式餐廳|美國|
+fogo|Fogo de Chão|Fogo de Chao|fogo de chao|us|food|4|巴西窯烤|巴西|
+portillos|Portillo's|Portillo's||us|food|4|熱狗|美國|芝加哥熱狗
+habit|The Habit Burger Grill|The Habit|habit burger|us|food|4|漢堡|美國|
+tacojohns|Taco John's|Taco John's||us|food|5|墨西哥速食|美國|
+ljs|Long John Silver's|Long John Silver's||us|food|4|炸魚|美國|
+captainds|Captain D's|Captain D's||us|food|5|炸魚|美國|
+bobevans|Bob Evans|Bob Evans||us|food|4|家庭餐廳|美國|
+perkins|Perkins|Perkins||us|food|4|家庭餐廳|美國|
+bonchon|Bonchon|Bonchon||us|food|4|韓式炸雞|韓國|
+# ── 美國：咖啡、甜點 ──
+dutchbros|Dutch Bros Coffee|Dutch Bros|dutch bros|us|cafe|2|咖啡|美國|
+crumbl|Crumbl|Crumbl Cookies|crumbl cookies|us|cafe|2|餅乾|美國|粉紅色盒子的大餅乾
+auntieannes|Auntie Anne's|Auntie Anne's||us|cafe|2|蝴蝶餅|美國|
+cinnabon|Cinnabon|Cinnabon|肉桂捲|us|cafe|2|肉桂捲|美國|
+jamba|Jamba|Jamba|jamba juice|us|cafe|3|果汁|美國|
+insomnia|Insomnia Cookies|Insomnia Cookies||us|cafe|3|餅乾|美國|
+peets|Peet's Coffee|Peet's|peets|us|cafe|3|咖啡|美國|
+coffeebean|The Coffee Bean & Tea Leaf|Coffee Bean|coffee bean;香啡繽|us|cafe|3|咖啡|美國|
+scooters|Scooter's Coffee|Scooter's||us|cafe|4|咖啡|美國|
+caribou|Caribou Coffee|Caribou||us|cafe|4|咖啡|美國|
+sevenbrew|7 Brew|7 Brew||us|cafe|4|咖啡|美國|
+bluebottle|Blue Bottle Coffee|Blue Bottle|藍瓶咖啡|us|cafe|3|咖啡|美國|
+tropical|Tropical Smoothie Cafe|Tropical Smoothie||us|cafe|4|果昔|美國|
+smoothieking|Smoothie King|Smoothie King||us|cafe|4|果昔|美國|
+bundt|Nothing Bundt Cakes|Nothing Bundt Cakes||us|cafe|4|蛋糕|美國|
+wetzels|Wetzel's Pretzels|Wetzel's||us|cafe|4|蝴蝶餅|美國|
+ritas|Rita's Italian Ice|Rita's||us|cafe|4|義式冰沙|美國|
+pinkberry|Pinkberry|Pinkberry||us|cafe|4|優格冰|美國|
+menchies|Menchie's|Menchie's||us|cafe|4|優格冰|美國|
+yogurtland|Yogurtland|Yogurtland||us|cafe|4|優格冰|美國|
+andys|Andy's Frozen Custard|Andy's||us|cafe|5|冰淇淋|美國|
+brusters|Bruster's Real Ice Cream|Bruster's||us|cafe|5|冰淇淋|美國|
+marbleslab|Marble Slab Creamery|Marble Slab||us|cafe|5|冰淇淋|美國|
+biggby|Biggby Coffee|Biggby||us|cafe|5|咖啡|美國|
+blackrock|Black Rock Coffee Bar|Black Rock||us|cafe|5|咖啡|美國|
+duckdonuts|Duck Donuts|Duck Donuts||us|cafe|5|甜甜圈|美國|
+shipley|Shipley Do-Nuts|Shipley||us|cafe|5|甜甜圈|美國|
+swig|Swig|Swig||us|cafe|5|飲料|美國|
+parisbaguette|巴黎貝甜|Paris Baguette|paris baguette|us|cafe|3|麵包店|韓國|
+mochinut|Mochinut|Mochinut||us|cafe|4|甜甜圈|美國|
+# ── 美國：超市、加油站超商 ──
+hmart|H Mart|H Mart|hmart|us|cvs|3|亞洲超市|美國|
+bucees|Buc-ee's|Buc-ee's|bucees|us|cvs|3|加油站超商|美國|海狸 logo
+shoprite|ShopRite|ShopRite||us|cvs|4|超市|美國|
+giantfood|Giant Food|Giant Food||us|cvs|4|超市|美國|
+gianteagle|Giant Eagle|Giant Eagle||us|cvs|4|超市|美國|
+vons|Vons|Vons||us|cvs|4|超市|美國|
+ralphs|Ralphs|Ralphs||us|cvs|4|超市|美國|
+fredmeyer|Fred Meyer|Fred Meyer||us|cvs|4|量販店|美國|
+hannaford|Hannaford|Hannaford||us|cvs|5|超市|美國|
+winco|WinCo Foods|WinCo||us|cvs|4|超市|美國|
+pigglywiggly|Piggly Wiggly|Piggly Wiggly||us|cvs|4|超市|美國|
+winndixie|Winn-Dixie|Winn-Dixie||us|cvs|4|超市|美國|
+marketbasket|Market Basket|Market Basket||us|cvs|5|超市|美國|
+ranch99|99 Ranch Market|99 Ranch|大華超市;99大華|us|cvs|3|亞洲超市|美國|
+mitsuwa|Mitsuwa Marketplace|Mitsuwa||us|cvs|4|日系超市|美國|
+groceryoutlet|Grocery Outlet|Grocery Outlet||us|cvs|4|折扣超市|美國|
+savealot|Save A Lot|Save A Lot||us|cvs|4|折扣超市|美國|
+harristeeter|Harris Teeter|Harris Teeter||us|cvs|5|超市|美國|
+racetrac|RaceTrac|RaceTrac||us|cvs|4|加油站超商|美國|
+caseys|Casey's|Casey's||us|cvs|4|加油站超商|美國|
+cumberland|Cumberland Farms|Cumberland Farms||us|cvs|5|加油站超商|美國|
+royalfarms|Royal Farms|Royal Farms||us|cvs|5|加油站超商|美國|
+quickchek|QuickChek|QuickChek||us|cvs|5|超商|美國|
+ampm|ampm|ampm|am pm|us|cvs|4|加油站超商|美國|
+# ── 美國：服飾、鞋店 ──
+ae|American Eagle|American Eagle|american eagle outfitters|us|life|2|服飾|美國|
+abercrombie|Abercrombie & Fitch|Abercrombie & Fitch|a&f;abercrombie|us|life|2|服飾|美國|
+hollister|Hollister|Hollister|海鷗|us|life|2|服飾|美國|
+aerie|Aerie|Aerie||us|life|4|服飾|美國|
+aeropostale|Aéropostale|Aeropostale||us|life|3|服飾|美國|
+bananarepublic|Banana Republic|Banana Republic||us|life|3|服飾|美國|
+jcrew|J.Crew|J.Crew|j crew|us|life|3|服飾|美國|
+urbanoutfitters|Urban Outfitters|Urban Outfitters||us|life|3|服飾|美國|
+anthropologie|Anthropologie|Anthropologie||us|life|4|服飾|美國|
+freepeople|Free People|Free People||us|life|4|服飾|美國|
+buckle|Buckle|Buckle||us|life|5|服飾|美國|
+burlington|Burlington|Burlington||us|life|3|折扣服飾|美國|
+nordstromrack|Nordstrom Rack|Nordstrom Rack||us|life|3|折扣服飾|美國|
+dsw|DSW|DSW Designer Shoe Warehouse||us|life|3|鞋店|美國|
+famousfootwear|Famous Footwear|Famous Footwear||us|life|3|鞋店|美國|
+shoecarnival|Shoe Carnival|Shoe Carnival||us|life|4|鞋店|美國|
+journeys|Journeys|Journeys||us|life|4|鞋店|美國|
+finishline|Finish Line|Finish Line||us|life|4|運動鞋店|美國|
+jdsports|JD Sports|JD Sports||us|life|4|運動鞋店|英國|
+zumiez|Zumiez|Zumiez||us|life|4|滑板服飾|美國|
+pacsun|PacSun|PacSun||us|life|4|服飾|美國|
+hottopic|Hot Topic|Hot Topic||us|life|4|服飾|美國|
+express|Express|Express||us|life|4|服飾|美國|
+madewell|Madewell|Madewell||us|life|4|服飾|美國|
+tillys|Tillys|Tillys||us|life|5|服飾|美國|
+chicos|Chico's|Chico's||us|life|5|女裝|美國|
+loft|LOFT|LOFT|ann taylor loft|us|life|4|女裝|美國|
+anntaylor|Ann Taylor|Ann Taylor||us|life|4|女裝|美國|
+francescas|Francesca's|Francesca's||us|life|5|女裝|美國|
+reebok|Reebok|Reebok|銳跑|us|world|3|運動品牌|美國|
+# ── 美國：居家、戶外、玩具 ──
+victoriassecret|Victoria's Secret|Victoria's Secret|維多利亞的秘密|us|life|2|內衣|美國|
+basspro|Bass Pro Shops|Bass Pro Shops||us|life|3|戶外用品|美國|
+buildabear|Build-A-Bear Workshop|Build-A-Bear||us|life|3|玩具|美國|
+disneystore|Disney Store|Disney Store|迪士尼商店|us|life|3|角色商品|美國|
+menards|Menards|Menards||us|life|4|五金|美國|
+harborfreight|Harbor Freight|Harbor Freight||us|life|3|工具|美國|
+tractorsupply|Tractor Supply Co.|Tractor Supply||us|life|4|農牧用品|美國|
+cabelas|Cabela's|Cabela's||us|life|4|戶外用品|美國|
+ashley|Ashley|Ashley Furniture|ashley homestore|us|life|3|家具|美國|
+cratebarrel|Crate & Barrel|Crate & Barrel||us|life|4|家居|美國|
+potterybarn|Pottery Barn|Pottery Barn||us|life|4|家居|美國|
+westelm|West Elm|West Elm||us|life|4|家具|美國|
+homegoods|HomeGoods|HomeGoods||us|life|3|家居|美國|
+homesense|Homesense|Homesense||us|life|5|家居|美國|
+worldmarket|World Market|Cost Plus World Market||us|life|4|家居雜貨|美國|
+athome|At Home|At Home||us|life|4|家居|美國|
+roomstogo|Rooms To Go|Rooms To Go||us|life|4|家具|美國|
+bobsfurniture|Bob's Discount Furniture|Bob's Discount Furniture||us|life|4|家具|美國|
+raymour|Raymour & Flanigan|Raymour & Flanigan||us|life|5|家具|美國|
+mattressfirm|Mattress Firm|Mattress Firm||us|life|4|床墊|美國|
+containerstore|The Container Store|The Container Store||us|life|4|收納用品|美國|
+flooranddecor|Floor & Decor|Floor & Decor||us|life|4|地板建材|美國|
+sallybeauty|Sally Beauty|Sally Beauty||us|life|4|美容用品|美國|
+petsuppliesplus|Pet Supplies Plus|Pet Supplies Plus||us|life|5|寵物用品|美國|
+publicstorage|Public Storage|Public Storage||us|life|4|倉儲|美國|
+extraspace|Extra Space Storage|Extra Space||us|life|4|倉儲|美國|
+# ── 美國：健身、娛樂 ──
+lafitness|LA Fitness|LA Fitness||us|life|3|健身房|美國|
+hour24|24 Hour Fitness|24 Hour Fitness||us|life|3|健身房|美國|
+cinemark|Cinemark|Cinemark||us|life|3|電影院|美國|
+davebusters|Dave & Buster's|Dave & Buster's||us|life|3|遊樂餐廳|美國|
+chuckecheese|Chuck E. Cheese|Chuck E. Cheese||us|life|2|兒童遊樂餐廳|美國|
+crunch|Crunch Fitness|Crunch||us|life|4|健身房|美國|
+golds|Gold's Gym|Gold's Gym||us|life|3|健身房|美國|
+orangetheory|Orangetheory Fitness|Orangetheory||us|life|4|健身房|美國|
+equinox|Equinox|Equinox||us|life|4|健身房|美國|
+lifetime|Life Time|Life Time||us|life|4|健身俱樂部|美國|
+snapfitness|Snap Fitness|Snap Fitness||us|life|4|健身房|美國|
+topgolf|Topgolf|Topgolf||us|life|3|高爾夫娛樂|美國|
+round1|Round1|Round1||us|life|4|遊樂場|日本|
+mainevent|Main Event|Main Event||us|life|4|遊樂場|美國|
+bowlero|Bowlero|Bowlero||us|life|4|保齡球|美國|
+alamo|Alamo Drafthouse|Alamo Drafthouse||us|life|4|電影院|美國|
+barrys|Barry's|Barry's Bootcamp||us|life|5|健身房|美國|
+purebarre|Pure Barre|Pure Barre||us|life|5|健身房|美國|
+clubpilates|Club Pilates|Club Pilates||us|life|4|皮拉提斯|美國|
+cyclebar|CycleBar|CycleBar||us|life|5|飛輪|美國|
+f45|F45 Training|F45||us|life|5|健身房|澳洲|
+hotworx|HOTWORX|HOTWORX||us|life|5|健身房|美國|
+# ── 美國：住宿 ──
+hilton|Hilton|Hilton|希爾頓|us|move|2|飯店|美國|
+marriott|Marriott|Marriott|萬豪|us|move|2|飯店|美國|
+holidayinn|Holiday Inn|Holiday Inn|假日酒店|us|move|2|飯店|美國|
+hyatt|Hyatt|Hyatt|凱悅|us|move|3|飯店|美國|
+bestwestern|Best Western|Best Western||us|move|3|汽車旅館|美國|
+motel6|Motel 6|Motel 6||us|move|3|汽車旅館|美國|
+super8|Super 8|Super 8||us|move|3|汽車旅館|美國|
+hampton|Hampton by Hilton|Hampton Inn|hampton inn|us|move|3|飯店|美國|
+doubletree|DoubleTree by Hilton|DoubleTree||us|move|4|飯店|美國|
+embassysuites|Embassy Suites|Embassy Suites||us|move|4|飯店|美國|
+courtyard|Courtyard by Marriott|Courtyard||us|move|4|飯店|美國|
+sheraton|Sheraton|Sheraton|喜來登|us|move|3|飯店|美國|
+westin|Westin|Westin|威斯汀|us|move|4|飯店|美國|
+residenceinn|Residence Inn|Residence Inn||us|move|4|飯店|美國|
+fairfield|Fairfield Inn|Fairfield||us|move|4|飯店|美國|
+comfortinn|Comfort Inn|Comfort Inn|comfort suites|us|move|4|汽車旅館|美國|
+qualityinn|Quality Inn|Quality Inn||us|move|4|汽車旅館|美國|
+daysinn|Days Inn|Days Inn||us|move|4|汽車旅館|美國|
+laquinta|La Quinta|La Quinta Inn||us|move|4|汽車旅館|美國|
+redroof|Red Roof Inn|Red Roof||us|move|4|汽車旅館|美國|
+ramada|Ramada|Ramada||us|move|4|飯店|美國|
+econolodge|Econo Lodge|Econo Lodge||us|move|5|汽車旅館|美國|
+sleepinn|Sleep Inn|Sleep Inn||us|move|5|汽車旅館|美國|
+homewood|Homewood Suites|Homewood Suites||us|move|5|飯店|美國|
+home2|Home2 Suites|Home2 Suites||us|move|5|飯店|美國|
+springhill|SpringHill Suites|SpringHill Suites||us|move|5|飯店|美國|
+towneplace|TownePlace Suites|TownePlace Suites||us|move|5|飯店|美國|
+# ── 美國：交通、汽車、電信、倉儲 ──
+avis|Avis|Avis||us|move|3|租車|美國|
+budget|Budget|Budget Rent a Car||us|move|3|租車|美國|
+penske|Penske|Penske Truck Rental||us|move|4|租卡車|美國|
+arco|ARCO|ARCO||us|move|3|加油站|美國|
+conoco|Conoco|Conoco||us|move|4|加油站|美國|
+gulf|Gulf|Gulf||us|move|4|加油站|美國|
+texaco|Texaco|Texaco||us|move|3|加油站|美國|
+sinclair|Sinclair|Sinclair||us|move|4|加油站|美國|恐龍 logo
+midas|Midas|Midas||us|move|3|汽車保養|美國|
+meineke|Meineke|Meineke||us|move|4|汽車保養|美國|
+pepboys|Pep Boys|Pep Boys||us|move|3|汽車保養|美國|
+discounttire|Discount Tire|Discount Tire||us|move|4|輪胎|美國|
+firestone|Firestone|Firestone Complete Auto Care||us|move|3|輪胎|美國|
+greyhound|Greyhound|Greyhound|灰狗巴士|us|move|3|長途巴士|美國|
+amtrak|Amtrak|Amtrak||us|move|3|鐵路|美國|
+xfinity|Xfinity|Xfinity|comcast|us|bank|3|電信|美國|
+spectrum|Spectrum|Spectrum||us|bank|3|電信|美國|
+cricket|Cricket Wireless|Cricket||us|bank|4|電信|美國|
+metrobytmobile|Metro by T-Mobile|Metro|metropcs|us|bank|4|電信|美國|
+boost|Boost Mobile|Boost Mobile||us|bank|4|電信|美國|

@@ -9,7 +9,7 @@
    計分：和單人一樣（越快越高、連對加成、黃金題 ×2、提示扣分），每題最快答對的人 +200。
    房主的裝置負責出題、宣布開始和結算；房主斷線 20 秒，最早加入的人自動接手。 */
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
-import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, planGame, rng, aliasIndex, TYPE_NAME, dispName } from './data.js';
+import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName } from './data.js';
 import { judge, leaks, norm } from './match.js';
 import { prof, saveProf, pid, rid } from './store.js';
 import { resolveQ } from './questions.js';
@@ -63,9 +63,9 @@ function myName() {
   prof.name = n; saveProf(); return n;
 }
 const newPlayer = () => ({ n: prof.name || '玩家', e: +prof.av || 0, j: SV_TS, hb: SV_TS, s: 0, c: 0, k: 0, bk: 0, fs: 0, ld: -1 });
-const DEF_CFG = () => ({ rg: (X && X.RG()) || 'tw', mode: 'mix', th: ['all'], n: 10, t: 20, tv: false });
+const DEF_CFG = () => ({ rg: (X && X.RG()) || 'tw', mode: 'mix', th: ['all'], lv: 'all', n: 10, t: 20, tv: false });
 const cfgOf = R => { const c = Object.assign(DEF_CFG(), (R && R.cfg) || {}); if (!Array.isArray(c.th) || !c.th.length) c.th = ['all']; return c; };
-const cfgPool = c => { const set = new Set(); for (const t of c.th) for (const b of poolFor(c.rg, c.mode, t)) set.add(b); return [...set]; };
+const cfgPool = c => { const set = new Set(); for (const t of c.th) for (const b of poolFor(c.rg, c.mode, t, c.lv)) set.add(b); return [...set]; };
 
 $('#mp-create').addEventListener('click', async () => {
   audioUnlock();
@@ -186,7 +186,7 @@ function renderLobby(R) {
   const box = $('#lb-cfg');
   const cfgKey = JSON.stringify([host, cfg]);
   const reg = regions.find(x => x.id === cfg.rg), md = modeById.get(cfg.mode);
-  const thList = [{ id: 'all', n: '全部', i: '🎲' }, ...regionThemes(cfg.rg).filter(t => poolFor(cfg.rg, cfg.mode, t.id).length >= 5)];
+  const thList = [{ id: 'all', n: '全部', i: '🎲' }, ...regionThemes(cfg.rg).filter(t => poolFor(cfg.rg, cfg.mode, t.id, cfg.lv).length >= 5)];
   if (cfgKey === S.cfgKey) { /* 設定沒變：不重畫，避免按鈕閃爍 */ }
   else if (host) {
     S.cfgKey = cfgKey;
@@ -194,6 +194,7 @@ function renderLobby(R) {
     box.innerHTML = `<div class="ct">地區</div><div class="chips" data-k="rg">${regions.map(x => chip(x.id, x.flag + ' ' + x.n, cfg.rg === x.id)).join('')}</div>
       <div class="ct">模式</div><div class="chips" data-k="mode">${modes.map(m => chip(m.id, m.i + ' ' + X.esc(m.n), cfg.mode === m.id, poolFor(cfg.rg, m.id).length < 4)).join('')}</div>
       <div class="ct">主題（可複選）</div><div class="chips" data-k="th">${thList.map(t => chip(t.id, t.i + ' ' + X.esc(t.id === 'all' ? t.n : themeName(t, cfg.rg)), cfg.th.includes(t.id))).join('')}</div>
+      <div class="ct">難度</div><div class="chips" data-k="lv">${LEVELS.map(L => chip(L.id, L.i + ' ' + L.n, levelOf(cfg.lv).id === L.id, poolFor(cfg.rg, cfg.mode, 'all', L.id).length < 5)).join('')}</div>
       <div class="ct">題數</div><div class="chips" data-k="n">${[5, 10, 15, 20].map(v => chip(v, v + ' 題', cfg.n === v)).join('')}</div>
       <div class="ct">每題秒數</div><div class="chips" data-k="t">${[10, 15, 20, 30].map(v => chip(v, v + ' 秒', cfg.t === v)).join('')}</div>
       <div class="ct">這台裝置</div><div class="chips" data-k="tv">${[[false, '一起玩'], [true, '📺 當大螢幕（不作答）']].map(([v, l]) => chip(v, l, cfg.tv === v)).join('')}</div>
@@ -204,8 +205,9 @@ function renderLobby(R) {
         const v = b.dataset.v;
         if (v === 'all') c.th = ['all'];
         else { const set = new Set(c.th.filter(x => x !== 'all')); if (set.has(v)) set.delete(v); else set.add(v); c.th = set.size ? [...set] : ['all']; }
-      } else if (k === 'rg') { c.rg = b.dataset.v; c.th = ['all']; if (poolFor(c.rg, c.mode).length < 4) c.mode = 'mix'; }
-      else if (k === 'mode') { c.mode = b.dataset.v; c.th = c.th.filter(t => t === 'all' || poolFor(c.rg, c.mode, t).length >= 5); if (!c.th.length) c.th = ['all']; }
+      } else if (k === 'rg') { c.rg = b.dataset.v; c.th = ['all']; if (poolFor(c.rg, c.mode).length < 4) c.mode = 'mix'; if (poolFor(c.rg, c.mode, 'all', c.lv).length < 5) c.lv = 'all'; }
+      else if (k === 'mode') { c.mode = b.dataset.v; c.th = c.th.filter(t => t === 'all' || poolFor(c.rg, c.mode, t, c.lv).length >= 5); if (!c.th.length) c.th = ['all']; if (poolFor(c.rg, c.mode, 'all', c.lv).length < 5) c.lv = 'all'; }
+      else if (k === 'lv') { c.lv = b.dataset.v; c.th = c.th.filter(t => t === 'all' || poolFor(c.rg, c.mode, t, c.lv).length >= 5); if (!c.th.length) c.th = ['all']; }
       else if (k === 'tv') c.tv = b.dataset.v === 'true';
       else c[k] = +b.dataset.v;
       prof.mpCfg = c; saveProf();
@@ -215,7 +217,8 @@ function renderLobby(R) {
   } else {
     S.cfgKey = cfgKey;
     const tn = cfg.th.map(id => id === 'all' ? '全部主題' : (themeById.get(id) ? themeName(themeById.get(id), cfg.rg) : '')).filter(Boolean).join('、');
-    box.innerHTML = `<div class="ct">房主的設定</div><div class="cfg-sum">${reg.flag} ${reg.n}・${md.i} ${X.esc(md.n)}<br>${X.esc(tn)}<br>${cfg.n} 題・每題 ${cfg.t} 秒${cfg.tv ? '・房主用大螢幕' : ''}</div>`;
+    const L = levelOf(cfg.lv);
+    box.innerHTML = `<div class="ct">房主的設定</div><div class="cfg-sum">${reg.flag} ${reg.n}・${md.i} ${X.esc(md.n)}<br>${X.esc(tn)}${L.id === 'all' ? '' : '・' + L.i + ' ' + L.n}<br>${cfg.n} 題・每題 ${cfg.t} 秒${cfg.tv ? '・房主用大螢幕' : ''}</div>`;
   }
   const st = $('#lb-start');
   st.hidden = !host;
