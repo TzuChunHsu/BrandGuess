@@ -1,0 +1,38 @@
+{
+ "key": "kuangyiguo-v1",
+ "id": "kuangyiguo",
+ "rg": "tw",
+ "title": "TW-322",
+ "w": 1500,
+ "h": 1000,
+ "artist": "ifoodie.tw",
+ "license": "授權使用",
+ "desc": "https://ifoodie.tw/post/64ce4ad2e50a7256fcfb4b96",
+ "boxes": [
+  [
+   259,
+   168,
+   993,
+   471,
+   "狂-鍋",
+   0.97
+  ],
+  [
+   1020,
+   279,
+   1403,
+   467,
+   "無所畏就是狂",
+   0.97
+  ],
+  [
+   399,
+   731,
+   529,
+   801,
+   "無所畏",
+   0.82
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "juhotpot-v1",
+ "id": "juhotpot",
+ "rg": "tw",
+ "title": "TW-234",
+ "w": 600,
+ "h": 450,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/342633",
+ "boxes": [
+  [
+   320,
+   79,
+   461,
+   162,
+   "|野菜放題|",
+   0.84
+  ]
+ ],
+ "src": "file"
+}

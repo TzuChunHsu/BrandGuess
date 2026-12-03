@@ -1,0 +1,22 @@
+{
+ "key": "davebusters-us-v1",
+ "id": "davebusters",
+ "rg": "us",
+ "title": "US-169",
+ "w": 640,
+ "h": 640,
+ "artist": "opentable.com",
+ "license": "授權使用",
+ "desc": "https://www.opentable.com/r/dave-and-busters-hollywood",
+ "boxes": [
+  [
+   198,
+   293,
+   249,
+   333,
+   "pLIL",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "zumiez-us-v1",
+ "id": "zumiez",
+ "rg": "us",
+ "title": "US-295",
+ "w": 960,
+ "h": 468,
+ "artist": "zumiez.com",
+ "license": "授權使用",
+ "desc": "https://www.zumiez.com/stores/us379",
+ "boxes": [
+  [
+   269,
+   -26,
+   690,
+   182,
+   "Zlez",
+   0.42
+  ]
+ ],
+ "src": "file"
+}

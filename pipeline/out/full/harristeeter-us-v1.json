@@ -1,0 +1,54 @@
+{
+ "key": "harristeeter-us-v1",
+ "id": "harristeeter",
+ "rg": "us",
+ "title": "US-331",
+ "w": 1280,
+ "h": 960,
+ "artist": "chapelboro.com",
+ "license": "授權使用",
+ "desc": "https://chapelboro.com/news/news-around-town/harris-teeter-stores-to-no-longer-be-open-24-hours",
+ "boxes": [
+  [
+   813,
+   578,
+   856,
+   629,
+   "&",
+   0.98
+  ],
+  [
+   200,
+   229,
+   1153,
+   681,
+   "HarrisTeetet;",
+   0.72
+  ],
+  [
+   392,
+   473,
+   731,
+   619,
+   "Neighborhood",
+   1.0
+  ],
+  [
+   701,
+   545,
+   827,
+   630,
+   "Food '",
+   0.48
+  ],
+  [
+   841,
+   578,
+   1041,
+   683,
+   "Pharmacy ",
+   0.76
+  ]
+ ],
+ "src": "file"
+}

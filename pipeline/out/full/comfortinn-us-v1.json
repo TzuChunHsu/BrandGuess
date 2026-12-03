@@ -1,0 +1,30 @@
+{
+ "key": "comfortinn-us-v1",
+ "id": "comfortinn",
+ "rg": "us",
+ "title": "US-313",
+ "w": 900,
+ "h": 500,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Hotel_Review-g32083-d79520-Reviews-Comfort_Inn_Bishop-Bishop_Inyo_County_California.html",
+ "boxes": [
+  [
+   281,
+   167,
+   396,
+   220,
+   "Comfort",
+   1.0
+  ],
+  [
+   314,
+   207,
+   361,
+   235,
+   "INN",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

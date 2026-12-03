@@ -1,0 +1,22 @@
+{
+ "key": "xfinity-us-v1",
+ "id": "xfinity",
+ "rg": "us",
+ "title": "US-175",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/indiana/indianapolis/xfinity-store-by-comcast/6042827/",
+ "boxes": [
+  [
+   570,
+   331,
+   938,
+   495,
+   "Xlnity",
+   0.46
+  ]
+ ],
+ "src": "file"
+}

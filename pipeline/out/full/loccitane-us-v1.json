@@ -1,0 +1,30 @@
+{
+ "key": "loccitane-us-v1",
+ "id": "loccitane",
+ "rg": "us",
+ "title": "US-193",
+ "w": 720,
+ "h": 540,
+ "artist": "mindtrip.ai",
+ "license": "授權使用",
+ "desc": "https://mindtrip.ai/attraction/new-york-city/loccitane-en-provence/at-SI2n0fFB",
+ "boxes": [
+  [
+   507,
+   28,
+   640,
+   97,
+   "\"OSHANE",
+   0.25
+  ],
+  [
+   137,
+   107,
+   280,
+   207,
+   "TME",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

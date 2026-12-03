@@ -1,0 +1,22 @@
+{
+ "key": "asics-v1",
+ "id": "asics",
+ "rg": "tw",
+ "title": "TW-222",
+ "w": 800,
+ "h": 1199,
+ "artist": "tw.news.yahoo.com",
+ "license": "授權使用",
+ "desc": "https://tw.news.yahoo.com/%E8%A5%BF%E9%96%80%E7%94%BA%E5%9C%B0%E6%A8%99-1-asics%E4%BA%9E%E7%91%9F%E5%A3%AB%E5%85%A8%E6%96%B0%E5%BA%97%E9%96%8B%E5%B9%95-%E6%BD%AE%E6%B5%81%E5%BE%A9%E5%8F%A4%E8%B7%91%E9%9E%8B%E6%90%B6%E5%85%88%E7%99%BC%E5%94%AE-110508022.html",
+ "boxes": [
+  [
+   344,
+   730,
+   470,
+   778,
+   "Oaslss",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

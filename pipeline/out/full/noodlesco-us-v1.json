@@ -1,0 +1,62 @@
+{
+ "key": "noodlesco-us-v1",
+ "id": "noodlesco",
+ "rg": "us",
+ "title": "US-253",
+ "w": 1600,
+ "h": 1067,
+ "artist": "mensjournal.com",
+ "license": "授權使用",
+ "desc": "https://www.mensjournal.com/food/noodles-company-is-closing-at-least-17-restaurants-this-year",
+ "boxes": [
+  [
+   653,
+   450,
+   933,
+   543,
+   "rioodles",
+   0.78
+  ],
+  [
+   726,
+   518,
+   900,
+   565,
+   "Ecompany",
+   0.76
+  ],
+  [
+   778,
+   735,
+   825,
+   758,
+   "1655",
+   0.99
+  ],
+  [
+   271,
+   1011,
+   351,
+   1038,
+   "GOOIDA",
+   0.23
+  ],
+  [
+   1228,
+   1021,
+   1285,
+   1048,
+   "FIRST:",
+   0.73
+  ],
+  [
+   265,
+   1035,
+   358,
+   1061,
+   "BOODAESS",
+   0.69
+  ]
+ ],
+ "src": "file"
+}

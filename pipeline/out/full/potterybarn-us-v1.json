@@ -1,0 +1,30 @@
+{
+ "key": "potterybarn-us-v1",
+ "id": "potterybarn",
+ "rg": "us",
+ "title": "US-283",
+ "w": 1600,
+ "h": 1066,
+ "artist": "costar.com",
+ "license": "授權使用",
+ "desc": "https://www.costar.com/article/1517934027/eyewear-brand-with-k-pop-ties-plans-first-us-store-in-beverly-hills",
+ "boxes": [
+  [
+   478,
+   405,
+   581,
+   465,
+   "P 0",
+   0.59
+  ],
+  [
+   0,
+   536,
+   100,
+   590,
+   "MUUA",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

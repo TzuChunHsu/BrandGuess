@@ -1,0 +1,22 @@
+{
+ "key": "anthropologie-us-v1",
+ "id": "anthropologie",
+ "rg": "us",
+ "title": "US-289",
+ "w": 1600,
+ "h": 1200,
+ "artist": "blrck.com",
+ "license": "授權使用",
+ "desc": "https://www.blrck.com/projects/anthropologie-retail-stores/",
+ "boxes": [
+  [
+   728,
+   608,
+   1133,
+   658,
+   "ANTHROPOLOGIE",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

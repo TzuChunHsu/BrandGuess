@@ -1,0 +1,30 @@
+{
+ "key": "fafa-v1",
+ "id": "fafa",
+ "rg": "tw",
+ "title": "TW-296",
+ "w": 1500,
+ "h": 1000,
+ "artist": "thefarfarfarm.com",
+ "license": "授權使用",
+ "desc": "https://www.thefarfarfarm.com/pages/contact",
+ "boxes": [
+  [
+   1104,
+   395,
+   1151,
+   420,
+   "THE",
+   0.97
+  ],
+  [
+   1135,
+   304,
+   1251,
+   410,
+   "裝",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "discounttire-us-v1",
+ "id": "discounttire",
+ "rg": "us",
+ "title": "US-319",
+ "w": 1200,
+ "h": 540,
+ "artist": "discounttire.com",
+ "license": "授權使用",
+ "desc": "https://www.discounttire.com/store/ca/san-diego/s/1872",
+ "boxes": [
+  [
+   503,
+   60,
+   894,
+   232,
+   "DISCQUh=",
+   0.32
+  ]
+ ],
+ "src": "file"
+}

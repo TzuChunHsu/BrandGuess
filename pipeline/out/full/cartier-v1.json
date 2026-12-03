@@ -1,0 +1,38 @@
+{
+ "key": "cartier-v1",
+ "id": "cartier",
+ "rg": "tw",
+ "title": "TW-215",
+ "w": 1180,
+ "h": 650,
+ "artist": "hanshin.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.hanshin.com.tw/%E6%BC%A2%E7%A5%9E%E7%99%BE%E8%B2%A8/tw/About",
+ "boxes": [
+  [
+   475,
+   138,
+   711,
+   217,
+   "Courtier",
+   0.59
+  ],
+  [
+   168,
+   367,
+   255,
+   400,
+   "Cortier",
+   0.81
+  ],
+  [
+   941,
+   368,
+   1030,
+   400,
+   "Cortier",
+   0.67
+  ]
+ ],
+ "src": "file"
+}

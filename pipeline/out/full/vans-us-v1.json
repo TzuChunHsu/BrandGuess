@@ -1,0 +1,38 @@
+{
+ "key": "vans-us-v1",
+ "id": "vans",
+ "rg": "us",
+ "title": "US-121",
+ "w": 1600,
+ "h": 1200,
+ "artist": "chelseaboudreau.squarespace.com",
+ "license": "授權使用",
+ "desc": "https://chelseaboudreau.squarespace.com/",
+ "boxes": [
+  [
+   673,
+   340,
+   955,
+   468,
+   "VANS",
+   0.98
+  ],
+  [
+   1571,
+   355,
+   1598,
+   411,
+   "F",
+   0.98
+  ],
+  [
+   998,
+   765,
+   1045,
+   795,
+   "Abm",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

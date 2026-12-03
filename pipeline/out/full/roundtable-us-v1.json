@@ -1,0 +1,62 @@
+{
+ "key": "roundtable-us-v1",
+ "id": "roundtable",
+ "rg": "us",
+ "title": "US-241",
+ "w": 537,
+ "h": 537,
+ "artist": "cabinet.matttroy.net",
+ "license": "授權使用",
+ "desc": "https://cabinet.matttroy.net/round-table-pizza-san-jose-ca/",
+ "boxes": [
+  [
+   176,
+   117,
+   317,
+   195,
+   "Round\"",
+   0.22
+  ],
+  [
+   351,
+   137,
+   445,
+   197,
+   "Table",
+   0.44
+  ],
+  [
+   86,
+   258,
+   140,
+   282,
+   "Round",
+   1.0
+  ],
+  [
+   463,
+   239,
+   505,
+   275,
+   "512",
+   0.98
+  ],
+  [
+   88,
+   276,
+   134,
+   300,
+   "Table",
+   0.96
+  ],
+  [
+   325,
+   265,
+   369,
+   301,
+   "149",
+   0.8
+  ]
+ ],
+ "src": "file"
+}

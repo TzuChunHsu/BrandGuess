@@ -1,0 +1,38 @@
+{
+ "key": "ashley-us-v1",
+ "id": "ashley",
+ "rg": "us",
+ "title": "US-157",
+ "w": 1024,
+ "h": 768,
+ "artist": "stores.ashleyfurniture.com",
+ "license": "授權使用",
+ "desc": "https://stores.ashleyfurniture.com/store/us/south-carolina/myrtle-beach/906-frontage-rd-e/",
+ "boxes": [
+  [
+   328,
+   200,
+   816,
+   318,
+   "ASHLEY",
+   0.84
+  ],
+  [
+   176,
+   310,
+   393,
+   348,
+   "MATTRESS",
+   1.0
+  ],
+  [
+   409,
+   315,
+   814,
+   349,
+   "FURNITURE ' OUTDOOR",
+   0.8
+  ]
+ ],
+ "src": "file"
+}

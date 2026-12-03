@@ -1,0 +1,22 @@
+{
+ "key": "greyhound-us-v1",
+ "id": "greyhound",
+ "rg": "us",
+ "title": "US-187",
+ "w": 1600,
+ "h": 1031,
+ "artist": "sfchronicle.com",
+ "license": "授權使用",
+ "desc": "https://www.sfchronicle.com/news/article/ACLU-asks-Greyhound-to-adopt-sanctuary-policy-in-12786158.php",
+ "boxes": [
+  [
+   0,
+   256,
+   1445,
+   483,
+   "GREYHOUM",
+   0.7
+  ]
+ ],
+ "src": "file"
+}

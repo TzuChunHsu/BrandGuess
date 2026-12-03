@@ -1,0 +1,38 @@
+{
+ "key": "residenceinn-us-v1",
+ "id": "residenceinn",
+ "rg": "us",
+ "title": "US-325",
+ "w": 1600,
+ "h": 1067,
+ "artist": "thepointsguy.com",
+ "license": "授權使用",
+ "desc": "https://thepointsguy.com/disney/where-to-stay-at-disneyland/",
+ "boxes": [
+  [
+   620,
+   750,
+   1045,
+   865,
+   "Residence",
+   1.0
+  ],
+  [
+   788,
+   845,
+   901,
+   908,
+   "Inn",
+   1.0
+  ],
+  [
+   706,
+   888,
+   971,
+   995,
+   "Marriott",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

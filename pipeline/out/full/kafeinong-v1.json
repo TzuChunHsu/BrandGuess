@@ -1,0 +1,22 @@
+{
+ "key": "kafeinong-v1",
+ "id": "kafeinong",
+ "rg": "tw",
+ "title": "TW-335",
+ "w": 850,
+ "h": 546,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/246883",
+ "boxes": [
+  [
+   298,
+   138,
+   444,
+   164,
+   "咖啡 鬆餅 三明治",
+   0.81
+  ]
+ ],
+ "src": "file"
+}

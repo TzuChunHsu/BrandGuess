@@ -1,0 +1,30 @@
+{
+ "key": "barrys-us-v1",
+ "id": "barrys",
+ "rg": "us",
+ "title": "US-343",
+ "w": 720,
+ "h": 956,
+ "artist": "mindtrip.ai",
+ "license": "授權使用",
+ "desc": "https://mindtrip.ai/attraction/seattle-washington/barrys-seattle/at-asPuf2pq",
+ "boxes": [
+  [
+   258,
+   894,
+   266,
+   924,
+   "6",
+   0.61
+  ],
+  [
+   155,
+   96,
+   239,
+   394,
+   "1",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

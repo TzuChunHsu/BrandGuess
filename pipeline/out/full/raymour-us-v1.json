@@ -1,0 +1,30 @@
+{
+ "key": "raymour-us-v1",
+ "id": "raymour",
+ "rg": "us",
+ "title": "US-349",
+ "w": 1600,
+ "h": 900,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/pennsylvania/philadelphia/raymour-and-flanigan/2874631/",
+ "boxes": [
+  [
+   333,
+   200,
+   1131,
+   330,
+   "RAY MOUR & FLANIGAN",
+   0.72
+  ],
+  [
+   498,
+   295,
+   906,
+   378,
+   "FURNITURE",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

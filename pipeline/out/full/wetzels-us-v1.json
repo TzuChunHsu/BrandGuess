@@ -1,0 +1,22 @@
+{
+ "key": "wetzels-us-v1",
+ "id": "wetzels",
+ "rg": "us",
+ "title": "US-265",
+ "w": 1600,
+ "h": 1245,
+ "artist": "globenewswire.com",
+ "license": "授權使用",
+ "desc": "https://www.globenewswire.com/news-release/2018/12/19/1669441/0/en/Wetzel-s-Pretzels-Re-Opens-in-Anaheim-at-the-Downtown-Disney-District-After-a-1-Million-Renovation.html",
+ "boxes": [
+  [
+   285,
+   275,
+   1140,
+   443,
+   "Weizels [neizels",
+   0.54
+  ]
+ ],
+ "src": "file"
+}

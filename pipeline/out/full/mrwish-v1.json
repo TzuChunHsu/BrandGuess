@@ -1,0 +1,30 @@
+{
+ "key": "mrwish-v1",
+ "id": "mrwish",
+ "rg": "tw",
+ "title": "TW-228",
+ "w": 384,
+ "h": 512,
+ "artist": "drink.footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://drink.footinder.com.tw/%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE/37969/",
+ "boxes": [
+  [
+   64,
+   94,
+   271,
+   155,
+   "Mf.WISH",
+   0.58
+  ],
+  [
+   329,
+   459,
+   381,
+   475,
+   "IIG0",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

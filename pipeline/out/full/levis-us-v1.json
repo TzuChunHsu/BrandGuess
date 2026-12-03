@@ -1,0 +1,22 @@
+{
+ "key": "levis-us-v1",
+ "id": "levis",
+ "rg": "us",
+ "title": "US-109",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/california/san-francisco/levis/3158126/",
+ "boxes": [
+  [
+   363,
+   483,
+   688,
+   585,
+   "Levis",
+   0.89
+  ]
+ ],
+ "src": "file"
+}

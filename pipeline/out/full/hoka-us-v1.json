@@ -1,0 +1,38 @@
+{
+ "key": "hoka-us-v1",
+ "id": "hoka",
+ "rg": "us",
+ "title": "US-205",
+ "w": 1600,
+ "h": 1066,
+ "artist": "highsnobiety.com",
+ "license": "授權使用",
+ "desc": "https://www.highsnobiety.com/p/hoka-nyc-flagship-store/",
+ "boxes": [
+  [
+   1091,
+   218,
+   1368,
+   318,
+   "KSKA",
+   0.55
+  ],
+  [
+   196,
+   351,
+   453,
+   485,
+   "FLY",
+   0.97
+  ],
+  [
+   188,
+   585,
+   441,
+   725,
+   "FLY",
+   0.92
+  ]
+ ],
+ "src": "file"
+}

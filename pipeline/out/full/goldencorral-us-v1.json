@@ -1,0 +1,38 @@
+{
+ "key": "goldencorral-us-v1",
+ "id": "goldencorral",
+ "rg": "us",
+ "title": "US-139",
+ "w": 1200,
+ "h": 900,
+ "artist": "timesunion.com",
+ "license": "授權使用",
+ "desc": "https://www.timesunion.com/business/article/Hotel-and-Golden-Corral-owners-accused-of-15647217.php",
+ "boxes": [
+  [
+   340,
+   557,
+   705,
+   647,
+   "Buffet & Grill",
+   0.87
+  ],
+  [
+   289,
+   338,
+   722,
+   529,
+   "golden",
+   1.0
+  ],
+  [
+   352,
+   442,
+   762,
+   598,
+   "corral",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

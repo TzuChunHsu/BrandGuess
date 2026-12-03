@@ -1,0 +1,70 @@
+{
+ "key": "swatch-us-v1",
+ "id": "swatch",
+ "rg": "us",
+ "title": "US-199",
+ "w": 1600,
+ "h": 1067,
+ "artist": "hodinkee.com",
+ "license": "授權使用",
+ "desc": "https://www.hodinkee.com/articles/in-times-square-for-the-launch-of-the-new-moonshine-moonswatch-turns-out-its-a-slightly-updated-watc",
+ "boxes": [
+  [
+   0,
+   255,
+   148,
+   285,
+   "ESTRIAM FLOW Zohe",
+   0.34
+  ],
+  [
+   45,
+   281,
+   145,
+   311,
+   "KeEP MOVING",
+   0.3
+  ],
+  [
+   41,
+   321,
+   155,
+   348,
+   "Swatcha",
+   0.48
+  ],
+  [
+   630,
+   303,
+   946,
+   393,
+   "swatch",
+   0.7
+  ],
+  [
+   1211,
+   455,
+   1268,
+   488,
+   "OMPGA",
+   0.47
+  ],
+  [
+   1205,
+   491,
+   1275,
+   515,
+   "qwotcht",
+   0.61
+  ],
+  [
+   1413,
+   40,
+   1525,
+   127,
+   "swatcht",
+   0.42
+  ]
+ ],
+ "src": "file"
+}

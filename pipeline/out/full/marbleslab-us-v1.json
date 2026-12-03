@@ -1,0 +1,70 @@
+{
+ "key": "marbleslab-us-v1",
+ "id": "marbleslab",
+ "rg": "us",
+ "title": "US-337",
+ "w": 1080,
+ "h": 1080,
+ "artist": "newstepthailand.com",
+ "license": "授權使用",
+ "desc": "https://newstepthailand.com/jobs/florida-panama-city-beach-marble-slab-creamery",
+ "boxes": [
+  [
+   303,
+   900,
+   411,
+   936,
+   "SundAEs ",
+   0.57
+  ],
+  [
+   434,
+   900,
+   550,
+   941,
+   "Smoorhies |",
+   0.42
+  ],
+  [
+   579,
+   905,
+   697,
+   948,
+   "YoGurt",
+   0.66
+  ],
+  [
+   734,
+   907,
+   844,
+   948,
+   "SHAke",
+   0.3
+  ],
+  [
+   593,
+   139,
+   942,
+   313,
+   "SLAB",
+   0.93
+  ],
+  [
+   136,
+   196,
+   574,
+   374,
+   "MaabLE",
+   0.63
+  ],
+  [
+   363,
+   316,
+   640,
+   421,
+   "GREAWERY",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

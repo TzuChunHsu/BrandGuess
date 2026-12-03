@@ -1,0 +1,30 @@
+{
+ "key": "shengdekesi-v1",
+ "id": "shengdekesi",
+ "rg": "tw",
+ "title": "TW-373",
+ "w": 620,
+ "h": 620,
+ "artist": "lechien.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.lechien.com.tw/products_detail/150",
+ "boxes": [
+  [
+   122,
+   159,
+   365,
+   250,
+   "聖德科斯",
+   0.97
+  ],
+  [
+   367,
+   181,
+   511,
+   225,
+   "生機食品",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

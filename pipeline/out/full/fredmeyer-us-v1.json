@@ -1,0 +1,30 @@
+{
+ "key": "fredmeyer-us-v1",
+ "id": "fredmeyer",
+ "rg": "us",
+ "title": "US-229",
+ "w": 750,
+ "h": 1000,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/washington/tacoma/fred-meyer-pharmacy/2476444/",
+ "boxes": [
+  [
+   269,
+   239,
+   768,
+   461,
+   "Meye-|",
+   0.74
+  ],
+  [
+   17,
+   314,
+   280,
+   457,
+   "Fred",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

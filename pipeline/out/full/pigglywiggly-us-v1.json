@@ -1,0 +1,46 @@
+{
+ "key": "pigglywiggly-us-v1",
+ "id": "pigglywiggly",
+ "rg": "us",
+ "title": "US-223",
+ "w": 1600,
+ "h": 1067,
+ "artist": "pigglywiggly.net",
+ "license": "授權使用",
+ "desc": "https://www.pigglywiggly.net/locations",
+ "boxes": [
+  [
+   60,
+   353,
+   708,
+   593,
+   "piggly",
+   0.99
+  ],
+  [
+   928,
+   365,
+   1556,
+   596,
+   "wigely",
+   0.57
+  ],
+  [
+   1161,
+   761,
+   1208,
+   791,
+   "89",
+   0.96
+  ],
+  [
+   1168,
+   821,
+   1218,
+   855,
+   "5751",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

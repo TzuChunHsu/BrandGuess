@@ -1,0 +1,30 @@
+{
+ "key": "ljs-us-v1",
+ "id": "ljs",
+ "rg": "us",
+ "title": "US-247",
+ "w": 1500,
+ "h": 1125,
+ "artist": "ronnysalerno.com",
+ "license": "授權使用",
+ "desc": "https://ronnysalerno.com/queencitydiscovery/2023/11/cheviot",
+ "boxes": [
+  [
+   309,
+   270,
+   1182,
+   373,
+   "LONG JOHNSILVERS",
+   1.0
+  ],
+  [
+   246,
+   553,
+   293,
+   590,
+   "&F",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "mizuno-v1",
+ "id": "mizuno",
+ "rg": "tw",
+ "title": "TW-282",
+ "w": 1568,
+ "h": 882,
+ "artist": "gq.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.gq.com.tw/article/mizuno-%E5%85%A8%E6%96%B0%E9%85%8D%E8%89%B2-%E9%81%B8%E7%89%A9%E5%BA%97",
+ "boxes": [
+  [
+   1430,
+   612,
+   1517,
+   635,
+   "iioo",
+   0.17
+  ],
+  [
+   357,
+   641,
+   396,
+   664,
+   "PACr",
+   0.42
+  ]
+ ],
+ "src": "file"
+}

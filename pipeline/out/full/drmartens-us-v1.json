@@ -1,0 +1,54 @@
+{
+ "key": "drmartens-us-v1",
+ "id": "drmartens",
+ "rg": "us",
+ "title": "US-211",
+ "w": 768,
+ "h": 1024,
+ "artist": "signsandmirrors.com",
+ "license": "授權使用",
+ "desc": "https://signsandmirrors.com/blogs/customer-spotlight/dr-martens-new-york-fashion-week-activation-soho-new-york",
+ "boxes": [
+  [
+   550,
+   356,
+   578,
+   380,
+   "u",
+   0.48
+  ],
+  [
+   506,
+   366,
+   570,
+   422,
+   "148",
+   0.81
+  ],
+  [
+   162,
+   462,
+   210,
+   520,
+   "J",
+   0.76
+  ],
+  [
+   243,
+   235,
+   313,
+   278,
+   "Qarwiio",
+   0.27
+  ],
+  [
+   180,
+   344,
+   419,
+   513,
+   "Yarlens",
+   0.51
+  ]
+ ],
+ "src": "file"
+}

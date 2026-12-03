@@ -1,0 +1,38 @@
+{
+ "key": "popmart-us-v1",
+ "id": "popmart",
+ "rg": "us",
+ "title": "US-097",
+ "w": 1080,
+ "h": 818,
+ "artist": "blindboxdaily.com",
+ "license": "授權使用",
+ "desc": "https://www.blindboxdaily.com/usa",
+ "boxes": [
+  [
+   433,
+   408,
+   464,
+   430,
+   "318",
+   1.0
+  ],
+  [
+   402,
+   144,
+   635,
+   252,
+   "MART",
+   1.0
+  ],
+  [
+   255,
+   174,
+   400,
+   273,
+   "POP",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

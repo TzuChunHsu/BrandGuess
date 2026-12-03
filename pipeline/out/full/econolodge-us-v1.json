@@ -1,0 +1,22 @@
+{
+ "key": "econolodge-us-v1",
+ "id": "econolodge",
+ "rg": "us",
+ "title": "US-355",
+ "w": 720,
+ "h": 480,
+ "artist": "hotelplanner.com",
+ "license": "授權使用",
+ "desc": "https://www.hotelplanner.com/Hotels/277822/Reservations-Econo-Lodge-Research-Triangle-Park-Durham-4433-Nc-55-Highway-27713",
+ "boxes": [
+  [
+   114,
+   107,
+   379,
+   205,
+   "Econolodge }",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

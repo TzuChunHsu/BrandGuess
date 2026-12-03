@@ -1,0 +1,38 @@
+{
+ "key": "godiva-us-v1",
+ "id": "godiva",
+ "rg": "us",
+ "title": "US-103",
+ "w": 1600,
+ "h": 2576,
+ "artist": "dexigner.com",
+ "license": "授權使用",
+ "desc": "https://www.dexigner.com/news/24069",
+ "boxes": [
+  [
+   338,
+   1220,
+   1048,
+   1468,
+   "GODIVA",
+   0.99
+  ],
+  [
+   635,
+   2243,
+   950,
+   2350,
+   "GODIVA",
+   1.0
+  ],
+  [
+   716,
+   2336,
+   850,
+   2376,
+   "Bdlgjum 1926",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

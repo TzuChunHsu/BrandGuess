@@ -1,0 +1,30 @@
+{
+ "key": "redrobin-us-v1",
+ "id": "redrobin",
+ "rg": "us",
+ "title": "US-133",
+ "w": 1200,
+ "h": 668,
+ "artist": "red-robin-gourmet-burgers-and-brews-elk-grove.wherebly.net",
+ "license": "授權使用",
+ "desc": "https://red-robin-gourmet-burgers-and-brews-elk-grove.wherebly.net/",
+ "boxes": [
+  [
+   440,
+   185,
+   761,
+   290,
+   "RedRobin",
+   0.98
+  ],
+  [
+   551,
+   383,
+   606,
+   408,
+   "8245",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "perkins-us-v1",
+ "id": "perkins",
+ "rg": "us",
+ "title": "US-235",
+ "w": 1536,
+ "h": 1600,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g34652-d3378076-Reviews-Perkins_Family_Restaurant_and_Bakery-Spring_Hill_Florida.html",
+ "boxes": [
+  [
+   843,
+   481,
+   1113,
+   604,
+   "Ueks",
+   0.92
+  ],
+  [
+   894,
+   590,
+   948,
+   619,
+   "mily]",
+   0.38
+  ],
+  [
+   964,
+   590,
+   1089,
+   619,
+   "Restaurint",
+   0.54
+  ],
+  [
+   939,
+   817,
+   1000,
+   843,
+   "4685",
+   1.0
+  ],
+  [
+   606,
+   1185,
+   696,
+   1214,
+   "CE",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

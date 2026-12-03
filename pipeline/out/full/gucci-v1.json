@@ -1,0 +1,30 @@
+{
+ "key": "gucci-v1",
+ "id": "gucci",
+ "rg": "tw",
+ "title": "TW-203",
+ "w": 1536,
+ "h": 1152,
+ "artist": "cmmedia.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.cmmedia.com.tw/home/articles/17352",
+ "boxes": [
+  [
+   433,
+   680,
+   545,
+   712,
+   "GUCCT",
+   0.36
+  ],
+  [
+   1228,
+   681,
+   1435,
+   742,
+   "GUCo1",
+   0.46
+  ]
+ ],
+ "src": "file"
+}

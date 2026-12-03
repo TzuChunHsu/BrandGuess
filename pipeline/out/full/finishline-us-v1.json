@@ -1,0 +1,22 @@
+{
+ "key": "finishline-us-v1",
+ "id": "finishline",
+ "rg": "us",
+ "title": "US-301",
+ "w": 533,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/indiana/finish-line-405272666",
+ "boxes": [
+  [
+   108,
+   139,
+   341,
+   183,
+   "Finish  ine",
+   0.6
+  ]
+ ],
+ "src": "file"
+}

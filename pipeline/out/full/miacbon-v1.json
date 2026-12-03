@@ -1,0 +1,38 @@
+{
+ "key": "miacbon-v1",
+ "id": "miacbon",
+ "rg": "tw",
+ "title": "TW-290",
+ "w": 600,
+ "h": 400,
+ "artist": "mirrormedia.mg",
+ "license": "授權使用",
+ "desc": "https://www.mirrormedia.mg/external/setn_1793398",
+ "boxes": [
+  [
+   375,
+   104,
+   441,
+   172,
+   "0",
+   0.39
+  ],
+  [
+   376,
+   148,
+   470,
+   231,
+   "Cos<",
+   0.17
+  ],
+  [
+   11,
+   158,
+   249,
+   319,
+   "Cbon",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

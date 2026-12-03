@@ -1,0 +1,30 @@
+{
+ "key": "anns-v1",
+ "id": "anns",
+ "rg": "tw",
+ "title": "TW-350",
+ "w": 400,
+ "h": 631,
+ "artist": "anns.tw",
+ "license": "授權使用",
+ "desc": "https://www.anns.tw/Shop/StoreDetail/123/21807",
+ "boxes": [
+  [
+   85,
+   54,
+   280,
+   141,
+   "Anrs",
+   0.7
+  ],
+  [
+   62,
+   127,
+   302,
+   152,
+   "All Foot Types & All 5ize 34-43",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

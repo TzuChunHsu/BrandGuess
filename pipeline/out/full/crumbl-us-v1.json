@@ -1,0 +1,22 @@
+{
+ "key": "crumbl-us-v1",
+ "id": "crumbl",
+ "rg": "us",
+ "title": "US-091",
+ "w": 1072,
+ "h": 1072,
+ "artist": "crumblcookies.ca",
+ "license": "授權使用",
+ "desc": "https://crumblcookies.ca/stores/ok/oknwrockwell",
+ "boxes": [
+  [
+   345,
+   273,
+   770,
+   398,
+   "crumbl",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

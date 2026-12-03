@@ -1,0 +1,38 @@
+{
+ "key": "mk-v1",
+ "id": "mk",
+ "rg": "tw",
+ "title": "TW-276",
+ "w": 1500,
+ "h": 1001,
+ "artist": "rtaiwanr.com",
+ "license": "授權使用",
+ "desc": "https://www.rtaiwanr.com/taoyuan/taoyuan/gloria-outlets",
+ "boxes": [
+  [
+   673,
+   82,
+   1285,
+   176,
+   "MIC-AEL KOR5",
+   0.7
+  ],
+  [
+   0,
+   282,
+   57,
+   351,
+   "0",
+   0.54
+  ],
+  [
+   1045,
+   898,
+   1457,
+   960,
+   "roundTAlWANround",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

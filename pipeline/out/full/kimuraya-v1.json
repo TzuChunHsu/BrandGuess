@@ -1,0 +1,30 @@
+{
+ "key": "kimuraya-v1",
+ "id": "kimuraya",
+ "rg": "tw",
+ "title": "TW-342",
+ "w": 1200,
+ "h": 900,
+ "artist": "kimuraya.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.kimuraya.com.tw/pages/store",
+ "boxes": [
+  [
+   480,
+   230,
+   826,
+   307,
+   "KIMURAYA",
+   0.98
+  ],
+  [
+   831,
+   187,
+   1128,
+   312,
+   "本杜",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "hermes-us-v1",
+ "id": "hermes",
+ "rg": "us",
+ "title": "US-115",
+ "w": 1600,
+ "h": 1066,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/770-Madison-Ave-New-York-NY/30626134/",
+ "boxes": [
+  [
+   490,
+   380,
+   1284,
+   791,
+   "HERMES",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

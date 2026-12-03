@@ -1,0 +1,38 @@
+{
+ "key": "motel6-us-v1",
+ "id": "motel6",
+ "rg": "us",
+ "title": "US-181",
+ "w": 1600,
+ "h": 1600,
+ "artist": "enjoymtvernon.com",
+ "license": "授權使用",
+ "desc": "https://www.enjoymtvernon.com/plan-your-stay/hotels/",
+ "boxes": [
+  [
+   156,
+   136,
+   203,
+   223,
+   "8",
+   0.41
+  ],
+  [
+   171,
+   115,
+   358,
+   361,
+   "6",
+   1.0
+  ],
+  [
+   616,
+   1026,
+   810,
+   1076,
+   "LOBBY",
+   0.8
+  ]
+ ],
+ "src": "file"
+}

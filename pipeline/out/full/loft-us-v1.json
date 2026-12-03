@@ -1,0 +1,30 @@
+{
+ "key": "loft-us-v1",
+ "id": "loft",
+ "rg": "us",
+ "title": "US-277",
+ "w": 542,
+ "h": 384,
+ "artist": "surfcityusa.com",
+ "license": "授權使用",
+ "desc": "https://www.surfcityusa.com/things-to-do/shopping/5-points-plaza/",
+ "boxes": [
+  [
+   383,
+   273,
+   453,
+   317,
+   "LOF",
+   0.94
+  ],
+  [
+   171,
+   8,
+   382,
+   149,
+   "LOFT",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

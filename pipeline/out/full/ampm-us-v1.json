@@ -1,0 +1,30 @@
+{
+ "key": "ampm-us-v1",
+ "id": "ampm",
+ "rg": "us",
+ "title": "US-217",
+ "w": 863,
+ "h": 490,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/california/los_angeles_county/commerce/south_montebello/east_washington_boulevard/6100/ampm-323-720-1112.html",
+ "boxes": [
+  [
+   383,
+   165,
+   423,
+   185,
+   "OM",
+   0.19
+  ],
+  [
+   431,
+   159,
+   501,
+   197,
+   "Pm",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

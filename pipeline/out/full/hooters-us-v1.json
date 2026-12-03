@@ -1,0 +1,38 @@
+{
+ "key": "hooters-us-v1",
+ "id": "hooters",
+ "rg": "us",
+ "title": "US-145",
+ "w": 1600,
+ "h": 900,
+ "artist": "mensjournal.com",
+ "license": "授權使用",
+ "desc": "https://www.mensjournal.com/news/iconic-restaurant-chain-close-30-locations-hooters-bankruptcy",
+ "boxes": [
+  [
+   495,
+   408,
+   616,
+   463,
+   "SHRIMP]",
+   0.95
+  ],
+  [
+   633,
+   423,
+   748,
+   475,
+   "WInGs|",
+   0.31
+  ],
+  [
+   448,
+   35,
+   838,
+   244,
+   "Hooters\"",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

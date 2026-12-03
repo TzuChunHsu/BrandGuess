@@ -1,0 +1,22 @@
+{
+ "key": "godiva-v1",
+ "id": "godiva",
+ "rg": "tw",
+ "title": "TW-209",
+ "w": 600,
+ "h": 450,
+ "artist": "taiwannews.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.taiwannews.com.tw/news/4947489",
+ "boxes": [
+  [
+   289,
+   287,
+   410,
+   350,
+   "GODIV",
+   0.76
+  ]
+ ],
+ "src": "file"
+}

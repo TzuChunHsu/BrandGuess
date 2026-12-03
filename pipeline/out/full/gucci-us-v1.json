@@ -1,0 +1,30 @@
+{
+ "key": "gucci-us-v1",
+ "id": "gucci",
+ "rg": "us",
+ "title": "US-085",
+ "w": 1094,
+ "h": 750,
+ "artist": "modernluxury.com",
+ "license": "授權使用",
+ "desc": "https://www.modernluxury.com/gucci-wooster-reopens/",
+ "boxes": [
+  [
+   831,
+   152,
+   975,
+   189,
+   "GUCCI",
+   0.57
+  ],
+  [
+   915,
+   475,
+   960,
+   488,
+   "GuCc",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

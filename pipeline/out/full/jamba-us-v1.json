@@ -1,0 +1,38 @@
+{
+ "key": "jamba-us-v1",
+ "id": "jamba",
+ "rg": "us",
+ "title": "US-151",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loopingcloud.com",
+ "license": "授權使用",
+ "desc": "https://loopingcloud.com/commercial/15190-kensington-park-dr--tustin-california-92782/27214",
+ "boxes": [
+  [
+   715,
+   288,
+   1210,
+   473,
+   "jamba",
+   1.0
+  ],
+  [
+   845,
+   675,
+   898,
+   708,
+   "710",
+   1.0
+  ],
+  [
+   18,
+   1161,
+   201,
+   1188,
+   "Loopingcloud-2026",
+   0.99
+  ]
+ ],
+ "src": "file"
+}
