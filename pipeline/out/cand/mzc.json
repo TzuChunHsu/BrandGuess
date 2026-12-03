@@ -1,56 +1,5 @@
 [
  {
-  "title": "File:MACC Dounan Datong Store 20160326.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MACC_Dounan_Datong_Store_20160326.jpg/960px-MACC_Dounan_Datong_Store_20160326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3000,
-  "h": 2250,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:MACC_Dounan_Datong_Store_20160326.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.217,
-    0.067,
-    0.56,
-    0.213,
-    "早安美芝城",
-    0.38,
-    1.0
-   ],
-   [
-    0.61,
-    0.25,
-    0.718,
-    0.28,
-    "斗南大同店/",
-    0.99,
-    0
-   ],
-   [
-    0.603,
-    0.263,
-    0.781,
-    0.311,
-    "65-596-3668",
-    0.9,
-    0
-   ],
-   [
-    0.095,
-    0.12,
-    0.224,
-    0.241,
-    "Gogining",
-    0.22,
-    0
-   ]
-  ],
-  "mh": 0.146,
-  "score": 26.6,
-  "i": 0
- },
- {
   "title": "File:早安美芝城 南門店.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E5%8D%97%E9%96%80%E5%BA%97.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E5%8D%97%E9%96%80%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3648,
@@ -81,85 +30,7 @@
   ],
   "mh": 0.134,
   "score": 26.4,
-  "i": 1
- },
- {
-  "title": "File:MACC Xizhi Zhongxiao Concept Store 20220507.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/MACC_Xizhi_Zhongxiao_Concept_Store_20220507.jpg/960px-MACC_Xizhi_Zhongxiao_Concept_Store_20220507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4912,
-  "h": 3264,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:MACC_Xizhi_Zhongxiao_Concept_Store_20220507.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.288,
-    0.065,
-    0.635,
-    0.207,
-    "早安美芝城.",
-    0.99,
-    1.0
-   ],
-   [
-    0.774,
-    0.136,
-    0.965,
-    0.199,
-    "汐止忠孝概念店",
-    0.54,
-    0
-   ],
-   [
-    0.306,
-    0.188,
-    0.494,
-    0.247,
-    "Good Morning",
-    0.98,
-    0
-   ],
-   [
-    0.782,
-    0.199,
-    0.915,
-    0.241,
-    "02-88423456",
-    0.28,
-    0
-   ],
-   [
-    0.265,
-    0.354,
-    0.388,
-    0.529,
-    "徵",
-    1.0,
-    0
-   ],
-   [
-    0.407,
-    0.383,
-    0.662,
-    0.462,
-    "喜歡早睡早起!",
-    0.99,
-    0
-   ],
-   [
-    0.406,
-    0.46,
-    0.514,
-    0.51,
-    "工作夥伴",
-    0.99,
-    0
-   ]
-  ],
-  "mh": 0.142,
-  "score": 26.2,
-  "i": 2
+  "i": 0
  },
  {
   "title": "File:MACC Keelung Gongjian Store 20160608.jpg",
@@ -246,7 +117,7 @@
   ],
   "mh": 0.117,
   "score": 23.700000000000003,
-  "i": 3
+  "i": 1
  },
  {
   "title": "File:MACC Xizhi Zhongzheng Store 20240327.jpg",
@@ -297,7 +168,7 @@
   ],
   "mh": 0.108,
   "score": 22.8,
-  "i": 4
+  "i": 2
  },
  {
   "title": "File:MACC Taipei Wanquan Store 20221002.jpg",
@@ -339,7 +210,7 @@
   ],
   "mh": 0.1,
   "score": 22.0,
-  "i": 5
+  "i": 3
  },
  {
   "title": "File:MACC Taipei Wanquan Store 20190615.jpg",
@@ -390,7 +261,7 @@
   ],
   "mh": 0.095,
   "score": 21.5,
-  "i": 6
+  "i": 4
  },
  {
   "title": "File:KLCHB GHP plate of MACC Keelung Gongjian Store 2015-11.jpg",
@@ -468,81 +339,277 @@
   ],
   "mh": 0.043,
   "score": 16.3,
-  "i": 7
+  "i": 5
  },
  {
-  "title": "File:早安美芝城南門店.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:早安美芝城 裕農店照片.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E8%A3%95%E8%BE%B2%E5%BA%97%E7%85%A7%E7%89%87.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E8%A3%95%E8%BE%B2%E5%BA%97%E7%85%A7%E7%89%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1477,
+  "h": 1108,
+  "artist": "Macc2635678",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E8%A3%95%E8%BE%B2%E5%BA%97%E7%85%A7%E7%89%87.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:早安美芝城南門店店觀.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97%E5%BA%97%E8%A7%80.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97%E5%BA%97%E8%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3648,
   "h": 2432,
   "artist": "Macc2635678",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E5%8D%97%E9%96%80%E5%BA%97%E5%BA%97%E8%A7%80.jpg",
   "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:MACC Taipei Wanquan Store 20220730.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/MACC_Taipei_Wanquan_Store_20220730.jpg/960px-MACC_Taipei_Wanquan_Store_20220730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MACC_Taipei_Wanquan_Store_20220730.jpg",
+  "pre": 2,
   "ocr": [
    [
-    0.75,
-    0.179,
-    0.875,
-    0.242,
-    "23南門路",
-    0.68,
+    0.685,
+    0.191,
+    0.74,
+    0.217,
+    "BRUNCH",
+    0.87,
     0
    ],
    [
-    0.772,
-    0.225,
-    0.871,
-    0.26,
-    "Hanmen Rd",
-    0.28,
+    0.314,
+    0.17,
+    0.391,
+    0.249,
+    "G",
+    0.82,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 3,
+  "score": 2,
   "i": 8
  },
  {
-  "title": "File:早安美芝城第一代店型.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E7%AC%AC%E4%B8%80%E4%BB%A3%E5%BA%97%E5%9E%8B.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E7%AC%AC%E4%B8%80%E4%BB%A3%E5%BA%97%E5%9E%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2736,
-  "artist": "Macc2635678",
+  "title": "File:MACC Taipei Arena Store, Toyota Zace and YouBike 20261114.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/MACC_Taipei_Arena_Store%2C_Toyota_Zace_and_YouBike_20261114.jpg/960px-MACC_Taipei_Arena_Store%2C_Toyota_Zace_and_YouBike_20261114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2250,
+  "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E7%AC%AC%E4%B8%80%E4%BB%A3%E5%BA%97%E5%9E%8B.jpg",
-  "pre": 3,
+  "desc": "https://commons.wikimedia.org/wiki/File:MACC_Taipei_Arena_Store,_Toyota_Zace_and_YouBike_20261114.jpg",
+  "pre": 2,
   "ocr": [
    [
-    0.0,
-    0.302,
-    0.065,
-    0.372,
-    "lisha",
-    0.56,
+    0.276,
+    0.21,
+    0.379,
+    0.249,
+    "Coodillorning",
+    0.29,
     0
-   ],
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 9
+ },
+ {
+  "title": "File:Super Burger Breakfast 20181028.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Super_Burger_Breakfast_20181028.jpg/960px-Super_Burger_Breakfast_20181028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2100,
+  "h": 2800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Super_Burger_Breakfast_20181028.jpg",
+  "pre": 2,
+  "ocr": [
    [
-    0.074,
-    0.346,
-    0.104,
-    0.372,
-    "Fd",
+    0.149,
+    0.22,
+    0.188,
+    0.236,
+    "SuPEN",
     0.21,
     0
    ],
    [
-    0.076,
-    0.309,
-    0.11,
-    0.346,
-    "路",
+    0.0,
+    0.399,
+    0.054,
+    0.418,
+    ";0|93!5|",
+    0.41,
+    0
+   ],
+   [
+    0.601,
+    0.701,
+    0.643,
+    0.716,
+    "UR6",
+    0.63,
+    0
+   ],
+   [
+    0.185,
+    0.686,
+    0.378,
+    0.758,
+    "超級晨堡",
+    0.87,
+    0
+   ],
+   [
+    0.217,
+    0.152,
+    0.617,
+    0.314,
+    "超級晨堡",
+    0.86,
+    0
+   ],
+   [
+    0.237,
+    0.368,
+    0.4,
+    0.415,
+    "MORNING|",
+    0.78,
+    0
+   ],
+   [
+    0.152,
+    0.382,
+    0.252,
+    0.421,
+    "GO0D",
+    0.57,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 10
+ },
+ {
+  "title": "File:Super Burger Breakfast and claw crane 20221002.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Super_Burger_Breakfast_and_claw_crane_20221002.jpg/960px-Super_Burger_Breakfast_and_claw_crane_20221002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 1500,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Super_Burger_Breakfast_and_claw_crane_20221002.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.16,
+    0.128,
+    0.238,
+    0.157,
+    "BUEGER",
+    0.5,
+    0
+   ],
+   [
+    0.264,
+    0.093,
+    0.578,
+    0.226,
+    "超級晨堡",
+    0.98,
+    0
+   ],
+   [
+    0.946,
+    0.135,
+    0.996,
+    0.213,
+    "大",
+    0.69,
+    0
+   ],
+   [
+    0.2,
+    0.304,
+    0.414,
+    0.348,
+    "GooD MORNING",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 11
+ },
+ {
+  "title": "File:早安美芝城中央工廠 20190606.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E4%B8%AD%E5%A4%AE%E5%B7%A5%E5%BB%A0_20190606.jpg/960px-%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E4%B8%AD%E5%A4%AE%E5%B7%A5%E5%BB%A0_20190606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1845,
+  "h": 1317,
+  "artist": "Macc2635678",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E%E4%B8%AD%E5%A4%AE%E5%B7%A5%E5%BB%A0_20190606.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.057,
+    0.092,
+    0.328,
+    0.28,
+    "本公司榮獲",
+    0.99,
+    0
+   ],
+   [
+    0.293,
+    0.173,
+    0.481,
+    0.333,
+    "HACCP",
     1.0,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 3,
-  "i": 9
+  "score": 1,
+  "i": 12
+ },
+ {
+  "title": "File:EN.RICHMENT Trading 363-SC left side on Gongjian Road 20161126.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/EN.RICHMENT_Trading_363-SC_left_side_on_Gongjian_Road_20161126.jpg/960px-EN.RICHMENT_Trading_363-SC_left_side_on_Gongjian_Road_20161126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 1500,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EN.RICHMENT_Trading_363-SC_left_side_on_Gongjian_Road_20161126.jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.238,
+    0.683,
+    0.29,
+    0.709,
+    "363-$C",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 13
  }
 ]

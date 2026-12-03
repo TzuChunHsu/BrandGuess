@@ -52,39 +52,6 @@
   "i": 2
  },
  {
-  "title": "File:APT Changhua Jhongjheng Store 20210425.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/APT_Changhua_Jhongjheng_Store_20210425.jpg/960px-APT_Changhua_Jhongjheng_Store_20210425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4912,
-  "h": 3264,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:APT_Changhua_Jhongjheng_Store_20210425.jpg",
-  "pre": 3,
-  "ocr": [
-   [
-    0.149,
-    0.0,
-    0.207,
-    0.023,
-    "=]",
-    0.3,
-    0
-   ],
-   [
-    0.301,
-    0.061,
-    0.479,
-    0.241,
-    "C",
-    0.45,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 3,
-  "i": 3
- },
- {
   "title": "File:APT Taipei Shilin Flagship Store 20130928.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/APT_Taipei_Shilin_Flagship_Store_20130928.jpg/960px-APT_Taipei_Shilin_Flagship_Store_20130928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2216,
@@ -124,7 +91,7 @@
   ],
   "mh": 0.0,
   "score": 3,
-  "i": 4
+  "i": 3
  },
  {
   "title": "File:APT Taipei Syntrend Store 20160830.jpg",
@@ -157,7 +124,7 @@
   ],
   "mh": 0.0,
   "score": 3,
-  "i": 5
+  "i": 4
  },
  {
   "title": "File:APT Taipei Syntrend Store 20190112.jpg",
@@ -208,7 +175,7 @@
   ],
   "mh": 0.0,
   "score": 3,
-  "i": 6
+  "i": 5
  },
  {
   "title": "File:Fuxing Road Section 1 in South District, Taichung 20140409.jpg",
@@ -222,7 +189,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 7
+  "i": 6
  },
  {
   "title": "File:Taipei Guangfu Service Center, Ambit Corporation 20150912.jpg",
@@ -246,20 +213,87 @@
   ],
   "mh": 0.0,
   "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:APTG 5G Accelerator booth 20191208.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/APTG_5G_Accelerator_booth_20191208.jpg/960px-APTG_5G_Accelerator_booth_20191208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4352,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APTG_5G_Accelerator_booth_20191208.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.239,
+    0.57,
+    0.278,
+    0.581,
+    "9",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
   "i": 8
  },
  {
-  "title": "File:亞太國際棒球訓練中心少棒主球場.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg/960px-%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "阿文",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83%E5%B0%91%E6%A3%92%E4%B8%BB%E7%90%83%E5%A0%B4.jpg",
-  "pre": 3,
-  "ocr": [],
+  "title": "File:Asia Pacific Telecom Taipei Nangang payment seal 20120831.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg/960px-Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1000,
+  "h": 1000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Asia_Pacific_Telecom_Taipei_Nangang_payment_seal_20120831.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.182,
+    0.435,
+    0.788,
+    0.596,
+    "101. 8. 31",
+    0.72,
+    0
+   ],
+   [
+    0.219,
+    0.661,
+    0.786,
+    0.869,
+    "收訖章",
+    0.99,
+    0
+   ]
+  ],
   "mh": 0.0,
-  "score": 3,
+  "score": 2,
   "i": 9
+ },
+ {
+  "title": "File:APT booth, Taipei IT Month 20171209.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/APT_booth%2C_Taipei_IT_Month_20171209.jpg/960px-APT_booth%2C_Taipei_IT_Month_20171209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:APT_booth,_Taipei_IT_Month_20171209.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.382,
+    0.083,
+    0.562,
+    0.15,
+    "5太智慧學[",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 1,
+  "i": 10
  }
 ]
