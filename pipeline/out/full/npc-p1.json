@@ -1,0 +1,30 @@
+{
+ "key": "npc-p1",
+ "id": "npc",
+ "rg": "tw",
+ "title": "File:NPC Minquan Station 20200315.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:NPC_Minquan_Station_20200315.jpg",
+ "boxes": [
+  [
+   833,
+   468,
+   1083,
+   558,
+   "全國加油站",
+   0.9
+  ],
+  [
+   920,
+   311,
+   1051,
+   374,
+   "1.5=##",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

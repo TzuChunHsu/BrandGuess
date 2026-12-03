@@ -1,0 +1,38 @@
+{
+ "key": "jiguang-p7",
+ "id": "jiguang",
+ "rg": "tw",
+ "title": "File:Taipei Ximen Store, J&G Fried Chicken 20220709.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Ximen_Store,_J%26G_Fried_Chicken_20220709.jpg",
+ "boxes": [
+  [
+   278,
+   181,
+   531,
+   208,
+   "T& FRIED CHICKEN",
+   0.78
+  ],
+  [
+   268,
+   198,
+   651,
+   268,
+   "繼光香香雞",
+   0.24
+  ],
+  [
+   761,
+   388,
+   838,
+   418,
+   "貼紐組",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

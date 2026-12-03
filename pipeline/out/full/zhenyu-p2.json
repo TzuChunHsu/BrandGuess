@@ -1,0 +1,38 @@
+{
+ "key": "zhenyu-p2",
+ "id": "zhenyu",
+ "rg": "tw",
+ "title": "File:高雄鼓山店.jpg",
+ "w": 1600,
+ "h": 1201,
+ "artist": "金五力",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E9%BC%93%E5%B1%B1%E5%BA%97.jpg",
+ "boxes": [
+  [
+   1368,
+   658,
+   1418,
+   681,
+   "玉山估",
+   0.23
+  ],
+  [
+   645,
+   496,
+   883,
+   619,
+   "振宇五金",
+   0.98
+  ],
+  [
+   956,
+   550,
+   1044,
+   593,
+   "Hardiaro",
+   0.45
+  ]
+ ],
+ "src": "commons"
+}

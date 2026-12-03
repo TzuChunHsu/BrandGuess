@@ -1,0 +1,30 @@
+{
+ "key": "tcbank-p7",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:TaichungCommercialBankHsihuBranch.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Shxpeng",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TaichungCommercialBankHsihuBranch.jpg",
+ "boxes": [
+  [
+   1016,
+   276,
+   1070,
+   336,
+   "0",
+   0.55
+  ],
+  [
+   1028,
+   571,
+   1081,
+   601,
+   "ruomo",
+   0.22
+  ]
+ ],
+ "src": "commons"
+}

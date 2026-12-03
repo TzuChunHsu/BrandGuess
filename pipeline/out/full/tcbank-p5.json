@@ -1,0 +1,30 @@
+{
+ "key": "tcbank-p5",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:North Taichung Branch, Taichung Bank 20170819.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:North_Taichung_Branch,_Taichung_Bank_20170819.jpg",
+ "boxes": [
+  [
+   475,
+   505,
+   815,
+   615,
+   "中 銀 行",
+   0.35
+  ],
+  [
+   806,
+   553,
+   976,
+   593,
+   "北台中分行",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "formosagas-p4",
+ "id": "formosagas",
+ "rg": "tw",
+ "title": "File:Shuishang Station, Formosa Petroleum Station 20120811.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shuishang_Station,_Formosa_Petroleum_Station_20120811.jpg",
+ "boxes": [
+  [
+   1436,
+   303,
+   1600,
+   395,
+   "24H",
+   0.21
+  ],
+  [
+   53,
+   443,
+   165,
+   495,
+   "FoRHOSA",
+   0.41
+  ]
+ ],
+ "src": "commons"
+}

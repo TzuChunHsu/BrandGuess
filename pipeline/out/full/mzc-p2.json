@@ -1,0 +1,70 @@
+{
+ "key": "mzc-p2",
+ "id": "mzc",
+ "rg": "tw",
+ "title": "File:MACC Taipei Wanquan Store 20221002.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MACC_Taipei_Wanquan_Store_20221002.jpg",
+ "boxes": [
+  [
+   1355,
+   58,
+   1461,
+   81,
+   "02-2552-3003",
+   0.57
+  ],
+  [
+   570,
+   41,
+   970,
+   146,
+   "早女美芝城",
+   0.28
+  ],
+  [
+   605,
+   135,
+   698,
+   158,
+   "Iionde ful",
+   0.36
+  ],
+  [
+   751,
+   135,
+   921,
+   158,
+   "dtealwaysinMiCC",
+   0.26
+  ],
+  [
+   1351,
+   175,
+   1465,
+   208,
+   "BRUNCH",
+   0.87
+  ],
+  [
+   375,
+   46,
+   572,
+   173,
+   "Gogining",
+   0.64
+  ],
+  [
+   695,
+   131,
+   754,
+   163,
+   "tings",
+   0.41
+  ]
+ ],
+ "src": "commons"
+}

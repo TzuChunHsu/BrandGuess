@@ -1,0 +1,54 @@
+{
+ "key": "imei-p4",
+ "id": "imei",
+ "rg": "tw",
+ "title": "File:I-Mei Foods Nanjing Sanmin Store and Ching-Shin Fu-Chuan Dongxing Store 20190406.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:I-Mei_Foods_Nanjing_Sanmin_Store_and_Ching-Shin_Fu-Chuan_Dongxing_Store_20190406.jpg",
+ "boxes": [
+  [
+   966,
+   38,
+   1405,
+   125,
+   "2752-6969",
+   0.95
+  ],
+  [
+   906,
+   216,
+   946,
+   296,
+   "義",
+   0.53
+  ],
+  [
+   1180,
+   293,
+   1273,
+   396,
+   "餞",
+   0.22
+  ],
+  [
+   443,
+   456,
+   850,
+   600,
+   "義美食品",
+   0.99
+  ],
+  [
+   1213,
+   536,
+   1346,
+   576,
+   ";27629786",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

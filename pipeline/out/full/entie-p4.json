@@ -1,0 +1,30 @@
+{
+ "key": "entie-p4",
+ "id": "entie",
+ "rg": "tw",
+ "title": "File:EnTie Bank Chang'an East Road Branch 20180616.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:EnTie_Bank_Chang%27an_East_Road_Branch_20180616.jpg",
+ "boxes": [
+  [
+   478,
+   658,
+   696,
+   685,
+   "ErTie Commercial",
+   0.44
+  ],
+  [
+   705,
+   658,
+   775,
+   685,
+   "Bank",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

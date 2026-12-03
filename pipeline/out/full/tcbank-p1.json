@@ -1,0 +1,22 @@
+{
+ "key": "tcbank-p1",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:Taichung Commercial Bank Songshan Branch 20160422.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taichung_Commercial_Bank_Songshan_Branch_20160422.jpg",
+ "boxes": [
+  [
+   236,
+   168,
+   490,
+   309,
+   "台中銀行",
+   0.28
+  ]
+ ],
+ "src": "commons"
+}

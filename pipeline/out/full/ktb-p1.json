@@ -1,0 +1,30 @@
+{
+ "key": "ktb-p1",
+ "id": "ktb",
+ "rg": "tw",
+ "title": "File:嘉義縣大林鎮 京城銀行 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Chi-Hung Lin",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%A7%E6%9E%97%E9%8E%AE_%E4%BA%AC%E5%9F%8E%E9%8A%80%E8%A1%8C_-_panoramio.jpg",
+ "boxes": [
+  [
+   0,
+   820,
+   73,
+   863,
+   "頁目",
+   0.89
+  ],
+  [
+   1008,
+   861,
+   1051,
+   885,
+   "291",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

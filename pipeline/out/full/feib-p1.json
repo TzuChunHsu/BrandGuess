@@ -1,0 +1,46 @@
+{
+ "key": "feib-p1",
+ "id": "feib",
+ "rg": "tw",
+ "title": "File:Far Eastern International Bank Taipei Hsiang Yang Branch.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Far_Eastern_International_Bank_Taipei_Hsiang_Yang_Branch.jpg",
+ "boxes": [
+  [
+   1333,
+   486,
+   1411,
+   510,
+   " Erimeh",
+   0.16
+  ],
+  [
+   725,
+   508,
+   825,
+   535,
+   "Tar Fagtern",
+   0.66
+  ],
+  [
+   318,
+   488,
+   706,
+   590,
+   "遠東國際商業銀行",
+   0.94
+  ],
+  [
+   723,
+   521,
+   888,
+   555,
+   "International Bank",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

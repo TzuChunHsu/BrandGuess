@@ -1,0 +1,54 @@
+{
+ "key": "ubot-p4",
+ "id": "ubot",
+ "rg": "tw",
+ "title": "File:Xizhi Branch, Union Bank of Taiwan 20181210.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xizhi_Branch,_Union_Bank_of_Taiwan_20181210.jpg",
+ "boxes": [
+  [
+   1100,
+   370,
+   1486,
+   410,
+   "u聯邦銀行 UNION BANK OF TAWWAN",
+   0.33
+  ],
+  [
+   151,
+   375,
+   225,
+   448,
+   "U",
+   0.76
+  ],
+  [
+   355,
+   368,
+   765,
+   481,
+   "聯邦銀行",
+   1.0
+  ],
+  [
+   870,
+   373,
+   960,
+   460,
+   "U",
+   0.27
+  ],
+  [
+   865,
+   455,
+   971,
+   475,
+   "Uili0il Eiilk",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "jiguang-p3",
+ "id": "jiguang",
+ "rg": "tw",
+ "title": "File:Taipei Ximen Store, J&G Fried Chicken 20061221 night.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Sengkang",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Ximen_Store,_J%26G_Fried_Chicken_20061221_night.jpg",
+ "boxes": [
+  [
+   356,
+   3,
+   446,
+   46,
+   "420.",
+   0.2
+  ],
+  [
+   325,
+   93,
+   453,
+   163,
+   "1275",
+   0.65
+  ],
+  [
+   41,
+   261,
+   513,
+   388,
+   "繼光香香雞",
+   0.97
+  ],
+  [
+   973,
+   320,
+   1208,
+   400,
+   "選擇多更多",
+   1.0
+  ],
+  [
+   598,
+   418,
+   1215,
+   485,
+   "more choice,more satisfaction",
+   0.78
+  ],
+  [
+   911,
+   865,
+   1001,
+   885,
+   "noedoice",
+   0.44
+  ],
+  [
+   1005,
+   105,
+   1136,
+   199,
+   "al",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}
