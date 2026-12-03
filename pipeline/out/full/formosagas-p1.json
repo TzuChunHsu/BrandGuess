@@ -1,0 +1,30 @@
+{
+ "key": "formosagas-p1",
+ "id": "formosagas",
+ "rg": "tw",
+ "title": "File:Wenxin Road Station, Formosa Petroleum Station (53657194363).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Chaplain iMonk",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wenxin_Road_Station,_Formosa_Petroleum_Station_(53657194363).jpg",
+ "boxes": [
+  [
+   568,
+   51,
+   959,
+   244,
+   "福懋加油站",
+   0.99
+  ],
+  [
+   920,
+   146,
+   1171,
+   293,
+   "FORMOSA",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

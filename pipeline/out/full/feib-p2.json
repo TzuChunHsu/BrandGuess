@@ -1,0 +1,54 @@
+{
+ "key": "feib-p2",
+ "id": "feib",
+ "rg": "tw",
+ "title": "File:FEIB Taipei Tungmen Branch 20190721.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Tungmen_Branch_20190721.jpg",
+ "boxes": [
+  [
+   460,
+   338,
+   886,
+   398,
+   "遠東國際商業銀行",
+   0.9
+  ],
+  [
+   1126,
+   366,
+   1286,
+   406,
+   "台北東門分行",
+   0.95
+  ],
+  [
+   463,
+   386,
+   913,
+   436,
+   "Far Eastern Intl Bank",
+   0.64
+  ],
+  [
+   1128,
+   405,
+   1335,
+   435,
+   "WWWWw.feib.com.tw",
+   0.47
+  ],
+  [
+   1508,
+   535,
+   1558,
+   555,
+   "135",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

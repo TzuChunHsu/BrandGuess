@@ -1,0 +1,54 @@
+{
+ "key": "c21-p2",
+ "id": "c21",
+ "rg": "tw",
+ "title": "File:Minsheng Rotary Store, Century 21 Real Estate 20200312 night.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Minsheng_Rotary_Store,_Century_21_Real_Estate_20200312_night.jpg",
+ "boxes": [
+  [
+   1180,
+   203,
+   1353,
+   363,
+   "21",
+   0.51
+  ],
+  [
+   201,
+   416,
+   695,
+   485,
+   "02-27665555 昇禾不勳產仲介經紀有限公司",
+   0.78
+  ],
+  [
+   550,
+   485,
+   1065,
+   560,
+   "民生圓環店榮獲 21世紀下動產",
+   0.25
+  ],
+  [
+   63,
+   401,
+   154,
+   454,
+   "ELEEEn",
+   0.3
+  ],
+  [
+   938,
+   519,
+   1066,
+   593,
+   "1名",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

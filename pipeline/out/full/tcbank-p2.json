@@ -1,0 +1,38 @@
+{
+ "key": "tcbank-p2",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:Sanchong Branch, Taichung Bank 20220423.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sanchong_Branch,_Taichung_Bank_20220423.jpg",
+ "boxes": [
+  [
+   903,
+   458,
+   1368,
+   618,
+   "右中銀行",
+   0.21
+  ],
+  [
+   1366,
+   540,
+   1513,
+   593,
+   "三重分行",
+   1.0
+  ],
+  [
+   1045,
+   888,
+   1095,
+   908,
+   "GL08",
+   0.68
+  ]
+ ],
+ "src": "commons"
+}

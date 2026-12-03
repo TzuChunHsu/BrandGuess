@@ -1,0 +1,22 @@
+{
+ "key": "ktb-p2",
+ "id": "ktb",
+ "rg": "tw",
+ "title": "File:KTB Neihu Branch in Lite-on Tech Bldg.jpg",
+ "w": 1600,
+ "h": 898,
+ "artist": "Sean Young (@assanges)",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KTB_Neihu_Branch_in_Lite-on_Tech_Bldg.jpg",
+ "boxes": [
+  [
+   213,
+   210,
+   366,
+   256,
+   "Town Bank",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

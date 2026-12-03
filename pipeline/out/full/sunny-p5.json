@@ -1,0 +1,30 @@
+{
+ "key": "sunny-p5",
+ "id": "sunny",
+ "rg": "tw",
+ "title": "File:Xizhou Branch, Sunny Bank 20160205.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xizhou_Branch,_Sunny_Bank_20160205.jpg",
+ "boxes": [
+  [
+   170,
+   373,
+   460,
+   495,
+   "Bw陽信",
+   0.33
+  ],
+  [
+   1231,
+   405,
+   1431,
+   465,
+   "溪洲分行",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

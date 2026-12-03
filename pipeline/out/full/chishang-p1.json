@@ -1,0 +1,38 @@
+{
+ "key": "chishang-p1",
+ "id": "chishang",
+ "rg": "tw",
+ "title": "File:2010 07 17760 6207 Chihshang Township, Taiwan, Rail transport, Highway 9.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Lord Koxinga",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2010_07_17760_6207_Chihshang_Township,_Taiwan,_Rail_transport,_Highway_9.JPG",
+ "boxes": [
+  [
+   185,
+   458,
+   221,
+   481,
+   "F",
+   0.17
+  ],
+  [
+   235,
+   461,
+   278,
+   491,
+   "089",
+   0.42
+  ],
+  [
+   1338,
+   227,
+   1556,
+   314,
+   "丈化坎事館",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

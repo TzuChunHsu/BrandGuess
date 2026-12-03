@@ -1,0 +1,62 @@
+{
+ "key": "hsbc-p1",
+ "id": "hsbc",
+ "rg": "tw",
+ "title": "File:Shilin Branch, HSBC Bank Taiwan 20250209.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shilin_Branch,_HSBC_Bank_Taiwan_20250209.jpg",
+ "boxes": [
+  [
+   0,
+   108,
+   393,
+   328,
+   "HSBC",
+   0.35
+  ],
+  [
+   626,
+   33,
+   1170,
+   265,
+   "涯 豐",
+   0.5
+  ],
+  [
+   1483,
+   533,
+   1563,
+   576,
+   "557",
+   0.98
+  ],
+  [
+   275,
+   558,
+   328,
+   585,
+   "HSBC",
+   0.91
+  ],
+  [
+   275,
+   588,
+   345,
+   611,
+   "lilecoine",
+   0.15
+  ],
+  [
+   1476,
+   570,
+   1543,
+   623,
+   "55",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

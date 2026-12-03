@@ -1,0 +1,30 @@
+{
+ "key": "nichiyaku-p2",
+ "id": "nichiyaku",
+ "rg": "tw",
+ "title": "File:桃園 日藥本舖 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92_%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96_-_panoramio.jpg",
+ "boxes": [
+  [
+   980,
+   140,
+   1290,
+   188,
+   "JAPAN MEDICAL",
+   1.0
+  ],
+  [
+   1191,
+   568,
+   1326,
+   623,
+   "日藥本舖",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

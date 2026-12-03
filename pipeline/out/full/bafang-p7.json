@@ -1,0 +1,38 @@
+{
+ "key": "bafang-p7",
+ "id": "bafang",
+ "rg": "tw",
+ "title": "File:Bafang Yunji Keelung Baifu Store and TAX-779 20200129.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Keelung_Baifu_Store_and_TAX-779_20200129.jpg",
+ "boxes": [
+  [
+   198,
+   1,
+   268,
+   235,
+   "&",
+   0.19
+  ],
+  [
+   1061,
+   728,
+   1095,
+   771,
+   "集",
+   0.7
+  ],
+  [
+   1081,
+   885,
+   1125,
+   908,
+   "1",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

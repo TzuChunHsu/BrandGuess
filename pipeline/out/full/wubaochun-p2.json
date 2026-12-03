@@ -1,0 +1,38 @@
+{
+ "key": "wubaochun-p2",
+ "id": "wubaochun",
+ "rg": "tw",
+ "title": "File:Wupaochun Bakery Taichung, as taken on 29 January 2021.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Kai3952",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wupaochun_Bakery_Taichung,_as_taken_on_29_January_2021.jpg",
+ "boxes": [
+  [
+   995,
+   621,
+   1021,
+   658,
+   "0",
+   0.51
+  ],
+  [
+   1061,
+   601,
+   1203,
+   698,
+   "BOOKSTOEE",
+   0.18
+  ],
+  [
+   998,
+   613,
+   1091,
+   686,
+   " RED",
+   0.79
+  ]
+ ],
+ "src": "commons"
+}

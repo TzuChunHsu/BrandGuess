@@ -1,0 +1,38 @@
+{
+ "key": "formosaopt-p1",
+ "id": "formosaopt",
+ "rg": "tw",
+ "title": "File:延平北路二段117號店屋2.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "林高志",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5117%E8%99%9F%E5%BA%97%E5%B1%8B2.jpg",
+ "boxes": [
+  [
+   71,
+   501,
+   425,
+   611,
+   "賚島眼鏡",
+   0.82
+  ],
+  [
+   743,
+   540,
+   943,
+   586,
+   "3東櫸融資公",
+   0.16
+  ],
+  [
+   111,
+   618,
+   191,
+   651,
+   "3000",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

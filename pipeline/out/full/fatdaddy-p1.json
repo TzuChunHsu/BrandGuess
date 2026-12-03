@@ -1,0 +1,78 @@
+{
+ "key": "fatdaddy-p1",
+ "id": "fatdaddy",
+ "rg": "tw",
+ "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken 20190504.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_20190504.jpg",
+ "boxes": [
+  [
+   0,
+   823,
+   183,
+   956,
+   "車",
+   1.0
+  ],
+  [
+   316,
+   780,
+   671,
+   948,
+   "胖老爹",
+   0.7
+  ],
+  [
+   825,
+   755,
+   1326,
+   936,
+   "美式炸雞",
+   1.0
+  ],
+  [
+   0,
+   965,
+   65,
+   1025,
+   "21",
+   0.48
+  ],
+  [
+   401,
+   900,
+   1230,
+   1040,
+   "訂購專線:096.$;222259",
+   0.42
+  ],
+  [
+   348,
+   1261,
+   421,
+   1285,
+   "時田",
+   0.24
+  ],
+  [
+   635,
+   1255,
+   791,
+   1278,
+   "151_!;0966-222259",
+   0.55
+  ],
+  [
+   488,
+   1271,
+   621,
+   1295,
+   "#.日:1111-23:00",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

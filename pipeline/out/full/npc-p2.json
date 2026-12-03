@@ -1,0 +1,54 @@
+{
+ "key": "npc-p2",
+ "id": "npc",
+ "rg": "tw",
+ "title": "File:Nangang Station, National Petroleum Corporation 20161126.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Nangang_Station,_National_Petroleum_Corporation_20161126.jpg",
+ "boxes": [
+  [
+   1015,
+   455,
+   1301,
+   525,
+   "全國加油站",
+   0.57
+  ],
+  [
+   743,
+   653,
+   803,
+   693,
+   "旅拍",
+   0.45
+  ],
+  [
+   580,
+   850,
+   676,
+   890,
+   ";",
+   0.42
+  ],
+  [
+   475,
+   878,
+   541,
+   955,
+   "0",
+   0.29
+  ],
+  [
+   435,
+   393,
+   623,
+   518,
+   "NPC",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

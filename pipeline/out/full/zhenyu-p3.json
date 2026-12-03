@@ -1,0 +1,46 @@
+{
+ "key": "zhenyu-p3",
+ "id": "zhenyu",
+ "rg": "tw",
+ "title": "File:嘉義興業東店.jpg",
+ "w": 1600,
+ "h": 843,
+ "artist": "金五力",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E8%88%88%E6%A5%AD%E6%9D%B1%E5%BA%97.jpg",
+ "boxes": [
+  [
+   1445,
+   78,
+   1505,
+   141,
+   "C",
+   0.64
+  ],
+  [
+   253,
+   380,
+   723,
+   463,
+   "振宇五金 ZhenYu Hardmap",
+   0.63
+  ],
+  [
+   615,
+   435,
+   711,
+   458,
+   " Since1989",
+   0.69
+  ],
+  [
+   1075,
+   493,
+   1276,
+   535,
+   "興巢柬店 05-228-1168",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

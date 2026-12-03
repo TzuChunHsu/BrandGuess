@@ -1,0 +1,30 @@
+{
+ "key": "fpcc-p1",
+ "id": "fpcc",
+ "rg": "tw",
+ "title": "File:Formosa Oil Taian Southbound Station 20170819.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Taian_Southbound_Station_20170819.jpg",
+ "boxes": [
+  [
+   1456,
+   130,
+   1493,
+   143,
+   "==",
+   0.15
+  ],
+  [
+   936,
+   143,
+   1188,
+   238,
+   "台塑石油",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

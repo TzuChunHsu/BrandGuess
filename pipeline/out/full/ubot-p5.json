@@ -1,0 +1,30 @@
+{
+ "key": "ubot-p5",
+ "id": "ubot",
+ "rg": "tw",
+ "title": "File:Taipei Branch, Union Bank of Taiwan 20150811.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Branch,_Union_Bank_of_Taiwan_20150811.jpg",
+ "boxes": [
+  [
+   411,
+   511,
+   485,
+   535,
+   "IlOl 3ail*",
+   0.22
+  ],
+  [
+   661,
+   441,
+   973,
+   576,
+   "聯邦銀行",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

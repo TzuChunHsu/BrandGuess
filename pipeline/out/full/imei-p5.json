@@ -1,0 +1,38 @@
+{
+ "key": "imei-p5",
+ "id": "imei",
+ "rg": "tw",
+ "title": "File:I-Mei Foods Taipei Sanmin Store in Night 20151231.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:I-Mei_Foods_Taipei_Sanmin_Store_in_Night_20151231.jpg",
+ "boxes": [
+  [
+   636,
+   646,
+   690,
+   720,
+   "菡",
+   0.88
+  ],
+  [
+   547,
+   214,
+   786,
+   361,
+   "Foods",
+   1.0
+  ],
+  [
+   406,
+   280,
+   590,
+   404,
+   "I Mci",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}
