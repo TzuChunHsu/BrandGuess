@@ -1,494 +1,537 @@
 [
  {
-  "title": "File:Valero Corner Store (6254251134).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Valero_Corner_Store_%286254251134%29.jpg/960px-Valero_Corner_Store_%286254251134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "Derrich",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Corner_Store_(6254251134).jpg",
-  "pre": 3,
+  "title": "File:Valero Lebec, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Valero_Lebec%2C_California.jpg/960px-Valero_Lebec%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3656,
+  "h": 2452,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Lebec,_California.jpg",
+  "pre": 4,
   "ocr": [
    [
-    0.525,
-    0.063,
-    0.699,
-    0.224,
-    "VALERO",
+    0.524,
+    0.503,
+    0.562,
+    0.532,
+    "Valero",
+    0.94,
+    1.0
+   ],
+   [
+    0.41,
+    0.192,
+    0.587,
+    0.347,
+    "Valero",
     0.97,
     1.0
    ]
   ],
-  "mh": 0.161,
-  "score": 29.1,
+  "mh": 0.155,
+  "score": 29.499999999999996,
   "i": 0
  },
  {
-  "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_02.jpg/960px-Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3049,
-  "h": 2072,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_02.jpg",
+  "title": "File:Delmar Valero.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Delmar_Valero.jpg/960px-Delmar_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4686,
+  "h": 3123,
+  "artist": "Tyler A. McNeil",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Delmar_Valero.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.449,
+    0.275,
+    0.642,
+    0.338,
+    "DELMAR VALERO",
+    0.97,
+    1.0
+   ],
+   [
+    0.247,
+    0.315,
+    0.361,
+    0.404,
+    "Valero",
+    1.0,
+    1.0
+   ],
+   [
+    0.032,
+    0.631,
+    0.076,
+    0.673,
+    "8185",
+    0.24,
+    0
+   ],
+   [
+    0.744,
+    0.675,
+    0.814,
+    0.725,
+    "517.93",
+    0.33,
+    0
+   ],
+   [
+    0.828,
+    0.658,
+    0.894,
+    0.708,
+    "BEER ",
+    0.57,
+    0
+   ],
+   [
+    0.24,
+    0.798,
+    0.285,
+    0.827,
+    "Valeto",
+    0.57,
+    0.83
+   ]
+  ],
+  "mh": 0.089,
+  "score": 21.900000000000002,
+  "i": 1
+ },
+ {
+  "title": "File:From the Q113 td (2018-08-03) 60 - Rochdale Village Valero.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/From_the_Q113_td_%282018-08-03%29_60_-_Rochdale_Village_Valero.jpg/960px-From_the_Q113_td_%282018-08-03%29_60_-_Rochdale_Village_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:From_the_Q113_td_(2018-08-03)_60_-_Rochdale_Village_Valero.jpg",
   "pre": 3,
   "ocr": [
    [
     0.69,
-    0.546,
-    0.746,
-    0.587,
-    "Valero",
-    0.67,
+    0.421,
+    0.771,
+    0.475,
+    "{VALERO ",
+    0.24,
     1.0
    ],
    [
-    0.322,
-    0.599,
-    0.378,
-    0.636,
-    "Valero ",
-    0.52,
-    1.0
-   ],
-   [
-    0.128,
-    0.233,
-    0.289,
-    0.382,
-    "Valero",
-    1.0,
-    1.0
+    0.76,
+    0.469,
+    0.807,
+    0.502,
+    "ILERO",
+    0.22,
+    0.73
    ]
   ],
-  "mh": 0.149,
-  "score": 27.9,
-  "i": 1
+  "mh": 0.054,
+  "score": 18.4,
+  "i": 2
  },
  {
-  "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 06.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_06.jpg/960px-Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3974,
-  "h": 2980,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_06.jpg",
+  "title": "File:Valero Cairo Travel Center, Cairo, Georgia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Valero_Cairo_Travel_Center%2C_Cairo%2C_Georgia.jpg/960px-Valero_Cairo_Travel_Center%2C_Cairo%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Cairo_Travel_Center,_Cairo,_Georgia.jpg",
   "pre": 3,
   "ocr": [
    [
-    0.15,
-    0.135,
-    0.362,
-    0.28,
-    "Valero",
-    0.99,
-    1.0
+    0.058,
+    0.481,
+    0.124,
+    0.515,
+    "Diesel",
+    0.97,
+    0
    ],
    [
-    0.422,
-    0.578,
-    0.5,
-    0.622,
-    "Valero",
-    1.0,
-    1.0
-   ],
-   [
-    0.919,
-    0.581,
-    1.0,
-    0.63,
+    0.92,
+    0.437,
+    0.985,
+    0.489,
     "Valero",
     0.95,
     1.0
    ]
   ],
-  "mh": 0.145,
-  "score": 27.5,
-  "i": 2
- },
- {
-  "title": "File:Fuel pump at a Valero gas station in Greenville, South Carolina 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fuel_pump_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_01.jpg/960px-Fuel_pump_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2976,
-  "h": 3968,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pump_at_a_Valero_gas_station_in_Greenville,_South_Carolina_01.jpg",
-  "pre": 3,
-  "ocr": [
-   [
-    0.194,
-    0.286,
-    0.486,
-    0.4,
-    "Valero",
-    0.65,
-    1.0
-   ],
-   [
-    0.561,
-    0.623,
-    0.658,
-    0.652,
-    "Valero",
-    0.99,
-    1.0
-   ]
-  ],
-  "mh": 0.114,
-  "score": 24.400000000000006,
+  "mh": 0.052,
+  "score": 18.2,
   "i": 3
  },
  {
-  "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 05.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_05.jpg/960px-Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2773,
-  "h": 1914,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_05.jpg",
-  "pre": 3,
+  "title": "File:Valero at night, Alpine, CA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Valero_at_night%2C_Alpine%2C_CA.jpg/960px-Valero_at_night%2C_Alpine%2C_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 640,
+  "artist": "Allan Ferguson",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_at_night,_Alpine,_CA.jpg",
+  "pre": 4,
   "ocr": [
    [
-    0.207,
-    0.308,
-    0.335,
-    0.396,
-    "Valero",
-    0.89,
-    1.0
-   ],
-   [
-    0.368,
-    0.59,
-    0.412,
-    0.614,
-    "Valeto",
-    0.63,
-    0.83
-   ],
-   [
-    0.651,
-    0.594,
-    0.699,
-    0.622,
-    "Valero",
-    0.99,
+    0.281,
+    0.547,
+    0.357,
+    0.589,
+    "VALERO",
+    0.49,
     1.0
    ]
   ],
-  "mh": 0.088,
-  "score": 21.800000000000004,
+  "mh": 0.042,
+  "score": 18.199999999999992,
   "i": 4
  },
  {
-  "title": "File:Valero campus (3).JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Valero_campus_%283%29.JPG/960px-Valero_campus_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1280,
-  "h": 805,
-  "artist": "Zereshk",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Valero_campus_(3).JPG",
-  "pre": 3,
+  "title": "File:Valero Gas Station (54643875722).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Valero_Gas_Station_%2854643875722%29.jpg/960px-Valero_Gas_Station_%2854643875722%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2400,
+  "artist": "formulanone",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Gas_Station_(54643875722).jpg",
+  "pre": 4,
   "ocr": [
    [
-    0.435,
-    0.258,
-    0.599,
-    0.342,
-    "MLERO",
-    0.62,
-    0.73
-   ],
-   [
-    0.421,
-    0.453,
-    0.471,
-    0.536,
-    "#",
-    1.0,
-    0
-   ],
-   [
-    0.503,
-    0.477,
-    0.608,
-    0.53,
-    "BEST BIC",
-    0.92,
-    0
-   ],
-   [
-    0.501,
-    0.508,
-    0.608,
-    0.57,
-    "COMPANIES",
-    0.88,
-    0
-   ],
-   [
-    0.51,
-    0.558,
+    0.432,
+    0.573,
+    0.504,
     0.61,
-    0.594,
-    "TO WORK FOR",
-    0.75,
-    0
+    "Valero",
+    1.0,
+    1.0
    ]
   ],
-  "mh": 0.084,
-  "score": 21.400000000000002,
+  "mh": 0.037,
+  "score": 17.700000000000003,
   "i": 5
  },
  {
-  "title": "File:VALERO CORNER STORE.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/VALERO_CORNER_STORE.JPG/960px-VALERO_CORNER_STORE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2400,
-  "h": 1800,
-  "artist": "Eileen Pace",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:VALERO_CORNER_STORE.JPG",
-  "pre": 3,
+  "title": "File:Valero Gas Station - panoramio (1).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Valero_Gas_Station_-_panoramio_%281%29.jpg/960px-Valero_Gas_Station_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2002,
+  "h": 1474,
+  "artist": "Clotee Pridgen Alloc…",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Gas_Station_-_panoramio_(1).jpg",
+  "pre": 4,
   "ocr": [
    [
-    0.071,
-    0.283,
-    0.2,
-    0.35,
-    "[ALERO",
-    0.21,
+    0.0,
+    0.1,
+    0.046,
+    0.175,
+    "60",
+    0.68,
+    0
+   ],
+   [
+    0.249,
+    0.542,
+    0.343,
+    0.579,
+    "VALERO",
+    0.94,
     1.0
    ],
    [
-    0.074,
-    0.369,
-    0.129,
-    0.398,
+    0.668,
+    0.594,
+    0.715,
+    0.621,
+    "Food",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.699999999999992,
+  "i": 6
+ },
+ {
+  "title": "File:Valero and Hardee's on US231, Bay County, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Valero_and_Hardee%27s_on_US231%2C_Bay_County%2C_Florida.jpg/960px-Valero_and_Hardee%27s_on_US231%2C_Bay_County%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2416,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_and_Hardee%27s_on_US231,_Bay_County,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.565,
+    0.565,
+    0.629,
+    0.595,
+    "Valero",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 17.000000000000004,
+  "i": 7
+ },
+ {
+  "title": "File:Berlin Turnpike Valero Berlin CT with Circuit City Newington CT signs.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Berlin_Turnpike_Valero_Berlin_CT_with_Circuit_City_Newington_CT_signs.jpg/960px-Berlin_Turnpike_Valero_Berlin_CT_with_Circuit_City_Newington_CT_signs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "artist": "Mike Kalasnik from Fort Mill, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Berlin_Turnpike_Valero_Berlin_CT_with_Circuit_City_Newington_CT_signs.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.382,
+    0.402,
+    0.457,
+    0.428,
+    "VALERO",
+    0.57,
+    1.0
+   ],
+   [
+    0.392,
+    0.441,
+    0.461,
+    0.496,
+    "4898",
+    0.57,
+    0
+   ],
+   [
+    0.396,
+    0.491,
+    0.449,
+    0.513,
     "UNLEAD",
     0.97,
     0
    ],
    [
-    0.128,
-    0.361,
-    0.196,
-    0.417,
-    "Bes3",
-    0.48,
-    0
-   ],
-   [
-    0.071,
-    0.431,
-    0.126,
-    0.461,
-    "DIESEL",
-    1.0,
-    0
-   ],
-   [
-    0.128,
-    0.426,
-    0.194,
-    0.474,
-    "B793",
-    0.94,
-    0
-   ],
-   [
-    0.079,
-    0.494,
-    0.118,
-    0.524,
-    "E.85",
-    0.92,
-    0
-   ],
-   [
-    0.128,
-    0.489,
-    0.194,
-    0.533,
-    "2993",
-    0.92,
-    0
-   ],
-   [
-    0.067,
-    0.552,
-    0.192,
-    0.604,
-    "SUBWAY",
-    0.94,
+    0.862,
+    0.639,
+    0.943,
+    0.669,
+    "JENSEN",
+    0.99,
     0
    ]
   ],
-  "mh": 0.067,
-  "score": 19.7,
-  "i": 6
+  "mh": 0.026,
+  "score": 16.599999999999998,
+  "i": 8
  },
  {
-  "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 04.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_04.jpg/960px-Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Harrison Keely",
+  "title": "File:Valero gas station, EZ Mart, Tifton.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Valero_gas_station%2C_EZ_Mart%2C_Tifton.jpg/960px-Valero_gas_station%2C_EZ_Mart%2C_Tifton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
   "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_04.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_gas_station,_EZ_Mart,_Tifton.jpg",
   "pre": 3,
   "ocr": [
    [
-    0.157,
-    0.509,
-    0.218,
-    0.535,
+    0.112,
+    0.31,
+    0.162,
+    0.344,
     "Valero",
-    1.0,
+    0.97,
     1.0
-   ],
+   ]
+  ],
+  "mh": 0.034,
+  "score": 16.4,
+  "i": 9
+ },
+ {
+  "title": "File:Fuel pumps at a Valero gas station in Greenville, South Carolina 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_03.jpg/960px-Fuel_pumps_at_a_Valero_gas_station_in_Greenville%2C_South_Carolina_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2922,
+  "h": 1908,
+  "artist": "Harrison Keely",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Valero_gas_station_in_Greenville,_South_Carolina_03.jpg",
+  "pre": 3,
+  "ocr": [
    [
-    0.271,
-    0.509,
-    0.34,
-    0.539,
-    "Valero",
-    0.82,
-    1.0
-   ],
-   [
-    0.418,
-    0.502,
-    0.499,
-    0.539,
-    "Valero",
-    1.0,
-    1.0
-   ],
-   [
-    0.646,
-    0.489,
-    0.747,
-    0.543,
-    "Valero",
-    0.96,
-    1.0
-   ],
-   [
-    0.943,
-    0.506,
-    0.985,
-    0.528,
-    "NalerE",
-    0.46,
-    0.67
-   ],
-   [
-    0.946,
-    0.531,
-    0.982,
-    0.561,
-    "2591",
+    0.3,
+    0.549,
+    0.339,
+    0.566,
+    "Victo",
     0.33,
     0
    ],
    [
-    0.946,
-    0.561,
-    0.982,
-    0.594,
-    "2691",
-    0.75,
-    0
+    0.386,
+    0.549,
+    0.428,
+    0.566,
+    "Vaiero",
+    0.21,
+    0.83
    ],
    [
-    0.649,
-    0.769,
-    0.69,
-    0.791,
-    "Vilcro",
-    0.44,
-    0.67
+    0.512,
+    0.538,
+    0.568,
+    0.568,
+    "Valero",
+    0.83,
+    1.0
    ]
   ],
-  "mh": 0.054,
-  "score": 18.400000000000006,
-  "i": 7
+  "mh": 0.03,
+  "score": 15.999999999999991,
+  "i": 10
  },
  {
-  "title": "File:Valero - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Valero_-_panoramio.jpg/960px-Valero_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3151,
-  "h": 1727,
-  "artist": "Idawriter",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Valero_-_panoramio.jpg",
-  "pre": 3,
-  "ocr": [
-   [
-    0.0,
-    0.322,
-    0.051,
-    0.419,
-    "69",
-    0.38,
-    0
-   ],
-   [
-    0.321,
-    0.398,
-    0.415,
-    0.449,
-    "VLERO",
-    0.82,
-    0.91
-   ]
-  ],
-  "mh": 0.051,
-  "score": 18.099999999999998,
-  "i": 8
+  "title": "File:Valero gas station in Antioch, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Valero_gas_station_in_Antioch%2C_California.jpg/960px-Valero_gas_station_in_Antioch%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3950,
+  "h": 2962,
+  "artist": "Thomasfan1916",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_gas_station_in_Antioch,_California.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
  },
  {
-  "title": "File:Valero Fort Indiantown Gap, Pennsylvania.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Valero_Fort_Indiantown_Gap%2C_Pennsylvania.jpg/960px-Valero_Fort_Indiantown_Gap%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1377,
-  "h": 900,
-  "artist": "1st Lt. Lindsey Foulk",
+  "title": "File:Valero gas station in Antioch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Valero_gas_station_in_Antioch.jpg/960px-Valero_gas_station_in_Antioch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3245,
+  "h": 2434,
+  "artist": "Thomasfan1916",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valero_gas_station_in_Antioch.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:Hamer's General Store site in Mechanicsburg.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hamer%27s_General_Store_site_in_Mechanicsburg.jpg/960px-Hamer%27s_General_Store_site_in_Mechanicsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Nyttend",
   "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Valero_Fort_Indiantown_Gap,_Pennsylvania.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hamer%27s_General_Store_site_in_Mechanicsburg.jpg",
   "pre": 3,
   "ocr": [
    [
-    0.382,
-    0.534,
-    0.46,
-    0.577,
-    "Valero",
-    0.82,
-    1.0
+    0.947,
+    0.548,
+    0.978,
+    0.563,
+    "Ail",
+    0.2,
+    0
    ],
    [
-    0.593,
-    0.555,
-    0.66,
-    0.589,
-    "Valero",
+    0.943,
+    0.672,
     1.0,
-    1.0
+    0.75,
+    "299",
+    0.99,
+    0
    ],
    [
-    0.644,
-    0.111,
-    0.822,
-    0.334,
-    "bed",
-    0.4,
+    0.742,
+    0.302,
+    0.801,
+    0.343,
+    "unleaD",
+    0.22,
     0
    ]
   ],
-  "mh": 0.043,
-  "score": 17.299999999999994,
-  "i": 9
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:Site of Hamer's General Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Site_of_Hamer%27s_General_Store.jpg/960px-Site_of_Hamer%27s_General_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Nyttend",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Site_of_Hamer%27s_General_Store.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.699,
+    0.376,
+    0.74,
+    0.406,
+    "Lnead",
+    0.21,
+    0
+   ],
+   [
+    0.699,
+    0.62,
+    0.754,
+    0.646,
+    "Svbwal",
+    0.31,
+    0
+   ],
+   [
+    0.778,
+    0.678,
+    0.831,
+    0.737,
+    "2899",
+    0.55,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:NV 574.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/NV_574.jpg/960px-NV_574.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Self",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:NV_574.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.474,
+    0.461,
+    0.504,
+    0.487,
+    "Wese",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]
