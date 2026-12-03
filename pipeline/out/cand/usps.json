@@ -1,403 +1,1487 @@
 [
  {
-  "title": "File:United States Postal Service HQ - LEnfant Plaza West Bldg - Washington DC - signage and facade.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_signage_and_facade.JPG/960px-United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_signage_and_facade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2000,
-  "h": 1333,
+  "title": "File:United States Postal Service HQ - LEnfant Plaza West Bldg - Washington DC - entrance.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_entrance.JPG/960px-United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4823,
+  "h": 3123,
   "artist": "Tim1965",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_signage_and_facade.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_entrance.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.718,
-    0.655,
-    0.837,
-    0.762,
-    "UNITED ,",
-    0.42,
-    1.0
-   ],
-   [
-    0.723,
-    0.684,
-    0.843,
-    0.791,
-    "PosTAL -",
-    0.33,
-    1.0
-   ],
-   [
-    0.742,
-    0.717,
-    0.912,
-    0.848,
-    "HEADQUARTERS",
-    0.94,
+    0.5,
+    0.386,
+    0.633,
+    0.524,
+    "475",
+    0.93,
     0
+   ],
+   [
+    0.074,
+    0.56,
+    0.95,
+    0.753,
+    "UNITED STATES pOStAL Bervice]",
+    0.32,
+    0.96
    ]
   ],
-  "mh": 0.107,
-  "score": 24.7,
+  "mh": 0.193,
+  "score": 33.3,
   "i": 0
  },
  {
-  "title": "File:MCAS Iwakuni Post Office Field Exercise (9795644).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/MCAS_Iwakuni_Post_Office_Field_Exercise_%289795644%29.jpg/960px-MCAS_Iwakuni_Post_Office_Field_Exercise_%289795644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6586,
-  "h": 4391,
-  "artist": "U.S. Marine Corps photo by Lance Cpl. Kenneth Garcia",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:MCAS_Iwakuni_Post_Office_Field_Exercise_(9795644).jpg",
+  "title": "File:USPS Postal Police - USPIS (53832947171).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/USPS_Postal_Police_-_USPIS_%2853832947171%29.jpg/960px-USPS_Postal_Police_-_USPIS_%2853832947171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7884,
+  "h": 5256,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:USPS_Postal_Police_-_USPIS_(53832947171).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.0,
-    0.702,
-    0.11,
-    0.744,
-    "PRIVATE USE ",
+    0.376,
+    0.419,
+    0.725,
+    0.554,
+    "PPOSTAL POLICE=",
+    0.37,
+    0.7
+   ],
+   [
+    0.464,
+    0.708,
+    0.475,
+    0.762,
+    "8",
+    0.52,
+    0
+   ],
+   [
+    0.467,
+    0.605,
+    0.547,
+    0.69,
+    "NITED",
+    0.86,
+    1.0
+   ],
+   [
+    0.582,
+    0.784,
+    0.627,
+    0.86,
+    "9",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.135,
+  "score": 27.500000000000007,
+  "i": 1
+ },
+ {
+  "title": "File:Drive up Mailbox in Goleta Vanished! (50234188638).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Drive_up_Mailbox_in_Goleta_Vanished%21_%2850234188638%29.jpg/960px-Drive_up_Mailbox_in_Goleta_Vanished%21_%2850234188638%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8256,
+  "h": 5504,
+  "artist": "Glenn Beltz from Goleta, CA, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Drive_up_Mailbox_in_Goleta_Vanished!_(50234188638).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.6,
+    0.554,
+    0.919,
+    0.662,
+    "UNITED STAT",
+    0.66,
+    1.0
+   ],
+   [
+    0.592,
+    0.608,
+    0.876,
+    0.725,
+    "POST OFFIC",
+    0.71,
+    1.0
+   ]
+  ],
+  "mh": 0.117,
+  "score": 24.7,
+  "i": 2
+ },
+ {
+  "title": "File:Old USPS Collection Box.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Old_USPS_Collection_Box.jpg/960px-Old_USPS_Collection_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "User:Fluffy89502",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Old_USPS_Collection_Box.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.44,
+    0.191,
+    0.504,
+    0.257,
+    "US",
+    0.43,
+    0.67
+   ],
+   [
+    0.415,
+    0.254,
+    0.51,
+    0.32,
+    "VcJ",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 20.6,
+  "i": 3
+ },
+ {
+  "title": "File:LabelsBank.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/LabelsBank.png/960px-LabelsBank.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1913,
+  "h": 1031,
+  "artist": "US Government",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:LabelsBank.png",
+  "pre": 3,
+  "ocr": [
+   [
+    0.174,
+    0.322,
+    0.821,
+    0.42,
+    "THIS DOMALEIAS BEEN SEIZE",
+    0.28,
+    0
+   ],
+   [
+    0.238,
+    0.464,
+    0.779,
+    0.51,
+    "by the United States Postal Inspection Service In courdination with the United >",
+    0.54,
+    0
+   ],
+   [
+    0.226,
+    0.5,
+    0.338,
+    0.541,
+    "States Attorncy",
+    0.52,
+    0
+   ],
+   [
+    0.346,
+    0.497,
+    0.715,
+    0.539,
+    "Ollice fur thc_Southern District ofFlorida pursuant to",
+    0.21,
+    0
+   ],
+   [
+    0.468,
+    0.57,
+    0.538,
+    0.606,
+    "USC S0",
+    0.74,
+    0.67
+   ],
+   [
+    0.232,
+    0.637,
+    0.449,
+    0.673,
+    "This website has bcen identilied",
+    0.38,
+    0
+   ],
+   [
+    0.465,
+    0.642,
+    0.774,
+    0.678,
+    "eclling counterfcit postage lahel Federal law",
+    0.31,
+    0
+   ],
+   [
+    0.24,
+    0.673,
+    0.518,
+    0.709,
+    "prohibits the printing;selling; possession,",
+    0.23,
+    0
+   ],
+   [
+    0.667,
+    0.668,
+    0.765,
+    0.714,
+    "postage labels",
+    0.9,
+    0
+   ],
+   [
+    0.331,
+    0.704,
+    0.754,
+    0.745,
+    "penaltics to those who violate the law. Individuals who ueed to",
+    0.34,
+    0
+   ],
+   [
+    0.24,
+    0.737,
+    0.765,
+    0.781,
+    "purchasc USPS postage labels should onl y buy Irom USPS or USPS #pproved",
+    0.35,
+    1.0
+   ],
+   [
+    0.464,
+    0.771,
+    0.538,
+    0.807,
+    "providers",
+    0.34,
+    0
+   ],
+   [
+    0.257,
+    0.843,
+    0.621,
+    0.879,
+    "For more information on counterfeit postage labels 0r",
     0.33,
     0
    ],
    [
-    -0.005,
-    0.78,
-    0.119,
-    0.866,
-    "TATES",
+    0.639,
+    0.84,
+    0.749,
+    0.881,
+    "report websites",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.044,
+  "score": 17.400000000000006,
+  "i": 4
+ },
+ {
+  "title": "File:Joe Pool Station Dallas, TX.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Joe_Pool_Station_Dallas%2C_TX.jpg/960px-Joe_Pool_Station_Dallas%2C_TX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2891,
+  "h": 3855,
+  "artist": "United States Postal Service",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Joe_Pool_Station_Dallas,_TX.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.388,
+    0.014,
+    0.699,
+    0.051,
+    "UNITED STATES",
     0.99,
     1.0
    ],
    [
-    -0.007,
+    0.381,
+    0.044,
+    0.708,
+    0.075,
+    "POSTAL SERVICE_",
+    0.82,
+    1.0
+   ],
+   [
+    0.128,
+    0.098,
+    0.585,
+    0.148,
+    "Jae Paoe Station Dallac,",
+    0.54,
+    0
+   ],
+   [
+    0.596,
+    0.095,
     0.84,
-    0.133,
-    0.928,
-    "RVICE",
-    1.0,
-    1.0
-   ]
-  ],
-  "mh": 0.088,
-  "score": 22.800000000000008,
-  "i": 1
- },
- {
-  "title": "File:US Post Office at Fort Laramie 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/US_Post_Office_at_Fort_Laramie_01.jpg/960px-US_Post_Office_at_Fort_Laramie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4029,
-  "h": 3022,
-  "artist": "Jibi44",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:US_Post_Office_at_Fort_Laramie_01.jpg",
-  "pre": 4,
-  "ocr": [
+    0.134,
+    "Zexac 75232",
+    0.78,
+    0
+   ],
    [
-    0.318,
-    0.106,
-    0.618,
-    0.172,
-    "US Post OFFICE",
+    0.244,
+    0.171,
+    0.731,
+    0.202,
+    "Gand Opening Mouember 14, 1997 , 10,00 am",
+    0.33,
+    0
+   ],
+   [
+    0.353,
+    0.225,
+    0.628,
+    0.254,
+    "Carten ?igh School Baud",
+    0.42,
+    0
+   ],
+   [
+    0.156,
+    0.335,
+    0.525,
+    0.365,
+    "136thAililt ?ing)Color Guand",
+    0.26,
+    0
+   ],
+   [
+    0.419,
+    0.556,
+    0.578,
+    0.583,
+    "Ztaretta Reed",
     0.48,
-    1.0
-   ]
-  ],
-  "mh": 0.066,
-  "score": 20.599999999999998,
-  "i": 2
- },
- {
-  "title": "File:United States Post Office building in San Francisco.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/United_States_Post_Office_building_in_San_Francisco.jpg/960px-United_States_Post_Office_building_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3637,
-  "h": 2728,
-  "artist": "Thomasfan1916",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Post_Office_building_in_San_Francisco.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.0,
-    0.372,
-    0.115,
-    0.402,
-    "SFTOYOTA.COM",
-    0.89,
     0
    ],
    [
-    0.261,
-    0.409,
-    0.517,
-    0.463,
-    "'UNITED STATES Po",
-    0.27,
-    1.0
-   ],
-   [
-    0.558,
-    0.415,
-    0.622,
-    0.459,
-    "OHE",
-    0.3,
-    0
-   ]
-  ],
-  "mh": 0.054,
-  "score": 19.400000000000006,
-  "i": 3
- },
- {
-  "title": "File:Jackson Heights Post Office 2026.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jackson_Heights_Post_Office_2026.jpg/960px-Jackson_Heights_Post_Office_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7360,
-  "h": 4912,
-  "artist": "BraveSerenader",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Jackson_Heights_Post_Office_2026.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.24,
-    0.231,
-    0.371,
-    0.272,
-    "UNITE D",
-    0.85,
-    1.0
-   ],
-   [
-    0.383,
-    0.229,
-    0.508,
-    0.279,
-    "STATE $",
-    0.76,
-    1.0
-   ],
-   [
-    0.521,
-    0.235,
-    0.604,
-    0.277,
-    "P 0 $ T",
-    0.57,
+    0.265,
+    0.579,
+    0.726,
+    0.617,
+    "@etra @anage[Dallas Diabrict @anager",
+    0.22,
     0
    ],
    [
-    0.615,
-    0.239,
-    0.732,
-    0.281,
-    "0 F FIC E",
-    0.37,
+    0.386,
+    0.64,
+    0.611,
+    0.671,
+    "Dr. Darer Reagak",
+    0.2,
+    0
+   ],
+   [
+    0.436,
+    0.727,
+    0.572,
+    0.756,
+    "Rouce ?Uest",
+    0.45,
+    0
+   ],
+   [
+    0.325,
+    0.817,
+    0.464,
+    0.844,
+    "Eric ?oouer-",
+    0.33,
+    0
+   ],
+   [
+    0.472,
+    0.815,
+    0.683,
+    0.84,
+    "Dallaa Padtmaster",
+    0.26,
+    0
+   ],
+   [
+    0.306,
+    0.877,
+    0.458,
+    0.902,
+    "Presentationa",
+    0.39,
     0
    ]
   ],
-  "mh": 0.05,
-  "score": 19.0,
-  "i": 4
+  "mh": 0.037,
+  "score": 16.7,
+  "i": 5
  },
  {
-  "title": "File:USPS LLV warning funny.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/USPS_LLV_warning_funny.jpg/960px-USPS_LLV_warning_funny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Declan M Martin",
+  "title": "File:Joe Pool Station Ribbon Cutting Attendees.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Joe_Pool_Station_Ribbon_Cutting_Attendees.jpg/960px-Joe_Pool_Station_Ribbon_Cutting_Attendees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2884,
+  "h": 3947,
+  "artist": "United States Postal Service",
   "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:USPS_LLV_warning_funny.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:Joe_Pool_Station_Ribbon_Cutting_Attendees.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.276,
-    0.057,
-    0.478,
-    0.107,
-    "wwWUSpS.com",
-    0.21,
+    0.403,
+    0.041,
+    0.694,
+    0.073,
+    "UNITED STATES",
+    0.81,
     1.0
    ],
    [
-    0.196,
-    0.506,
-    0.846,
-    0.576,
-    "AVOID FU CKING UP WHENEVER POSSIBLE",
+    0.394,
+    0.065,
+    0.706,
+    0.095,
+    "POSTAL SERVICE",
+    0.96,
+    1.0
+   ],
+   [
+    0.156,
+    0.112,
+    0.833,
+    0.162,
+    "Joe Paoe Station Dallac, 7exac 75232",
+    0.33,
+    0
+   ],
+   [
+    0.264,
+    0.183,
+    0.722,
+    0.211,
+    "Gand Opening Houember 14, 1997 , 10,00 am",
+    0.26,
+    0
+   ],
+   [
+    0.172,
+    0.333,
+    0.378,
+    0.359,
+    "136thAirlilt ?Uing",
+    0.31,
+    0
+   ],
+   [
+    0.386,
+    0.333,
+    0.522,
+    0.359,
+    "Calar Guand",
+    0.58,
+    0
+   ],
+   [
+    0.167,
+    0.382,
+    0.433,
+    0.408,
+    "Reuenend Richard ?olnes_",
+    0.45,
+    0
+   ],
+   [
+    0.108,
+    0.434,
+    0.267,
+    0.46,
+    "Cynthia Iouug,",
+    0.43,
+    0
+   ],
+   [
+    0.275,
+    0.432,
+    0.878,
+    0.46,
+    "Stan Spangted Baunen with the Carter ?ligk Schaat Baud",
+    0.23,
+    0
+   ],
+   [
+    0.414,
+    0.538,
+    0.567,
+    0.562,
+    "Zlaretta Reed",
+    0.66,
+    0
+   ],
+   [
+    0.379,
+    0.62,
+    0.418,
+    0.64,
+    "Dr_",
+    0.81,
+    0
+   ],
+   [
+    0.428,
+    0.617,
+    0.599,
+    0.647,
+    "Daven Reagar",
+    0.7,
+    0
+   ],
+   [
+    0.422,
+    0.702,
+    0.556,
+    0.728,
+    "Rouce ?est",
+    0.47,
+    0
+   ],
+   [
+    0.297,
+    0.728,
+    0.681,
+    0.755,
+    "7exas State Senatar 23nd Diatrier",
+    0.28,
+    0
+   ],
+   [
+    0.456,
+    0.785,
+    0.664,
+    0.811,
+    "Dallaa Padtmaster",
+    0.36,
+    0
+   ],
+   [
+    0.289,
+    0.84,
+    0.439,
+    0.866,
+    "Presentatiana",
+    0.49,
+    0
+   ],
+   [
+    0.514,
+    0.841,
+    0.683,
+    0.872,
+    "Rillon Cutting",
+    0.45,
+    0
+   ],
+   [
+    0.414,
+    0.901,
+    0.567,
+    0.929,
+    "Reteshmente",
+    0.52,
+    0
+   ]
+  ],
+  "mh": 0.032,
+  "score": 16.2,
+  "i": 6
+ },
+ {
+  "title": "File:Burbank California United States 1937 post office paperwork 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Burbank_California_United_States_1937_post_office_paperwork_01.jpg/960px-Burbank_California_United_States_1937_post_office_paperwork_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2312,
+  "h": 3384,
+  "artist": "USPS",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Burbank_California_United_States_1937_post_office_paperwork_01.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.833,
+    0.047,
+    0.881,
+    0.078,
+    "B,",
+    0.29,
+    0
+   ],
+   [
+    0.399,
+    0.067,
+    0.612,
+    0.086,
+    "post Office Department",
+    0.68,
+    1.0
+   ],
+   [
+    0.343,
+    0.086,
+    0.662,
+    0.1,
+    "FOURTH ASSISTANT POSTMASTER GENERAL",
     0.87,
     0
    ],
    [
-    0.29,
-    0.72,
+    0.465,
+    0.102,
+    0.549,
+    0.115,
+    "Wlaeh(ngton",
+    0.43,
+    0
+   ],
+   [
+    0.149,
+    0.128,
+    0.238,
+    0.139,
+    "Poatmaster,",
+    0.82,
+    0
+   ],
+   [
+    0.343,
+    0.126,
+    0.446,
+    0.141,
+    "BDR BANR,",
+    0.26,
+    0
+   ],
+   [
+    0.429,
+    0.145,
+    0.501,
+    0.16,
+    "C FL IF",
+    0.59,
+    0
+   ],
+   [
+    0.685,
+    0.136,
+    0.793,
+    0.155,
+    "JUL 27 1937",
+    0.65,
+    0
+   ],
+   [
+    0.176,
+    0.196,
+    0.393,
+    0.21,
+    "In  order that the site of your",
+    0.41,
+    0
+   ],
+   [
+    0.433,
+    0.197,
+    0.467,
+    0.205,
+    "dlice",
+    0.27,
+    0
+   ],
+   [
+    0.512,
+    0.196,
+    0.679,
+    0.21,
+    "bo uccunitely located on",
+    0.36,
+    0
+   ],
+   [
+    0.146,
+    0.208,
+    0.293,
+    0.221,
+    "following information",
+    0.66,
+    0
+   ],
+   [
+    0.306,
+    0.206,
+    0.374,
+    0.222,
+    "rcquired.",
+    0.53,
+    0
+   ],
+   [
+    0.382,
+    0.208,
+    0.415,
+    0.219,
+    "Thia",
+    0.48,
+    0
+   ],
+   [
+    0.454,
+    0.208,
+    0.549,
+    0.221,
+    "togother #ith",
+    0.71,
+    0
+   ],
+   [
+    0.146,
+    0.219,
+    0.246,
+    0.232,
+    "completed and",
+    0.71,
+    0
+   ],
+   [
     0.326,
+    0.219,
+    0.568,
+    0.232,
+    "the Divi-ion o Topography #ithout",
+    0.73,
+    0
+   ],
+   [
+    0.529,
+    0.236,
+    0.846,
+    0.25,
+    "FOURTH ASSISTANT POSTMASTER CENERAL",
+    0.95,
+    0
+   ],
+   [
+    0.168,
+    0.265,
+    0.301,
+    0.28,
+    "Name of post oflice",
+    0.57,
+    0
+   ],
+   [
+    0.315,
+    0.265,
+    0.449,
+    0.28,
+    "Burbank, folif.",
+    0.33,
+    0
+   ],
+   [
+    0.462,
+    0.267,
+    0.546,
+    0.278,
+    "Other nAm",
+    0.71,
+    0
+   ],
+   [
+    0.546,
+    0.267,
+    0.643,
+    0.28,
+    "by #hich town",
+    0.8,
+    0
+   ],
+   [
+    0.661,
+    0.268,
+    0.703,
+    0.275,
+    "known",
     0.75,
-    "725",
+    0
+   ],
+   [
+    0.168,
+    0.287,
+    0.238,
+    0.301,
+    "Towuship",
+    0.76,
+    0
+   ],
+   [
+    0.254,
+    0.287,
+    0.296,
+    0.301,
+    "which",
+    1.0,
+    0
+   ],
+   [
+    0.329,
+    0.289,
+    0.435,
+    0.301,
+    "ollice is located",
+    0.67,
+    0
+   ],
+   [
+    0.454,
+    0.287,
+    0.529,
+    0.301,
+    "Glendele",
+    0.75,
+    0
+   ],
+   [
+    0.612,
+    0.289,
+    0.654,
+    0.301,
+    "Whalt",
+    0.31,
+    0
+   ],
+   [
+    0.168,
+    0.312,
+    0.354,
+    0.325,
+    "County in which post oflice=",
+    0.6,
+    0
+   ],
+   [
+    0.365,
+    0.312,
+    0.418,
+    0.325,
+    "located",
+    0.92,
+    0
+   ],
+   [
+    0.56,
+    0.311,
+    0.726,
+    0.327,
+    "Nearest adjoining county",
+    0.88,
+    0
+   ],
+   [
+    0.746,
+    0.312,
+    0.812,
+    0.325,
+    "Janturo",
+    0.23,
+    0
+   ],
+   [
+    0.165,
+    0.333,
+    0.229,
+    0.346,
+    "Distance",
+    1.0,
+    0
+   ],
+   [
+    0.356,
+    0.338,
+    0.4,
+    0.345,
+    "countt",
+    0.43,
+    0
+   ],
+   [
+    0.404,
+    0.335,
+    0.438,
+    0.348,
+    "line;",
+    0.48,
+    0
+   ],
+   [
+    0.446,
+    0.335,
+    0.496,
+    0.348,
+    "By air",
     0.89,
     0
    ],
    [
-    0.29,
-    0.769,
+    0.593,
+    0.335,
+    0.707,
+    0.348,
+    "By traveled rond",
+    0.75,
+    0
+   ],
+   [
+    0.165,
+    0.358,
+    0.374,
+    0.371,
+    "I your post ollice is located in",
+    0.6,
+    0
+   ],
+   [
+    0.393,
+    0.358,
+    0.785,
+    0.373,
+    "arer that hus Ixen divided into scctions by the U. $. Land",
+    0.24,
+    0
+   ],
+   [
+    0.829,
+    0.36,
+    0.862,
+    0.373,
+    "Give",
+    0.57,
+    0
+   ],
+   [
+    0.182,
+    0.369,
+    0.31,
+    0.382,
+    "the following datu:",
+    0.62,
+    0
+   ],
+   [
+    0.2,
+    0.392,
     0.324,
-    0.798,
-    "215",
+    0.405,
+    "quarter of section",
+    0.56,
+    0
+   ],
+   [
+    0.388,
+    0.394,
+    0.457,
+    0.407,
+    "Township",
+    0.54,
+    0
+   ],
+   [
+    0.64,
+    0.394,
+    0.688,
+    0.407,
+    "Range",
+    0.5,
+    0
+   ],
+   [
+    0.749,
+    0.394,
+    0.807,
+    0.407,
+    "E.or W",
+    0.69,
+    0
+   ],
+   [
+    0.312,
+    0.415,
+    0.418,
+    0.426,
+    "Four ollice (one",
+    0.25,
+    0
+   ],
+   [
+    0.435,
+    0.414,
+    0.596,
+    0.428,
+    "each Eeneral direction);",
+    0.21,
+    0
+   ],
+   [
+    0.497,
+    0.433,
+    0.531,
+    0.44,
+    "CunLl]",
+    0.36,
+    0
+   ],
+   [
+    0.649,
+    0.451,
+    0.704,
+    0.464,
+    "lorth",
+    0.49,
+    0
+   ],
+   [
+    0.812,
+    0.453,
+    0.862,
+    0.464,
+    "2i14",
+    0.22,
+    0
+   ],
+   [
+    0.812,
+    0.472,
+    0.862,
+    0.489,
+    "mlles",
+    0.27,
+    0
+   ],
+   [
+    0.654,
+    0.498,
+    0.704,
+    0.511,
+    "South",
+    0.25,
+    0
+   ],
+   [
+    0.812,
+    0.498,
+    0.862,
+    0.511,
+    "Mlas",
+    0.69,
+    0
+   ],
+   [
+    0.201,
+    0.519,
+    0.274,
+    0.534,
+    "Sunlond _",
+    0.58,
+    0
+   ],
+   [
+    0.282,
+    0.519,
+    0.34,
+    0.534,
+    "Calaf",
+    0.43,
+    0
+   ],
+   [
+    0.165,
+    0.544,
+    0.212,
+    0.557,
+    "Name =",
+    0.64,
+    0
+   ],
+   [
+    0.226,
+    0.544,
+    0.335,
+    0.557,
+    "ncarest railroad",
+    0.48,
+    0
+   ],
+   [
+    0.604,
+    0.546,
+    0.701,
+    0.557,
+    "Distance (rom",
+    0.56,
+    0
+   ],
+   [
+    0.735,
+    0.546,
+    0.774,
+    0.557,
+    "oflice",
+    0.66,
+    0
+   ],
+   [
+    0.182,
+    0.566,
+    0.41,
+    0.58,
+    "Direction (romn post oflice .Scute",
+    0.3,
+    0
+   ],
+   [
+    0.454,
+    0.566,
+    0.499,
+    0.58,
+    "Name",
+    0.99,
+    0
+   ],
+   [
+    0.515,
+    0.568,
+    0.668,
+    0.58,
+    "neareat Tailroad station",
+    0.33,
+    0
+   ],
+   [
+    0.29,
+    0.589,
+    0.501,
+    0.601,
+    "four poat oflice (tnte #hether",
+    0.4,
+    0
+   ],
+   [
+    0.546,
+    0.589,
+    0.682,
+    0.602,
+    "Creek, Branch, etc.)",
+    0.46,
+    0
+   ],
+   [
+    0.307,
+    0.623,
+    0.36,
+    0.639,
+    "BAI _",
+    0.21,
+    0
+   ],
+   [
+    0.626,
+    0.625,
+    0.676,
+    0.639,
+    "Scuth_",
+    0.86,
+    0
+   ],
+   [
+    0.165,
+    0.673,
+    0.201,
+    0.684,
+    "How",
+    0.99,
+    0
+   ],
+   [
+    0.215,
+    0.673,
+    0.31,
+    0.686,
+    "mail supplied",
+    0.71,
+    0
+   ],
+   [
+    0.326,
+    0.673,
+    0.41,
+    0.684,
+    "your oflice?",
+    0.65,
+    0
+   ],
+   [
+    0.415,
+    0.673,
+    0.588,
+    0.686,
+    "(Railroad , star route, etc:",
+    0.36,
+    0
+   ],
+   [
+    0.712,
+    0.671,
+    0.788,
+    0.686,
+    "9444",
+    0.33,
+    0
+   ],
+   [
+    0.493,
+    0.695,
+    0.551,
+    0.709,
+    "(Signed)",
+    1.0,
+    0
+   ],
+   [
+    0.581,
+    0.678,
+    0.781,
+    0.716,
+    "Zeaan",
+    0.23,
+    0
+   ],
+   [
+    0.218,
+    0.713,
+    0.257,
+    0.728,
+    "AUG",
+    0.52,
+    0
+   ],
+   [
+    0.285,
+    0.707,
+    0.326,
+    0.726,
+    "1937",
+    0.95,
+    0
+   ],
+   [
+    0.554,
+    0.72,
+    0.599,
+    0.733,
+    "(Date)",
     0.77,
     0
    ],
    [
     0.418,
-    0.757,
-    0.457,
-    0.787,
-    "'752",
-    0.21,
+    0.739,
+    0.565,
+    0.75,
+    "furnich akeich described",
+    0.34,
+    0
+   ],
+   [
+    0.624,
+    0.739,
+    0.657,
+    0.75,
+    "AIdc)",
+    0.33,
+    0
+   ],
+   [
+    0.411,
+    0.207,
+    0.451,
+    0.22,
+    "or,",
+    0.63,
+    0
+   ],
+   [
+    0.652,
+    0.288,
+    0.694,
+    0.303,
+    "Part?",
+    0.46,
     0
    ]
   ],
-  "mh": 0.05,
-  "score": 19.0,
-  "i": 5
- },
- {
-  "title": "File:U S Post Office Canyon Station (53084449667).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/U_S_Post_Office_Canyon_Station_%2853084449667%29.jpg/960px-U_S_Post_Office_Canyon_Station_%2853084449667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7374,
-  "h": 4918,
-  "artist": "YellowstoneNPS",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:U_S_Post_Office_Canyon_Station_(53084449667).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.399,
-    0.252,
-    0.601,
-    0.294,
-    "US POST OFFICE",
-    0.74,
-    1.0
-   ]
-  ],
-  "mh": 0.042,
-  "score": 18.2,
-  "i": 6
- },
- {
-  "title": "File:USPS box on Ramsgate in Westchester, Los Angeles.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/USPS_box_on_Ramsgate_in_Westchester%2C_Los_Angeles.jpg/960px-USPS_box_on_Ramsgate_in_Westchester%2C_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 4032,
-  "artist": "OsageGuy",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:USPS_box_on_Ramsgate_in_Westchester,_Los_Angeles.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.332,
-    0.716,
-    0.397,
-    0.738,
-    "POSTAL",
-    0.75,
-    1.0
-   ],
-   [
-    0.39,
-    0.724,
-    0.464,
-    0.746,
-    "SERVICE",
-    0.99,
-    1.0
-   ]
-  ],
-  "mh": 0.022,
-  "score": 16.200000000000003,
+  "mh": 0.019,
+  "score": 14.899999999999999,
   "i": 7
  },
  {
-  "title": "File:U S Post Office Mammoth Station (53091585551).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/U_S_Post_Office_Mammoth_Station_%2853091585551%29.jpg/960px-U_S_Post_Office_Mammoth_Station_%2853091585551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8192,
-  "h": 5464,
-  "artist": "YellowstoneNPS",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:U_S_Post_Office_Mammoth_Station_(53091585551).jpg",
+  "title": "File:Hog Hammock store and Post Office, Sapelo Island, GA, US.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hog_Hammock_store_and_Post_Office%2C_Sapelo_Island%2C_GA%2C_US.jpg/960px-Hog_Hammock_store_and_Post_Office%2C_Sapelo_Island%2C_GA%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Bubba73 (Jud McCranie)",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hog_Hammock_store_and_Post_Office,_Sapelo_Island,_GA,_US.jpg",
   "pre": 4,
-  "ocr": [
-   [
-    0.333,
-    0.321,
-    0.406,
-    0.338,
-    "U N T E D",
-    0.28,
-    0
-   ],
-   [
-    0.429,
-    0.315,
-    0.504,
-    0.344,
-    "ST ^ T E $",
-    0.37,
-    0
-   ],
-   [
-    0.601,
-    0.319,
-    0.674,
-    0.344,
-    "0 [ F [ € E",
-    0.26,
-    0
-   ],
-   [
-    0.29,
-    0.34,
-    0.421,
-    0.365,
-    "YELLOwstoNE",
-    0.3,
-    0
-   ],
-   [
-    0.485,
-    0.34,
-    0.538,
-    0.381,
-    "8N0 L",
-    0.22,
-    0
-   ],
-   [
-    0.56,
-    0.34,
-    0.61,
-    0.369,
-    "PARK",
-    0.43,
-    0
-   ]
-  ],
+  "ocr": [],
   "mh": 0.0,
   "score": 4,
   "i": 8
  },
  {
-  "title": "File:USPS Seattle Downtown (Exterior, Sept 2025).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/USPS_Seattle_Downtown_%28Exterior%2C_Sept_2025%29.jpg/960px-USPS_Seattle_Downtown_%28Exterior%2C_Sept_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5531,
-  "h": 4148,
-  "artist": "Antrikshy",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:USPS_Seattle_Downtown_(Exterior,_Sept_2025).jpg",
+  "title": "File:Detroit Post Office from the Detroit River, Detroit, Michigan, 2025-07-27.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Detroit_Post_Office_from_the_Detroit_River%2C_Detroit%2C_Michigan%2C_2025-07-27.jpg/960px-Detroit_Post_Office_from_the_Detroit_River%2C_Detroit%2C_Michigan%2C_2025-07-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4818,
+  "h": 2496,
+  "artist": "Chris Woodrich",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Detroit_Post_Office_from_the_Detroit_River,_Detroit,_Michigan,_2025-07-27.jpg",
   "pre": 4,
   "ocr": [],
   "mh": 0.0,
   "score": 4,
   "i": 9
+ },
+ {
+  "title": "File:Mailbox at Post Office.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mailbox_at_Post_Office.jpg/960px-Mailbox_at_Post_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1544,
+  "h": 2059,
+  "artist": "Connor Williams",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mailbox_at_Post_Office.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.05,
+    0.025,
+    0.125,
+    0.083,
+    "Mn",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 10
+ },
+ {
+  "title": "File:U.S. Post Office Circa 1955 Loreauville, LA, USA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/U.S._Post_Office_Circa_1955_Loreauville%2C_LA%2C_USA.jpg/960px-U.S._Post_Office_Circa_1955_Loreauville%2C_LA%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2964,
+  "h": 1933,
+  "artist": "Emile broussard",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:U.S._Post_Office_Circa_1955_Loreauville,_LA,_USA.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:United States Postal Service Headquarters - USPS Washington D.C..jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/United_States_Postal_Service_Headquarters_-_USPS_Washington_D.C..jpg/960px-United_States_Postal_Service_Headquarters_-_USPS_Washington_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8091,
+  "h": 6173,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Service_Headquarters_-_USPS_Washington_D.C..jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.467,
+    0.805,
+    0.533,
+    0.852,
+    "475",
+    1.0,
+    0
+   ],
+   [
+    0.288,
+    0.887,
+    0.376,
+    0.916,
+    "JnfC",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:US Post Office at Fort Laramie 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/US_Post_Office_at_Fort_Laramie_02.jpg/960px-US_Post_Office_at_Fort_Laramie_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2576,
+  "h": 1932,
+  "artist": "Jibi44",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:US_Post_Office_at_Fort_Laramie_02.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:Gratz, PA post office, June 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gratz%2C_PA_post_office%2C_June_2025.jpg/960px-Gratz%2C_PA_post_office%2C_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3072,
+  "artist": "Mr. Matté (if there is an issue with this image, contact me using this image's Commons talk page , m",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gratz,_PA_post_office,_June_2025.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:Homerville, Ohio Post Office.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Homerville%2C_Ohio_Post_Office.jpg/960px-Homerville%2C_Ohio_Post_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2001,
+  "h": 1497,
+  "artist": "Roseohioresident",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Homerville,_Ohio_Post_Office.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
