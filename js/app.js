@@ -604,7 +604,7 @@ function openSettings() {
   ]);
 }
 function openAbout() {
-  modal('照片來源', `<p>招牌照片來自 <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> 自由授權圖庫，每題揭曉時會標出作者和授權條款。出題時把招牌上的文字塗成招牌底色，揭曉時才顯示原本的照片。</p>
+  modal('照片來源', `<p>招牌照片來自 <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> 自由授權圖庫，以及經授權使用的照片，每題揭曉時會標出作者或來源，以及授權方式。出題時把招牌上的文字塗成招牌底色，揭曉時才顯示原本的照片。</p>
     <p>商標屬於各品牌所有，本遊戲只用來辨認品牌，和這些品牌沒有合作或贊助關係。</p>
     <p>看到不適合的照片，請在揭曉時按「🚩 照片怪怪的」；權利人如需下架，請來信 <a href="mailto:hello@codegi.org">hello@codegi.org</a>，我們會立即處理。</p>`);
 }

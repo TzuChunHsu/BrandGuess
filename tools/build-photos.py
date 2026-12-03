@@ -445,7 +445,7 @@ def main():
     out.sort(key=lambda p: (p['rg'], p['b'], p['u']))
     lines = ',\n'.join('  ' + json.dumps(p, ensure_ascii=False) for p in out)
     head = ('// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸\n'
-            '// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons，出題圖是改作，揭曉時顯示原圖與出處\n')
+            '// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處\n')
     open(pj, 'w', encoding='utf-8').write(head + 'export const PHOTOS = [\n' + lines + '\n];\n')
     print(len(out), 'photos')
     for w in WARN:

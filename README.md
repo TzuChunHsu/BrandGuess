@@ -1,6 +1,6 @@
 # 眼熟能詳 · 看招牌猜品牌
 
-看店面招牌、品牌配色、廣告詞和 Emoji，打字猜出品牌。分成 **🇹🇼 台灣** 和 **🇺🇸 美國** 兩個地區，品牌完全分開（台灣 433 個、美國 324 個，在兩邊都常見的國際品牌兩邊都有）。可以自己闖關、每天挑戰同一份題目，也能開房間跟朋友對戰。
+看店面招牌、品牌配色、廣告詞和 Emoji，打字猜出品牌。分成 **🇹🇼 台灣** 和 **🇺🇸 美國** 兩個地區，品牌完全分開（台灣 501 個、美國 435 個，在兩邊都常見的國際品牌兩邊都有）。可以自己闖關、每天挑戰同一份題目，也能開房間跟朋友對戰。
 
 《耳熟能詳》用耳朵猜歌，這款是它的姊妹作，用眼睛猜品牌。由 **codegi** 製作（small games, big fun.）。遊戲永遠免費，喜歡的話可以到 [codegi 的贊助頁](https://portaly.cc/codegi/support) 自由贊助。意見回饋：[hello@codegi.org](mailto:hello@codegi.org)
 
@@ -71,11 +71,11 @@
 
 ## 招牌照片
 
-- 全部是自由授權照片（CC BY／CC BY-SA／CC0／公有領域，允許商用和改作），目前都來自 **Wikimedia Commons**；新聞、部落格、地圖、店家網站的照片不收，每一張都人工挑過：只要**路邊的店面**，排除百貨公司、商場裡面的專櫃、室內、商品、收據、路人特寫、跟品牌無關的照片
+- 照片有兩種來源：**Wikimedia Commons** 的自由授權照片（CC BY／CC BY-SA／CC0／公有領域，允許商用和改作），和作者提供、已取得授權的照片（2026-12 加入 346 張，揭曉時標「授權使用」和來源網站）。沒有授權的網路照片不收，每一張都人工挑過：只要**路邊的店面**，排除百貨公司、商場裡面的專櫃、室內、商品、收據、路人特寫、跟品牌無關的照片
 - 招牌上的字先用文字辨識（EasyOCR）找出位置，再一張一張人工修正（`tools/mask-review.json`）。`tools/build-photos.py` 決定要抹的範圍：只挑「字」的像素（和招牌底色差很多的），或整塊文字框；再用 [LaMa](https://github.com/advimman/lama)（Apache-2.0 的補圖模型）照招牌的底色、紋理、光影補起來，所以招牌的形狀還在、字不見了。**不會塗到招牌外面**
 - 出題圖會**裁到招牌夠大**（4:3，以主招牌為中心、往下帶一點店面）
-- 每張照片有兩個檔：`<key>-q.jpg` 出題用（字已抹掉）、`<key>.jpg` 原圖（揭曉時淡入）。抹不乾淨的照片寧可不用（目前台灣 193 張（129 個品牌）、美國 129 張（87 個品牌），合計 207 個品牌有招牌照）
-- 照片放在 `img/tw/`、`img/us/`（最寬 1100px），揭曉時標出作者、授權和來源頁。這是改作（遮蓋文字），授權條款允許，畫面上也有註明
+- 每張照片有兩個檔：`<key>-q.jpg` 出題用（字已抹掉）、`<key>.jpg` 原圖（揭曉時淡入）。抹不乾淨的照片寧可不用（目前台灣 328 張（264 個品牌）、美國 340 張（298 個品牌），合計 525 個品牌有招牌照）
+- 照片放在 `img/tw/`、`img/us/`（最寬 1100px），揭曉時標出作者（或來源網站）、授權和來源頁。這是改作（遮蓋文字），畫面上也有註明
 - 玩家看到有問題的照片可以按「🚩 照片怪怪的」：那台裝置以後不會再出現；全站被回報 2 次以上也不會再出
 
 > 不要從 Google 圖片抓圖：那些照片屬於拍攝者，不能隨意放進遊戲。最好的素材是**自己上街拍的招牌**。商標屬於各品牌所有；如果有權利人要求下架，`hello@codegi.org` 收到後請立即處理（我不是律師，以上是務實做法，不是法律意見）。
@@ -86,7 +86,9 @@
 
 1. `pipeline/request.json` 寫 `"phase": "candidates"` 和品牌清單 → 推上去就會搜尋 Commons，產生編號的縮圖總表（`pipeline/out/sheets/`）
 2. 看總表挑照片，寫成 `"phase": "select"` 和挑中的檔名 → 推上去就會下載 1600px 原圖並做文字辨識（`pipeline/out/full/`）；`"hires"` 清單可以把舊照片換成高解析度
-3. 人工修正寫在 `tools/mask-review.json`，再跑 `python3 tools/build-photos.py <pipeline/out> tools/mask-review.json`，產生 `img/` 和 `data/photos.js`。需要 `torch` 和 LaMa 模型檔（說明在 `tools/lama_inpaint.py` 開頭）；沒有的話會退回 OpenCV 補圖，效果差很多
+3. 已授權的照片檔也可以直接放進分支（`pipeline/user2/orig/`，來源寫在旁邊的 `sources.csv`），挑選時寫 `"src": "file"` 和 `"path"`，就不用下載
+4. 人工修正寫在 `tools/mask-review.json`，再跑 `python3 tools/build-photos.py <pipeline/out> tools/mask-review.json`，產生 `img/` 和 `data/photos.js`。需要 `torch` 和 LaMa 模型檔（說明在 `tools/lama_inpaint.py` 開頭）；沒有的話會退回 OpenCV 補圖，效果差很多
+5. LaMa 也可以在 Actions 上跑（CPU 比較多）：`"phase": "lama"`、`"mode": "var"` 做「只抹字」和「整塊補」兩種給人挑（`pipeline/out/var/`）；`"mode": "build"` 照 `mask-review.json`（放在 `pipeline/lama/tools/`）做出最後的照片（`pipeline/out/build/`）
 
 > Openverse（另一個自由授權圖庫）從 GitHub Actions 匿名搜尋會被擋（HTTP 429），要註冊 API key 才能用，所以目前只用 Commons。
 
