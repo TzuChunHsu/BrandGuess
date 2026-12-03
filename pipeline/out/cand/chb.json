@@ -43,12 +43,12 @@
   "pre": 4,
   "ocr": [
    [
-    0.39,
+    0.393,
     0.483,
-    0.575,
+    0.572,
     0.543,
     "行銀紫商化彰",
-    0.34,
+    0.39,
     1.0
    ]
   ],
@@ -72,7 +72,7 @@
     0.631,
     0.29,
     "行銀紫商化彭",
-    0.23,
+    0.21,
     0.75
    ]
   ],
@@ -105,6 +105,48 @@
   "i": 3
  },
  {
+  "title": "File:Chang Hwa Bank Headquarters and Museum-connielove999-16.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chang_Hwa_Bank_Headquarters_and_Museum-connielove999-16.jpg/960px-Chang_Hwa_Bank_Headquarters_and_Museum-connielove999-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Connielove999",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Headquarters_and_Museum-connielove999-16.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.394,
+    0.208,
+    0.546,
+    0.25,
+    "彰化銀行",
+    1.0,
+    1.0
+   ],
+   [
+    0.219,
+    0.257,
+    0.676,
+    0.301,
+    "彰化銀行創殼於西元1905生(明治38年)",
+    0.32,
+    1.0
+   ],
+   [
+    0.697,
+    0.273,
+    0.761,
+    0.302,
+    "殼於",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.044,
+  "score": 18.4,
+  "i": 4
+ },
+ {
   "title": "File:位於鹽埕區瀨南街上的彰化銀行第二倉庫.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%E4%BD%8D%E6%96%BC%E9%B9%BD%E5%9F%95%E5%8D%80%E7%80%A8%E5%8D%97%E8%A1%97%E4%B8%8A%E7%9A%84%E5%BD%B0%E5%8C%96%E9%8A%80%E8%A1%8C%E7%AC%AC%E4%BA%8C%E5%80%89%E5%BA%AB.jpg/960px-%E4%BD%8D%E6%96%BC%E9%B9%BD%E5%9F%95%E5%8D%80%E7%80%A8%E5%8D%97%E8%A1%97%E4%B8%8A%E7%9A%84%E5%BD%B0%E5%8C%96%E9%8A%80%E8%A1%8C%E7%AC%AC%E4%BA%8C%E5%80%89%E5%BA%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4160,
@@ -116,7 +158,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 4
+  "i": 5
  },
  {
   "title": "File:拆除前的彰化銀行北門分行舊址 20180410.jpg",
@@ -167,7 +209,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 5
+  "i": 6
  },
  {
   "title": "File:統一超商圓慶門市 彰化銀行建成大樓 大稻埕圓環防空蓄水池 20190207.jpg",
@@ -200,7 +242,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 6
+  "i": 7
  },
  {
   "title": "File:Chang Hwa Bank -aliceyang1388 01.jpg",
@@ -214,7 +256,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 7
+  "i": 8
  },
  {
   "title": "File:Chang Hwa Bank -aliceyang1388 02.jpg",
@@ -228,7 +270,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 8
+  "i": 9
  },
  {
   "title": "File:Chang Hwa Bank -aliceyang1388 03.jpg",
@@ -242,6 +284,76 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 9
+  "i": 10
+ },
+ {
+  "title": "File:Chang Hwa Bank -aliceyang1388 04.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chang_Hwa_Bank_-aliceyang1388_04.jpg/960px-Chang_Hwa_Bank_-aliceyang1388_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Aliceyang1388",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_-aliceyang1388_04.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 11
+ },
+ {
+  "title": "File:Chang Hwa Bank Headquarters and Museum -tony85629-01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-01.jpg/960px-Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3376,
+  "artist": "Tony85629",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-01.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 12
+ },
+ {
+  "title": "File:Chang Hwa Bank Headquarters and Museum -tony85629-02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-02.jpg/960px-Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3376,
+  "artist": "Tony85629",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-02.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 13
+ },
+ {
+  "title": "File:Chang Hwa Bank Headquarters and Museum -tony85629-04.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-04.jpg/960px-Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5510,
+  "h": 3302,
+  "artist": "Tony85629",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-04.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:Chang Hwa Bank Headquarters and Museum -tony85629-05.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-05.jpg/960px-Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3376,
+  "artist": "Tony85629",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Headquarters_and_Museum_-tony85629-05.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
