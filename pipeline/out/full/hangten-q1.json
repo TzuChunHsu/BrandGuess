@@ -1,0 +1,70 @@
+{
+ "key": "hangten-q1",
+ "id": "hangten",
+ "rg": "tw",
+ "title": "File:士林中正路街景 - panoramio - Tianmu peter (6).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E4%B8%AD%E6%AD%A3%E8%B7%AF%E8%A1%97%E6%99%AF_-_panoramio_-_Tianmu_peter_(6).jpg",
+ "boxes": [
+  [
+   153,
+   141,
+   655,
+   261,
+   "HANG TEN",
+   0.99
+  ],
+  [
+   760,
+   101,
+   1533,
+   423,
+   "暢貨中心",
+   0.97
+  ],
+  [
+   651,
+   511,
+   918,
+   585,
+   "HANG TEN",
+   1.0
+  ],
+  [
+   1200,
+   716,
+   1236,
+   730,
+   "]11",
+   0.18
+  ],
+  [
+   206,
+   790,
+   300,
+   833,
+   "全店",
+   1.0
+  ],
+  [
+   1498,
+   1121,
+   1535,
+   1145,
+   "元",
+   1.0
+  ],
+  [
+   198,
+   1145,
+   265,
+   1171,
+   "元起",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

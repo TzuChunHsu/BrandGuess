@@ -1,0 +1,46 @@
+{
+ "key": "asus-q2",
+ "id": "asus",
+ "rg": "tw",
+ "title": "File:Ford Focus BNZ-3379 and Taipei Bade Store, Kun Chi Computer 20251108.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ford_Focus_BNZ-3379_and_Taipei_Bade_Store,_Kun_Chi_Computer_20251108.jpg",
+ "boxes": [
+  [
+   1140,
+   140,
+   1260,
+   180,
+   "崑基電腦",
+   0.21
+  ],
+  [
+   1478,
+   211,
+   1518,
+   245,
+   "惱",
+   0.49
+  ],
+  [
+   478,
+   231,
+   505,
+   335,
+   "%",
+   0.52
+  ],
+  [
+   1325,
+   261,
+   1351,
+   365,
+   "%",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "hotai-q4",
+ "id": "hotai",
+ "rg": "tw",
+ "title": "File:Taoyuan Zhongli Station, Hotai Leasing 20240720.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taoyuan_Zhongli_Station,_Hotai_Leasing_20240720.jpg",
+ "boxes": [
+  [
+   833,
+   366,
+   1328,
+   521,
+   "和運租車",
+   0.95
+  ],
+  [
+   1363,
+   518,
+   1531,
+   551,
+   "1(03)452-3030",
+   0.46
+  ],
+  [
+   1241,
+   835,
+   1318,
+   868,
+   "@f",
+   0.18
+  ],
+  [
+   1283,
+   866,
+   1320,
+   880,
+   "口口",
+   0.58
+  ],
+  [
+   443,
+   503,
+   561,
+   544,
+   "皿",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

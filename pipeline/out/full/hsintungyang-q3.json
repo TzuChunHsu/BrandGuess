@@ -1,0 +1,62 @@
+{
+ "key": "hsintungyang-q3",
+ "id": "hsintungyang",
+ "rg": "tw",
+ "title": "File:Hsin Tung Yang Daren Store 20190309a.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hsin_Tung_Yang_Daren_Store_20190309a.jpg",
+ "boxes": [
+  [
+   23,
+   533,
+   76,
+   586,
+   "新",
+   0.96
+  ],
+  [
+   986,
+   616,
+   1033,
+   706,
+   "擇",
+   0.95
+  ],
+  [
+   538,
+   778,
+   581,
+   801,
+   "HST",
+   0.58
+  ],
+  [
+   628,
+   768,
+   675,
+   795,
+   "HING",
+   0.3
+  ],
+  [
+   1070,
+   940,
+   1110,
+   980,
+   "凸",
+   0.17
+  ],
+  [
+   578,
+   769,
+   629,
+   799,
+   "TUii",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

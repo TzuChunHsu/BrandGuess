@@ -1,0 +1,54 @@
+{
+ "key": "carplus-q3",
+ "id": "carplus",
+ "rg": "tw",
+ "title": "File:Taipei Luzhou Station, Carplus Auto Leasing 20191124.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Luzhou_Station,_Carplus_Auto_Leasing_20191124.jpg",
+ "boxes": [
+  [
+   163,
+   86,
+   236,
+   126,
+   "228?",
+   0.63
+  ],
+  [
+   408,
+   171,
+   1048,
+   285,
+   "格上租 車",
+   0.73
+  ],
+  [
+   1453,
+   243,
+   1590,
+   283,
+   "客車出租",
+   0.99
+  ],
+  [
+   1291,
+   398,
+   1365,
+   465,
+   "8",
+   0.39
+  ],
+  [
+   1401,
+   390,
+   1543,
+   438,
+   "格上狙車",
+   0.9
+  ]
+ ],
+ "src": "commons"
+}

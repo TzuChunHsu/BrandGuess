@@ -1,0 +1,46 @@
+{
+ "key": "comebuy-q2",
+ "id": "comebuy",
+ "rg": "tw",
+ "title": "File:Come Buy Taipei Yuanshan Store 20210228.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Come_Buy_Taipei_Yuanshan_Store_20210228.jpg",
+ "boxes": [
+  [
+   423,
+   156,
+   798,
+   276,
+   "COfEBUY",
+   0.5
+  ],
+  [
+   561,
+   285,
+   758,
+   311,
+   "The world'sfed shop",
+   0.55
+  ],
+  [
+   326,
+   370,
+   506,
+   423,
+   "雙Q奶茶",
+   0.78
+  ],
+  [
+   350,
+   416,
+   523,
+   470,
+   "粉條奶茶",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}
