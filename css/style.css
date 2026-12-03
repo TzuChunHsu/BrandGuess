@@ -135,7 +135,8 @@ a { color: inherit; }
 .quote { font-size: clamp(20px, 6vw, 28px); font-weight: 900; line-height: 1.45; padding: 0 6px; }
 .blank { color: var(--or); border-bottom: 3px dashed var(--or); padding: 0 4px; }
 .blank.filled { border-bottom-style: solid; animation: popIn .4s; }
-.emo { font-size: clamp(54px, 17vw, 84px); line-height: 1.2; letter-spacing: 4px; }
+.emo { font-size: clamp(46px, 15vw, 80px); line-height: 1.2; letter-spacing: 4px; }
+.emo-tip { margin-top: 10px; font-size: 13px; color: var(--ink2); }
 .clues { list-style: none; padding: 0; margin: 0; width: 100%; display: flex; flex-direction: column; gap: 8px; }
 .clues li { background: #FFF6EA; border-radius: 12px; padding: 9px 12px; font-weight: 700; font-size: 16px; opacity: .12; filter: blur(3px); transition: opacity .4s, filter .4s; text-align: left; }
 .clues li.on { opacity: 1; filter: none; animation: popIn .35s; }

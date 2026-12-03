@@ -18,6 +18,9 @@
        "key": {"opt": {"1": {...}}}                某個 OCR 框的選項
        "key": {"fx": 0.5, "fy": 0.3}               指定焦點
        "key": {"o": {...}}                         這張照片所有範圍共用的選項
+       "key": {"crop": [x0, y0, x1, y1]}           指定裁切範圍（會補成 4:3）；或 "zoom": 1.3（裁更緊）、"down": 0.2（往下帶店面）
+       "key": {"focus": [x0, y0, x1, y1]}          主招牌的位置：裁切以它為中心（照片裡有好幾塊招牌時）
+       "key": {"o": {"rect": 1}}                   每個範圍整塊交給 LaMa 補（立體字、發光字、大字）
      選項：t 色差門檻（預設看底色紋理自動決定）、fg 字的顏色（只抹接近這色的像素）、light/dark 字比底色亮／暗多少（亮度差）、ft fg 的色差範圍（預設 40）、grow 字邊擴張（範圍高度的比例，預設 0.07）、
            edge 1 = 碰到範圍邊緣的色塊也抹（範圍完全在招牌裡面時才用）、touch 碰邊比例門檻（預設 0.1）、
            close 把字連成一塊再補（數字 = 字高的比例）、hull 1 = 連成的塊再填成凸包、fill 直接塗成這個顏色（不補圖）、bgall 1 = 底色看整個範圍、maxa 只抹面積小於範圍這個比例的色塊
@@ -31,6 +34,8 @@ import json, os, sys
 import numpy as np
 import cv2
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lama_inpaint
 
 SRC, REVIEW = sys.argv[1], sys.argv[2]
 ONLY = set(sys.argv[3:])
@@ -39,6 +44,7 @@ review = json.load(open(REVIEW, encoding='utf-8')) if os.path.exists(REVIEW) els
 MIN_H = 0.012          # 比照片高度 1.2% 還小的字看不清楚，不用處理
 WARN = []
 METHOD = os.environ.get('INPAINT', 'telea')
+LAMA = os.environ.get('LAMA', '1') != '0' and lama_inpaint.available()   # 有 LaMa 模型就用它補（比 OpenCV 補圖自然很多）
 
 
 def hex2lab(h):
@@ -47,7 +53,7 @@ def hex2lab(h):
     return cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB).astype(np.float32)[0, 0]
 
 
-def band_bg(roi_bgr, roi_lab, hint=None, whole=False):
+def band_bg(roi_bgr, roi_lab, hint=None, whole=False, v2=False):
     """範圍內緣一圈最多的顏色（把顏色分組，取最多的那組平均）。
     有給 hint（人工指定的底色）時，取內緣裡「夠多、又最接近 hint」的那組顏色，
     這樣指定的顏色不用很準，實際用的是照片裡招牌真正的底色"""
@@ -62,6 +68,22 @@ def band_bg(roi_bgr, roi_lab, hint=None, whole=False):
     q = pts // 32
     keys = q[:, 0] * 64 + q[:, 1] * 8 + q[:, 2]
     bc = np.bincount(keys)
+    if v2 and hint is None and not whole:
+        # 內緣最多的顏色可能是招牌外面的東西（屋頂、天空）：改取「內緣和整個範圍裡都多」的顏色
+        allp = roi_lab.reshape(-1, 3)
+        if len(allp) > 40000:
+            allp = allp[np.random.default_rng(0).choice(len(allp), 40000, replace=False)]
+        best, bs = None, -1
+        for kk in np.argsort(bc)[::-1][:8]:
+            if bc[kk] == 0:
+                break
+            c = lp[keys == kk].mean(axis=0)
+            sr = float((np.linalg.norm(lp - c, axis=1) < 25).mean())
+            sa = float((np.linalg.norm(allp - c, axis=1) < 25).mean())
+            if min(sr, sa) > bs:
+                bs, best = min(sr, sa), c
+        near = np.linalg.norm(lp - best, axis=1) < 30
+        return np.median(lp[near], axis=0)
     if hint is not None:
         near = np.linalg.norm(lp - hint, axis=1) < 55
         if near.sum() > 0.12 * len(lp):
@@ -90,37 +112,59 @@ def erase(bgr, regions, key):
         x0, y0, x1, y1 = max(0, x0), max(0, y0), min(W, x1), min(H, y1)
         if x1 - x0 < 4 or y1 - y0 < 4:
             continue
+        if opt.get('rect') and opt['rect'] != 'auto':   # 整塊範圍都補（字很大、立體字、發光字，用 LaMa 補）
+            total[y0:y1, x0:x1] = 1
+            continue
         roi_l, roi_b = lab[y0:y1, x0:x1], bgr[y0:y1, x0:x1]
         if opt.get('bgall'):              # 底色取整個範圍最多的顏色（範圍邊緣剛好碰到別的東西時用）
             bg = band_bg(np.pad(roi_b, ((0, 0), (0, 0), (0, 0))), roi_l, None, whole=True)
         else:
-            bg = band_bg(roi_b, roi_l, hex2lab(col) if col else None)
-        d = np.linalg.norm(roi_l - bg, axis=2)
-        h, w = d.shape
-        bw = max(2, int(min(h, w) * 0.08))
-        ring = np.zeros((h, w), bool)
-        ring[:bw] = ring[-bw:] = True
-        ring[:, :bw] = ring[:, -bw:] = True
-        # 門檻跟著底色的紋理調整（磚牆、燈箱漸層）：內緣一圈大部分是底色，取它的 90% 色差再加一點
-        rd = d[ring]
-        rd = rd[rd < 60] if (rd < 60).sum() > 20 else rd     # 只看內緣裡屬於底色的像素（字可能也碰到內緣）
-        med = float(np.median(rd))
-        sig = 1.4826 * float(np.median(np.abs(rd - med)))
-        t = opt.get('t') or max(28.0, med + 3 * sig + 6)
-        if opt.get('light') or opt.get('dark'):   # 字比底色亮（白字）或暗（黑字）多少：照片裡的「白」常常是灰藍色，用亮度差比較穩
-            L = roi_l[..., 0]
-            cand = np.zeros(L.shape, bool)
-            if opt.get('light'):
-                cand |= L > bg[0] + opt['light']
-            if opt.get('dark'):
-                cand |= L < bg[0] - opt['dark']
-            cand = cand.astype(np.uint8)
-        elif opt.get('fg'):                  # 指定字的顏色：只抹接近這個顏色的像素（logo 裡的字）
-            cand = (np.linalg.norm(roi_l - hex2lab(opt['fg']), axis=2) < opt.get('ft', 40)).astype(np.uint8)
-        else:
-            cand = (d > t).astype(np.uint8)
+            bg = band_bg(roi_b, roi_l, hex2lab(col) if col else None, v2=bool(opt.get('v2')))
+        def cands(bg):
+            d = np.linalg.norm(roi_l - bg, axis=2)
+            h, w = d.shape
+            bw = max(2, int(min(h, w) * 0.08))
+            ring = np.zeros((h, w), bool)
+            ring[:bw] = ring[-bw:] = True
+            ring[:, :bw] = ring[:, -bw:] = True
+            # 門檻跟著底色的紋理調整（磚牆、燈箱漸層）：內緣一圈大部分是底色，取它的 90% 色差再加一點
+            rd = d[ring]
+            rd = rd[rd < 60] if (rd < 60).sum() > 20 else rd     # 只看內緣裡屬於底色的像素（字可能也碰到內緣）
+            med = float(np.median(rd))
+            sig = 1.4826 * float(np.median(np.abs(rd - med)))
+            t = opt.get('t') or max(28.0, med + 3 * sig + 6)
+            if opt.get('light') or opt.get('dark'):   # 字比底色亮（白字）或暗（黑字）多少：照片裡的「白」常常是灰藍色，用亮度差比較穩
+                L = roi_l[..., 0]
+                cand = np.zeros(L.shape, bool)
+                if opt.get('light'):
+                    cand |= L > bg[0] + opt['light']
+                if opt.get('dark'):
+                    cand |= L < bg[0] - opt['dark']
+                cand = cand.astype(np.uint8)
+            elif opt.get('fg'):                  # 指定字的顏色：只抹接近這個顏色的像素（logo 裡的字）
+                cand = (np.linalg.norm(roi_l - hex2lab(opt['fg']), axis=2) < opt.get('ft', 40)).astype(np.uint8)
+            else:
+                cand = (d > t).astype(np.uint8)
+            return d, cand, h, w
+        d, cand, h, w = cands(bg)
+        if LAMA and METHOD != 'cv' and opt.get('rect') == 'auto':
+            # 範圍的外框一圈幾乎都是同一個顏色（字在素面的牆、橫招上）：整塊交給 LaMa 補最乾淨。
+            # 外框有別的東西（字在吊牌、橢圓、圓形 logo 裡面）：只挖掉字，招牌的形狀才會留著
+            bw_ = max(2, int(min(h, w) * 0.08))
+            rg_ = np.zeros((h, w), bool)
+            rg_[:bw_] = rg_[-bw_:] = True
+            rg_[:, :bw_] = rg_[:, -bw_:] = True
+            if float((d[rg_] < opt.get('ut', 26)).mean()) >= opt.get('uni', 0.8):
+                total[y0:y1, x0:x1] = 1
+                continue
+        if col and not opt.get('bgall'):   # 指定的底色在範圍裡找不到（整塊都被當成字）：改用範圍內緣最多的顏色
+            n0, _, st0, _ = cv2.connectedComponentsWithStats(cand, connectivity=8)
+            if n0 > 1 and st0[1:, 4].max() > 0.55 * cand.size:
+                bg = band_bg(roi_b, roi_l, None, v2=bool(opt.get('v2')))
+                d, cand, h, w = cands(bg)
         n, lbl, st, _ = cv2.connectedComponentsWithStats(cand, connectivity=8)
         keep = np.zeros_like(cand)
+        bigskip = False
         edge = np.zeros((h, w), bool)
         edge[0] = edge[-1] = True
         edge[:, 0] = edge[:, -1] = True
@@ -131,20 +175,35 @@ def erase(bgr, regions, key):
             # 從範圍外面伸進來的一大片（牆、天空、別的招牌）不動；字只是稍微碰到邊緣的照抹
             if opt.get('edge') == 0 and cnt[i]:
                 continue
-            if opt.get('edge') != 1 and not (opt.get('fg') or opt.get('light') or opt.get('dark')) and cnt[i] > per * opt.get('touch', 0.1):
+            if opt.get('edge') != 1 and not (opt.get('fg') or opt.get('light') or opt.get('dark')) and cnt[i] > per * opt.get('touch', 0.25 if opt.get('v2') else 0.1):
                 continue
             if opt.get('maxa') and area > opt['maxa'] * w * h:      # 只抹小塊（字），大塊（logo 的底、圓圈）保留
                 continue
             if area > 0.55 * w * h and not opt.get('big'):
-                WARN.append(f'{key}: 範圍 {x0},{y0} 裡有一大塊（{area / (w * h):.0%}）沒抹，可能底色不對')
+                bigskip = True
+                if opt.get('rect') != 'auto':
+                    WARN.append(f'{key}: 範圍 {x0},{y0} 裡有一大塊（{area / (w * h):.0%}）沒抹，可能底色不對')
                 continue
             keep[lbl == i] = 1
         # 擴張量看字的大小（不是範圍的大小）：蓋住字邊的反鋸齒、發光
         hs = [st[i][3] for i in range(1, n) if keep[lbl == i].any()] if keep.any() else []
         th = float(np.median(hs)) if hs else h * 0.5
         g = max(2, min(40, int(round(th * opt.get('grow', 0.1)))))
+        if opt.get('rect') == 'auto' and (bigskip or keep.mean() < 0.02):
+            total[y0:y1, x0:x1] = 1           # 找不到字（或整塊都像字）：整塊交給 LaMa
+            continue
         keep = cv2.dilate(keep, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * g + 1, 2 * g + 1)))
-        if opt.get('close'):              # 把一個字一個字連成一整塊再補：字的陰影、發光不會留下「鬼影」
+        if LAMA and METHOD != 'cv' and not opt.get('tight') and keep.any():
+            # 給 LaMa 的遮罩：每個字連成一塊、填滿（凸包）再放大一點。只抹到字的亮面時，字的外框、立體側面、
+            # 發光會留下來，LaMa 會照著把字「補回來」（鬼影）
+            c = max(3, int(round(th * opt.get('lclose', 0.6))))
+            keep = cv2.morphologyEx(keep, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * c + 1, 2 * c + 1)))
+            cs, _ = cv2.findContours(keep, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+            for cc in cs:
+                cv2.fillPoly(keep, [cv2.convexHull(cc)], 1)
+            g2 = max(2, int(round(th * opt.get('lgrow2', 0.12))))
+            keep = cv2.dilate(keep, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * g2 + 1, 2 * g2 + 1)))
+        if opt.get('close') and opt.get('rect') != 'auto':   # 把一個字一個字連成一整塊再補：字的陰影、發光不會留下「鬼影」
             c = max(3, int(round(th * opt['close'])))
             keep = cv2.morphologyEx(keep, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * c + 1, 2 * c + 1)))
             if opt.get('hull'):
@@ -161,6 +220,16 @@ def erase(bgr, regions, key):
         total[y0:y1, x0:x1] |= keep
     if pm.any():
         total |= pm
+    if LAMA and METHOD != 'cv':           # 範圍都決定好了：一次用 LaMa 補（多邊形、指定顏色的範圍也一起）
+        for pts, opt in planes:
+            cv2.fillPoly(total, [pts], 1)
+        for (x0, y0, x1, y1, keep, col) in fills:
+            total[y0:y1, x0:x1] |= keep
+        lg = max((r[5].get('lgrow', 0) for r in regions), default=0)
+        if lg:                            # 字的發光、立體側面沒蓋到：整個遮罩再放大一點
+            k = max(1, int(round(min(H, W) * lg)))
+            total = cv2.dilate(total, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * k + 1, 2 * k + 1)))
+        return lama_inpaint.inpaint(bgr, total), total
     out = bgr.copy()
     if total.any():
         if METHOD == 'fsr':
@@ -225,6 +294,47 @@ def erase(bgr, regions, key):
     return out, total
 
 
+AR = 4 / 3          # 出題圖統一 4:3
+OUTW = 1100         # 輸出最寬 1100px
+
+
+def crop_box(total, rv, W, H):
+    """裁切範圍：讓招牌在畫面裡夠大。review 可以指定 "crop": [x0, y0, x1, y1]（0～1）"""
+    if rv.get('crop'):
+        x0, y0, x1, y1 = rv['crop']
+        cx, cy, cw = (x0 + x1) / 2 * W, (y0 + y1) / 2 * H, (x1 - x0) * W
+        ch = max((y1 - y0) * H, cw / AR)
+        cw = ch * AR
+    elif rv.get('focus'):                                # 主招牌的位置（0～1）：照片裡有好幾塊招牌時，以這塊為中心
+        fx0, fy0, fx1, fy1 = rv['focus']
+        w, h = (fx1 - fx0) * W, (fy1 - fy0) * H
+        z = rv.get('zoom', 1.0)
+        cw = max(w / 0.6, h * AR / 0.45, 0.4 * W, 560) / z
+        ch = cw / AR
+        cx, cy = (fx0 + fx1) / 2 * W, (fy0 + fy1) / 2 * H + ch * rv.get('down', 0.12)
+    elif total.any():
+        k = max(5, int(W * 0.03))
+        blob = cv2.dilate(total, np.ones((k, k), np.uint8))
+        n, lbl, st, _ = cv2.connectedComponentsWithStats(blob, connectivity=8)
+        cnt = np.bincount(lbl[total > 0], minlength=n)
+        cnt[0] = 0
+        i = int(cnt.argmax())
+        x, y, w, h = st[i][:4]
+        z = rv.get('zoom', 1.0)                          # >1 裁更緊、<1 留更多店面
+        cw = max(w / 0.6, h * AR / 0.45, 0.4 * W, 560) / z
+        ch = cw / AR
+        cx, cy = x + w / 2, y + h / 2 + ch * rv.get('down', 0.12)   # 稍微往下，帶到店面
+    else:
+        cw, ch, cx, cy = W, H, W / 2, H / 2
+    if cw > W:
+        cw = W; ch = cw / AR
+    if ch > H:
+        ch = H; cw = min(W, ch * AR)
+    x0 = int(round(min(max(cx - cw / 2, 0), W - cw)))
+    y0 = int(round(min(max(cy - ch / 2, 0), H - ch)))
+    return x0, y0, x0 + int(round(cw)), y0 + int(round(ch))
+
+
 def regions_of(meta, rv, W, H):
     out = []
     color, opts = rv.get('color') or {}, rv.get('opt') or {}
@@ -234,9 +344,9 @@ def regions_of(meta, rv, W, H):
         if i in rv.get('drop', []):
             continue
         x0, y0, x1, y1 = b[:4]
-        if 'only' not in rv and ((y1 - y0) / H < MIN_H or (y1 - y0) / H > 0.3 or (len(b) > 5 and b[5] < 0.25)):
+        if 'only' not in rv and ((y1 - y0) / H < MIN_H or (y1 - y0) / H > (0.6 if (rv.get('o') or {}).get('rect') else 0.3) or (len(b) > 5 and b[5] < 0.25)):
             continue
-        pad = max(3, int((y1 - y0) * 0.22))
+        pad = max(3, int((y1 - y0) * (0.3 if (rv.get('o') or {}).get('rect') else 0.22)))
         out.append((x0 - pad, y0 - pad, x1 + pad, y1 + pad, color.get(str(i)), opts.get(str(i), {})))
     for a in rv.get('add', []):
         if isinstance(a, dict):           # {"poly": [[x, y], ...]}
@@ -248,7 +358,7 @@ def regions_of(meta, rv, W, H):
     return out
 
 
-def cmp_sheet(im, qi, total, regs, path, key):
+def cmp_sheet(im, qi, total, regs, path, key, cb=None):
     """檢查用：出題圖縮圖 + 招牌附近的原圖／出題圖放大對照（綠框 = 處理範圍）"""
     from PIL import ImageDraw, ImageFont
     W, H = im.size
@@ -277,7 +387,7 @@ def cmp_sheet(im, qi, total, regs, path, key):
     sc = min(560 / a.width, 330 / a.height)
     a = a.resize((max(1, int(a.width * sc)), max(1, int(a.height * sc))))
     b = b.resize(a.size)
-    t = qi.copy(); t.thumbnail((440, 330))
+    t = qi.crop(cb) if cb else qi.copy(); t.thumbnail((440, 330))
     S = Image.new('RGB', (t.width + 2 * a.width + 30, max(t.height, a.height) + 22), 'white')
     S.paste(t, (0, 22)); S.paste(a, (t.width + 10, 22)); S.paste(b, (t.width + a.width + 20, 22))
     f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 16)
@@ -317,23 +427,21 @@ def main():
         global METHOD
         METHOD = rv.get('inpaint') or os.environ.get('INPAINT', 'telea')
         qb, total = erase(bgr, regs, key)
-        if 'fx' in rv:
-            fx, fy = rv['fx'], rv.get('fy', 0.4)
-        elif total.any():
-            ys, xs = np.nonzero(total)
-            fx, fy = round(float(np.median(xs)) / W, 3), round(float(np.median(ys)) / H, 3)
-        else:
-            fx, fy = 0.5, 0.4
+        cb = crop_box(total, rv, W, H)
+        qi_full = Image.fromarray(cv2.cvtColor(qb, cv2.COLOR_BGR2RGB))
+        oc, qc = im.crop(cb), qi_full.crop(cb)
+        if oc.width > OUTW:
+            sz = (OUTW, round(oc.height * OUTW / oc.width))
+            oc, qc = oc.resize(sz, Image.LANCZOS), qc.resize(sz, Image.LANCZOS)
         os.makedirs(os.path.join(ROOT, 'img', rg), exist_ok=True)
-        im.save(os.path.join(ROOT, rel), quality=82, optimize=True, progressive=True)
-        qi = Image.fromarray(cv2.cvtColor(qb, cv2.COLOR_BGR2RGB))
-        qi.save(os.path.join(ROOT, relq), quality=82, optimize=True, progressive=True)
-        out.append({'b': meta['id'], 'rg': rg, 'u': rel, 'q': relq, 'w': W, 'h': H, 'm': [], 'fx': fx, 'fy': fy,
+        oc.save(os.path.join(ROOT, rel), quality=82, optimize=True, progressive=True)
+        qc.save(os.path.join(ROOT, relq), quality=82, optimize=True, progressive=True)
+        out.append({'b': meta['id'], 'rg': rg, 'u': rel, 'q': relq, 'w': oc.width, 'h': oc.height, 'm': [], 'fx': 0.5, 'fy': 0.5,
                     'a': meta.get('artist') or '', 'l': meta.get('license') or '', 'd': meta.get('desc') or ''})
-        pv = qi.copy()
-        pv.thumbnail((640, 640))
+        pv = qc.copy()
+        pv.thumbnail((800, 800))
         pv.save(os.path.join(shots, key + '.jpg'), quality=85)
-        cmp_sheet(im, qi, total, regs, os.path.join(shots, key + '-cmp.jpg'), key)
+        cmp_sheet(im, qi_full, total, regs, os.path.join(shots, key + '-cmp.jpg'), key, cb)
     out.sort(key=lambda p: (p['rg'], p['b'], p['u']))
     lines = ',\n'.join('  ' + json.dumps(p, ensure_ascii=False) for p in out)
     head = ('// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸\n'

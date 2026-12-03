@@ -72,14 +72,9 @@ export function makeStage(el, q, opts = {}) {
     const auto = p => { if (p > 0.55) H.cat(); if (p > 0.8) H.count(); };
     pin.style.transformOrigin = `${(q.fx != null ? q.fx : 0.5) * 100}% ${(q.fy != null ? q.fy : 0.4) * 100}%`;
     if (q.t === 'sign') {
-      api = {
-        set(p) {
-          const k = Math.min(1, p / 0.3);
-          pin.style.transform = `scale(${(1.6 - 0.6 * k).toFixed(4)})`;
-          pin.style.filter = k < 1 ? `blur(${((1 - k) * 12).toFixed(1)}px)` : '';
-          auto(p);
-        },
-        reveal() { pin.style.transition = 'transform .5s, filter .5s'; pin.style.transform = ''; pin.style.filter = ''; frame.classList.add('revealed'); }
+      api = {                                          // 招牌猜猜：直接看去字的店面，提示照時間出現
+        set(p) { auto(p); },
+        reveal() { frame.classList.add('revealed'); }
       };
     } else if (q.t === 'tiles') {
       const grid = document.createElement('div'); grid.className = 'tiles';
@@ -151,7 +146,7 @@ export function makeStage(el, q, opts = {}) {
     card.innerHTML = '<div class="q-lab">📺 這句廣告詞是哪個品牌？</div><div class="quote">「' + parts.map(esc).join('<b class="blank">＿＿＿</b>') + '」</div>';
     marks = [[0.4, () => H.cat()], [0.7, () => H.count()]];
   } else if (q.t === 'emoji') {
-    card.innerHTML = '<div class="q-lab">😂 Emoji 猜品牌</div><div class="emo">' + esc(b.e) + '</div>';
+    card.innerHTML = '<div class="q-lab">😂 Emoji 猜品牌</div><div class="emo">' + esc(emojiFor(b, rg)) + '</div><div class="emo-tip">' + (rg === 'us' ? '每個 emoji 是一個音節或一個字' : '每個 emoji 代表一個字：看字義，或用諧音') + '</div>';
     marks = [[0.35, () => H.cat()], [0.65, () => H.count()], [0.85, () => H.first()]];
   } else {                                             // clue
     const lines = [`🏷️ ${esc(b.cat || '品牌')}・來自${esc(b.cty || '某個地方')}`];

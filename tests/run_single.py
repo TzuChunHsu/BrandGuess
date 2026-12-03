@@ -69,7 +69,10 @@ with sync_playwright() as p:
         t = pg.evaluate("__bg.G.q.t")
         check(f"{mode} mode question type", t == mode or mode == "mix", t)
         guess(pg, answer_of(pg)); pg.wait_for_selector("#reveal:not([hidden])", timeout=6000)
-        if mode == "emoji": check("emoji reveal explains the pun", pg.inner_text("#rv-fact").startswith("🧩"), pg.inner_text("#rv-fact"))
+        if mode == "emoji":
+            check("emoji reveal explains the pun", pg.inner_text("#rv-fact").startswith("🧩"), pg.inner_text("#rv-fact"))
+            want_e = pg.evaluate("(() => { const b = __bg.byId.get(__bg.G.q.b); return b.e })()")
+            check("emoji card shows the puzzle for the region", want_e in pg.inner_text("#rv-fact"), want_e)
         if mode == "tiles": time.sleep(0.8); shot(pg, "11-tiles-reveal")
         pg.evaluate("__bg.G && (__bg.G.items.length = __bg.G.i + 1)"); pg.click("#rv-next")
         pg.wait_for_selector("#s-result.active", timeout=8000)
@@ -97,6 +100,11 @@ with sync_playwright() as p:
     nm = pg.evaluate(f"__bg.byId.get('{bid}').n")
     want = nm if not re.search(r"[\u4e00-\u9fff]", nm) else en
     check("US reveal shows English name", pg.inner_text("#rv-name").strip().lower() == want.lower() and not re.search(r"[\u4e00-\u9fff]", pg.inner_text("#rv-name")), pg.inner_text("#rv-name"))
+    pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary"); time.sleep(0.5)
+    # US emoji puzzles use the English version (no Chinese puns)
+    pg.evaluate("__bg.startGame('theme', { mode: 'emoji', theme: 'all' })"); wait_live(pg); time.sleep(0.4)
+    eu = pg.evaluate("(() => { const b = __bg.byId.get(__bg.G.q.b); return 'eu' in b ? b.eu : b.e })()")
+    check("US emoji card shows the US puzzle", pg.inner_text("#stage .emo").strip() == eu and eu != "", f'{pg.inner_text("#stage .emo")} vs {eu}')
     pg.click("#g-quit"); time.sleep(0.2); pg.click("#m-acts .primary"); time.sleep(0.5)
     # daily US
     pg.evaluate("__bg.MP && 0"); pg.goto(URL); pg.wait_for_function("window.__bg")

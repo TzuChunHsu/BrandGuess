@@ -20,12 +20,12 @@ export const REGIONS = [
 
 // 模式（題型）。photo = 需要招牌照片
 export const MODES = [
-  { id: 'sign',   n: '招牌猜猜',   i: '🏪', col: '#FF8A3D', d: '店面照片，招牌上的字被塗掉了', photo: true },
+  { id: 'sign',   n: '招牌猜猜',   i: '🏪', col: '#FF8A3D', d: '路邊店面，招牌上的字被抹掉了', photo: true },
   { id: 'tiles',  n: '九宮格翻牌', i: '🧩', col: '#3D7BFF', d: '招牌照片蓋起來，一格一格翻開', photo: true },
   { id: 'pixel',  n: '馬賽克招牌', i: '🌫️', col: '#7A5CFF', d: '從超糊的馬賽克慢慢變清楚', photo: true },
   { id: 'pal',    n: '品牌配色',   i: '🎨', col: '#E255A1', d: '只看顏色猜品牌' },
   { id: 'slogan', n: '廣告台詞',   i: '📺', col: '#8E44AD', d: '這句廣告詞是誰的？' },
-  { id: 'emoji',  n: 'Emoji 謎題', i: '😂', col: '#E0A100', d: '把 emoji 翻譯成品牌' },
+  { id: 'emoji',  n: 'Emoji 謎題', i: '😂', col: '#E0A100', d: '每個 emoji 代表一個字或一個音，拼出品牌' },
   { id: 'clue',   n: '線索推理',   i: '🕵️', col: '#1F9D74', d: '線索一條一條出現' },
   { id: 'mix',    n: '綜合挑戰',   i: '🎲', col: '#2B2B2B', d: '所有題型混在一起' }
 ];

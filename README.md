@@ -12,7 +12,7 @@
 
 | 模式 | 玩法 |
 | --- | --- |
-| 🏪 招牌猜猜 | 真的店面照片，**招牌上的字被抹掉、補成招牌底色**（招牌的形狀、光影都還在）；一開始放大又模糊、慢慢變清楚。揭曉時原圖淡入，字才出現 |
+| 🏪 招牌猜猜 | 真的店面照片，**招牌上的字被抹掉、補成招牌底色**（招牌的形狀、光影都還在），照片裁到招牌夠大，一開始就看得清楚。提示照時間出現，揭曉時原圖淡入，字才出現 |
 | 🧩 九宮格翻牌 | 同一批去字照片蓋成 9 格，一格一格翻開 |
 | 🌫️ 馬賽克招牌 | 去字照片從超粗的馬賽克慢慢變清楚 |
 | 🎨 品牌配色 | 只看品牌的顏色組合 |
@@ -58,10 +58,11 @@
 
 ## 招牌照片
 
-- 全部來自 **Wikimedia Commons** 的自由授權照片，每一張都人工挑過：要看得到店面和招牌，排除商品、收據、路人特寫、廣告車、跟品牌無關的照片
-- 招牌上的字先用文字辨識（EasyOCR）找出位置，再一張一張人工修正（`tools/mask-review.json`）。`tools/build-photos.py` 只把「字」的像素抹掉、用招牌底色補起來：在範圍裡找出招牌底色，和底色差很多的像素才算字，碰到範圍邊緣的大色塊（牆、天空）不動；整塊底板的招牌則用多邊形框在底板裡面，用底板四周擬合的漸層補滿。**不會塗到招牌外面**
-- 每張照片有兩個檔：`<key>-q.jpg` 出題用（字已抹掉）、`<key>.jpg` 原圖（揭曉時淡入）。抹不乾淨的照片寧可不用（目前台灣 60 張、美國 53 張）
-- 照片放在 `img/tw/`、`img/us/`（960px 寬），揭曉時標出作者、授權和來源頁。這是改作（遮蓋文字），授權條款允許，畫面上也有註明
+- 全部來自 **Wikimedia Commons** 的自由授權照片（CC BY／CC BY-SA／CC0／公有領域，允許商用和改作），每一張都人工挑過：只要**路邊的店面**，排除百貨公司、商場裡面的專櫃、室內、商品、收據、路人特寫、跟品牌無關的照片
+- 招牌上的字先用文字辨識（EasyOCR）找出位置，再一張一張人工修正（`tools/mask-review.json`）。`tools/build-photos.py` 決定要抹的範圍：只挑「字」的像素（和招牌底色差很多的），或整塊文字框；再用 [LaMa](https://github.com/advimman/lama)（Apache-2.0 的補圖模型）照招牌的底色、紋理、光影補起來，所以招牌的形狀還在、字不見了。**不會塗到招牌外面**
+- 出題圖會**裁到招牌夠大**（4:3，以主招牌為中心、往下帶一點店面）
+- 每張照片有兩個檔：`<key>-q.jpg` 出題用（字已抹掉）、`<key>.jpg` 原圖（揭曉時淡入）。抹不乾淨的照片寧可不用（目前台灣 99 張、美國 77 張）
+- 照片放在 `img/tw/`、`img/us/`（最寬 1100px），揭曉時標出作者、授權和來源頁。這是改作（遮蓋文字），授權條款允許，畫面上也有註明
 - 玩家看到有問題的照片可以按「🚩 照片怪怪的」：那台裝置以後不會再出現；全站被回報 2 次以上也不會再出
 
 > 不要從 Google 圖片抓圖：那些照片屬於拍攝者，不能隨意放進遊戲。最好的素材是**自己上街拍的招牌**。商標屬於各品牌所有；如果有權利人要求下架，`hello@codegi.org` 收到後請立即處理（我不是律師，以上是務實做法，不是法律意見）。
@@ -71,8 +72,10 @@
 找照片和辨識文字是在 GitHub Actions 上跑的（`pipeline` 分支的 `.github/workflows/pipeline.yml` 和 `pipeline/run.py`）：
 
 1. `pipeline/request.json` 寫 `"phase": "candidates"` 和品牌清單 → 推上去就會搜尋 Commons，產生編號的縮圖總表（`pipeline/out/sheets/`）
-2. 看總表挑照片，寫成 `"phase": "select"` 和挑中的檔名 → 推上去就會下載 960px 原圖並做文字辨識（`pipeline/out/full/`、`pipeline/out/comp/`）
-3. 人工修正寫在 `tools/mask-review.json`，再跑 `python3 tools/build-photos.py <pipeline/out> tools/mask-review.json`，產生 `img/` 和 `data/photos.js`
+2. 看總表挑照片，寫成 `"phase": "select"` 和挑中的檔名 → 推上去就會下載 1600px 原圖並做文字辨識（`pipeline/out/full/`）；`"hires"` 清單可以把舊照片換成高解析度
+3. 人工修正寫在 `tools/mask-review.json`，再跑 `python3 tools/build-photos.py <pipeline/out> tools/mask-review.json`，產生 `img/` 和 `data/photos.js`。需要 `torch` 和 LaMa 模型檔（說明在 `tools/lama_inpaint.py` 開頭）；沒有的話會退回 OpenCV 補圖，效果差很多
+
+> Openverse（另一個自由授權圖庫）從 GitHub Actions 匿名搜尋會被擋（HTTP 429），要註冊 API key 才能用，所以目前只用 Commons。
 
 ### 題目編輯器（`editor.html`）
 
