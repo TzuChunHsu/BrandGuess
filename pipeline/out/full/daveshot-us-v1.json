@@ -1,0 +1,30 @@
+{
+ "key": "daveshot-us-v1",
+ "id": "daveshot",
+ "rg": "us",
+ "title": "US-140",
+ "w": 1200,
+ "h": 800,
+ "artist": "charlotteobserver.com",
+ "license": "授權使用",
+ "desc": "https://www.charlotteobserver.com/charlottefive/c5-food-drink/article315840742.html",
+ "boxes": [
+  [
+   495,
+   98,
+   716,
+   254,
+   "DAVEN",
+   0.17
+  ],
+  [
+   662,
+   188,
+   778,
+   284,
+   "iov €",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

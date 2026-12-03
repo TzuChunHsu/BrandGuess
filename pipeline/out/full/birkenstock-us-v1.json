@@ -1,0 +1,38 @@
+{
+ "key": "birkenstock-us-v1",
+ "id": "birkenstock",
+ "rg": "us",
+ "title": "US-212",
+ "w": 800,
+ "h": 1139,
+ "artist": "nyrej.com",
+ "license": "授權使用",
+ "desc": "https://nyrej.com/adirondack-capital-partners-sells-120-spring-st-for-185-million-leased-to-birkenstock",
+ "boxes": [
+  [
+   326,
+   41,
+   474,
+   139,
+   "BIRKENSTOCK ^",
+   0.28
+  ],
+  [
+   372,
+   243,
+   410,
+   272,
+   "Ition",
+   0.24
+  ],
+  [
+   302,
+   527,
+   495,
+   612,
+   "BIRKENSTOCK",
+   0.79
+  ]
+ ],
+ "src": "file"
+}

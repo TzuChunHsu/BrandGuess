@@ -1,0 +1,86 @@
+{
+ "key": "insomnia-us-v1",
+ "id": "insomnia",
+ "rg": "us",
+ "title": "US-152",
+ "w": 550,
+ "h": 412,
+ "artist": "tripadvisor.com.mx",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com.mx/Restaurant_Review-g60763-d5241137-Reviews-Insomnia_Cookies-New_York_City_New_York.html",
+ "boxes": [
+  [
+   0,
+   119,
+   21,
+   133,
+   "J7",
+   0.45
+  ],
+  [
+   209,
+   187,
+   235,
+   203,
+   "03E",
+   0.42
+  ],
+  [
+   200,
+   205,
+   252,
+   225,
+   "warm >",
+   0.72
+  ],
+  [
+   186,
+   236,
+   252,
+   264,
+   "delivered",
+   1.0
+  ],
+  [
+   231,
+   257,
+   253,
+   273,
+   "AM",
+   1.0
+  ],
+  [
+   261,
+   46,
+   396,
+   132,
+   "insomnia \"",
+   0.66
+  ],
+  [
+   276,
+   89,
+   388,
+   154,
+   "cookies",
+   1.0
+  ],
+  [
+   191,
+   218,
+   252,
+   242,
+   "cookies ",
+   0.22
+  ],
+  [
+   178,
+   252,
+   222,
+   277,
+   "'until ",
+   0.77
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "fulibakery-v1",
+ "id": "fulibakery",
+ "rg": "tw",
+ "title": "TW-343",
+ "w": 1280,
+ "h": 720,
+ "artist": "time.udn.com",
+ "license": "授權使用",
+ "desc": "https://time.udn.com/udntime/story/122390/8552174",
+ "boxes": [
+  [
+   656,
+   525,
+   701,
+   557,
+   "0(",
+   0.97
+  ],
+  [
+   1120,
+   602,
+   1210,
+   645,
+   "時光",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

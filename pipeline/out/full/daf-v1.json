@@ -1,0 +1,22 @@
+{
+ "key": "daf-v1",
+ "id": "daf",
+ "rg": "tw",
+ "title": "TW-351",
+ "w": 480,
+ "h": 420,
+ "artist": "daf-shoes.com",
+ "license": "授權使用",
+ "desc": "https://www.daf-shoes.com/product/pageSet/2743",
+ "boxes": [
+  [
+   175,
+   73,
+   301,
+   115,
+   "D+AF.",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

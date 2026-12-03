@@ -1,0 +1,30 @@
+{
+ "key": "jdsports-us-v1",
+ "id": "jdsports",
+ "rg": "us",
+ "title": "US-302",
+ "w": 441,
+ "h": 588,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/1645-Pitkin-Ave-Brooklyn-NY/38395773/",
+ "boxes": [
+  [
+   135,
+   101,
+   227,
+   185,
+   "JD",
+   1.0
+  ],
+  [
+   405,
+   181,
+   437,
+   197,
+   "1648 ",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

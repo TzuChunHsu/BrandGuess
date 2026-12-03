@@ -1,0 +1,22 @@
+{
+ "key": "bidehao-v1",
+ "id": "bidehao",
+ "rg": "tw",
+ "title": "TW-336",
+ "w": 512,
+ "h": 384,
+ "artist": "footinder.app",
+ "license": "授權使用",
+ "desc": "https://footinder.app/places/642c2f28143668aff9d974c3",
+ "boxes": [
+  [
+   196,
+   104,
+   342,
+   134,
+   "PETER BETIER CAFE:",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

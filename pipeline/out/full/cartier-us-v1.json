@@ -1,0 +1,22 @@
+{
+ "key": "cartier-us-v1",
+ "id": "cartier",
+ "rg": "us",
+ "title": "US-110",
+ "w": 736,
+ "h": 981,
+ "artist": "pinterest.com",
+ "license": "授權使用",
+ "desc": "https://www.pinterest.com/pin/cartier-nyc--585186545356991350/",
+ "boxes": [
+  [
+   235,
+   341,
+   495,
+   425,
+   "Gziet",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

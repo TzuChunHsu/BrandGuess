@@ -1,0 +1,38 @@
+{
+ "key": "dahuguoyin-v1",
+ "id": "dahuguoyin",
+ "rg": "tw",
+ "title": "TW-304",
+ "w": 1540,
+ "h": 1600,
+ "artist": "lifeandnumber.blogspot.com",
+ "license": "授權使用",
+ "desc": "https://lifeandnumber.blogspot.com/2020/03/blog-post_97.html",
+ "boxes": [
+  [
+   52,
+   864,
+   155,
+   973,
+   "腸贊",
+   0.47
+  ],
+  [
+   163,
+   904,
+   224,
+   946,
+   "北回",
+   0.96
+  ],
+  [
+   1118,
+   1020,
+   1394,
+   1167,
+   "請勿0停單",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

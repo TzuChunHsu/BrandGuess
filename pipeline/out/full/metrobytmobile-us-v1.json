@@ -1,0 +1,54 @@
+{
+ "key": "metrobytmobile-us-v1",
+ "id": "metrobytmobile",
+ "rg": "us",
+ "title": "US-308",
+ "w": 716,
+ "h": 444,
+ "artist": "crexi.com",
+ "license": "授權使用",
+ "desc": "https://www.crexi.com/lease/properties/FL/Hollywood/Retail?pageSize=60",
+ "boxes": [
+  [
+   412,
+   64,
+   478,
+   112,
+   "byP",
+   0.29
+  ],
+  [
+   469,
+   335,
+   527,
+   355,
+   "mato",
+   0.3
+  ],
+  [
+   344,
+   394,
+   374,
+   420,
+   "2",
+   0.19
+  ],
+  [
+   460,
+   32,
+   573,
+   99,
+   "'Mobile",
+   0.7
+  ],
+  [
+   271,
+   57,
+   427,
+   146,
+   "metro.",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

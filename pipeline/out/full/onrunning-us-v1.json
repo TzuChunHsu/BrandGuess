@@ -1,0 +1,22 @@
+{
+ "key": "onrunning-us-v1",
+ "id": "onrunning",
+ "rg": "us",
+ "title": "US-206",
+ "w": 1600,
+ "h": 900,
+ "artist": "on.com",
+ "license": "授權使用",
+ "desc": "https://www.on.com/en-us/explore/stores/nyc-williamsburg",
+ "boxes": [
+  [
+   693,
+   573,
+   743,
+   646,
+   "8",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

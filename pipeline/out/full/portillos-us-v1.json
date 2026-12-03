@@ -1,0 +1,46 @@
+{
+ "key": "portillos-us-v1",
+ "id": "portillos",
+ "rg": "us",
+ "title": "US-248",
+ "w": 1536,
+ "h": 1024,
+ "artist": "seekingalpha.com",
+ "license": "授權使用",
+ "desc": "https://seekingalpha.com/article/4725344-portillos-a-hidden-gem-investment-in-the-fast-casual-restaurant-industry",
+ "boxes": [
+  [
+   360,
+   257,
+   1093,
+   683,
+   "(ormos",
+   0.3
+  ],
+  [
+   1472,
+   326,
+   1536,
+   359,
+   "Fhic",
+   0.32
+  ],
+  [
+   1016,
+   542,
+   1195,
+   668,
+   "Hot",
+   0.38
+  ],
+  [
+   1161,
+   595,
+   1342,
+   716,
+   "DoGs)",
+   0.43
+  ]
+ ],
+ "src": "file"
+}

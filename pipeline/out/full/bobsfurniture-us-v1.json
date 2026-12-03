@@ -1,0 +1,46 @@
+{
+ "key": "bobsfurniture-us-v1",
+ "id": "bobsfurniture",
+ "rg": "us",
+ "title": "US-278",
+ "w": 1280,
+ "h": 853,
+ "artist": "mybobs.com",
+ "license": "授權使用",
+ "desc": "https://www.mybobs.com/store/virginia/Falls-Church",
+ "boxes": [
+  [
+   441,
+   180,
+   814,
+   316,
+   "B*BIS",
+   0.35
+  ],
+  [
+   630,
+   300,
+   660,
+   326,
+   "0",
+   0.97
+  ],
+  [
+   672,
+   293,
+   704,
+   328,
+   "U",
+   0.87
+  ],
+  [
+   428,
+   278,
+   836,
+   401,
+   "FiRNiURE",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

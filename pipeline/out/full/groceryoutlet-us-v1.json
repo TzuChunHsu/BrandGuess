@@ -1,0 +1,46 @@
+{
+ "key": "groceryoutlet-us-v1",
+ "id": "groceryoutlet",
+ "rg": "us",
+ "title": "US-218",
+ "w": 965,
+ "h": 584,
+ "artist": "liteonline.com",
+ "license": "授權使用",
+ "desc": "https://liteonline.com/idaho-cheapest-grocery-stores/",
+ "boxes": [
+  [
+   214,
+   119,
+   615,
+   242,
+   "GROCE",
+   0.34
+  ],
+  [
+   310,
+   213,
+   571,
+   315,
+   "OUILE",
+   0.57
+  ],
+  [
+   390,
+   345,
+   495,
+   397,
+   "~argain '",
+   0.2
+  ],
+  [
+   480,
+   330,
+   561,
+   374,
+   "Market",
+   0.57
+  ]
+ ],
+ "src": "file"
+}

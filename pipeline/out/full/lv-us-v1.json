@@ -1,0 +1,62 @@
+{
+ "key": "lv-us-v1",
+ "id": "lv",
+ "rg": "us",
+ "title": "US-086",
+ "w": 1600,
+ "h": 900,
+ "artist": "timeout.com",
+ "license": "授權使用",
+ "desc": "https://www.timeout.com/newyork/news/louis-vuittons-famous-fifth-avenue-store-could-soon-be-a-25-story-playground-092225",
+ "boxes": [
+  [
+   488,
+   468,
+   545,
+   495,
+   "LE59",
+   0.4
+  ],
+  [
+   241,
+   545,
+   311,
+   568,
+   "VUITON",
+   0.74
+  ],
+  [
+   265,
+   193,
+   414,
+   268,
+   "VUITTON",
+   0.98
+  ],
+  [
+   1186,
+   200,
+   1311,
+   279,
+   "LoUIS `",
+   0.41
+  ],
+  [
+   177,
+   212,
+   281,
+   282,
+   "LOUIS -",
+   0.34
+  ],
+  [
+   1285,
+   218,
+   1439,
+   303,
+   "vuItton",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

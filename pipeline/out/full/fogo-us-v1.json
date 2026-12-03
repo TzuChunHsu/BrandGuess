@@ -1,0 +1,22 @@
+{
+ "key": "fogo-us-v1",
+ "id": "fogo",
+ "rg": "us",
+ "title": "US-236",
+ "w": 1000,
+ "h": 632,
+ "artist": "ggp.com",
+ "license": "授權使用",
+ "desc": "https://www.ggp.com/en/our-properties/coronado-center-246/",
+ "boxes": [
+  [
+   263,
+   240,
+   416,
+   296,
+   "IFOcOd CHiO",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

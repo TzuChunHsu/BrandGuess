@@ -1,0 +1,46 @@
+{
+ "key": "sleepinn-us-v1",
+ "id": "sleepinn",
+ "rg": "us",
+ "title": "US-356",
+ "w": 1600,
+ "h": 1067,
+ "artist": "momondo.com",
+ "license": "授權使用",
+ "desc": "https://www.momondo.com/hotels/fort-mill/Sleep-Inn-Fort-Mill-near-Carowinds-Blvd.mhd65591.ksp",
+ "boxes": [
+  [
+   950,
+   250,
+   1046,
+   296,
+   "SLEEP",
+   0.76
+  ],
+  [
+   968,
+   278,
+   1035,
+   308,
+   "INN",
+   0.97
+  ],
+  [
+   1120,
+   440,
+   1453,
+   610,
+   "SEEP",
+   1.0
+  ],
+  [
+   1193,
+   576,
+   1386,
+   666,
+   "INN",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

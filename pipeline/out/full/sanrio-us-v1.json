@@ -1,0 +1,38 @@
+{
+ "key": "sanrio-us-v1",
+ "id": "sanrio",
+ "rg": "us",
+ "title": "US-098",
+ "w": 540,
+ "h": 540,
+ "artist": "fotospot.com",
+ "license": "授權使用",
+ "desc": "https://fotospot.com/attractions/california/sanrio-japanese-village",
+ "boxes": [
+  [
+   211,
+   267,
+   241,
+   283,
+   "Srhiles",
+   0.39
+  ],
+  [
+   350,
+   286,
+   417,
+   314,
+   "Sario",
+   0.2
+  ],
+  [
+   347,
+   309,
+   425,
+   329,
+   "Little Tokyo",
+   0.92
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "underarmour-v1",
+ "id": "underarmour",
+ "rg": "tw",
+ "title": "TW-223",
+ "w": 532,
+ "h": 800,
+ "artist": "2hyperlife.com",
+ "license": "授權使用",
+ "desc": "https://2hyperlife.com/uafengjia/",
+ "boxes": [
+  [
+   341,
+   0,
+   451,
+   37,
+   "2",
+   0.94
+  ],
+  [
+   95,
+   499,
+   447,
+   539,
+   "UNDER ARMOUR",
+   0.65
+  ],
+  [
+   -8,
+   322,
+   33,
+   363,
+   "08:5-3",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

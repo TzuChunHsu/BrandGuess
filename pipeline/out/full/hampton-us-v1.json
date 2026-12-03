@@ -1,0 +1,38 @@
+{
+ "key": "hampton-us-v1",
+ "id": "hampton",
+ "rg": "us",
+ "title": "US-188",
+ "w": 1600,
+ "h": 672,
+ "artist": "hilton.com",
+ "license": "授權使用",
+ "desc": "https://www.hilton.com/en/hotels/nycmahx-hampton-manhattan-times-square-south/",
+ "boxes": [
+  [
+   821,
+   130,
+   1538,
+   283,
+   "efauyylulU Ulu",
+   0.17
+  ],
+  [
+   1060,
+   263,
+   1306,
+   316,
+   "by HILTON",
+   0.97
+  ],
+  [
+   631,
+   398,
+   688,
+   431,
+   "1337",
+   0.43
+  ]
+ ],
+ "src": "file"
+}

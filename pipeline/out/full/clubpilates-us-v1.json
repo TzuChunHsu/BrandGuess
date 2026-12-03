@@ -1,0 +1,38 @@
+{
+ "key": "clubpilates-us-v1",
+ "id": "clubpilates",
+ "rg": "us",
+ "title": "US-296",
+ "w": 1600,
+ "h": 1600,
+ "artist": "clubpilates.com",
+ "license": "授權使用",
+ "desc": "https://www.clubpilates.com/location/castlerock",
+ "boxes": [
+  [
+   213,
+   318,
+   628,
+   491,
+   "CLUB",
+   1.0
+  ],
+  [
+   790,
+   281,
+   1453,
+   476,
+   "PILATES",
+   1.0
+  ],
+  [
+   1085,
+   958,
+   1125,
+   981,
+   "120",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

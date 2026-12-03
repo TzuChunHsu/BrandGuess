@@ -1,0 +1,22 @@
+{
+ "key": "chuckecheese-us-v1",
+ "id": "chuckecheese",
+ "rg": "us",
+ "title": "US-092",
+ "w": 780,
+ "h": 520,
+ "artist": "wgrd.com",
+ "license": "授權使用",
+ "desc": "https://wgrd.com/a-chuck-e-cheese-in-danger-of-being-shut-down-for-excessive-911-calls/",
+ "boxes": [
+  [
+   57,
+   227,
+   673,
+   351,
+   "CHUGKECHEESE S",
+   0.25
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "cpk-us-v1",
+ "id": "cpk",
+ "rg": "us",
+ "title": "US-128",
+ "w": 900,
+ "h": 500,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g32904-d368274-Reviews-California_Pizza_Kitchen_Stoneridge-Pleasanton_Tri_Valley_California.html",
+ "boxes": [
+  [
+   57,
+   105,
+   97,
+   125,
+   "1328",
+   0.92
+  ],
+  [
+   821,
+   137,
+   851,
+   157,
+   "Plzae",
+   0.38
+  ],
+  [
+   17,
+   167,
+   47,
+   183,
+   "CPK",
+   0.79
+  ],
+  [
+   52,
+   139,
+   687,
+   202,
+   "'california PIZZA KITCHEN",
+   0.83
+  ],
+  [
+   146,
+   284,
+   222,
+   310,
+   "califocnia",
+   0.68
+  ],
+  [
+   429,
+   270,
+   512,
+   302,
+   "Salifornie",
+   0.32
+  ],
+  [
+   847,
+   261,
+   896,
+   285,
+   "self",
+   0.32
+  ]
+ ],
+ "src": "file"
+}

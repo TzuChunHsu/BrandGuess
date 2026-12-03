@@ -1,0 +1,22 @@
+{
+ "key": "menchies-us-v1",
+ "id": "menchies",
+ "rg": "us",
+ "title": "US-254",
+ "w": 1600,
+ "h": 1296,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/minnesota/maplegrove/new-frozen-yogurt-store-to-open-in-maple-grove",
+ "boxes": [
+  [
+   386,
+   235,
+   1470,
+   506,
+   "menchizs",
+   0.51
+  ]
+ ],
+ "src": "file"
+}

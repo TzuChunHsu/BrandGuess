@@ -1,0 +1,22 @@
+{
+ "key": "bananarepublic-us-v1",
+ "id": "bananarepublic",
+ "rg": "us",
+ "title": "US-164",
+ "w": 491,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/california/banana-republic-10837357",
+ "boxes": [
+  [
+   197,
+   68,
+   384,
+   96,
+   "BANANA REPUBLIC",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

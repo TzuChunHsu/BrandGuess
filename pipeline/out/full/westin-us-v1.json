@@ -1,0 +1,30 @@
+{
+ "key": "westin-us-v1",
+ "id": "westin",
+ "rg": "us",
+ "title": "US-326",
+ "w": 1226,
+ "h": 490,
+ "artist": "washington.org",
+ "license": "授權使用",
+ "desc": "https://washington.org/find-dc-listings/westin-washington-dc-city-center",
+ "boxes": [
+  [
+   233,
+   149,
+   343,
+   195,
+   "1400",
+   1.0
+  ],
+  [
+   334,
+   81,
+   934,
+   204,
+   "THE WESTIN",
+   0.84
+  ]
+ ],
+ "src": "file"
+}

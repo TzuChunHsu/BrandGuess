@@ -1,0 +1,30 @@
+{
+ "key": "lv-v1",
+ "id": "lv",
+ "rg": "tw",
+ "title": "TW-204",
+ "w": 580,
+ "h": 440,
+ "artist": "forgemind.net",
+ "license": "授權使用",
+ "desc": "https://forgemind.net/phpbb/viewtopic.php?t=8044",
+ "boxes": [
+  [
+   89,
+   3,
+   343,
+   130,
+   "LOUlS",
+   0.69
+  ],
+  [
+   331,
+   61,
+   550,
+   168,
+   "VUITTON",
+   0.96
+  ]
+ ],
+ "src": "file"
+}

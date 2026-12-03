@@ -1,0 +1,22 @@
+{
+ "key": "express-us-v1",
+ "id": "express",
+ "rg": "us",
+ "title": "US-290",
+ "w": 930,
+ "h": 1240,
+ "artist": "shopstreetsofbrentwood.com",
+ "license": "授權使用",
+ "desc": "https://shopstreetsofbrentwood.com/directory/express",
+ "boxes": [
+  [
+   205,
+   655,
+   692,
+   765,
+   "EXPRESS",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

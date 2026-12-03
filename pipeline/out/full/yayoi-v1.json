@@ -1,0 +1,46 @@
+{
+ "key": "yayoi-v1",
+ "id": "yayoi",
+ "rg": "tw",
+ "title": "TW-310",
+ "w": 720,
+ "h": 480,
+ "artist": "wanchen-travel.com",
+ "license": "授權使用",
+ "desc": "https://wanchen-travel.com/yayoi-songjiang-nanjing/",
+ "boxes": [
+  [
+   420,
+   456,
+   718,
+   480,
+   "玩轉芋目 旅遊手札 wanchen-travel com",
+   0.52
+  ],
+  [
+   374,
+   8,
+   565,
+   105,
+   "彌生軒",
+   0.99
+  ],
+  [
+   154,
+   43,
+   358,
+   141,
+   "YAYOI",
+   0.91
+  ],
+  [
+   103,
+   96,
+   169,
+   123,
+   "TiiiHoku",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

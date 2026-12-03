@@ -1,0 +1,22 @@
+{
+ "key": "f45-us-v1",
+ "id": "f45",
+ "rg": "us",
+ "title": "US-344",
+ "w": 1600,
+ "h": 1247,
+ "artist": "thefitguide.com",
+ "license": "授權使用",
+ "desc": "https://thefitguide.com/cities/new-york-city/clubs/f45-flatiron",
+ "boxes": [
+  [
+   535,
+   331,
+   881,
+   511,
+   "F",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

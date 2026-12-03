@@ -1,0 +1,30 @@
+{
+ "key": "aesop-v1",
+ "id": "aesop",
+ "rg": "tw",
+ "title": "TW-263",
+ "w": 800,
+ "h": 533,
+ "artist": "popbee.com",
+ "license": "授權使用",
+ "desc": "https://popbee.com/lifestyle/aesop-new-store-taipei-yongkang-street",
+ "boxes": [
+  [
+   16,
+   92,
+   54,
+   122,
+   "At",
+   0.16
+  ],
+  [
+   562,
+   162,
+   737,
+   240,
+   "Aesop",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

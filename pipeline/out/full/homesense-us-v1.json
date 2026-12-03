@@ -1,0 +1,30 @@
+{
+ "key": "homesense-us-v1",
+ "id": "homesense",
+ "rg": "us",
+ "title": "US-350",
+ "w": 1066,
+ "h": 800,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/florida/sarasota/homesense-open-first-fl-store-sarasota-s-utc-area",
+ "boxes": [
+  [
+   349,
+   299,
+   651,
+   412,
+   "HOME",
+   1.0
+  ],
+  [
+   341,
+   376,
+   657,
+   495,
+   "SENSE",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "ralphs-us-v1",
+ "id": "ralphs",
+ "rg": "us",
+ "title": "US-224",
+ "w": 1200,
+ "h": 686,
+ "artist": "latimes.com",
+ "license": "授權使用",
+ "desc": "https://www.latimes.com/california/story/2024-11-05/california-finalizes-122-million-opioid-settlement-agreement-with-grocery-giant-kroger",
+ "boxes": [
+  [
+   176,
+   41,
+   1072,
+   420,
+   "Ralphs",
+   0.94
+  ]
+ ],
+ "src": "file"
+}

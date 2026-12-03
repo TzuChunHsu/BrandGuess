@@ -1,0 +1,22 @@
+{
+ "key": "crocs-us-v1",
+ "id": "crocs",
+ "rg": "us",
+ "title": "US-122",
+ "w": 800,
+ "h": 600,
+ "artist": "businessinsider.com",
+ "license": "授權使用",
+ "desc": "https://www.businessinsider.com/i-visited-a-crocs-store-after-10-years-2015-11",
+ "boxes": [
+  [
+   507,
+   138,
+   599,
+   395,
+   "8",
+   0.78
+  ]
+ ],
+ "src": "file"
+}

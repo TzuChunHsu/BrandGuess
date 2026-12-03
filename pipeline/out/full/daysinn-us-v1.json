@@ -1,0 +1,30 @@
+{
+ "key": "daysinn-us-v1",
+ "id": "daysinn",
+ "rg": "us",
+ "title": "US-314",
+ "w": 1600,
+ "h": 1066,
+ "artist": "days-inn-central.hotels-pinellascounty.com",
+ "license": "授權使用",
+ "desc": "https://days-inn-central.hotels-pinellascounty.com/en/",
+ "boxes": [
+  [
+   798,
+   245,
+   1518,
+   480,
+   "DaysInn",
+   0.89
+  ],
+  [
+   1460,
+   676,
+   1523,
+   690,
+   "DOHUTA",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

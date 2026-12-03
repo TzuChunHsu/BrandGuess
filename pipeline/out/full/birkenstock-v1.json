@@ -1,0 +1,46 @@
+{
+ "key": "birkenstock-v1",
+ "id": "birkenstock",
+ "rg": "tw",
+ "title": "TW-285",
+ "w": 640,
+ "h": 480,
+ "artist": "mobile01.com",
+ "license": "授權使用",
+ "desc": "https://www.mobile01.com/topicdetail.php?f=195&t=130612",
+ "boxes": [
+  [
+   151,
+   37,
+   418,
+   126,
+   "BlRKENSTOCK",
+   0.51
+  ],
+  [
+   278,
+   99,
+   395,
+   120,
+   "Trudition sei177",
+   0.4
+  ],
+  [
+   163,
+   109,
+   273,
+   127,
+   "ildde in Geriidiy",
+   0.24
+  ],
+  [
+   593,
+   465,
+   639,
+   479,
+   "#19434",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

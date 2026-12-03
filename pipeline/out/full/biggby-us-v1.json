@@ -1,0 +1,30 @@
+{
+ "key": "biggby-us-v1",
+ "id": "biggby",
+ "rg": "us",
+ "title": "US-338",
+ "w": 1200,
+ "h": 800,
+ "artist": "banana1015.com",
+ "license": "授權使用",
+ "desc": "https://banana1015.com/biggby-coffee-burton-michigan/",
+ "boxes": [
+  [
+   371,
+   278,
+   805,
+   425,
+   "BIGGBY",
+   0.71
+  ],
+  [
+   707,
+   592,
+   787,
+   627,
+   "Red Bull",
+   0.89
+  ]
+ ],
+ "src": "file"
+}

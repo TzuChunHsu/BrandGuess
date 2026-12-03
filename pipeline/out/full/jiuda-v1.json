@@ -1,0 +1,30 @@
+{
+ "key": "jiuda-v1",
+ "id": "jiuda",
+ "rg": "tw",
+ "title": "TW-374",
+ "w": 800,
+ "h": 600,
+ "artist": "ameblo.jp",
+ "license": "授權使用",
+ "desc": "https://ameblo.jp/lovedonaloveyu/entry-11923071225.html",
+ "boxes": [
+  [
+   214,
+   212,
+   240,
+   218,
+   "[",
+   0.28
+  ],
+  [
+   363,
+   507,
+   690,
+   600,
+   "歡迎天臨",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

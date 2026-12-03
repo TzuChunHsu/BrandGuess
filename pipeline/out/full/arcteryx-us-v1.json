@@ -1,0 +1,22 @@
+{
+ "key": "arcteryx-us-v1",
+ "id": "arcteryx",
+ "rg": "us",
+ "title": "US-194",
+ "w": 1200,
+ "h": 628,
+ "artist": "world.einnews.com",
+ "license": "授權使用",
+ "desc": "https://world.einnews.com/amp/pr_news/740791690/arc-teryx-unveils-largest-north-american-brand-flagship-store-at-580-broadway",
+ "boxes": [
+  [
+   288,
+   235,
+   533,
+   290,
+   "ARCTERYX",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

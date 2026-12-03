@@ -1,0 +1,22 @@
+{
+ "key": "smoothieking-us-v1",
+ "id": "smoothieking",
+ "rg": "us",
+ "title": "US-260",
+ "w": 550,
+ "h": 413,
+ "artist": "tripadvisor.de",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.de/Restaurant_Review-g34618-d13485886-Reviews-Smoothie_King-Sarasota_Florida.html",
+ "boxes": [
+  [
+   73,
+   149,
+   506,
+   241,
+   "MShe@thieKing_",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

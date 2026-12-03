@@ -1,0 +1,22 @@
+{
+ "key": "mandu-v1",
+ "id": "mandu",
+ "rg": "tw",
+ "title": "TW-257",
+ "w": 400,
+ "h": 533,
+ "artist": "tabilover.jcb.jp",
+ "license": "授權使用",
+ "desc": "https://tabilover.jcb.jp/twn/blog/relaxation/post-36",
+ "boxes": [
+  [
+   130,
+   104,
+   221,
+   144,
+   "都髮型",
+   0.96
+  ]
+ ],
+ "src": "file"
+}

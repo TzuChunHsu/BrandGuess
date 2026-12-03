@@ -1,0 +1,62 @@
+{
+ "key": "bbq-us-v1",
+ "id": "bbq",
+ "rg": "us",
+ "title": "US-146",
+ "w": 1600,
+ "h": 1200,
+ "artist": "chosun.com",
+ "license": "授權使用",
+ "desc": "https://www.chosun.com/english/industry-en/2025/11/05/ZWW7ENBBK5DRJD5WPH7UUB6XB4/",
+ "boxes": [
+  [
+   515,
+   178,
+   1060,
+   226,
+   "KOREA'S FINEST FRIED CHICKEN",
+   0.85
+  ],
+  [
+   350,
+   596,
+   460,
+   636,
+   "TOPEIL",
+   0.23
+  ],
+  [
+   0,
+   723,
+   80,
+   806,
+   "07",
+   0.54
+  ],
+  [
+   831,
+   795,
+   971,
+   821,
+   "OLbqcHIcKEN",
+   0.18
+  ],
+  [
+   665,
+   1011,
+   775,
+   1041,
+   "100%6 Fresh",
+   0.3
+  ],
+  [
+   698,
+   1038,
+   751,
+   1058,
+   "Cen",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

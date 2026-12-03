@@ -1,0 +1,30 @@
+{
+ "key": "equinox-us-v1",
+ "id": "equinox",
+ "rg": "us",
+ "title": "US-272",
+ "w": 720,
+ "h": 460,
+ "artist": "nyc.gov",
+ "license": "授權使用",
+ "desc": "https://www.nyc.gov/site/dca/",
+ "boxes": [
+  [
+   205,
+   192,
+   474,
+   249,
+   "E Q U |Nox",
+   0.25
+  ],
+  [
+   676,
+   414,
+   720,
+   440,
+   "ARCF",
+   0.9
+  ]
+ ],
+ "src": "file"
+}

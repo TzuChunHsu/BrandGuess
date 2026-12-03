@@ -1,0 +1,22 @@
+{
+ "key": "jasonsdeli-us-v1",
+ "id": "jasonsdeli",
+ "rg": "us",
+ "title": "US-230",
+ "w": 800,
+ "h": 600,
+ "artist": "monaghansrvc.com",
+ "license": "授權使用",
+ "desc": "https://monaghansrvc.com/post/top-18-sandwiches-restaurants-in-austin.p15020",
+ "boxes": [
+  [
+   148,
+   120,
+   656,
+   258,
+   "Jasons deli_",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

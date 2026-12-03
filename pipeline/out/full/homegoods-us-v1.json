@@ -1,0 +1,22 @@
+{
+ "key": "homegoods-us-v1",
+ "id": "homegoods",
+ "rg": "us",
+ "title": "US-158",
+ "w": 889,
+ "h": 667,
+ "artist": "dengarden.com",
+ "license": "授權使用",
+ "desc": "https://dengarden.com/news/new-rug-homegoods-has-people-gasping",
+ "boxes": [
+  [
+   152,
+   208,
+   803,
+   531,
+   "HomeGood",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

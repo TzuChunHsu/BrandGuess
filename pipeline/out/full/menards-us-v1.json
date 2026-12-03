@@ -1,0 +1,22 @@
+{
+ "key": "menards-us-v1",
+ "id": "menards",
+ "rg": "us",
+ "title": "US-266",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/missouri/st.-ann/menards/1197785/",
+ "boxes": [
+  [
+   451,
+   431,
+   1283,
+   583,
+   "MENARDS",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

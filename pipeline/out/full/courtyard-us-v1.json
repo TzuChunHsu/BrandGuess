@@ -1,0 +1,30 @@
+{
+ "key": "courtyard-us-v1",
+ "id": "courtyard",
+ "rg": "us",
+ "title": "US-320",
+ "w": 1336,
+ "h": 751,
+ "artist": "marriott.com",
+ "license": "授權使用",
+ "desc": "https://www.marriott.com/en-us/hotels/pnscy-courtyard-pensacola/photos/",
+ "boxes": [
+  [
+   548,
+   545,
+   592,
+   603,
+   "BY",
+   0.97
+  ],
+  [
+   572,
+   468,
+   772,
+   594,
+   "'Marriott",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "katespade-v1",
+ "id": "katespade",
+ "rg": "tw",
+ "title": "TW-277",
+ "w": 911,
+ "h": 911,
+ "artist": "epochwave.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.epochwave.com.tw/katespade-2023-windowdisplay",
+ "boxes": [
+  [
+   389,
+   97,
+   480,
+   141,
+   "kate",
+   0.57
+  ],
+  [
+   438,
+   142,
+   546,
+   168,
+   "NEW YORK",
+   0.87
+  ],
+  [
+   477,
+   89,
+   598,
+   148,
+   "spade",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

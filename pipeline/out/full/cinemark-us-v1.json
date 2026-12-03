@@ -1,0 +1,22 @@
+{
+ "key": "cinemark-us-v1",
+ "id": "cinemark",
+ "rg": "us",
+ "title": "US-170",
+ "w": 830,
+ "h": 553,
+ "artist": "dallasnews.com",
+ "license": "授權使用",
+ "desc": "https://www.dallasnews.com/business/2018/01/24/cinemark-joins-oscar-race-with-35-best-picture-festival/",
+ "boxes": [
+  [
+   190,
+   167,
+   609,
+   228,
+   "@NAMAAK",
+   0.3
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "super8-us-v1",
+ "id": "super8",
+ "rg": "us",
+ "title": "US-182",
+ "w": 1600,
+ "h": 1068,
+ "artist": "wyndhamhotels.com",
+ "license": "授權使用",
+ "desc": "https://www.wyndhamhotels.com/super-8/la-vale-maryland/super-8-la-vale-cumberland-area/overview",
+ "boxes": [
+  [
+   1246,
+   260,
+   1580,
+   423,
+   "Spen|",
+   0.32
+  ],
+  [
+   1300,
+   370,
+   1593,
+   693,
+   "81",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

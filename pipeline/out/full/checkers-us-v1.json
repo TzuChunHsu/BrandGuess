@@ -1,0 +1,30 @@
+{
+ "key": "checkers-us-v1",
+ "id": "checkers",
+ "rg": "us",
+ "title": "US-242",
+ "w": 1200,
+ "h": 900,
+ "artist": "tripadvisor.de",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.de/Restaurant_Review-g34083-d4637911-Reviews-Checkers-Belleview_Florida.html",
+ "boxes": [
+  [
+   410,
+   345,
+   662,
+   514,
+   "Checkers",
+   0.88
+  ],
+  [
+   570,
+   512,
+   633,
+   561,
+   "'Colas",
+   0.27
+  ]
+ ],
+ "src": "file"
+}
