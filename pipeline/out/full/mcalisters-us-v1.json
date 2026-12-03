@@ -1,0 +1,30 @@
+{
+ "key": "mcalisters-us-v1",
+ "id": "mcalisters",
+ "rg": "us",
+ "title": "US-231",
+ "w": 800,
+ "h": 418,
+ "artist": "visitvicksburg.com",
+ "license": "授權使用",
+ "desc": "https://www.visitvicksburg.com/directory/mcalisters-deli/",
+ "boxes": [
+  [
+   267,
+   126,
+   578,
+   247,
+   "McALISTERS",
+   0.68
+  ],
+  [
+   370,
+   290,
+   448,
+   316,
+   "DELI",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

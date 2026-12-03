@@ -1,0 +1,38 @@
+{
+ "key": "tiffany-us-v1",
+ "id": "tiffany",
+ "rg": "us",
+ "title": "US-111",
+ "w": 1024,
+ "h": 768,
+ "artist": "triple.guide",
+ "license": "授權使用",
+ "desc": "https://triple.guide/attractions/68df8333-56b9-4daf-9257-2eebccab7353",
+ "boxes": [
+  [
+   538,
+   214,
+   611,
+   282,
+   "&",
+   1.0
+  ],
+  [
+   221,
+   116,
+   562,
+   276,
+   "TIFFANY",
+   0.95
+  ],
+  [
+   584,
+   215,
+   726,
+   318,
+   "Co:",
+   0.61
+  ]
+ ],
+ "src": "file"
+}

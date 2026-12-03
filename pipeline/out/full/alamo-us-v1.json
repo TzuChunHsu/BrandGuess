@@ -1,0 +1,22 @@
+{
+ "key": "alamo-us-v1",
+ "id": "alamo",
+ "rg": "us",
+ "title": "US-303",
+ "w": 1066,
+ "h": 800,
+ "artist": "springfieldsign.com",
+ "license": "授權使用",
+ "desc": "https://www.springfieldsign.com/in-the-news/alamo-drafthouse-sbj",
+ "boxes": [
+  [
+   37,
+   496,
+   1024,
+   592,
+   "ALAMO DRAFTHOUSE CINEMA",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

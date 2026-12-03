@@ -1,0 +1,30 @@
+{
+ "key": "swatch-v1",
+ "id": "swatch",
+ "rg": "tw",
+ "title": "TW-272",
+ "w": 749,
+ "h": 562,
+ "artist": "style.udn.com",
+ "license": "授權使用",
+ "desc": "https://style.udn.com/style/story/11350/7145725",
+ "boxes": [
+  [
+   11,
+   101,
+   254,
+   178,
+   "suatch",
+   0.97
+  ],
+  [
+   434,
+   284,
+   482,
+   308,
+   "USH",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

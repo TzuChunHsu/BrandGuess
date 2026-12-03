@@ -1,0 +1,30 @@
+{
+ "key": "laquinta-us-v1",
+ "id": "laquinta",
+ "rg": "us",
+ "title": "US-315",
+ "w": 1600,
+ "h": 1067,
+ "artist": "wyndhamhotels.com",
+ "license": "授權使用",
+ "desc": "https://www.wyndhamhotels.com/laquinta/tampa-florida/la-quinta-inn-tampa-airport-stadium-westshore/overview",
+ "boxes": [
+  [
+   93,
+   256,
+   511,
+   448,
+   "LAQUINTA",
+   1.0
+  ],
+  [
+   280,
+   390,
+   368,
+   446,
+   "INN",
+   0.64
+  ]
+ ],
+ "src": "file"
+}

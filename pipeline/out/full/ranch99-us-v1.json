@@ -1,0 +1,38 @@
+{
+ "key": "ranch99-us-v1",
+ "id": "ranch99",
+ "rg": "us",
+ "title": "US-123",
+ "w": 700,
+ "h": 525,
+ "artist": "guruin.com",
+ "license": "授權使用",
+ "desc": "https://www.guruin.com/merchants/8290",
+ "boxes": [
+  [
+   330,
+   100,
+   382,
+   162,
+   "09",
+   0.28
+  ],
+  [
+   130,
+   188,
+   576,
+   260,
+   "RANCH MARKET",
+   0.99
+  ],
+  [
+   393,
+   140,
+   488,
+   202,
+   "Fresh",
+   0.39
+  ]
+ ],
+ "src": "file"
+}

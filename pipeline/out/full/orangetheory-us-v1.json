@@ -1,0 +1,30 @@
+{
+ "key": "orangetheory-us-v1",
+ "id": "orangetheory",
+ "rg": "us",
+ "title": "US-273",
+ "w": 1000,
+ "h": 750,
+ "artist": "orangetheory-fitness-113.wheree.com",
+ "license": "授權使用",
+ "desc": "https://orangetheory-fitness-113.wheree.com/",
+ "boxes": [
+  [
+   438,
+   132,
+   615,
+   296,
+   "%",
+   0.54
+  ],
+  [
+   176,
+   295,
+   895,
+   520,
+   "Xargethecry",
+   0.65
+  ]
+ ],
+ "src": "file"
+}

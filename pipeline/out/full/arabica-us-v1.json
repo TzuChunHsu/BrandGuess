@@ -1,0 +1,22 @@
+{
+ "key": "arabica-us-v1",
+ "id": "arabica",
+ "rg": "us",
+ "title": "US-147",
+ "w": 1600,
+ "h": 1200,
+ "artist": "cestee.sk",
+ "license": "授權使用",
+ "desc": "https://www.cestee.sk/blog/nase-oblubene-kaviarne-v-new-yorku",
+ "boxes": [
+  [
+   443,
+   10,
+   483,
+   73,
+   "U",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

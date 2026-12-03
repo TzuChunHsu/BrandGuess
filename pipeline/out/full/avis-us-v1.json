@@ -1,0 +1,46 @@
+{
+ "key": "avis-us-v1",
+ "id": "avis",
+ "rg": "us",
+ "title": "US-183",
+ "w": 1500,
+ "h": 2000,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/kansas/kansas-city/avis-rent-a-car/1044226/",
+ "boxes": [
+  [
+   592,
+   607,
+   907,
+   748,
+   "AVIS",
+   0.96
+  ],
+  [
+   729,
+   882,
+   773,
+   904,
+   "8345",
+   0.84
+  ],
+  [
+   732,
+   932,
+   770,
+   954,
+   "AvIS",
+   0.38
+  ],
+  [
+   889,
+   939,
+   929,
+   960,
+   "AvIS",
+   0.56
+  ]
+ ],
+ "src": "file"
+}

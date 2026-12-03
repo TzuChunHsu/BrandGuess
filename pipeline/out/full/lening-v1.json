@@ -1,0 +1,22 @@
+{
+ "key": "lening-v1",
+ "id": "lening",
+ "rg": "tw",
+ "title": "TW-318",
+ "w": 800,
+ "h": 533,
+ "artist": "lemonadellen.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://lemonadellen.pixnet.net/blog/posts/877835446925913482",
+ "boxes": [
+  [
+   716,
+   232,
+   784,
+   240,
+   "1",
+   0.32
+  ]
+ ],
+ "src": "file"
+}

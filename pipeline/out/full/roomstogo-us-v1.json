@@ -1,0 +1,22 @@
+{
+ "key": "roomstogo-us-v1",
+ "id": "roomstogo",
+ "rg": "us",
+ "title": "US-279",
+ "w": 960,
+ "h": 647,
+ "artist": "roomstogo.com",
+ "license": "授權使用",
+ "desc": "https://www.roomstogo.com/stores/florida/tampa-dale-mabry-patio-furniture-store-217",
+ "boxes": [
+  [
+   80,
+   378,
+   824,
+   476,
+   "LROOMS TO GO",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "blackrock-us-v1",
+ "id": "blackrock",
+ "rg": "us",
+ "title": "US-339",
+ "w": 800,
+ "h": 600,
+ "artist": "joe.coffee",
+ "license": "授權使用",
+ "desc": "https://joe.coffee/locations/az/scottsdale/black-rock-coffee-bar-scottsdale-3beb88dd-b49a-40fb-86c9-62e155372267/",
+ "boxes": [
+  [
+   299,
+   34,
+   499,
+   125,
+   "ROCK",
+   0.96
+  ],
+  [
+   76,
+   76,
+   257,
+   155,
+   "BLACK;",
+   0.61
+  ],
+  [
+   417,
+   96,
+   489,
+   135,
+   "BAR",
+   1.0
+  ],
+  [
+   303,
+   104,
+   420,
+   151,
+   "COFFEE",
+   0.99
+  ],
+  [
+   358,
+   299,
+   412,
+   328,
+   "OPEN_",
+   0.95
+  ]
+ ],
+ "src": "file"
+}

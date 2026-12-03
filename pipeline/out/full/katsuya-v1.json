@@ -1,0 +1,46 @@
+{
+ "key": "katsuya-v1",
+ "id": "katsuya",
+ "rg": "tw",
+ "title": "TW-236",
+ "w": 850,
+ "h": 637,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/265665",
+ "boxes": [
+  [
+   351,
+   193,
+   555,
+   229,
+   "KATSUYA吉豚屋",
+   0.96
+  ],
+  [
+   712,
+   368,
+   773,
+   395,
+   "外帶主餐",
+   0.33
+  ],
+  [
+   14,
+   410,
+   58,
+   436,
+   "263",
+   0.59
+  ],
+  [
+   720,
+   390,
+   784,
+   444,
+   "85",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

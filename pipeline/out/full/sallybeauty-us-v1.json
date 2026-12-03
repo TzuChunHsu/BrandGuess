@@ -1,0 +1,46 @@
+{
+ "key": "sallybeauty-us-v1",
+ "id": "sallybeauty",
+ "rg": "us",
+ "title": "US-297",
+ "w": 1600,
+ "h": 900,
+ "artist": "dallasnews.com",
+ "license": "授權使用",
+ "desc": "https://www.dallasnews.com/business/retail/2019/10/18/sally-beauty-stores-in-dallas-fort-worth-among-the-first-to-get-a-makeover/",
+ "boxes": [
+  [
+   58,
+   90,
+   1110,
+   350,
+   "ALL",
+   0.2
+  ],
+  [
+   1070,
+   220,
+   1586,
+   343,
+   "BEAUT",
+   1.0
+  ],
+  [
+   750,
+   740,
+   833,
+   783,
+   "3420",
+   1.0
+  ],
+  [
+   691,
+   831,
+   881,
+   895,
+   "BEAUTY",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

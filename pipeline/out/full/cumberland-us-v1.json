@@ -1,0 +1,46 @@
+{
+ "key": "cumberland-us-v1",
+ "id": "cumberland",
+ "rg": "us",
+ "title": "US-327",
+ "w": 1600,
+ "h": 900,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/massachusetts/framingham/cumberland-farms/722454/",
+ "boxes": [
+  [
+   398,
+   738,
+   435,
+   761,
+   "1042",
+   0.94
+  ],
+  [
+   1391,
+   761,
+   1458,
+   821,
+   "9 '",
+   0.76
+  ],
+  [
+   371,
+   811,
+   418,
+   841,
+   "'962",
+   0.85
+  ],
+  [
+   371,
+   841,
+   411,
+   868,
+   "799",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "zhengzhong-v1",
+ "id": "zhengzhong",
+ "rg": "tw",
+ "title": "TW-230",
+ "w": 650,
+ "h": 450,
+ "artist": "4travel.jp",
+ "license": "授權使用",
+ "desc": "https://4travel.jp/os_shisetsu/10481690",
+ "boxes": [
+  [
+   205,
+   319,
+   223,
+   343,
+   "飯",
+   0.95
+  ]
+ ],
+ "src": "file"
+}

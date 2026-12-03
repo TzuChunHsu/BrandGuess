@@ -1,0 +1,22 @@
+{
+ "key": "chaliu-v1",
+ "id": "chaliu",
+ "rg": "tw",
+ "title": "TW-324",
+ "w": 1600,
+ "h": 1060,
+ "artist": "mrmantter.com",
+ "license": "授權使用",
+ "desc": "https://www.mrmantter.com/surroundings/chaliuyakiniku",
+ "boxes": [
+  [
+   1485,
+   784,
+   1561,
+   839,
+   "]",
+   0.51
+  ]
+ ],
+ "src": "file"
+}

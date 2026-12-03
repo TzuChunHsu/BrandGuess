@@ -1,0 +1,46 @@
+{
+ "key": "bjsrestaurant-us-v1",
+ "id": "bjsrestaurant",
+ "rg": "us",
+ "title": "US-249",
+ "w": 1280,
+ "h": 768,
+ "artist": "bjsrestaurants.com",
+ "license": "授權使用",
+ "desc": "https://www.bjsrestaurants.com/locations/fl/i-drive-orlando",
+ "boxes": [
+  [
+   596,
+   126,
+   716,
+   249,
+   "Bls",
+   0.57
+  ],
+  [
+   8,
+   361,
+   268,
+   401,
+   "RBSTAURAN",
+   0.87
+  ],
+  [
+   1024,
+   360,
+   1274,
+   400,
+   "REwhOUSE",
+   0.41
+  ],
+  [
+   40,
+   538,
+   229,
+   581,
+   "Bs TakEOUt",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

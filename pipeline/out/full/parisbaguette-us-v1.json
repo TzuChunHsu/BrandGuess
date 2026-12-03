@@ -1,0 +1,38 @@
+{
+ "key": "parisbaguette-us-v1",
+ "id": "parisbaguette",
+ "rg": "us",
+ "title": "US-153",
+ "w": 700,
+ "h": 466,
+ "artist": "wikitree.co.kr",
+ "license": "授權使用",
+ "desc": "https://www.wikitree.co.kr/articles/542317",
+ "boxes": [
+  [
+   242,
+   263,
+   506,
+   294,
+   "PARISBA GUETTE",
+   0.66
+  ],
+  [
+   13,
+   339,
+   41,
+   359,
+   "Mel",
+   0.29
+  ],
+  [
+   34,
+   372,
+   114,
+   398,
+   "[honbr",
+   0.24
+  ]
+ ],
+ "src": "file"
+}

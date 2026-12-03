@@ -1,0 +1,30 @@
+{
+ "key": "savealot-us-v1",
+ "id": "savealot",
+ "rg": "us",
+ "title": "US-219",
+ "w": 770,
+ "h": 400,
+ "artist": "supermarketnews.com",
+ "license": "授權使用",
+ "desc": "https://www.supermarketnews.com/finance/save-a-lot-sells-32-stores-as-part-of-wholesale-business-shift",
+ "boxes": [
+  [
+   352,
+   40,
+   473,
+   103,
+   "save",
+   0.96
+  ],
+  [
+   348,
+   70,
+   480,
+   150,
+   "aiot",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

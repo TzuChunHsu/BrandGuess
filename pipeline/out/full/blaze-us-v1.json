@@ -1,0 +1,38 @@
+{
+ "key": "blaze-us-v1",
+ "id": "blaze",
+ "rg": "us",
+ "title": "US-237",
+ "w": 1500,
+ "h": 900,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g45963-d12071677-Reviews-Blaze_Pizza-Las_Vegas_Nevada.html",
+ "boxes": [
+  [
+   1075,
+   287,
+   1381,
+   362,
+   "FAsT_",
+   0.35
+  ],
+  [
+   1081,
+   353,
+   1440,
+   428,
+   "FiRE'D",
+   0.41
+  ],
+  [
+   756,
+   743,
+   881,
+   831,
+   "110",
+   0.52
+  ]
+ ],
+ "src": "file"
+}

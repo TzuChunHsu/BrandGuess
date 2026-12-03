@@ -1,0 +1,22 @@
+{
+ "key": "dsw-us-v1",
+ "id": "dsw",
+ "rg": "us",
+ "title": "US-171",
+ "w": 1600,
+ "h": 1600,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/florida/port-st.-lucie/dsw/40935/",
+ "boxes": [
+  [
+   830,
+   448,
+   1345,
+   743,
+   "DSW",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

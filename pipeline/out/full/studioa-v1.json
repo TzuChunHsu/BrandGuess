@@ -1,0 +1,30 @@
+{
+ "key": "studioa-v1",
+ "id": "studioa",
+ "rg": "tw",
+ "title": "TW-258",
+ "w": 800,
+ "h": 1067,
+ "artist": "ec.ltn.com.tw",
+ "license": "授權使用",
+ "desc": "https://ec.ltn.com.tw/article/breakingnews/2778341",
+ "boxes": [
+  [
+   73,
+   230,
+   621,
+   407,
+   "sTuDlo A",
+   0.57
+  ],
+  [
+   297,
+   533,
+   527,
+   599,
+   "sTuDloA",
+   0.67
+  ]
+ ],
+ "src": "file"
+}

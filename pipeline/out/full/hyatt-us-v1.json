@@ -1,0 +1,22 @@
+{
+ "key": "hyatt-us-v1",
+ "id": "hyatt",
+ "rg": "us",
+ "title": "US-189",
+ "w": 1500,
+ "h": 844,
+ "artist": "hcareers.com",
+ "license": "授權使用",
+ "desc": "https://www.hcareers.com/hyatt-magnificent-mile",
+ "boxes": [
+  [
+   542,
+   481,
+   953,
+   603,
+   "HYATT",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

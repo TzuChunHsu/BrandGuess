@@ -1,0 +1,22 @@
+{
+ "key": "bowlero-us-v1",
+ "id": "bowlero",
+ "rg": "us",
+ "title": "US-267",
+ "w": 1400,
+ "h": 1400,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Attraction_Review-g46895-d13967674-Reviews-Bowlero-Wallington_New_Jersey.html",
+ "boxes": [
+  [
+   381,
+   346,
+   993,
+   642,
+   "Bouldw",
+   0.3
+  ]
+ ],
+ "src": "file"
+}

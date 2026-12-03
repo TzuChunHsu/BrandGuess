@@ -1,0 +1,38 @@
+{
+ "key": "timberland-us-v1",
+ "id": "timberland",
+ "rg": "us",
+ "title": "US-213",
+ "w": 630,
+ "h": 472,
+ "artist": "timeout.com",
+ "license": "授權使用",
+ "desc": "https://www.timeout.com/newyork/shopping/timberland-1",
+ "boxes": [
+  [
+   389,
+   201,
+   433,
+   247,
+   "414",
+   0.99
+  ],
+  [
+   51,
+   421,
+   69,
+   447,
+   "M",
+   0.7
+  ],
+  [
+   260,
+   118,
+   446,
+   264,
+   "Imbetnd ",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

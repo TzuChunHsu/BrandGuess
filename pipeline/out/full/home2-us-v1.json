@@ -1,0 +1,46 @@
+{
+ "key": "home2-us-v1",
+ "id": "home2",
+ "rg": "us",
+ "title": "US-357",
+ "w": 800,
+ "h": 600,
+ "artist": "airportparkingreservations.com",
+ "license": "授權使用",
+ "desc": "https://airportparkingreservations.com/lot-home2-suites-by-hilton-ridley-park-philadelphia-airport-south-phl",
+ "boxes": [
+  [
+   457,
+   207,
+   517,
+   291,
+   "21",
+   0.54
+  ],
+  [
+   349,
+   319,
+   375,
+   339,
+   "B Y",
+   0.66
+  ],
+  [
+   249,
+   213,
+   481,
+   377,
+   "HOME",
+   0.99
+  ],
+  [
+   269,
+   322,
+   352,
+   368,
+   "{uites",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

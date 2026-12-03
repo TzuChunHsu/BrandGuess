@@ -1,0 +1,86 @@
+{
+ "key": "tacojohns-us-v1",
+ "id": "tacojohns",
+ "rg": "us",
+ "title": "US-333",
+ "w": 840,
+ "h": 560,
+ "artist": "jamestownsun.com",
+ "license": "授權使用",
+ "desc": "https://www.jamestownsun.com/business/taco-johns-named-best-drive-thru",
+ "boxes": [
+  [
+   330,
+   150,
+   699,
+   239,
+   "tacojohns",
+   0.98
+  ],
+  [
+   363,
+   245,
+   449,
+   261,
+   "'`",
+   0.7
+  ],
+  [
+   463,
+   245,
+   507,
+   261,
+   "ettet",
+   0.48
+  ],
+  [
+   590,
+   251,
+   647,
+   279,
+   "OPPEN",
+   0.5
+  ],
+  [
+   590,
+   274,
+   647,
+   300,
+   "BREAK",
+   0.56
+  ],
+  [
+   683,
+   289,
+   751,
+   305,
+   "OPEN Late",
+   0.78
+  ],
+  [
+   786,
+   276,
+   836,
+   302,
+   "QUESO",
+   0.93
+  ],
+  [
+   592,
+   292,
+   646,
+   316,
+   "[AST",
+   0.3
+  ],
+  [
+   477,
+   297,
+   541,
+   335,
+   "GRHE",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

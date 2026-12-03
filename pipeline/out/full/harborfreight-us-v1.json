@@ -1,0 +1,46 @@
+{
+ "key": "harborfreight-us-v1",
+ "id": "harborfreight",
+ "rg": "us",
+ "title": "US-159",
+ "w": 1600,
+ "h": 900,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/california/rancho-cordova/harbor-freight-tools/6847357/",
+ "boxes": [
+  [
+   -19,
+   -98,
+   1196,
+   529,
+   "HA",
+   0.39
+  ],
+  [
+   245,
+   350,
+   906,
+   581,
+   "QUALITY",
+   0.97
+  ],
+  [
+   870,
+   461,
+   1176,
+   618,
+   "Tools",
+   0.81
+  ],
+  [
+   1353,
+   551,
+   1516,
+   644,
+   "Pricss",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

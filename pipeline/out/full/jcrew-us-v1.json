@@ -1,0 +1,38 @@
+{
+ "key": "jcrew-us-v1",
+ "id": "jcrew",
+ "rg": "us",
+ "title": "US-165",
+ "w": 640,
+ "h": 960,
+ "artist": "pinterest.com",
+ "license": "授權使用",
+ "desc": "https://www.pinterest.com/pin/jcrew-mens-store-in-nyc--11751649000224396/",
+ "boxes": [
+  [
+   108,
+   164,
+   272,
+   242,
+   "JBeu",
+   0.18
+  ],
+  [
+   151,
+   213,
+   265,
+   252,
+   "MENS SHOP",
+   1.0
+  ],
+  [
+   465,
+   943,
+   639,
+   959,
+   "theglossiernerd tumbl",
+   0.89
+  ]
+ ],
+ "src": "file"
+}

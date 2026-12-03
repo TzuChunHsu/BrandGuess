@@ -1,0 +1,22 @@
+{
+ "key": "fendi-v1",
+ "id": "fendi",
+ "rg": "tw",
+ "title": "TW-278",
+ "w": 1600,
+ "h": 1068,
+ "artist": "esquire.tw",
+ "license": "授權使用",
+ "desc": "https://www.esquire.tw/tab/524/id/39317",
+ "boxes": [
+  [
+   485,
+   588,
+   635,
+   648,
+   "HEND;",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "hotworx-us-v1",
+ "id": "hotworx",
+ "rg": "us",
+ "title": "US-345",
+ "w": 768,
+ "h": 432,
+ "artist": "bizbuysell.com",
+ "license": "授權使用",
+ "desc": "https://www.bizbuysell.com/Business-Opportunity/hotworx-24-hour-infrared-fitness-studio/2205426/",
+ "boxes": [
+  [
+   33,
+   19,
+   784,
+   338,
+   "HOTWORX",
+   0.6
+  ]
+ ],
+ "src": "file"
+}

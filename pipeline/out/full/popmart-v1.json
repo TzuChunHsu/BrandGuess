@@ -1,0 +1,62 @@
+{
+ "key": "popmart-v1",
+ "id": "popmart",
+ "rg": "tw",
+ "title": "TW-205",
+ "w": 978,
+ "h": 977,
+ "artist": "cosmopolitan.com",
+ "license": "授權使用",
+ "desc": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g46248758/pop-mart/",
+ "boxes": [
+  [
+   589,
+   461,
+   612,
+   481,
+   "剛",
+   0.27
+  ],
+  [
+   89,
+   666,
+   149,
+   686,
+   "SAULLPAHDA",
+   0.24
+  ],
+  [
+   259,
+   642,
+   568,
+   700,
+   "POP MART",
+   0.68
+  ],
+  [
+   102,
+   689,
+   133,
+   703,
+   "DHn",
+   0.48
+  ],
+  [
+   76,
+   748,
+   119,
+   763,
+   "IOLLT",
+   0.39
+  ],
+  [
+   743,
+   683,
+   806,
+   709,
+   "SHFF RE",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

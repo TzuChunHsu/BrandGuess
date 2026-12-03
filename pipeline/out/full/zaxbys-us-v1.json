@@ -1,0 +1,30 @@
+{
+ "key": "zaxbys-us-v1",
+ "id": "zaxbys",
+ "rg": "us",
+ "title": "US-135",
+ "w": 1600,
+ "h": 900,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/821-Knox-Abbott-Dr-Cayce-SC/38071108/",
+ "boxes": [
+  [
+   360,
+   343,
+   671,
+   451,
+   "ZAXBYS",
+   0.99
+  ],
+  [
+   378,
+   448,
+   645,
+   481,
+   "FAMOUS FINCERZ $ SAUCES",
+   0.75
+  ]
+ ],
+ "src": "file"
+}

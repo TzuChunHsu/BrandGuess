@@ -1,0 +1,22 @@
+{
+ "key": "hilton-us-v1",
+ "id": "hilton",
+ "rg": "us",
+ "title": "US-099",
+ "w": 768,
+ "h": 500,
+ "artist": "timesharetimeshare.com",
+ "license": "授權使用",
+ "desc": "https://www.timesharetimeshare.com/hilton/the-residences-nyc",
+ "boxes": [
+  [
+   160,
+   336,
+   230,
+   379,
+   "Bilton|",
+   0.44
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "gshock-us-v1",
+ "id": "gshock",
+ "rg": "us",
+ "title": "US-105",
+ "w": 677,
+ "h": 800,
+ "artist": "fashionsnap.com",
+ "license": "授權使用",
+ "desc": "https://www.fashionsnap.com/article/2012-12-03/g-shock-soho/",
+ "boxes": [
+  [
+   424,
+   402,
+   454,
+   560,
+   "8",
+   0.61
+  ]
+ ],
+ "src": "file"
+}

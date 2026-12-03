@@ -1,0 +1,22 @@
+{
+ "key": "coach-v1",
+ "id": "coach",
+ "rg": "tw",
+ "title": "TW-217",
+ "w": 800,
+ "h": 600,
+ "artist": "freshweekly.tw",
+ "license": "授權使用",
+ "desc": "https://freshweekly.tw/?id=hm356yigl209&pn=vw",
+ "boxes": [
+  [
+   191,
+   93,
+   553,
+   155,
+   "0o/ 0II",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "arabica-v1",
+ "id": "arabica",
+ "rg": "tw",
+ "title": "TW-243",
+ "w": 800,
+ "h": 600,
+ "artist": "teavanilla.com",
+ "license": "授權使用",
+ "desc": "https://teavanilla.com/70876.html",
+ "boxes": [
+  [
+   112,
+   338,
+   200,
+   412,
+   "%",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "weike-v1",
+ "id": "weike",
+ "rg": "tw",
+ "title": "TW-311",
+ "w": 1024,
+ "h": 759,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82/173485/",
+ "boxes": [
+  [
+   433,
+   65,
+   844,
+   228,
+   "濰克旱午餐",
+   0.56
+  ],
+  [
+   199,
+   184,
+   379,
+   286,
+   "brungh",
+   0.74
+  ],
+  [
+   52,
+   237,
+   173,
+   309,
+   "Wake",
+   0.67
+  ]
+ ],
+ "src": "file"
+}

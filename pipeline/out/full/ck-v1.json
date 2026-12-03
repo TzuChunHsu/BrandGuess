@@ -1,0 +1,54 @@
+{
+ "key": "ck-v1",
+ "id": "ck",
+ "rg": "tw",
+ "title": "TW-211",
+ "w": 1500,
+ "h": 1001,
+ "artist": "rtaiwanr.com",
+ "license": "授權使用",
+ "desc": "https://www.rtaiwanr.com/taoyuan/taoyuan/gloria-outlets",
+ "boxes": [
+  [
+   573,
+   160,
+   945,
+   259,
+   "Cclvi Klein",
+   0.64
+  ],
+  [
+   779,
+   410,
+   823,
+   435,
+   "Lolv",
+   0.23
+  ],
+  [
+   379,
+   495,
+   420,
+   520,
+   "el",
+   0.64
+  ],
+  [
+   828,
+   487,
+   934,
+   525,
+   "IvinKlein",
+   0.77
+  ],
+  [
+   1045,
+   901,
+   1457,
+   960,
+   "roundTAlWANround",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

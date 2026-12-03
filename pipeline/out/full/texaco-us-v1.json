@@ -1,0 +1,22 @@
+{
+ "key": "texaco-us-v1",
+ "id": "texaco",
+ "rg": "us",
+ "title": "US-177",
+ "w": 1418,
+ "h": 756,
+ "artist": "roadarch.com",
+ "license": "授權使用",
+ "desc": "https://www.roadarch.com/gas/mt2.html",
+ "boxes": [
+  [
+   1277,
+   29,
+   1419,
+   140,
+   "TTEXAcO)",
+   0.27
+  ]
+ ],
+ "src": "file"
+}

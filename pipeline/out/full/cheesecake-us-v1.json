@@ -1,0 +1,30 @@
+{
+ "key": "cheesecake-us-v1",
+ "id": "cheesecake",
+ "rg": "us",
+ "title": "US-087",
+ "w": 1200,
+ "h": 600,
+ "artist": "businessinsider.com",
+ "license": "授權使用",
+ "desc": "https://www.businessinsider.com/cheesecake-factory-photos-show-it-doesnt-live-up-to-the-hype-2021-10",
+ "boxes": [
+  [
+   351,
+   120,
+   566,
+   203,
+   "'RESTAURANE ",
+   0.36
+  ],
+  [
+   550,
+   171,
+   679,
+   228,
+   "ABAKERL ",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

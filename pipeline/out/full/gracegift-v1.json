@@ -1,0 +1,22 @@
+{
+ "key": "gracegift-v1",
+ "id": "gracegift",
+ "rg": "tw",
+ "title": "TW-352",
+ "w": 1000,
+ "h": 667,
+ "artist": "girlstalk.cc",
+ "license": "授權使用",
+ "desc": "https://www.girlstalk.cc/article/74357",
+ "boxes": [
+  [
+   131,
+   44,
+   361,
+   98,
+   "GRACEGIFT",
+   0.77
+  ]
+ ],
+ "src": "file"
+}

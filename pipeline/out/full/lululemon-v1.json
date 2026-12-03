@@ -1,0 +1,30 @@
+{
+ "key": "lululemon-v1",
+ "id": "lululemon",
+ "rg": "tw",
+ "title": "TW-224",
+ "w": 1279,
+ "h": 853,
+ "artist": "500times.udn.com",
+ "license": "授權使用",
+ "desc": "https://500times.udn.com/wtimes/story/12671/6764895",
+ "boxes": [
+  [
+   610,
+   287,
+   679,
+   370,
+   "几",
+   0.3
+  ],
+  [
+   221,
+   264,
+   364,
+   327,
+   "uulemon",
+   0.52
+  ]
+ ],
+ "src": "file"
+}

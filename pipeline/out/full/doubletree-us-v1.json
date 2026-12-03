@@ -1,0 +1,22 @@
+{
+ "key": "doubletree-us-v1",
+ "id": "doubletree",
+ "rg": "us",
+ "title": "US-321",
+ "w": 640,
+ "h": 427,
+ "artist": "weddingwire.com",
+ "license": "授權使用",
+ "desc": "https://www.weddingwire.com/biz/doubletree-by-hilton-whittier-whittier/c0f402c7d1a7f7a5.html",
+ "boxes": [
+  [
+   24,
+   67,
+   635,
+   151,
+   "DOUBLETREE Hczen",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

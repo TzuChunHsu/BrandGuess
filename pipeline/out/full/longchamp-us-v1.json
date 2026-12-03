@@ -1,0 +1,30 @@
+{
+ "key": "longchamp-us-v1",
+ "id": "longchamp",
+ "rg": "us",
+ "title": "US-201",
+ "w": 1600,
+ "h": 2372,
+ "artist": "wallpaper.com",
+ "license": "授權使用",
+ "desc": "https://www.wallpaper.com/fashion-beauty/thomas-heatherwick-longchamp-nyc",
+ "boxes": [
+  [
+   143,
+   1386,
+   718,
+   1506,
+   "LO NG C HAMP",
+   0.55
+  ],
+  [
+   1228,
+   990,
+   1331,
+   1416,
+   "1",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "columbia-us-v1",
+ "id": "columbia",
+ "rg": "us",
+ "title": "US-195",
+ "w": 1106,
+ "h": 800,
+ "artist": "hoodline.com",
+ "license": "授權使用",
+ "desc": "https://hoodline.com/2024/02/columbia-sportswear-to-cut-workforce-at-oregon-hq-amid-economic-strain/",
+ "boxes": [
+  [
+   421,
+   319,
+   725,
+   419,
+   "Columbia",
+   1.0
+  ],
+  [
+   423,
+   381,
+   720,
+   447,
+   "Sportsucarconnn",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

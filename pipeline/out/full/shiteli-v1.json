@@ -1,0 +1,22 @@
+{
+ "key": "shiteli-v1",
+ "id": "shiteli",
+ "rg": "tw",
+ "title": "TW-337",
+ "w": 1280,
+ "h": 720,
+ "artist": "vogue.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.vogue.com.tw/lifestyle/article/%E8%A9%A9%E7%89%B9%E8%8E%89-%E5%BD%A2%E8%B1%A1%E5%BA%97",
+ "boxes": [
+  [
+   758,
+   364,
+   862,
+   385,
+   "BAKIMG MOw",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

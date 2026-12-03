@@ -1,0 +1,30 @@
+{
+ "key": "aptg-v1",
+ "id": "aptg",
+ "rg": "tw",
+ "title": "TW-375",
+ "w": 960,
+ "h": 720,
+ "artist": "k-tai.watch.impress.co.jp",
+ "license": "授權使用",
+ "desc": "https://k-tai.watch.impress.co.jp/docs/column/minna/1556216.html",
+ "boxes": [
+  [
+   649,
+   271,
+   741,
+   363,
+   "C",
+   0.8
+  ],
+  [
+   315,
+   58,
+   410,
+   140,
+   "亞太電信",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

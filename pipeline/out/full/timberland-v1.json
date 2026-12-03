@@ -1,0 +1,30 @@
+{
+ "key": "timberland-v1",
+ "id": "timberland",
+ "rg": "tw",
+ "title": "TW-286",
+ "w": 1500,
+ "h": 1001,
+ "artist": "rtaiwanr.com",
+ "license": "授權使用",
+ "desc": "https://www.rtaiwanr.com/taoyuan/taoyuan/gloria-outlets",
+ "boxes": [
+  [
+   1045,
+   898,
+   1460,
+   960,
+   "roundTAlWANround",
+   0.94
+  ],
+  [
+   317,
+   -27,
+   892,
+   342,
+   "mbuland",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

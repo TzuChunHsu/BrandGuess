@@ -1,0 +1,30 @@
+{
+ "key": "tropical-us-v1",
+ "id": "tropical",
+ "rg": "us",
+ "title": "US-261",
+ "w": 550,
+ "h": 420,
+ "artist": "tripadvisor.fr",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.fr/Restaurant_Review-g54354-d15865467-Reviews-Tropical_Smoothie_Cafe-Mount_Pleasant_South_Carolina.html",
+ "boxes": [
+  [
+   331,
+   401,
+   361,
+   417,
+   "1165",
+   0.99
+  ],
+  [
+   190,
+   22,
+   409,
+   179,
+   "toraan",
+   0.39
+  ]
+ ],
+ "src": "file"
+}

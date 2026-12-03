@@ -1,0 +1,46 @@
+{
+ "key": "pinkberry-us-v1",
+ "id": "pinkberry",
+ "rg": "us",
+ "title": "US-255",
+ "w": 1600,
+ "h": 1200,
+ "artist": "sacramentogateway.com",
+ "license": "授權使用",
+ "desc": "https://sacramentogateway.com/directory/pinkberry",
+ "boxes": [
+  [
+   183,
+   0,
+   343,
+   40,
+   "=",
+   0.22
+  ],
+  [
+   596,
+   0,
+   706,
+   43,
+   "=",
+   0.28
+  ],
+  [
+   428,
+   253,
+   1216,
+   541,
+   "Ipiakbarry",
+   0.24
+  ],
+  [
+   1346,
+   540,
+   1523,
+   670,
+   "3541",
+   0.48
+  ]
+ ],
+ "src": "file"
+}

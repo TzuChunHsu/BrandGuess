@@ -1,0 +1,22 @@
+{
+ "key": "conoco-us-v1",
+ "id": "conoco",
+ "rg": "us",
+ "title": "US-309",
+ "w": 1500,
+ "h": 1000,
+ "artist": "kickapootribeofoklahoma.com",
+ "license": "授權使用",
+ "desc": "https://www.kickapootribeofoklahoma.com/c-store",
+ "boxes": [
+  [
+   301,
+   354,
+   1198,
+   631,
+   "conoco",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

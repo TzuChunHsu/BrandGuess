@@ -1,0 +1,38 @@
+{
+ "key": "fila-us-v1",
+ "id": "fila",
+ "rg": "us",
+ "title": "US-207",
+ "w": 450,
+ "h": 450,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Attraction_Review-g53038-d2296320-Reviews-Philadelphia_Premium_Outlets-Limerick_Pennsylvania.html",
+ "boxes": [
+  [
+   0,
+   226,
+   36,
+   258,
+   "LE",
+   0.97
+  ],
+  [
+   0,
+   273,
+   19,
+   295,
+   "W",
+   0.99
+  ],
+  [
+   0,
+   289,
+   27,
+   307,
+   "ALs",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

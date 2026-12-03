@@ -1,0 +1,30 @@
+{
+ "key": "aw-us-v1",
+ "id": "aw",
+ "rg": "us",
+ "title": "US-141",
+ "w": 1200,
+ "h": 900,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g59895-d917471-Reviews-A_W_Restaurant-Franksville_Wisconsin.html",
+ "boxes": [
+  [
+   1167,
+   335,
+   1200,
+   377,
+   "A",
+   0.94
+  ],
+  [
+   642,
+   436,
+   748,
+   514,
+   "AW)",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

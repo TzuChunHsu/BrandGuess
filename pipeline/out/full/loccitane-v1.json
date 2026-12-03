@@ -1,0 +1,54 @@
+{
+ "key": "loccitane-v1",
+ "id": "loccitane",
+ "rg": "tw",
+ "title": "TW-265",
+ "w": 720,
+ "h": 405,
+ "artist": "gq.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.gq.com.tw/fashion/content-8821",
+ "boxes": [
+  [
+   326,
+   108,
+   364,
+   134,
+   "EH",
+   0.32
+  ],
+  [
+   660,
+   211,
+   720,
+   237,
+   "lA[Z{CH",
+   0.17
+  ],
+  [
+   151,
+   277,
+   247,
+   297,
+   "Natural Beauty",
+   0.61
+  ],
+  [
+   257,
+   33,
+   551,
+   148,
+   "LOCCITAI",
+   0.56
+  ],
+  [
+   366,
+   110,
+   498,
+   153,
+   "PKO VLHCE",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

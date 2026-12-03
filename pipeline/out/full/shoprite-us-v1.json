@@ -1,0 +1,30 @@
+{
+ "key": "shoprite-us-v1",
+ "id": "shoprite",
+ "rg": "us",
+ "title": "US-225",
+ "w": 1040,
+ "h": 980,
+ "artist": "olss.com",
+ "license": "授權使用",
+ "desc": "https://www.olss.com/news-insights/firm-news-announcements/2025-01-22-olss-advises-glass-gardens-on-shoprite-real-estate-acquisition",
+ "boxes": [
+  [
+   180,
+   496,
+   470,
+   672,
+   "Sap",
+   0.8
+  ],
+  [
+   456,
+   437,
+   771,
+   620,
+   "Rie ",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

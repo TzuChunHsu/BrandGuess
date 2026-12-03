@@ -1,0 +1,22 @@
+{
+ "key": "fatburger-us-v1",
+ "id": "fatburger",
+ "rg": "us",
+ "title": "US-243",
+ "w": 780,
+ "h": 438,
+ "artist": "chowhound.com",
+ "license": "授權使用",
+ "desc": "https://www.chowhound.com/1944282/ice-cube-favorite-fast-food-chain-fatburger/",
+ "boxes": [
+  [
+   215,
+   293,
+   247,
+   309,
+   "1450 ",
+   0.53
+  ]
+ ],
+ "src": "file"
+}

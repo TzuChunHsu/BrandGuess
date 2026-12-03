@@ -1,0 +1,38 @@
+{
+ "key": "shieryun-v1",
+ "id": "shieryun",
+ "rg": "tw",
+ "title": "TW-292",
+ "w": 1168,
+ "h": 876,
+ "artist": "chickpt.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.chickpt.com.tw/job-zrn0gjLew5gE",
+ "boxes": [
+  [
+   1115,
+   278,
+   1168,
+   332,
+   "2",
+   1.0
+  ],
+  [
+   648,
+   313,
+   712,
+   346,
+   "十=靛",
+   0.23
+  ],
+  [
+   1035,
+   351,
+   1074,
+   472,
+   ":",
+   0.7
+  ]
+ ],
+ "src": "file"
+}
