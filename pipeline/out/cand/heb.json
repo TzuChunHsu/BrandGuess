@@ -1,275 +1,587 @@
 [
  {
-  "title": "File:HEBBellaireold.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/HEBBellaireold.jpg/960px-HEBBellaireold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 2304,
+  "title": "File:HEBuddyAustinTX.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/HEBuddyAustinTX.JPG/960px-HEBuddyAustinTX.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1704,
+  "h": 2272,
   "artist": "WhisperToMe",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HEBBellaireold.jpg",
-  "pre": 3,
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBuddyAustinTX.JPG",
+  "pre": 1,
   "ocr": [
    [
-    0.368,
-    0.412,
-    0.404,
-    0.447,
-    "WED",
-    0.51,
+    0.0,
+    0.26,
+    0.197,
+    0.294,
+    "as Buuk FESTIVAL",
+    0.22,
     0
    ],
    [
+    0.0,
+    0.286,
+    0.246,
     0.343,
-    0.298,
-    0.51,
-    0.44,
-    "heB",
-    0.62,
+    "NS CHAH",
+    0.66,
+    0
+   ],
+   [
+    0.424,
+    0.672,
+    0.644,
+    0.704,
+    "TEXAS TRADITION",
+    1.0,
+    0
+   ],
+   [
+    0.454,
+    0.703,
+    0.592,
+    0.742,
+    "HE-B",
+    0.43,
     1.0
+   ],
+   [
+    0.29,
+    0.744,
+    0.635,
+    0.839,
+    "HE-BUDDY)",
+    0.7,
+    0
    ]
   ],
-  "mh": 0.142,
-  "score": 27.200000000000003,
+  "mh": 0.039,
+  "score": 14.900000000000004,
   "i": 0
  },
  {
-  "title": "File:Atascocita Texas HEB.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Atascocita_Texas_HEB.jpg/960px-Atascocita_Texas_HEB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Cartodashgrapher",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Atascocita_Texas_HEB.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.443,
-    0.356,
-    0.644,
-    0.467,
-    "HEB",
-    0.94,
-    1.0
-   ],
-   [
-    0.472,
-    0.448,
-    0.603,
-    0.494,
-    "Fresh Foods",
-    0.74,
-    0
-   ]
-  ],
-  "mh": 0.111,
-  "score": 25.100000000000005,
-  "i": 1
- },
- {
-  "title": "File:HEB MacGregor Market.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HEB_MacGregor_Market.jpg/960px-HEB_MacGregor_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:HEB Meyerland (second floor).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HEB_Meyerland_%28second_floor%29.jpg/960px-HEB_Meyerland_%28second_floor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4096,
   "h": 3072,
   "artist": "WhisperToMe",
   "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HEB_MacGregor_Market.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEB_Meyerland_(second_floor).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.409,
-    0.39,
-    0.563,
-    0.505,
-    "HEiB",
-    0.33,
+    0.142,
+    0.394,
+    0.287,
+    0.543,
+    "HEBi",
+    0.2,
+    0
+   ],
+   [
+    0.554,
+    0.418,
+    0.689,
+    0.497,
+    "Wekome",
+    0.83,
     0
    ]
   ],
   "mh": 0.0,
   "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:CentralMarketHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/CentralMarketHouston.JPG/960px-CentralMarketHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:CentralMarketHouston.JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 2
  },
  {
-  "title": "File:Hurricane Ike HEB store Pt Arthur Refineries Flaring.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hurricane_Ike_HEB_store_Pt_Arthur_Refineries_Flaring.JPG/960px-Hurricane_Ike_HEB_store_Pt_Arthur_Refineries_Flaring.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "artist": "Junglecat",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Hurricane_Ike_HEB_store_Pt_Arthur_Refineries_Flaring.JPG",
-  "pre": 4,
+  "title": "File:Eastex Shopping Center.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Eastex_Shopping_Center.JPG/960px-Eastex_Shopping_Center.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1704,
+  "h": 2272,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Eastex_Shopping_Center.JPG",
+  "pre": 3,
   "ocr": [
    [
+    0.399,
+    0.143,
+    0.747,
+    0.186,
+    "Eastex Shopping Center",
+    1.0,
+    0
+   ],
+   [
+    0.397,
+    0.202,
+    0.508,
+    0.252,
+    "Ml:",
+    0.24,
+    0
+   ],
+   [
+    0.496,
+    0.19,
+    0.753,
+    0.256,
+    "ITIENDA",
+    0.46,
+    0
+   ],
+   [
+    0.396,
+    0.259,
+    0.501,
+    0.28,
+    "Carniceria",
+    1.0,
+    0
+   ],
+   [
+    0.521,
+    0.255,
     0.624,
-    0.606,
-    0.657,
-    0.628,
-    "C",
+    0.276,
+    "Panaderia",
+    1.0,
+    0
+   ],
+   [
+    0.646,
+    0.251,
+    0.749,
+    0.272,
+    "Tortilleria",
+    1.0,
+    0
+   ],
+   [
+    0.507,
+    0.284,
+    0.549,
+    0.303,
+    "ina",
+    1.0,
+    0
+   ],
+   [
+    0.569,
+    0.279,
+    0.678,
+    0.304,
+    "Abarrotes",
+    1.0,
+    0
+   ],
+   [
+    0.503,
+    0.342,
+    0.656,
+    0.373,
+    "@TLEMAX",
     0.39,
     0
    ],
    [
-    0.668,
-    0.606,
-    0.699,
-    0.631,
-    "Dis;",
+    0.508,
+    0.366,
+    0.638,
+    0.382,
+    "'Title LOANS",
+    0.22,
+    0
+   ],
+   [
+    0.447,
+    0.598,
+    0.494,
+    0.623,
+    "LE",
+    0.36,
+    0
+   ],
+   [
+    0.511,
+    0.594,
+    0.717,
+    0.623,
+    "SING INFO",
+    0.74,
+    0
+   ],
+   [
+    0.535,
+    0.614,
+    0.718,
+    0.634,
+    "266-6220",
+    1.0,
+    0
+   ],
+   [
+    0.935,
+    0.685,
+    1.0,
+    0.712,
+    "IILEM",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:HEBBuffaloMarketHoustonTX.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/HEBBuffaloMarketHoustonTX.JPG/960px-HEBBuffaloMarketHoustonTX.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe ( WhisperToMe ( talk ))",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBBuffaloMarketHoustonTX.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.862,
+    0.38,
+    0.96,
+    0.413,
+    "Pha macy",
+    0.78,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ },
+ {
+  "title": "File:Joe V's Smart Shop Houston.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Joe_V%27s_Smart_Shop_Houston.jpg/960px-Joe_V%27s_Smart_Shop_Houston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2586,
+  "h": 1536,
+  "artist": "Azt3r1x",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Joe_V%27s_Smart_Shop_Houston.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.356,
+    0.334,
+    0.442,
+    0.432,
+    "JoeVs",
+    0.92,
+    0
+   ],
+   [
+    0.399,
+    0.357,
+    0.586,
+    0.507,
+    "VKP",
+    0.32,
+    0
+   ],
+   [
+    0.261,
+    0.5,
+    0.417,
+    0.556,
+    "Meat . Produce =",
+    0.42,
+    0
+   ],
+   [
+    0.417,
+    0.465,
+    0.54,
+    0.537,
+    "Groceries",
+    1.0,
+    0
+   ],
+   [
+    0.225,
+    0.397,
+    0.415,
+    0.533,
+    "SM",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 5
+ },
+ {
+  "title": "File:Central Market Austin Westgate 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Central_Market_Austin_Westgate_2026.jpg/960px-Central_Market_Austin_Westgate_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3556,
+  "h": 2000,
+  "artist": "Larry D. Moore",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Central_Market_Austin_Westgate_2026.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:Central Market north Austin.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Central_Market_north_Austin.jpg/960px-Central_Market_north_Austin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1740,
+  "h": 1464,
+  "artist": "Mulder416 ( talk ) ( Uploads )",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Central_Market_north_Austin.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.349,
+    0.474,
+    0.494,
+    0.521,
+    "Entrance",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:FormerHEBpantryHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/FormerHEBpantryHouston.JPG/960px-FormerHEBpantryHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FormerHEBpantryHouston.JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:HEBBellaire.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/HEBBellaire.jpg/960px-HEBBellaire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4096,
+  "h": 2304,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBBellaire.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.509,
+    0.408,
+    0.604,
+    0.501,
+    "EE",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
+ },
+ {
+  "title": "File:HEBbuffalo2HoustonTX.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/HEBbuffalo2HoustonTX.JPG/960px-HEBbuffalo2HoustonTX.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe ( WhisperToMe ( talk ))",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBbuffalo2HoustonTX.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.42,
+    0.36,
+    0.507,
+    0.426,
+    "(ee\"",
     0.41,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 4,
-  "i": 3
+  "score": 3,
+  "i": 10
  },
  {
-  "title": "File:Persimmons for sale at HEB Central Market Southlake - Forsythe 0.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Persimmons_for_sale_at_HEB_Central_Market_Southlake_-_Forsythe_0.jpg/960px-Persimmons_for_sale_at_HEB_Central_Market_Southlake_-_Forsythe_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3468,
-  "h": 4624,
-  "artist": "Forssa01",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Persimmons_for_sale_at_HEB_Central_Market_Southlake_-_Forsythe_0.jpg",
-  "pre": 4,
+  "title": "File:HEBDunlavyHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/HEBDunlavyHouston.JPG/960px-HEBDunlavyHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBDunlavyHouston.JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:HEBMiTiendaNorthHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/HEBMiTiendaNorthHouston.JPG/960px-HEBMiTiendaNorthHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBMiTiendaNorthHouston.JPG",
+  "pre": 3,
   "ocr": [
    [
-    0.174,
-    0.453,
+    0.211,
+    0.341,
     0.457,
-    0.607,
-    "2199",
-    0.36,
+    0.437,
+    "M#TIBNDA",
+    0.74,
+    0
+   ],
+   [
+    0.485,
+    0.378,
+    0.551,
+    0.413,
+    "Tortileria",
+    0.21,
+    0
+   ],
+   [
+    0.739,
+    0.407,
+    0.79,
+    0.439,
+    "Abante",
+    0.29,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 4,
-  "i": 4
+  "score": 3,
+  "i": 12
  },
  {
-  "title": "File:Boerne HEB 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boerne_HEB_01.jpg/960px-Boerne_HEB_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Jonmallard",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Boerne_HEB_01.jpg",
-  "pre": 4,
+  "title": "File:HEBMontroseSign.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/HEBMontroseSign.jpg/960px-HEBMontroseSign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBMontroseSign.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.547,
-    0.333,
-    0.738,
-    0.444,
-    "plusl",
-    0.54,
+    0.0,
+    0.481,
+    0.15,
+    0.533,
+    "?elcomel",
+    0.49,
     0
    ],
    [
-    0.151,
-    0.539,
-    0.196,
-    0.561,
-    "UDD",
-    0.42,
-    0
-   ],
-   [
-    0.086,
-    0.556,
-    0.2,
-    0.6,
-    "you com",
-    0.51,
-    0
-   ],
-   [
-    0.096,
-    0.587,
-    0.199,
-    0.62,
-    "curbside",
+    0.207,
+    0.426,
+    0.893,
+    0.544,
+    "MONTROSE MARKET",
     0.99,
     0
    ],
    [
-    0.05,
-    0.622,
-    0.258,
-    0.667,
-    "Delivery now available:",
-    0.95,
+    0.939,
+    0.47,
+    1.0,
+    0.515,
+    "Uel",
+    0.52,
+    0
+   ],
+   [
+    0.529,
+    0.52,
+    0.596,
+    0.55,
+    "@BD",
+    0.85,
+    0
+   ],
+   [
+    0.243,
+    0.931,
+    0.299,
+    0.969,
+    "PICKS",
+    0.97,
+    0
+   ],
+   [
+    0.176,
+    0.935,
+    0.236,
+    0.98,
+    "PO",
+    0.2,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 4,
-  "i": 5
+  "score": 3,
+  "i": 13
  },
  {
-  "title": "File:Boerne HEB 02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Boerne_HEB_02.jpg/960px-Boerne_HEB_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7928,
-  "h": 3868,
-  "artist": "Jonmallard",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Boerne_HEB_02.jpg",
-  "pre": 4,
+  "title": "File:HEBRegularHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/HEBRegularHouston.JPG/960px-HEBRegularHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1464,
+  "artist": "WhisperToMe",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEBRegularHouston.JPG",
+  "pre": 3,
   "ocr": [],
   "mh": 0.0,
-  "score": 4,
-  "i": 6
+  "score": 3,
+  "i": 14
  },
  {
-  "title": "File:Corsicana September 2017 24 (H-E-B).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Corsicana_September_2017_24_%28H-E-B%29.jpg/960px-Corsicana_September_2017_24_%28H-E-B%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6000,
-  "h": 4000,
-  "artist": "Michael Barera",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Corsicana_September_2017_24_(H-E-B).jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 7
- },
- {
-  "title": "File:H-E-B.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/H-E-B.jpg/960px-H-E-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2799,
-  "h": 1866,
-  "artist": "AMAPO",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:H-E-B.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 8
- },
- {
-  "title": "File:HEB Dunlavy.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HEB_Dunlavy.jpg/960px-HEB_Dunlavy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 3072,
+  "title": "File:MiTiendaSoHo.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MiTiendaSoHo.JPG/960px-MiTiendaSoHo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
   "artist": "WhisperToMe",
   "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HEB_Dunlavy.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.912,
-    0.576,
-    0.96,
-    0.602,
-    "curb",
-    0.95,
-    0
-   ]
-  ],
+  "desc": "https://commons.wikimedia.org/wiki/File:MiTiendaSoHo.JPG",
+  "pre": 3,
+  "ocr": [],
   "mh": 0.0,
-  "score": 4,
-  "i": 9
+  "score": 3,
+  "i": 15
  }
 ]

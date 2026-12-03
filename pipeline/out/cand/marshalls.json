@@ -1,422 +1,539 @@
 [
  {
-  "title": "File:MarshallsTorrance.png",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/MarshallsTorrance.png/960px-MarshallsTorrance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1440,
-  "h": 935,
-  "artist": "Vanished user lalsdi45ijnefi4 at English Wikipedia",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:MarshallsTorrance.png",
+  "title": "File:Marshalls, Sawgrass Mills, Sunrise, Florida February 20, 2022.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Marshalls%2C_Sawgrass_Mills%2C_Sunrise%2C_Florida_February_20%2C_2022.jpg/960px-Marshalls%2C_Sawgrass_Mills%2C_Sunrise%2C_Florida_February_20%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "AITFFan1",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Sawgrass_Mills,_Sunrise,_Florida_February_20,_2022.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.404,
-    -0.013,
-    0.917,
-    0.405,
+    0.029,
+    0.028,
+    0.718,
+    0.439,
     "Marshalls",
-    0.64,
+    1.0,
     1.0
    ]
   ],
-  "mh": 0.418,
-  "score": 55.800000000000004,
+  "mh": 0.411,
+  "score": 55.099999999999994,
   "i": 0
  },
  {
-  "title": "File:Marshall's Store, Bethel, CT (14983789566).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Marshall%27s_Store%2C_Bethel%2C_CT_%2814983789566%29.jpg/960px-Marshall%27s_Store%2C_Bethel%2C_CT_%2814983789566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2569,
-  "h": 1558,
-  "artist": "Mike Mozart from Funny YouTube, USA",
+  "title": "File:Marshalls Home Goods (5424904446).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Marshalls_Home_Goods_%285424904446%29.jpg/960px-Marshalls_Home_Goods_%285424904446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Social Woodlands from USA",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_Store,_Bethel,_CT_(14983789566).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Home_Goods_(5424904446).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.232,
-    0.151,
-    0.694,
-    0.454,
+    0.072,
+    0.031,
+    0.768,
+    0.378,
     "Marshalls",
-    0.67,
+    0.59,
     1.0
    ],
    [
-    0.722,
-    0.546,
-    0.844,
-    0.601,
-    "marshalls",
-    0.22,
-    1.0
+    0.757,
+    0.213,
+    1.0,
+    0.38,
+    "HomeG",
+    0.67,
+    0
    ]
   ],
-  "mh": 0.303,
-  "score": 44.300000000000004,
+  "mh": 0.347,
+  "score": 48.699999999999996,
   "i": 1
  },
  {
-  "title": "File:Marshalls (Avon, Connecticut) (51980827866).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Marshalls_%28Avon%2C_Connecticut%29_%2851980827866%29.jpg/960px-Marshalls_%28Avon%2C_Connecticut%29_%2851980827866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Windham, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_(Avon,_Connecticut)_(51980827866).jpg",
-  "pre": 4,
+  "title": "File:Encino, Los Angeles, CA, USA - panoramio (338).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Encino%2C_Los_Angeles%2C_CA%2C_USA_-_panoramio_%28338%29.jpg/960px-Encino%2C_Los_Angeles%2C_CA%2C_USA_-_panoramio_%28338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Clotee Pridgen Alloc…",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Encino,_Los_Angeles,_CA,_USA_-_panoramio_(338).jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.829,
-    0.154,
-    0.86,
-    0.18,
-    "MuL",
-    0.2,
-    0
-   ],
-   [
-    0.188,
-    0.491,
-    0.21,
-    0.557,
-    "3",
-    0.33,
-    0
-   ],
-   [
-    0.267,
-    0.322,
-    0.711,
-    0.569,
-    "Marshals",
-    0.53,
-    0.94
-   ],
-   [
-    0.776,
-    0.304,
-    0.872,
-    0.368,
-    "RESERVED",
-    1.0,
-    0
-   ],
-   [
-    0.775,
-    0.332,
-    0.875,
-    0.403,
-    "(PARKING ",
-    0.43,
-    0
-   ],
-   [
-    0.801,
-    0.379,
-    0.854,
     0.421,
-    "peanit",
-    0.49,
-    0
-   ],
-   [
-    0.795,
-    0.4,
-    0.862,
-    0.444,
-    "requirED",
     0.29,
-    0
-   ]
-  ],
-  "mh": 0.247,
-  "score": 38.699999999999996,
-  "i": 2
- },
- {
-  "title": "File:Marshall's Store (14340828117).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Marshall%27s_Store_%2814340828117%29.jpg/960px-Marshall%27s_Store_%2814340828117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2288,
-  "h": 1466,
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_Store_(14340828117).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.346,
-    0.265,
-    0.746,
-    0.508,
+    1.001,
+    0.595,
     "Marshalls",
-    0.66,
+    0.73,
     1.0
    ]
   ],
-  "mh": 0.243,
-  "score": 38.3,
-  "i": 3
+  "mh": 0.305,
+  "score": 43.5,
+  "i": 2
  },
  {
-  "title": "File:Marshalls Store, HomeGoods, 8 2014 Rocky Hill, CT (14889623808).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Marshalls_Store%2C_HomeGoods%2C_8_2014_Rocky_Hill%2C_CT_%2814889623808%29.jpg/960px-Marshalls_Store%2C_HomeGoods%2C_8_2014_Rocky_Hill%2C_CT_%2814889623808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1470,
-  "h": 876,
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Store,_HomeGoods,_8_2014_Rocky_Hill,_CT_(14889623808).jpg",
+  "title": "File:Marshalls store Dearborn Michigan.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Marshalls_store_Dearborn_Michigan.JPG/960px-Marshalls_store_Dearborn_Michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4670,
+  "h": 2451,
+  "artist": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_store_Dearborn_Michigan.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.332,
-    0.226,
-    0.731,
-    0.438,
+    0.303,
+    0.259,
+    0.665,
+    0.532,
     "Marshalls",
-    0.88,
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.273,
+  "score": 41.3,
+  "i": 3
+ },
+ {
+  "title": "File:A Marshalls store in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/A_Marshalls_store_in_Albany%2C_Oregon.jpg/960px-A_Marshalls_store_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3424,
+  "h": 3424,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_Marshalls_store_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.442,
+    0.306,
+    0.817,
+    0.532,
+    "Marshas",
+    0.99,
+    0.88
+   ]
+  ],
+  "mh": 0.226,
+  "score": 36.60000000000001,
+  "i": 4
+ },
+ {
+  "title": "File:Orland Park Place 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Orland_Park_Place_2.jpg/960px-Orland_Park_Place_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1836,
+  "artist": "Retail Thriller",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Orland_Park_Place_2.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.363,
+    0.272,
+    0.61,
+    0.484,
+    "Marshalls",
+    1.0,
     1.0
    ]
   ],
   "mh": 0.212,
-  "score": 35.2,
-  "i": 4
- },
- {
-  "title": "File:Marshalls Department Store - Loveland - Colorado.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Marshalls_Department_Store_-_Loveland_-_Colorado.jpg/960px-Marshalls_Department_Store_-_Loveland_-_Colorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7922,
-  "h": 5284,
-  "artist": "Tony Webster",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Department_Store_-_Loveland_-_Colorado.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.239,
-    0.312,
-    0.742,
-    0.512,
-    "Marshalls",
-    1.0,
-    1.0
-   ],
-   [
-    0.462,
-    0.96,
-    0.51,
-    0.99,
-    "1641",
-    1.0,
-    0
-   ]
-  ],
-  "mh": 0.2,
-  "score": 34.0,
+  "score": 34.199999999999996,
   "i": 5
  },
  {
-  "title": "File:Marshalls Trexlertown.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Marshalls_Trexlertown.JPG/960px-Marshalls_Trexlertown.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2736,
-  "artist": "CyberXRef",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Trexlertown.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.35,
-    0.285,
-    0.771,
-    0.452,
-    "Mlurshalls",
-    0.36,
-    0.84
-   ],
-   [
-    0.64,
-    0.65,
-    0.671,
-    0.676,
-    "GEL",
-    0.27,
-    0
-   ]
-  ],
-  "mh": 0.167,
-  "score": 30.700000000000003,
-  "i": 6
- },
- {
-  "title": "File:Marshalls, Erie PA (54955130027).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marshalls%2C_Erie_PA_%2854955130027%29.jpg/960px-Marshalls%2C_Erie_PA_%2854955130027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Glenn Samonte - Own Work",
+  "title": "File:Marshall's store entrance in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Marshall%27s_store_entrance_in_Albany%2C_Oregon.jpg/960px-Marshall%27s_store_entrance_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3739,
+  "h": 2800,
+  "artist": "Rick Obst",
   "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Erie_PA_(54955130027).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_store_entrance_in_Albany,_Oregon.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.357,
-    0.22,
-    0.693,
-    0.339,
+    0.269,
+    0.241,
+    0.765,
+    0.43,
     "Marshalls",
-    1.0,
+    0.7,
     1.0
    ]
   ],
-  "mh": 0.119,
-  "score": 25.900000000000002,
-  "i": 7
+  "mh": 0.189,
+  "score": 32.9,
+  "i": 6
  },
  {
-  "title": "File:Marshalls in Trexlertown.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Marshalls_in_Trexlertown.JPG/960px-Marshalls_in_Trexlertown.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2736,
-  "artist": "CyberXRef",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_in_Trexlertown.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.45,
-    0.426,
-    0.678,
-    0.515,
-    "Murshualk",
-    0.27,
-    0.67
-   ]
-  ],
-  "mh": 0.089,
-  "score": 22.900000000000002,
-  "i": 8
- },
- {
-  "title": "File:2022-08-06 17 07 46 View east along Interstate 80 and north along U.S. Route 209 (Keystone Shortway) at Exit 309 (U.S. Route 209 NORTH, Pennsylvania State Route 447 NORTH, Marshalls Creek) in Smithfield Township, Monroe County, Pennsylvania.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2022-08-06_17_07_46_View_east_along_Interstate_80_and_north_along_U.S._Route_209_%28Keystone_Shortway%29_at_Exit_309_%28U.S._Route_209_NORTH%2C_Pennsylvania_State_Route_447_NORTH%2C_Marshalls_Creek%29_in_Smithfield_Township%2C_Monroe_County%2C_Pennsylvania.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Marshalls HomeGoods TJMaxx Boston Downtown Crossing.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg/960px-Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
-  "h": 3024,
-  "artist": "Famartin",
+  "h": 2268,
+  "artist": "Grk1011",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2022-08-06_17_07_46_View_east_along_Interstate_80_and_north_along_U.S._Route_209_(Keystone_Shortway)_at_Exit_309_(U.S._Route_209_NORTH,_Pennsylvania_State_Route_447_NORTH,_Marshalls_Creek)_in_Smithfield_Township,_Monroe_County,_Pennsylvania.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_HomeGoods_TJMaxx_Boston_Downtown_Crossing.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.258,
-    0.048,
-    0.372,
-    0.093,
-    "ExIT  310",
+    0.162,
+    0.284,
+    0.19,
+    0.338,
+    "E",
+    1.0,
+    0
+   ],
+   [
+    0.269,
+    0.311,
+    0.314,
+    0.37,
+    "AY",
+    0.54,
+    0
+   ],
+   [
+    0.658,
+    0.37,
+    0.75,
+    0.435,
+    "RING FINDS",
+    0.64,
+    0
+   ],
+   [
+    0.044,
+    0.41,
+    0.354,
+    0.588,
+    "Marshalls",
+    1.0,
+    1.0
+   ],
+   [
+    0.629,
+    0.521,
+    0.769,
+    0.617,
+    "lomeGoods",
+    0.67,
+    0
+   ],
+   [
+    0.046,
+    0.183,
+    0.175,
+    0.299,
+    "WIHAt",
     0.33,
     0
    ],
    [
-    0.481,
-    0.093,
-    0.608,
-    0.137,
-    "EXIT  309",
-    0.66,
+    0.082,
+    0.255,
+    0.147,
+    0.335,
+    "ILo",
+    0.65,
     0
    ],
    [
-    0.25,
-    0.126,
-    0.306,
-    0.178,
-    "611",
-    0.69,
-    0
-   ],
-   [
-    0.456,
-    0.156,
-    0.55,
-    0.2,
-    "NORTH",
-    0.64,
-    0
-   ],
-   [
-    0.203,
-    0.193,
-    0.353,
-    0.237,
-    "Delaware",
-    1.0,
-    0
-   ],
-   [
-    0.194,
-    0.235,
-    0.362,
-    0.285,
-    "Water Gap",
-    0.99,
-    0
-   ],
-   [
-    0.422,
-    0.211,
-    0.489,
-    0.267,
-    "209",
+    0.195,
+    0.279,
+    0.273,
+    0.365,
+    "Fod",
     0.62,
     0
    ],
    [
-    0.522,
-    0.211,
-    0.583,
-    0.267,
-    "447",
-    1.0,
+    0.632,
+    0.299,
+    0.739,
+    0.39,
+    "HcmeGuc ds",
+    0.52,
     0
    ],
    [
-    0.262,
-    0.287,
-    0.312,
-    0.32,
-    "MMILE",
-    0.68,
+    0.613,
+    0.349,
+    0.669,
+    0.419,
+    "INSP E",
+    0.69,
     0
    ],
    [
-    0.396,
-    0.276,
-    0.558,
-    0.331,
-    "Marshalls",
-    0.45,
-    1.0
-   ],
-   [
-    0.169,
-    0.337,
-    0.383,
-    0.381,
-    "WELCOME CENTER)",
-    0.74,
-    0
-   ],
-   [
-    0.428,
-    0.326,
-    0.525,
-    0.374,
-    "Creek",
-    0.96,
+    0.693,
+    0.413,
+    0.757,
+    0.474,
+    "PiCes",
+    0.51,
     0
    ]
   ],
-  "mh": 0.055,
-  "score": 19.5,
+  "mh": 0.178,
+  "score": 31.8,
+  "i": 7
+ },
+ {
+  "title": "File:Marshall's, Douglas Square.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Marshall%27s%2C_Douglas_Square.jpg/960px-Marshall%27s%2C_Douglas_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s,_Douglas_Square.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.333,
+    0.208,
+    0.665,
+    0.375,
+    "Marshali",
+    0.72,
+    0.82
+   ],
+   [
+    0.474,
+    0.365,
+    0.562,
+    0.394,
+    "now open",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.167,
+  "score": 30.7,
+  "i": 8
+ },
+ {
+  "title": "File:Sierra Trading Post and Marshalls - Hillsboro, Oregon (2019).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sierra_Trading_Post_and_Marshalls_-_Hillsboro%2C_Oregon_%282019%29.jpg/960px-Sierra_Trading_Post_and_Marshalls_-_Hillsboro%2C_Oregon_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4921,
+  "h": 2395,
+  "artist": "Steve Morgan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sierra_Trading_Post_and_Marshalls_-_Hillsboro,_Oregon_(2019).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.243,
+    0.314,
+    0.392,
+    0.423,
+    "SIERRA]",
+    0.51,
+    0
+   ],
+   [
+    0.464,
+    0.6,
+    0.494,
+    0.623,
+    "00c",
+    0.61,
+    0
+   ],
+   [
+    0.704,
+    0.435,
+    0.855,
+    0.58,
+    "Marshalls",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.145,
+  "score": 28.499999999999996,
   "i": 9
+ },
+ {
+  "title": "File:Marshall's department store in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Marshall%27s_department_store_in_Albany%2C_Oregon.jpg/960px-Marshall%27s_department_store_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3064,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_department_store_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.311,
+    0.291,
+    0.66,
+    0.43,
+    "Marshalls",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.139,
+  "score": 27.900000000000002,
+  "i": 10
+ },
+ {
+  "title": "File:Marshalls Hialeah (47953562591).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Marshalls_Hialeah_%2847953562591%29.jpg/960px-Marshalls_Hialeah_%2847953562591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Hialeah_(47953562591).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.329,
+    0.402,
+    0.579,
+    0.513,
+    "Marshalls",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.111,
+  "score": 25.099999999999998,
+  "i": 11
+ },
+ {
+  "title": "File:Marshalls, Griffin.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Marshalls%2C_Griffin.JPG/960px-Marshalls%2C_Griffin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Griffin.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.39,
+    0.309,
+    0.661,
+    0.415,
+    "Marshalls",
+    1.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.387,
+    0.099,
+    0.465,
+    "nse",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.106,
+  "score": 24.599999999999998,
+  "i": 12
+ },
+ {
+  "title": "File:Shop at Marshalls in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Shop_at_Marshalls_in_Albany%2C_Oregon.jpg/960px-Shop_at_Marshalls_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3448,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shop_at_Marshalls_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.365,
+    0.399,
+    0.671,
+    0.503,
+    "Manshalb",
+    0.61,
+    0.71
+   ]
+  ],
+  "mh": 0.104,
+  "score": 24.4,
+  "i": 13
+ },
+ {
+  "title": "File:Marshalls, Moultrie.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Marshalls%2C_Moultrie.jpg/960px-Marshalls%2C_Moultrie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Mjrmtg",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Moultrie.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.404,
+    0.24,
+    0.643,
+    0.331,
+    "Marshalls",
+    0.84,
+    1.0
+   ],
+   [
+    0.479,
+    0.323,
+    0.565,
+    0.356,
+    "now opcn",
+    0.69,
+    0
+   ]
+  ],
+  "mh": 0.091,
+  "score": 23.1,
+  "i": 14
+ },
+ {
+  "title": "File:Mall163 exterior.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mall163_exterior.jpg/960px-Mall163_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1200,
+  "h": 900,
+  "artist": "TheSquirrel",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mall163_exterior.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.088,
+    0.259,
+    0.333,
+    0.359,
+    "Marshalls'",
+    0.47,
+    1.0
+   ],
+   [
+    0.672,
+    0.256,
+    0.939,
+    0.356,
+    "MALL SHOPS",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.1,
+  "score": 23.0,
+  "i": 15
  }
 ]
