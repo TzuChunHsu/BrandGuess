@@ -1,74 +1,348 @@
 [
  {
-  "title": "File:Safeway store, Coquitlam, BC.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Safeway_store%2C_Coquitlam%2C_BC.jpg/330px-Safeway_store%2C_Coquitlam%2C_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 800,
-  "h": 600,
-  "mime": "image/jpeg",
-  "artist": "ceiling",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_store,_Coquitlam,_BC.jpg",
-  "date": "2003-09-23 15:12",
+  "title": "File:Safeway Gasoline Station 180.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Safeway_Gasoline_Station_180.jpg/960px-Safeway_Gasoline_Station_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Gillfoto",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Gasoline_Station_180.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.347,
+    0.235,
+    0.64,
+    0.378,
+    "AFEWAY]",
+    0.33,
+    1.0
+   ],
+   [
+    0.339,
+    0.4,
+    0.438,
+    0.461,
+    "uHLEADed",
+    0.24,
+    0
+   ],
+   [
+    0.45,
+    0.374,
+    0.556,
+    0.47,
+    "331",
+    0.88,
+    0
+   ],
+   [
+    0.381,
+    0.493,
+    0.436,
+    0.541,
+    "PLUS",
+    0.81,
+    0
+   ],
+   [
+    0.45,
+    0.463,
+    0.569,
+    0.556,
+    "34 /9",
+    0.44,
+    0
+   ],
+   [
+    0.343,
+    0.574,
+    0.438,
+    0.63,
+    "~PREMIUM",
+    0.49,
+    0
+   ],
+   [
+    0.45,
+    0.548,
+    0.569,
+    0.644,
+    "35 /9",
+    0.92,
+    0
+   ],
+   [
+    0.446,
+    0.624,
+    0.576,
+    0.739,
+    "3099",
+    0.9,
+    0
+   ],
+   [
+    0.488,
+    0.976,
+    0.529,
+    1.0,
+    "Cto",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.143,
+  "score": 28.3,
   "i": 0
  },
  {
-  "title": "File:Safeway store sign in Lakeview, Oregon..jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Safeway_store_sign_in_Lakeview%2C_Oregon..jpg/330px-Safeway_store_sign_in_Lakeview%2C_Oregon..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 1536,
-  "mime": "image/jpeg",
-  "artist": "Akampfer",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_store_sign_in_Lakeview,_Oregon..jpg",
-  "date": "2013-04-23 20:12:37",
+  "title": "File:4-H club touring a Safeway Stores meat packing house in Los Angeles, Calif., 1941.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles%2C_Calif.%2C_1941.jpg/960px-4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles%2C_Calif.%2C_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6147,
+  "h": 4913,
+  "artist": "Los Angeles Daily News",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:4-H_club_touring_a_Safeway_Stores_meat_packing_house_in_Los_Angeles,_Calif.,_1941.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.9,
+    0.49,
+    0.936,
+    0.539,
+    "3",
+    0.53,
+    0
+   ],
+   [
+    0.064,
+    0.637,
+    0.1,
+    0.772,
+    "6",
+    0.54,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 1
  },
  {
-  "title": "File:Safeway grocery store in Albany, California, USA.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Safeway_grocery_store_in_Albany%2C_California%2C_USA.jpg/330px-Safeway_grocery_store_in_Albany%2C_California%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "Thomasfan1916",
+  "title": "File:Denver Division, Albertsons Safeway, Centennial, CO.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Denver_Division%2C_Albertsons_Safeway%2C_Centennial%2C_CO.jpg/960px-Denver_Division%2C_Albertsons_Safeway%2C_Centennial%2C_CO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2285,
+  "h": 1286,
+  "artist": "Xnatedawgx",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_grocery_store_in_Albany,_California,_USA.jpg",
-  "date": "2026-09-12 14:55:43",
+  "desc": "https://commons.wikimedia.org/wiki/File:Denver_Division,_Albertsons_Safeway,_Centennial,_CO.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.464,
+    0.667,
+    0.55,
+    0.736,
+    "DTNSYOR",
+    0.45,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 2
  },
  {
-  "title": "File:Safeway Grocery Store and Gas Station in Laramie Wyoming.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Safeway_Grocery_Store_and_Gas_Station_in_Laramie_Wyoming.jpg/330px-Safeway_Grocery_Store_and_Gas_Station_in_Laramie_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 9058,
-  "h": 5965,
-  "mime": "image/jpeg",
-  "artist": "Tony Webster",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Grocery_Store_and_Gas_Station_in_Laramie_Wyoming.jpg",
-  "date": "2024-06-21 21:11",
+  "title": "File:GM HBC Warehouse, Safeway, Denver.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/GM_HBC_Warehouse%2C_Safeway%2C_Denver.jpg/960px-GM_HBC_Warehouse%2C_Safeway%2C_Denver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1836,
+  "artist": "Xnatedawgx",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:GM_HBC_Warehouse,_Safeway,_Denver.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:Safeway - Thayer Ave 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Safeway_-_Thayer_Ave_01.jpg/330px-Safeway_-_Thayer_Ave_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5405,
-  "h": 3464,
-  "mime": "image/jpeg",
-  "artist": "Farragutful",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_-_Thayer_Ave_01.jpg",
-  "date": "Taken on 4 March 202",
+  "title": "File:Safeway Stores and Office and Warehouse Building.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Safeway_Stores_and_Office_and_Warehouse_Building.jpg/960px-Safeway_Stores_and_Office_and_Warehouse_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "Mwkruse",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safeway_Stores_and_Office_and_Warehouse_Building.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.351,
+    0.152,
+    0.433,
+    0.191,
+    "34",
+    0.43,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
+  "title": "File:Safewayheadquarters.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Safewayheadquarters.jpg/960px-Safewayheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2829,
+  "h": 2205,
+  "artist": "Coolcaesar at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Safewayheadquarters.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.918,
+    0.74,
+    0.982,
+    0.765,
+    "5913-5918",
+    0.95,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 5
+ },
+ {
+  "title": "File:Wickenburg-Safeway Pay and Takit.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Wickenburg-Safeway_Pay_and_Takit.jpg/960px-Wickenburg-Safeway_Pay_and_Takit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1080,
+  "h": 810,
+  "artist": "Tony the Marine ( talk )",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wickenburg-Safeway_Pay_and_Takit.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.336,
+    0.363,
+    0.492,
+    0.411,
+    "[CHAPARRAL]",
+    0.94,
+    0
+   ],
+   [
+    0.408,
+    0.543,
+    0.569,
+    0.6,
+    "HoME MBDE",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
   "title": "File:Ballard - Safeway Store.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ballard_-_Safeway_Store.jpg/330px-Ballard_-_Safeway_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ballard_-_Safeway_Store.jpg/960px-Ballard_-_Safeway_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3264,
   "h": 2448,
-  "mime": "image/jpeg",
   "artist": "Publichall",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Ballard_-_Safeway_Store.jpg",
-  "date": "2009-02-15 13:47:31",
-  "i": 5
+  "pre": 4,
+  "ocr": [
+   [
+    0.393,
+    0.409,
+    0.443,
+    0.446,
+    "CHHERH",
+    0.2,
+    0
+   ],
+   [
+    0.61,
+    0.398,
+    0.725,
+    0.446,
+    "BALLARD",
+    1.0,
+    0
+   ],
+   [
+    0.615,
+    0.435,
+    0.719,
+    0.483,
+    "CAMERA",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Clarkston - Former Safeway Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Clarkston_-_Former_Safeway_Store.jpg/960px-Clarkston_-_Former_Safeway_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Publichall",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Clarkston_-_Former_Safeway_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.678,
+    0.6,
+    0.732,
+    0.622,
+    "aTAT2",
+    0.4,
+    0
+   ],
+   [
+    0.5,
+    0.593,
+    0.575,
+    0.637,
+    "OPEN",
+    0.97,
+    0
+   ],
+   [
+    0.131,
+    0.644,
+    0.242,
+    0.704,
+    "Espnosso",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:DISDHumanDevelopment(formerSafeway).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/DISDHumanDevelopment%28formerSafeway%29.jpg/960px-DISDHumanDevelopment%28formerSafeway%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3296,
+  "h": 2472,
+  "artist": "strangelv from DALLAS",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DISDHumanDevelopment(formerSafeway).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

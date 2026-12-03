@@ -1,50 +1,294 @@
 [
  {
-  "title": "File:寶島眼鏡板橋新埔門市.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg/330px-%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "阿道",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg",
-  "date": "2024-05-18 17:26:06",
-  "i": 0
- },
- {
-  "title": "File:騎樓下的寶島鐘錶和寶島眼鏡.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg/330px-%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3676,
-  "h": 2449,
-  "mime": "image/jpeg",
-  "artist": "阿道",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg",
-  "date": "2024-05-18 17:25:48",
-  "i": 1
- },
- {
-  "title": "File:寶島鐘錶新埔店櫥窗.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg/330px-%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "阿道",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg",
-  "date": "2024-05-18 17:25:57",
-  "i": 2
- },
- {
   "title": "File:SZ 深圳 Shenzhen 龍華 Longhua 觀瀾大道 Guanlan Blvd 寶島眼鏡 Baodao Optical shop night January 2024 R12S.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E8%A7%80%E7%80%BE%E5%A4%A7%E9%81%93_Guanlan_Blvd_%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1_Baodao_Optical_shop_night_January_2024_R12S.jpg/330px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E8%A7%80%E7%80%BE%E5%A4%A7%E9%81%93_Guanlan_Blvd_%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1_Baodao_Optical_shop_night_January_2024_R12S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E8%A7%80%E7%80%BE%E5%A4%A7%E9%81%93_Guanlan_Blvd_%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1_Baodao_Optical_shop_night_January_2024_R12S.jpg/960px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E8%A7%80%E7%80%BE%E5%A4%A7%E9%81%93_Guanlan_Blvd_%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1_Baodao_Optical_shop_night_January_2024_R12S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4000,
   "h": 3000,
-  "mime": "image/jpeg",
   "artist": "SIENUEM bongeilOW",
   "license": "CC0",
   "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E8%A7%80%E7%80%BE%E5%A4%A7%E9%81%93_Guanlan_Blvd_%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1_Baodao_Optical_shop_night_January_2024_R12S.jpg",
-  "date": "2024-01-16 19:58:47",
+  "pre": 3,
+  "ocr": [
+   [
+    0.462,
+    0.244,
+    0.978,
+    0.437,
+    "寶島眼鏡(連鎖)",
+    0.49,
+    1.0
+   ],
+   [
+    0.838,
+    0.583,
+    0.893,
+    0.617,
+    "足范儿",
+    0.2,
+    0
+   ],
+   [
+    0.778,
+    0.931,
+    0.971,
+    0.965,
+    "2024.01.16 19:58",
+    0.68,
+    0
+   ]
+  ],
+  "mh": 0.193,
+  "score": 32.3,
+  "i": 0
+ },
+ {
+  "title": "File:延平北路二段117號店屋2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5117%E8%99%9F%E5%BA%97%E5%B1%8B2.jpg/960px-%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5117%E8%99%9F%E5%BA%97%E5%B1%8B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "林高志",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5117%E8%99%9F%E5%BA%97%E5%B1%8B2.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.039,
+    0.467,
+    0.269,
+    0.579,
+    "賚島眼鏡",
+    0.46,
+    0.75
+   ]
+  ],
+  "mh": 0.112,
+  "score": 23.199999999999996,
+  "i": 1
+ },
+ {
+  "title": "File:騎樓下的寶島鐘錶和寶島眼鏡.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg/960px-%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3676,
+  "h": 2449,
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E9%A8%8E%E6%A8%93%E4%B8%8B%E7%9A%84%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E5%92%8C%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.79,
+    0.665,
+    0.879,
+    0.706,
+    "太陽眼鏡",
+    0.49,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:寶島鐘錶新埔店與寶島眼鏡板橋新埔門市 20240518.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E8%88%87%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82_20240518.jpg/960px-%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E8%88%87%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82_20240518.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3050,
+  "h": 1433,
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E8%88%87%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82_20240518.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.579,
+    0.109,
+    0.765,
+    0.234,
+    "賓島暇鏡",
+    0.25,
+    0
+   ],
+   [
+    0.435,
+    0.429,
+    0.465,
+    0.482,
+    "25",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 3
+ },
+ {
+  "title": "File:寶島眼鏡板橋新埔門市.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg/960px-%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E7%9C%BC%E9%8F%A1%E6%9D%BF%E6%A9%8B%E6%96%B0%E5%9F%94%E9%96%80%E5%B8%82.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.938,
+    0.65,
+    0.96,
+    0.698,
+    "島",
+    0.62,
+    0
+   ],
+   [
+    0.132,
+    0.807,
+    0.446,
+    0.983,
+    "視光體驗中心",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ },
+ {
+  "title": "File:寶島鐘錶新埔店櫥窗.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg/960px-%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "阿道",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E9%90%98%E9%8C%B6%E6%96%B0%E5%9F%94%E5%BA%97%E6%AB%A5%E7%AA%97.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.371,
+    0.217,
+    0.407,
+    0.25,
+    "皿",
+    0.31,
+    0
+   ],
+   [
+    0.571,
+    0.261,
+    0.638,
+    0.287,
+    "CITIZEy",
+    0.35,
+    0
+   ],
+   [
+    0.001,
+    0.591,
+    0.046,
+    0.624,
+    "治",
+    0.99,
+    0
+   ],
+   [
+    -0.014,
+    0.111,
+    0.094,
+    0.209,
+    "TIKO",
+    0.47,
+    0
+   ],
+   [
+    0.018,
+    0.628,
+    0.073,
+    0.671,
+    "Ell",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 5
+ },
+ {
+  "title": "File:仲夏寶島號CT273 池上車站 20140807.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E4%BB%B2%E5%A4%8F%E5%AF%B6%E5%B3%B6%E8%99%9FCT273_%E6%B1%A0%E4%B8%8A%E8%BB%8A%E7%AB%99_20140807.jpg/960px-%E4%BB%B2%E5%A4%8F%E5%AF%B6%E5%B3%B6%E8%99%9FCT273_%E6%B1%A0%E4%B8%8A%E8%BB%8A%E7%AB%99_20140807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "All bee air",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%BB%B2%E5%A4%8F%E5%AF%B6%E5%B3%B6%E8%99%9FCT273_%E6%B1%A0%E4%B8%8A%E8%BB%8A%E7%AB%99_20140807.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.454,
+    0.28,
+    0.55,
+    0.335,
+    "CT273",
+    0.64,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:寶島餐廳.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%E5%AF%B6%E5%B3%B6%E9%A4%90%E5%BB%B3.JPG/960px-%E5%AF%B6%E5%B3%B6%E9%A4%90%E5%BB%B3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "Suzuki1314 at Chinese Wikipedia",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E9%A4%90%E5%BB%B3.JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:寶島時代村.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%E5%AF%B6%E5%B3%B6%E6%99%82%E4%BB%A3%E6%9D%91.jpg/960px-%E5%AF%B6%E5%B3%B6%E6%99%82%E4%BB%A3%E6%9D%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2347,
+  "h": 1323,
+  "artist": "Fcuk1203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AF%B6%E5%B3%B6%E6%99%82%E4%BB%A3%E6%9D%91.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:蔡英文總統參觀臺灣博物館影耀寶島特展區.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E8%94%A1%E8%8B%B1%E6%96%87%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A7%80%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%BD%B1%E8%80%80%E5%AF%B6%E5%B3%B6%E7%89%B9%E5%B1%95%E5%8D%80.jpg/960px-%E8%94%A1%E8%8B%B1%E6%96%87%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A7%80%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%BD%B1%E8%80%80%E5%AF%B6%E5%B3%B6%E7%89%B9%E5%B1%95%E5%8D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "中華民國總統政府網站資料開放宣告",
+  "license": "Attribution",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E8%8B%B1%E6%96%87%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A7%80%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%BD%B1%E8%80%80%E5%AF%B6%E5%B3%B6%E7%89%B9%E5%B1%95%E5%8D%80.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.396,
+    0.275,
+    0.636,
+    0.687,
+    "二",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]

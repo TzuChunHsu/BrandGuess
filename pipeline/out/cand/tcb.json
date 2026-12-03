@@ -1,74 +1,238 @@
 [
  {
-  "title": "File:Taipei Taiwan Taiwan-Cooperative-Bank-01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Taipei_Taiwan_Taiwan-Cooperative-Bank-01.jpg/330px-Taipei_Taiwan_Taiwan-Cooperative-Bank-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4779,
-  "h": 3414,
-  "mime": "image/jpeg",
-  "artist": "CEphoto, Uwe Aranas",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taiwan-Cooperative-Bank-01.jpg",
-  "date": "2014-05-18",
+  "title": "File:Taichung Ching-Ho Hospital main entrance and TCB ATM 20230611.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Taichung_Ching-Ho_Hospital_main_entrance_and_TCB_ATM_20230611.jpg/960px-Taichung_Ching-Ho_Hospital_main_entrance_and_TCB_ATM_20230611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2800,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taichung_Ching-Ho_Hospital_main_entrance_and_TCB_ATM_20230611.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 0
  },
  {
-  "title": "File:Taipei Taiwan Taiwan-Cooperative-Bank-02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Taipei_Taiwan_Taiwan-Cooperative-Bank-02.jpg/330px-Taipei_Taiwan_Taiwan-Cooperative-Bank-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5393,
-  "h": 3595,
-  "mime": "image/jpeg",
-  "artist": "CEphoto, Uwe Aranas",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taiwan-Cooperative-Bank-02.jpg",
-  "date": "2014-05-18",
-  "i": 1
- },
- {
   "title": "File:Taiwan Cooperative Bank Workers' Union headquarters entrance 20131110.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20131110.jpg/330px-Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20131110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20131110.jpg/960px-Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20131110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2592,
   "h": 1944,
-  "mime": "image/jpeg",
   "artist": "Solomon203",
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20131110.jpg",
-  "date": "2013-11-10 13:00:35",
-  "i": 2
- },
- {
-  "title": "File:Chengnei Branch, Taiwan Cooperative Bank 20190812.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Chengnei_Branch%2C_Taiwan_Cooperative_Bank_20190812.jpg/330px-Chengnei_Branch%2C_Taiwan_Cooperative_Bank_20190812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "YAUSMsXi GHGOWU",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chengnei_Branch,_Taiwan_Cooperative_Bank_20190812.jpg",
-  "date": "2019-08-12 09:01:47",
-  "i": 3
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
  },
  {
   "title": "File:Taiwan Cooperative Bank Workers' Union headquarters entrance 20200718.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20200718.jpg/330px-Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20200718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20200718.jpg/960px-Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20200718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3600,
   "h": 2700,
-  "mime": "image/jpeg",
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Cooperative_Bank_Workers%27_Union_headquarters_entrance_20200718.jpg",
-  "date": "2020-07-18 13:49:28",
+  "pre": 4,
+  "ocr": [
+   [
+    0.046,
+    0.354,
+    0.082,
+    0.383,
+    "13",
+    1.0,
+    0
+   ],
+   [
+    0.043,
+    0.398,
+    0.082,
+    0.424,
+    "113",
+    0.85,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:TCB Department of Trusts in Chengzhong Building 20190406.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/TCB_Department_of_Trusts_in_Chengzhong_Building_20190406.jpg/960px-TCB_Department_of_Trusts_in_Chengzhong_Building_20190406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TCB_Department_of_Trusts_in_Chengzhong_Building_20190406.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.862,
+    0.287,
+    0.912,
+    0.435,
+    "部",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:合作金庫銀行員工訓練中心 2008-04-16.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%93%A1%E5%B7%A5%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83_2008-04-16.jpg/960px-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%93%A1%E5%B7%A5%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83_2008-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%93%A1%E5%B7%A5%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83_2008-04-16.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:Nantou Branch, Taiwan Cooperative Bank 20120302.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Nantou_Branch%2C_Taiwan_Cooperative_Bank_20120302.jpg/330px-Nantou_Branch%2C_Taiwan_Cooperative_Bank_20120302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "mime": "image/jpeg",
-  "artist": "Shxpeng",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Nantou_Branch,_Taiwan_Cooperative_Bank_20120302.jpg",
-  "date": "2012-03-02",
+  "title": "File:合作金庫銀行密碼通知書 20191118.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%AF%86%E7%A2%BC%E9%80%9A%E7%9F%A5%E6%9B%B8_20191118.jpg/960px-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%AF%86%E7%A2%BC%E9%80%9A%E7%9F%A5%E6%9B%B8_20191118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1260,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%E5%AF%86%E7%A2%BC%E9%80%9A%E7%9F%A5%E6%9B%B8_20191118.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.553,
+    0.107,
+    0.706,
+    0.163,
+    "密碼通知書",
+    0.99,
+    0
+   ],
+   [
+    0.1,
+    0.163,
+    0.447,
+    0.207,
+    "http:i wwW.tcb-bank.com.tw",
+    0.39,
+    0
+   ],
+   [
+    0.474,
+    0.154,
+    0.779,
+    0.22,
+    "密碼切勿告知他人",
+    0.95,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:Taiwan Cooperative Bank, Penghu Branch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Taiwan_Cooperative_Bank%2C_Penghu_Branch.jpg/960px-Taiwan_Cooperative_Bank%2C_Penghu_Branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3072,
+  "artist": "舟集 Boattoad",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Cooperative_Bank,_Penghu_Branch.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.214,
+    0.26,
+    0.286,
+    0.5,
+    ":",
+    0.69,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:合作金庫銀行－澎湖分行 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_01.jpg/960px-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3072,
+  "artist": "舟集 Boattoad",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_01.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.805,
+    0.515,
+    0.841,
+    0.601,
+    "1",
+    0.34,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:合作金庫銀行－澎湖分行 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_02.jpg/960px-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 4080,
+  "artist": "舟集 Boattoad",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_02.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:合作金庫銀行－澎湖分行 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_03.jpg/960px-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3072,
+  "artist": "舟集 Boattoad",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E9%8A%80%E8%A1%8C%EF%BC%8D%E6%BE%8E%E6%B9%96%E5%88%86%E8%A1%8C_03.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.41,
+    0.345,
+    0.49,
+    0.382,
+    "專用坡道",
+    0.99,
+    0
+   ],
+   [
+    0.463,
+    0.375,
+    0.5,
+    0.406,
+    "Da",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]
