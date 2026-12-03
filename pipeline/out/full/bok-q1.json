@@ -1,0 +1,70 @@
+{
+ "key": "bok-q1",
+ "id": "bok",
+ "rg": "tw",
+ "title": "File:Banciao Branch, Bank of Kaohsiung 20221030.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Banciao_Branch,_Bank_of_Kaohsiung_20221030.jpg",
+ "boxes": [
+  [
+   413,
+   161,
+   1278,
+   265,
+   "高雄銀h BANK OF KAOHSIUNG",
+   0.15
+  ],
+  [
+   1310,
+   173,
+   1450,
+   220,
+   "板橋分行",
+   0.99
+  ],
+  [
+   1276,
+   396,
+   1486,
+   436,
+   "24小時自山化服務區",
+   0.23
+  ],
+  [
+   600,
+   496,
+   676,
+   540,
+   "專迴",
+   0.42
+  ],
+  [
+   603,
+   536,
+   643,
+   583,
+   "用",
+   1.0
+  ],
+  [
+   600,
+   580,
+   673,
+   633,
+   "號慢",
+   0.24
+  ],
+  [
+   600,
+   620,
+   673,
+   663,
+   "誌車",
+   0.72
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "pacific-q1",
+ "id": "pacific",
+ "rg": "tw",
+ "title": "File:Pacific Realtor Keelung Qidu Store 20260722 183120.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pacific_Realtor_Keelung_Qidu_Store_20260722_183120.jpg",
+ "boxes": [
+  [
+   610,
+   131,
+   832,
+   211,
+   "02-2455-8811",
+   1.0
+  ],
+  [
+   131,
+   162,
+   488,
+   330,
+   "太平洋房屋",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

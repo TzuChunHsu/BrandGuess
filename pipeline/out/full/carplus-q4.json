@@ -1,0 +1,30 @@
+{
+ "key": "carplus-q4",
+ "id": "carplus",
+ "rg": "tw",
+ "title": "File:Taoyuan Zhongli Station, Carplus Auto Leasing and Taoyuan International ACG Fair ad 20240713.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taoyuan_Zhongli_Station,_Carplus_Auto_Leasing_and_Taoyuan_International_ACG_Fair_ad_20240713.jpg",
+ "boxes": [
+  [
+   711,
+   311,
+   811,
+   345,
+   "貨車出租",
+   0.93
+  ],
+  [
+   275,
+   306,
+   566,
+   386,
+   "格 上 租 車",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

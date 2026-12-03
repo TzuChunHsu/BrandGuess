@@ -1,0 +1,54 @@
+{
+ "key": "hotai-q1",
+ "id": "hotai",
+ "rg": "tw",
+ "title": "File:Taipei Da'an Station, Hotai Leasing 20240811.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Da%27an_Station,_Hotai_Leasing_20240811.jpg",
+ "boxes": [
+  [
+   568,
+   121,
+   1215,
+   285,
+   "和 運租車",
+   0.5
+  ],
+  [
+   1218,
+   175,
+   1518,
+   238,
+   "汽車貨車磯車",
+   0.43
+  ],
+  [
+   1448,
+   251,
+   1568,
+   285,
+   "台北大安站",
+   0.96
+  ],
+  [
+   180,
+   353,
+   556,
+   393,
+   "和運租車 ilent榮獲 2O24工商時報",
+   0.29
+  ],
+  [
+   146,
+   380,
+   558,
+   448,
+   "臺灣服務業大評鑑金牌",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

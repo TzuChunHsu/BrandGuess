@@ -1,0 +1,86 @@
+{
+ "key": "rouduoduo-q1",
+ "id": "rouduoduo",
+ "rg": "tw",
+ "title": "File:Taipei Zhongshan North Store, Ro Do Do Hot Pot 20190814a.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Diamo Laung Bobpuao",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhongshan_North_Store,_Ro_Do_Do_Hot_Pot_20190814a.jpg",
+ "boxes": [
+  [
+   138,
+   321,
+   175,
+   355,
+   "館",
+   0.99
+  ],
+  [
+   135,
+   368,
+   195,
+   395,
+   "30$E",
+   0.27
+  ],
+  [
+   1013,
+   396,
+   1086,
+   443,
+   "品牌",
+   1.0
+  ],
+  [
+   655,
+   425,
+   865,
+   485,
+   "rodo do hot pot",
+   0.63
+  ],
+  [
+   1108,
+   928,
+   1148,
+   948,
+   "5- d5",
+   0.4
+  ],
+  [
+   1313,
+   291,
+   1564,
+   369,
+   "訂位專線:",
+   0.82
+  ],
+  [
+   1310,
+   333,
+   1604,
+   409,
+   "02-2563-3383",
+   0.98
+  ],
+  [
+   1111,
+   363,
+   1308,
+   438,
+   "肉多多集團",
+   1.0
+  ],
+  [
+   856,
+   403,
+   1003,
+   460,
+   "台灣火鍋第",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

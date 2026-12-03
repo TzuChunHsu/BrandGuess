@@ -1,0 +1,78 @@
+{
+ "key": "sportslottery-q1",
+ "id": "sportslottery",
+ "rg": "tw",
+ "title": "File:Mapillary (1068394471950650, s2MFD4rGPXUBejlILTzEho) (irvinfly) 2025-09-14 06H13M39S000.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "irvinfly",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mapillary_(1068394471950650,_s2MFD4rGPXUBejlILTzEho)_(irvinfly)_2025-09-14_06H13M39S000.jpg",
+ "boxes": [
+  [
+   1328,
+   218,
+   1428,
+   291,
+   "灣",
+   0.9
+  ],
+  [
+   1545,
+   595,
+   1598,
+   618,
+   "二",
+   0.16
+  ],
+  [
+   1255,
+   422,
+   1339,
+   499,
+   "TalwAM",
+   0.25
+  ],
+  [
+   1263,
+   440,
+   1348,
+   517,
+   "SPORTs",
+   0.5
+  ],
+  [
+   1268,
+   452,
+   1366,
+   537,
+   "LoTTERY",
+   0.96
+  ],
+  [
+   1081,
+   468,
+   1296,
+   675,
+   ")運動彩考",
+   0.4
+  ],
+  [
+   1361,
+   566,
+   1411,
+   608,
+   "甲",
+   0.65
+  ],
+  [
+   1115,
+   655,
+   1258,
+   761,
+   "ZA益彩券",
+   0.45
+  ]
+ ],
+ "src": "commons"
+}
