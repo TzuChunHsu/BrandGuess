@@ -474,7 +474,10 @@ def select():
         return ((Image.open(io.BytesIO(raw)).convert('RGB') if raw else None),
                 strip((em.get('Artist') or {}).get('value'))[:100], strip((em.get('LicenseShortName') or {}).get('value')), ii.get('descriptionurl', ''))
 
-    for p in REQ.get('picks', []):
+    shard, nsh = int(os.environ.get('SHARD', '0')), int(os.environ.get('NSHARD', '1'))
+    for pi, p in enumerate(REQ.get('picks', [])):
+        if pi % nsh != shard:
+            continue
         key = p['key']
         try:
             im, artist, lic, desc = fetch(p)
@@ -554,8 +557,8 @@ def select():
             x, y = (k % 2) * 655, (k // 2) * 500
             comp.paste(im, (x, y + 30))
             d.text((x, y), m['key'], fill='#000', font=fnt)
-        comp.save(f"{OUT}/comp/comp_{s // 4:02d}.jpg", quality=85)
-        json.dump([m['key'] for m in done[s:s + 4]], open(f"{OUT}/comp/comp_{s // 4:02d}.json", 'w'))
+        comp.save(f"{OUT}/comp/comp_{os.environ.get('SHARD', '0')}_{s // 4:02d}.jpg", quality=85)
+        json.dump([m['key'] for m in done[s:s + 4]], open(f"{OUT}/comp/comp_{os.environ.get('SHARD', '0')}_{s // 4:02d}.json", 'w'))
 
 
 if __name__ == '__main__':
