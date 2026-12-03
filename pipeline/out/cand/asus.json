@@ -1,288 +1,225 @@
 [
  {
-  "title": "File:ASUS ZenBook Duo UX481FL.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ASUS_ZenBook_Duo_UX481FL.jpg/960px-ASUS_ZenBook_Duo_UX481FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2160,
-  "h": 2160,
-  "artist": "KKPCW",
+  "title": "File:Taipei Bade Store, Kun Chi Computer and black miniskirt 20260314.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Taipei_Bade_Store%2C_Kun_Chi_Computer_and_black_miniskirt_20260314.jpg/960px-Taipei_Bade_Store%2C_Kun_Chi_Computer_and_black_miniskirt_20260314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5336,
+  "h": 4002,
+  "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_ZenBook_Duo_UX481FL.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Bade_Store,_Kun_Chi_Computer_and_black_miniskirt_20260314.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.939,
-    0.028,
-    1.0,
-    0.072,
-    "14型",
-    1.0,
-    0
-   ],
-   [
-    0.907,
-    0.076,
-    0.943,
-    0.093,
-    "51768",
-    0.26,
-    0
-   ],
-   [
-    0.296,
-    0.957,
-    0.368,
-    1.0,
-    "C",
-    0.47,
-    0
-   ],
-   [
-    0.472,
-    0.028,
-    0.51,
-    0.044,
-    "f1",
-    0.37,
-    0
-   ],
-   [
-    0.008,
-    0.763,
-    0.165,
-    0.892,
-    "ASUS",
-    0.73,
+    0.208,
+    0.083,
+    0.788,
+    0.243,
+    "斤華碩",
+    0.53,
     1.0
    ],
    [
-    0.098,
-    0.81,
-    0.348,
-    1.008,
-    "ZenBook",
-    1.0,
+    0.111,
+    0.3,
+    0.144,
+    0.47,
+    "%",
+    0.47,
     0
    ]
   ],
-  "mh": 0.129,
-  "score": 26.9,
+  "mh": 0.16,
+  "score": 29.0,
   "i": 0
  },
  {
-  "title": "File:ASUS SmartHome, Computex Taipei 20160602b.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ASUS_SmartHome%2C_Computex_Taipei_20160602b.jpg/960px-ASUS_SmartHome%2C_Computex_Taipei_20160602b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4592,
-  "h": 3448,
-  "artist": "Tony Tseng",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_SmartHome,_Computex_Taipei_20160602b.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.368,
-    0.342,
-    0.538,
-    0.379,
-    "ASUS SmarfHome",
-    0.58,
-    1.0
-   ],
-   [
-    0.893,
-    0.689,
-    0.926,
-    0.715,
-    "omul",
-    0.26,
-    0
-   ],
-   [
-    0.364,
-    0.928,
-    0.406,
-    0.976,
-    "UF",
-    0.64,
-    0
-   ],
-   [
-    0.261,
-    0.904,
-    0.374,
-    0.972,
-    "SEARCH",
-    1.0,
-    0
-   ],
-   [
-    0.397,
-    0.926,
-    0.571,
-    1.005,
-    "INCREDIBLE",
-    0.98,
-    0
-   ]
-  ],
-  "mh": 0.037,
-  "score": 17.699999999999996,
-  "i": 1
- },
- {
-  "title": "File:ASUS SmartHome, Computex Taipei 20160602a.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/ASUS_SmartHome%2C_Computex_Taipei_20160602a.jpg/960px-ASUS_SmartHome%2C_Computex_Taipei_20160602a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3448,
-  "h": 4592,
-  "artist": "Tony Tseng",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_SmartHome,_Computex_Taipei_20160602a.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.025,
-    0.165,
-    0.15,
-    0.19,
-    "Open/Close",
-    0.99,
-    0
-   ],
-   [
-    0.057,
-    0.187,
-    0.129,
-    0.205,
-    "Sensor",
-    1.0,
-    0
-   ],
-   [
-    0.429,
-    0.61,
-    0.604,
-    0.631,
-    "ASUS SmarlHome",
-    0.47,
-    1.0
-   ],
-   [
-    0.299,
-    0.956,
-    0.682,
-    0.996,
-    "IN SEARCH OFINCREDIBLE",
-    0.61,
-    0
-   ]
-  ],
-  "mh": 0.021,
-  "score": 16.1,
-  "i": 2
- },
- {
-  "title": "File:ASUS Server and Workstation Solution Showroom 20190601.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ASUS_Server_and_Workstation_Solution_Showroom_20190601.jpg/960px-ASUS_Server_and_Workstation_Solution_Showroom_20190601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 3120,
-  "artist": "Solomon203",
+  "title": "File:2008Computex ASUS Eee PC Booth at TICC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2008Computex_ASUS_Eee_PC_Booth_at_TICC.jpg/960px-2008Computex_ASUS_Eee_PC_Booth_at_TICC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Rico Shen",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_Server_and_Workstation_Solution_Showroom_20190601.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:2008Computex_ASUS_Eee_PC_Booth_at_TICC.jpg",
+  "pre": 2,
   "ocr": [
    [
-    0.746,
-    0.161,
-    0.874,
-    0.243,
-    "505c",
+    0.01,
+    0.228,
+    0.39,
+    0.346,
+    "ASuS CeeP",
+    0.36,
+    1.0
+   ],
+   [
+    0.476,
+    0.302,
+    0.56,
+    0.331,
+    "xcellent",
     0.99,
     0
    ],
    [
-    0.732,
-    0.372,
-    0.762,
-    0.406,
-    "3",
+    0.76,
+    0.394,
+    0.882,
+    0.461,
+    "CeePC",
     0.49,
     0
    ],
    [
-    0.662,
-    0.854,
-    0.721,
-    0.883,
-    "CF500",
-    0.94,
+    0.807,
+    0.465,
+    0.954,
+    0.494,
+    "Excellent Exciting",
+    0.89,
+    0
+   ],
+   [
+    0.074,
+    0.576,
+    0.104,
+    0.609,
+    "pC",
+    0.72,
+    0
+   ],
+   [
+    0.754,
+    0.463,
+    0.8,
+    0.496,
+    "Eas}",
+    0.53,
     0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.118,
+  "score": 23.799999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:台北電腦展2008年8月1日 - panoramio - Tianmu peter (72).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%2872%29.jpg/960px-%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%2872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1944,
+  "h": 2592,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_(72).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.882,
+    0.676,
+    0.943,
+    0.697,
+    "eePC",
+    0.81,
+    0
+   ],
+   [
+    0.61,
+    0.104,
+    0.737,
+    0.179,
+    "易攜帶",
+    1.0,
+    0
+   ],
+   [
+    0.667,
+    0.097,
+    0.94,
+    0.284,
+    "Ce",
+    0.38,
+    0
+   ],
+   [
+    0.237,
+    0.189,
+    0.306,
+    0.23,
+    "ASUS",
+    0.52,
+    1.0
+   ]
+  ],
+  "mh": 0.041,
+  "score": 17.1,
+  "i": 2
+ },
+ {
+  "title": "File:ASUS booth, Taipei IT Month 20201206b.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ASUS_booth%2C_Taipei_IT_Month_20201206b.jpg/960px-ASUS_booth%2C_Taipei_IT_Month_20201206b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_booth,_Taipei_IT_Month_20201206b.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.425,
+    0.47,
+    0.478,
+    0.519,
+    "ASUS",
+    0.85,
+    1.0
+   ],
+   [
+    0.466,
+    0.445,
+    0.561,
+    0.505,
+    "VivoBook",
+    0.88,
+    0
+   ]
+  ],
+  "mh": 0.049,
+  "score": 16.900000000000006,
   "i": 3
  },
  {
-  "title": "File:ASUS SmartHome, Computex Taipei 20160602c.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/ASUS_SmartHome%2C_Computex_Taipei_20160602c.jpg/960px-ASUS_SmartHome%2C_Computex_Taipei_20160602c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4592,
-  "h": 3448,
-  "artist": "Tony Tseng",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_SmartHome,_Computex_Taipei_20160602c.jpg",
+  "title": "File:Kazuya Huang and male staff talking at Samsung and Asustor booth 20241222.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kazuya_Huang_and_male_staff_talking_at_Samsung_and_Asustor_booth_20241222.jpg/960px-Kazuya_Huang_and_male_staff_talking_at_Samsung_and_Asustor_booth_20241222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kazuya_Huang_and_male_staff_talking_at_Samsung_and_Asustor_booth_20241222.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.081,
     0.0,
-    0.458,
-    0.048,
-    "H5U5 smarthome",
-    0.32,
+    0.027,
+    0.724,
+    0.171,
+    "IMSUNG",
+    0.66,
     0
    ],
    [
-    0.079,
-    0.039,
-    0.535,
-    0.105,
-    "The Smart Life. Made Simple",
-    0.73,
-    0
-   ],
-   [
-    0.086,
-    0.118,
-    0.133,
-    0.163,
-    "BC",
-    0.98,
-    0
-   ],
-   [
-    0.426,
-    0.135,
-    0.488,
-    0.165,
-    "DESIGN",
-    0.29,
-    0
-   ],
-   [
-    0.685,
-    0.257,
-    0.8,
-    0.309,
-    "Connect",
-    0.78,
-    0
-   ],
-   [
-    0.678,
-    0.296,
-    0.814,
-    0.355,
-    "THINGS",
+    0.343,
+    0.327,
     0.7,
+    0.381,
+    "三星儲存 有速無恐",
+    0.95,
+    0
+   ],
+   [
+    0.875,
+    0.44,
+    0.986,
+    0.467,
+    "2024",
+    0.31,
     0
    ]
   ],
@@ -291,83 +228,336 @@
   "i": 4
  },
  {
-  "title": "File:ASUS Royal Club light box 20190629.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/ASUS_Royal_Club_light_box_20190629.jpg/960px-ASUS_Royal_Club_light_box_20190629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1920,
-  "h": 1080,
+  "title": "File:Taipei Bade Store, Kun Chi Computer and zebra crossings 20241109.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Taipei_Bade_Store%2C_Kun_Chi_Computer_and_zebra_crossings_20241109.jpg/960px-Taipei_Bade_Store%2C_Kun_Chi_Computer_and_zebra_crossings_20241109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1560,
+  "h": 2080,
   "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_Royal_Club_light_box_20190629.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Bade_Store,_Kun_Chi_Computer_and_zebra_crossings_20241109.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.81,
-    0.536,
-    0.971,
-    0.585,
-    "ROHL CLUB",
-    0.46,
+    0.701,
+    0.401,
+    0.943,
+    0.447,
+    "BaDeRd SecfLane43",
+    0.26,
+    0
+   ],
+   [
+    0.725,
+    0.488,
+    0.972,
+    0.521,
+    "BaDeRd Sec.lLane82",
+    0.47,
+    0
+   ],
+   [
+    0.612,
+    0.507,
+    0.721,
+    0.551,
+    "12:22",
+    0.29,
+    0
+   ],
+   [
+    0.082,
+    0.634,
+    0.101,
+    0.684,
+    "%",
+    0.62,
+    0
+   ],
+   [
+    0.714,
+    0.347,
+    0.935,
+    0.422,
+    "德路-段巷",
+    0.8,
     0
    ]
   ],
   "mh": 0.0,
-  "score": 4,
+  "score": 3,
   "i": 5
  },
  {
-  "title": "File:ASUS ZenFone AR rear 20170603a.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ASUS_ZenFone_AR_rear_20170603a.jpg/960px-ASUS_ZenFone_AR_rear_20170603a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4592,
-  "h": 3056,
-  "artist": "Devan Hsu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_ZenFone_AR_rear_20170603a.jpg",
-  "pre": 4,
-  "ocr": [],
+  "title": "File:Ford Focus BNZ-3379 and Taipei Bade Store, Kun Chi Computer 20251108.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ford_Focus_BNZ-3379_and_Taipei_Bade_Store%2C_Kun_Chi_Computer_20251108.jpg/960px-Ford_Focus_BNZ-3379_and_Taipei_Bade_Store%2C_Kun_Chi_Computer_20251108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4800,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ford_Focus_BNZ-3379_and_Taipei_Bade_Store,_Kun_Chi_Computer_20251108.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.043,
+    0.072,
+    0.171,
+    0.175,
+    "曰魚市",
+    0.26,
+    0
+   ],
+   [
+    0.299,
+    0.254,
+    0.315,
+    0.373,
+    "%",
+    0.25,
+    0
+   ],
+   [
+    0.826,
+    0.289,
+    0.846,
+    0.422,
+    "%",
+    0.5,
+    0
+   ]
+  ],
   "mh": 0.0,
-  "score": 4,
+  "score": 3,
   "i": 6
  },
  {
-  "title": "File:ASUS ZenFone AR rear 20170603b.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ASUS_ZenFone_AR_rear_20170603b.jpg/960px-ASUS_ZenFone_AR_rear_20170603b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3056,
-  "h": 4592,
-  "artist": "Devan Hsu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ASUS_ZenFone_AR_rear_20170603b.jpg",
-  "pre": 4,
+  "title": "File:Taipei Bade Store 1F, Kun Chi Computer 20251102.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Taipei_Bade_Store_1F%2C_Kun_Chi_Computer_20251102.jpg/960px-Taipei_Bade_Store_1F%2C_Kun_Chi_Computer_20251102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Bade_Store_1F,_Kun_Chi_Computer_20251102.jpg",
+  "pre": 3,
   "ocr": [],
   "mh": 0.0,
-  "score": 4,
+  "score": 3,
   "i": 7
  },
  {
-  "title": "File:Asus ZenFone 3 照片 (28497575661).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Asus_ZenFone_3_%E7%85%A7%E7%89%87_%2828497575661%29.jpg/960px-Asus_ZenFone_3_%E7%85%A7%E7%89%87_%2828497575661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2328,
-  "h": 1314,
-  "artist": "Sinchen.Lin",
+  "title": "File:03.23 總統出席「2021智慧城市展開幕暨頒獎典禮」 (51065065902).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/03.23_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2021%E6%99%BA%E6%85%A7%E5%9F%8E%E5%B8%82%E5%B1%95%E9%96%8B%E5%B9%95%E6%9A%A8%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE%E3%80%8D_%2851065065902%29.jpg/960px-03.23_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2021%E6%99%BA%E6%85%A7%E5%9F%8E%E5%B8%82%E5%B1%95%E9%96%8B%E5%B9%95%E6%9A%A8%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE%E3%80%8D_%2851065065902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2507,
+  "h": 1672,
+  "artist": "總統府",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Asus_ZenFone_3_%E7%85%A7%E7%89%87_(28497575661).jpg",
-  "pre": 4,
-  "ocr": [],
+  "desc": "https://commons.wikimedia.org/wiki/File:03.23_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2021%E6%99%BA%E6%85%A7%E5%9F%8E%E5%B8%82%E5%B1%95%E9%96%8B%E5%B9%95%E6%9A%A8%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE%E3%80%8D_(51065065902).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.183,
+    0.215,
+    0.262,
+    0.273,
+    "開幕證",
+    0.64,
+    0
+   ],
+   [
+    0.174,
+    0.281,
+    0.238,
+    0.323,
+    "2021",
+    0.56,
+    0
+   ],
+   [
+    0.182,
+    0.344,
+    0.238,
+    0.373,
+    "Summilt",
+    0.29,
+    0
+   ]
+  ],
   "mh": 0.0,
-  "score": 4,
+  "score": 3,
   "i": 8
  },
  {
-  "title": "File:Asus ZenFone 3 照片 (28497577131).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Asus_ZenFone_3_%E7%85%A7%E7%89%87_%2828497577131%29.jpg/960px-Asus_ZenFone_3_%E7%85%A7%E7%89%87_%2828497577131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4656,
-  "h": 2620,
-  "artist": "Sinchen.Lin",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Asus_ZenFone_3_%E7%85%A7%E7%89%87_(28497577131).jpg",
-  "pre": 4,
+  "title": "File:和信醫院與北藝大.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E5%92%8C%E4%BF%A1%E9%86%AB%E9%99%A2%E8%88%87%E5%8C%97%E8%97%9D%E5%A4%A7.jpg/960px-%E5%92%8C%E4%BF%A1%E9%86%AB%E9%99%A2%E8%88%87%E5%8C%97%E8%97%9D%E5%A4%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Yu tptw",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%92%8C%E4%BF%A1%E9%86%AB%E9%99%A2%E8%88%87%E5%8C%97%E8%97%9D%E5%A4%A7.jpg",
+  "pre": 3,
   "ocr": [],
   "mh": 0.0,
-  "score": 4,
+  "score": 3,
   "i": 9
+ },
+ {
+  "title": "File:台北電腦展2008年8月1日 - panoramio - Tianmu peter (109).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28109%29.jpg/960px-%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_(109).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.244,
+    0.178,
+    0.322,
+    0.226,
+    "_22",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 10
+ },
+ {
+  "title": "File:台北電腦展2008年8月1日 - panoramio - Tianmu peter (110).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28110%29.jpg/960px-%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_(110).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:台北電腦展2008年8月1日 - panoramio - Tianmu peter (111).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28111%29.jpg/960px-%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%28111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_(111).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.574,
+    0.38,
+    0.629,
+    0.406,
+    "$..5.0",
+    0.81,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 12
+ },
+ {
+  "title": "File:台北電腦展2008年8月1日 - panoramio - Tianmu peter (26).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%2826%29.jpg/960px-%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E5%B1%952008%E5%B9%B48%E6%9C%881%E6%97%A5_-_panoramio_-_Tianmu_peter_(26).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.864,
+    0.233,
+    0.931,
+    0.322,
+    "e",
+    0.85,
+    0
+   ],
+   [
+    0.606,
+    0.33,
+    0.689,
+    0.381,
+    "CeeP",
+    0.31,
+    0
+   ],
+   [
+    0.453,
+    0.115,
+    0.54,
+    0.191,
+    "極簡.",
+    0.91,
+    0
+   ],
+   [
+    0.527,
+    0.139,
+    0.605,
+    0.209,
+    "亟動.",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:Unitech Computer AGK-6751 at Kun Chi Computer 20220521.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Unitech_Computer_AGK-6751_at_Kun_Chi_Computer_20220521.jpg/960px-Unitech_Computer_AGK-6751_at_Kun_Chi_Computer_20220521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Unitech_Computer_AGK-6751_at_Kun_Chi_Computer_20220521.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.404,
+    0.069,
+    0.781,
+    0.276,
+    "崑基電腦",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:Pegatron Corporation 20080315.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pegatron_Corporation_20080315.jpg/960px-Pegatron_Corporation_20080315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1127,
+  "h": 845,
+  "artist": "Charles Windlin",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pegatron_Corporation_20080315.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.438,
+    0.259,
+    0.601,
+    0.4,
+    "PEGARON",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]
