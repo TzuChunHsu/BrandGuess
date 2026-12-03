@@ -1,74 +1,458 @@
 [
  {
-  "title": "File:Walmart Store sign.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Walmart_Store_sign.jpg/330px-Walmart_Store_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2486,
-  "h": 1936,
-  "mime": "image/jpeg",
-  "artist": "MikeMozartJeepersMedia",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Store_sign.jpg",
-  "date": "24 April 2014 (uploa",
+  "title": "File:Walmart Neighborhood Market 5408.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Walmart_Neighborhood_Market_5408.jpg/960px-Walmart_Neighborhood_Market_5408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 2296,
+  "artist": "deathpallie325",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Neighborhood_Market_5408.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.927,
+    0.244,
+    0.988,
+    0.306,
+    "3805",
+    1.0,
+    0
+   ],
+   [
+    0.264,
+    0.243,
+    0.43,
+    0.423,
+    "Walmart ",
+    0.57,
+    1.0
+   ]
+  ],
+  "mh": 0.18,
+  "score": 32.0,
   "i": 0
  },
  {
-  "title": "File:WALMART SHEKOU STORE AT NANHAI BOULEVARD,SHENZHEN.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN.jpg/330px-WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5464,
-  "h": 8192,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:Walmart 05.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Walmart_05.JPG/960px-Walmart_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Miosotis Jade",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD,SHENZHEN.jpg",
-  "date": "2023-04-28 14:14:24",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_05.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.358,
+    0.439,
+    0.449,
+    0.498,
+    " Market",
+    0.43,
+    0
+   ],
+   [
+    0.216,
+    0.337,
+    0.462,
+    0.485,
+    "Walmart ",
+    0.38,
+    1.0
+   ],
+   [
+    0.222,
+    0.45,
+    0.369,
+    0.519,
+    "(Meighborhood 5",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.148,
+  "score": 28.799999999999997,
   "i": 1
  },
  {
-  "title": "File:WALMART CUIZHU STORE AT CUIZHU ROAD, SHENZHEN.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WALMART_CUIZHU_STORE_AT_CUIZHU_ROAD%2C_SHENZHEN.jpg/330px-WALMART_CUIZHU_STORE_AT_CUIZHU_ROAD%2C_SHENZHEN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6720,
-  "h": 4480,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:Traverse City Walmart after 2025 stabbing attack.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Traverse_City_Walmart_after_2025_stabbing_attack.jpg/960px-Traverse_City_Walmart_after_2025_stabbing_attack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phoenix-Five",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WALMART_CUIZHU_STORE_AT_CUIZHU_ROAD,_SHENZHEN.jpg",
-  "date": "2023-10-14 15:01:41",
+  "desc": "https://commons.wikimedia.org/wiki/File:Traverse_City_Walmart_after_2025_stabbing_attack.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.856,
+    0.396,
+    1.0,
+    0.491,
+    "Walma",
+    1.0,
+    1.0
+   ],
+   [
+    0.708,
+    0.593,
+    0.769,
+    0.637,
+    "MR",
+    0.62,
+    0
+   ]
+  ],
+  "mh": 0.095,
+  "score": 23.499999999999996,
   "i": 2
  },
  {
-  "title": "File:WALMART SHEKOU STORE AT NANHAI BOULEVARD,SHENZHEN (3).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%283%29.jpg/330px-WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8192,
-  "h": 5464,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:Walmart Neighborhood Market in Spanish Fork, Utah, Nov 17.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Walmart_Neighborhood_Market_in_Spanish_Fork%2C_Utah%2C_Nov_17.jpg/960px-Walmart_Neighborhood_Market_in_Spanish_Fork%2C_Utah%2C_Nov_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "An Errant Knight",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD,SHENZHEN_(3).jpg",
-  "date": "2023-04-28 14:17:05",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Neighborhood_Market_in_Spanish_Fork,_Utah,_Nov_17.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.606,
+    0.365,
+    0.754,
+    0.454,
+    "Walmart",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.089,
+  "score": 22.900000000000002,
   "i": 3
  },
  {
-  "title": "File:WALMART SHEKOU STORE AT NANHAI BOULEVARD,SHENZHEN (2).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%282%29.jpg/330px-WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8192,
-  "h": 5464,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD,SHENZHEN_(2).jpg",
-  "date": "2023-04-28 14:15:56",
+  "title": "File:Chicago City Council Hearing on Wal-Mart '04 - Chicago, IL (26843648).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chicago_City_Council_Hearing_on_Wal-Mart_%2704_-_Chicago%2C_IL_%2826843648%29.jpg/960px-Chicago_City_Council_Hearing_on_Wal-Mart_%2704_-_Chicago%2C_IL_%2826843648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "Brave New Films from United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chicago_City_Council_Hearing_on_Wal-Mart_%2704_-_Chicago,_IL_(26843648).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.458,
+    0.556,
+    0.569,
+    0.644,
+    "JBRS",
+    0.62,
+    0
+   ],
+   [
+    0.512,
+    0.919,
+    0.628,
+    0.974,
+    "Oreanizat;",
+    0.49,
+    0
+   ],
+   [
+    0.917,
+    0.463,
+    0.999,
+    0.517,
+    "MalMaRT",
+    0.49,
+    0.86
+   ],
+   [
+    0.339,
+    0.581,
+    0.404,
+    0.645,
+    "~MART",
+    0.47,
+    1.0
+   ],
+   [
+    0.742,
+    0.604,
+    0.89,
+    0.854,
+    "1",
+    0.3,
+    0
+   ],
+   [
+    0.73,
+    0.669,
+    0.843,
+    0.831,
+    "0",
+    0.95,
+    0
+   ]
+  ],
+  "mh": 0.064,
+  "score": 20.400000000000006,
   "i": 4
  },
  {
-  "title": "File:WALMART SHEKOU STORE AT NANHAI BOULEVARD,SHENZHEN (4).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%284%29.jpg/330px-WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD%2CSHENZHEN_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8192,
-  "h": 5464,
-  "mime": "image/jpeg",
-  "artist": "Dinkun Chen",
+  "title": "File:Walmart Harvey Market, Harvey, Louisiana.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Walmart_Harvey_Market%2C_Harvey%2C_Louisiana.jpg/960px-Walmart_Harvey_Market%2C_Harvey%2C_Louisiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1826,
+  "h": 1326,
+  "artist": "Mxn",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WALMART_SHEKOU_STORE_AT_NANHAI_BOULEVARD,SHENZHEN_(4).jpg",
-  "date": "2023-04-28 14:17:18",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Harvey_Market,_Harvey,_Louisiana.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.619,
+    0.734,
+    0.703,
+    0.784,
+    "Walmart",
+    0.6,
+    1.0
+   ],
+   [
+    0.239,
+    0.199,
+    0.343,
+    0.331,
+    "TE",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 19.000000000000004,
   "i": 5
+ },
+ {
+  "title": "File:Pool Safely and Walmart (35639863943).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Pool_Safely_and_Walmart_%2835639863943%29.jpg/960px-Pool_Safely_and_Walmart_%2835639863943%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "PoolSafely",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pool_Safely_and_Walmart_(35639863943).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.585,
+    0.146,
+    0.771,
+    0.217,
+    "Pool Safety",
+    0.99,
+    0
+   ],
+   [
+    0.057,
+    0.267,
+    0.279,
+    0.409,
+    "Happy",
+    1.0,
+    0
+   ],
+   [
+    0.786,
+    0.381,
+    0.858,
+    0.426,
+    "Pool",
+    0.89,
+    0
+   ],
+   [
+    0.06,
+    0.372,
+    0.306,
+    0.493,
+    "to Help:",
+    0.6,
+    0
+   ],
+   [
+    0.064,
+    0.515,
+    0.506,
+    0.572,
+    "Our goal is to satisfy our customers:",
+    0.72,
+    0
+   ],
+   [
+    0.068,
+    0.576,
+    0.46,
+    0.613,
+    "We will happily Exchange or Refund merchandise",
+    0.76,
+    0
+   ],
+   [
+    0.068,
+    0.609,
+    0.346,
+    0.639,
+    "purchased from Walmart within 90",
+    0.96,
+    1.0
+   ],
+   [
+    0.385,
+    0.609,
+    0.526,
+    0.643,
+    "of purchase; with",
+    0.54,
+    0
+   ],
+   [
+    0.068,
+    0.635,
+    0.157,
+    0.665,
+    "or without",
+    0.71,
+    0
+   ],
+   [
+    0.168,
+    0.639,
+    0.232,
+    0.669,
+    "receipt.",
+    0.52,
+    0
+   ],
+   [
+    0.064,
+    0.678,
+    0.517,
+    0.722,
+    "Some legal restrictions, conditions and exceptions apply:",
+    0.78,
+    0
+   ],
+   [
+    0.062,
+    0.731,
+    0.426,
+    0.765,
+    "Full policy available at customer service desk:",
+    0.56,
+    0
+   ],
+   [
+    0.342,
+    0.606,
+    0.39,
+    0.646,
+    "days €",
+    0.86,
+    0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 17.000000000000004,
+  "i": 6
+ },
+ {
+  "title": "File:Walmart Logistics Center 6013, Tift County.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Walmart_Logistics_Center_6013%2C_Tift_County.JPG/960px-Walmart_Logistics_Center_6013%2C_Tift_County.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Logistics_Center_6013,_Tift_County.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.84,
+    0.687,
+    0.924,
+    0.717,
+    "Walmart -",
+    0.88,
+    1.0
+   ],
+   [
+    0.846,
+    0.713,
+    0.946,
+    0.739,
+    "LOGISUCS 6013",
+    0.67,
+    0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 16.999999999999993,
+  "i": 7
+ },
+ {
+  "title": "File:Wal-Mart Distribution Center 6099, Baker County.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Wal-Mart_Distribution_Center_6099%2C_Baker_County.jpg/960px-Wal-Mart_Distribution_Center_6099%2C_Baker_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wal-Mart_Distribution_Center_6099,_Baker_County.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.815,
+    0.448,
+    0.896,
+    0.477,
+    "Walmart ,",
+    0.48,
+    1.0
+   ]
+  ],
+  "mh": 0.029,
+  "score": 16.9,
+  "i": 8
+ },
+ {
+  "title": "File:Walmart Neighborhood Market and gas station, Lakeland.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Walmart_Neighborhood_Market_and_gas_station%2C_Lakeland.JPG/960px-Walmart_Neighborhood_Market_and_gas_station%2C_Lakeland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Walmart_Neighborhood_Market_and_gas_station,_Lakeland.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.115,
+    0.309,
+    0.151,
+    0.339,
+    "1999",
+    0.56,
+    0
+   ],
+   [
+    0.246,
+    0.324,
+    0.304,
+    0.35,
+    "almart",
+    0.77,
+    1.0
+   ]
+  ],
+  "mh": 0.026,
+  "score": 16.599999999999998,
+  "i": 9
  }
 ]

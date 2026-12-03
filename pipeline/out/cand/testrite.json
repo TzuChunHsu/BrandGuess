@@ -1,62 +1,295 @@
 [
  {
-  "title": "File:特力屋.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E7%89%B9%E5%8A%9B%E5%B1%8B.jpg/330px-%E7%89%B9%E5%8A%9B%E5%B1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4227,
-  "h": 2553,
-  "mime": "image/jpeg",
-  "artist": "VincentLiou",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E7%89%B9%E5%8A%9B%E5%B1%8B.jpg",
-  "date": "2017-12-16 14:44:23",
+  "title": "File:南崁 特力家居 Decor House - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg/960px-%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Foxy Who \\(^∀^)/",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.85,
+    0.415,
+    0.936,
+    0.467,
+    "DA/ DAY",
+    0.66,
+    0
+   ],
+   [
+    0.885,
+    0.528,
+    0.94,
+    0.554,
+    "Li",
+    0.24,
+    0
+   ],
+   [
+    0.763,
+    0.181,
+    0.917,
+    0.289,
+    "特力家居",
+    0.59,
+    0.67
+   ],
+   [
+    0.467,
+    0.201,
+    0.588,
+    0.308,
+    "DECO",
+    0.84,
+    0
+   ],
+   [
+    0.827,
+    0.221,
+    0.925,
+    0.3,
+    "18283",
+    0.24,
+    0
+   ],
+   [
+    0.211,
+    0.243,
+    0.5,
+    0.474,
+    "特力家居",
+    0.99,
+    0.67
+   ],
+   [
+    0.466,
+    0.259,
+    0.574,
+    0.37,
+    "Hoi",
+    0.51,
+    0
+   ],
+   [
+    0.784,
+    0.394,
+    0.835,
+    0.437,
+    "Clilo",
+    0.66,
+    0
+   ],
+   [
+    0.739,
+    0.441,
+    0.839,
+    0.49,
+    "GoRGtols",
+    0.26,
+    0
+   ],
+   [
+    0.846,
+    0.459,
+    0.952,
+    0.522,
+    "pHlLlp5",
+    0.49,
+    0
+   ],
+   [
+    0.868,
+    0.615,
+    0.95,
+    0.665,
+    "poLARis",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.231,
+  "score": 36.099999999999994,
   "i": 0
  },
  {
-  "title": "File:特力屋內湖店 20061213.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg/330px-%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1024,
-  "h": 768,
-  "mime": "image/jpeg",
-  "artist": "The original uploader was Aco at Chinese Wikipedia .",
+  "title": "File:特力家居 Decor House - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg/960px-%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Foxy Who \\(^∀^)/",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg",
-  "date": "2006-12-13 16:55",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.786,
+    0.426,
+    0.833,
+    0.47,
+    "GiNo",
+    0.4,
+    0
+   ],
+   [
+    0.635,
+    0.876,
+    0.754,
+    0.906,
+    "nallKHousts",
+    0.27,
+    0
+   ],
+   [
+    0.466,
+    0.232,
+    0.587,
+    0.342,
+    "DECo",
+    0.32,
+    0
+   ],
+   [
+    0.465,
+    0.291,
+    0.574,
+    0.4,
+    "Hoi",
+    0.52,
+    0
+   ],
+   [
+    0.209,
+    0.275,
+    0.498,
+    0.503,
+    "特力家居",
+    0.99,
+    0.67
+   ],
+   [
+    0.888,
+    0.44,
+    0.938,
+    0.488,
+    "D4Y",
+    0.38,
+    0
+   ],
+   [
+    0.844,
+    0.453,
+    0.894,
+    0.499,
+    "DAY",
+    0.3,
+    0
+   ],
+   [
+    0.735,
+    0.469,
+    0.839,
+    0.52,
+    "60?61005",
+    0.61,
+    0
+   ],
+   [
+    0.846,
+    0.485,
+    0.952,
+    0.55,
+    "PHlLlp5",
+    0.25,
+    0
+   ],
+   [
+    0.771,
+    0.518,
+    0.836,
+    0.558,
+    "1",
+    0.2,
+    0
+   ],
+   [
+    0.744,
+    0.563,
+    0.844,
+    0.62,
+    "NRTuZzI",
+    0.33,
+    0
+   ],
+   [
+    0.868,
+    0.645,
+    0.953,
+    0.692,
+    "poLARIS",
+    0.62,
+    0
+   ]
+  ],
+  "mh": 0.228,
+  "score": 35.8,
   "i": 1
  },
  {
-  "title": "File:士林特力屋Hola - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg/330px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "mime": "image/jpeg",
-  "artist": "Tianmu peter",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg",
-  "date": "Taken on 18 July 201",
-  "i": 2
- },
- {
-  "title": "File:士林特力屋Hola - panoramio (1).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%281%29.jpg/330px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1944,
-  "h": 2592,
-  "mime": "image/jpeg",
-  "artist": "Tianmu peter",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_(1).jpg",
-  "date": "Taken on 18 July 201",
-  "i": 3
- },
- {
   "title": "File:士林特力屋Hola - panoramio (2).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg/330px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg/960px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2592,
   "h": 1944,
-  "mime": "image/jpeg",
   "artist": "Tianmu peter",
   "license": "CC BY 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_(2).jpg",
-  "date": "Taken on 18 July 201",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:士林特力屋Hola - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg/960px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:台北市市街取景 - panoramio - Tianmu peter (15).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_%2815%29.jpg/960px-%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_(15).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 4
+ },
+ {
+  "title": "File:特力屋內湖店 20061213.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg/960px-%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "The original uploader was Aco at Chinese Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 5
  }
 ]

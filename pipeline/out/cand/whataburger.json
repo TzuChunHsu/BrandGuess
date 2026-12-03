@@ -1,0 +1,366 @@
+[
+ {
+  "title": "File:Whataburger Field Sign Corpus Christi Texas.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Whataburger_Field_Sign_Corpus_Christi_Texas.jpg/960px-Whataburger_Field_Sign_Corpus_Christi_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4752,
+  "h": 3168,
+  "artist": "Christopherhegg",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_Field_Sign_Corpus_Christi_Texas.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.094,
+    0.36,
+    0.882,
+    0.546,
+    "WHATABURGER",
+    1.0,
+    1.0
+   ],
+   [
+    0.219,
+    0.612,
+    0.343,
+    0.688,
+    "CORPUS ",
+    0.77,
+    0
+   ],
+   [
+    0.636,
+    0.604,
+    0.756,
+    0.667,
+    "CHRISTI",
+    0.85,
+    0
+   ],
+   [
+    0.35,
+    0.571,
+    0.626,
+    0.796,
+    "Field_",
+    0.62,
+    0
+   ],
+   [
+    0.826,
+    0.852,
+    0.89,
+    0.885,
+    "120-12",
+    0.53,
+    0
+   ],
+   [
+    0.336,
+    0.877,
+    0.697,
+    0.942,
+    "THE HOME QFTHE HoOKS",
+    0.49,
+    0
+   ]
+  ],
+  "mh": 0.186,
+  "score": 32.60000000000001,
+  "i": 0
+ },
+ {
+  "title": "File:What-A-Burger Newport News VA 2010-05-19.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/What-A-Burger_Newport_News_VA_2010-05-19.jpg/960px-What-A-Burger_Newport_News_VA_2010-05-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2224,
+  "h": 1874,
+  "artist": "Vaoverland",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:What-A-Burger_Newport_News_VA_2010-05-19.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.744,
+    0.326,
+    0.826,
+    0.374,
+    "CREDIT",
+    0.96,
+    0
+   ],
+   [
+    0.311,
+    0.547,
+    0.538,
+    0.606,
+    "What-A-BURGER",
+    0.51,
+    1.0
+   ],
+   [
+    0.814,
+    0.728,
+    0.861,
+    0.741,
+    "OLct",
+    0.34,
+    0
+   ],
+   [
+    0.672,
+    0.172,
+    0.896,
+    0.338,
+    "BURGER",
+    1.0,
+    1.0
+   ],
+   [
+    0.751,
+    0.303,
+    0.82,
+    0.346,
+    "DEBIT",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.166,
+  "score": 30.600000000000005,
+  "i": 1
+ },
+ {
+  "title": "File:Whataburger Fast Food Restaurant Sign - Nacogdoches, Texas (46801813434).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Whataburger_Fast_Food_Restaurant_Sign_-_Nacogdoches%2C_Texas_%2846801813434%29.jpg/960px-Whataburger_Fast_Food_Restaurant_Sign_-_Nacogdoches%2C_Texas_%2846801813434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5858,
+  "h": 3646,
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_Fast_Food_Restaurant_Sign_-_Nacogdoches,_Texas_(46801813434).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.278,
+    0.634,
+    0.618,
+    0.759,
+    "WHATABURCER",
+    0.85,
+    0.91
+   ],
+   [
+    0.292,
+    0.857,
+    0.617,
+    0.978,
+    "ZHOURS",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.125,
+  "score": 26.5,
+  "i": 2
+ },
+ {
+  "title": "File:Whataburger (6387046025).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Whataburger_%286387046025%29.jpg/960px-Whataburger_%286387046025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1375,
+  "h": 1031,
+  "artist": "frankieleon from Belgium",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_(6387046025).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.178,
+    0.244,
+    0.233,
+    0.304,
+    "64h",
+    0.23,
+    0
+   ],
+   [
+    0.621,
+    0.711,
+    0.808,
+    0.77,
+    "WHATABURCER",
+    0.91,
+    0.91
+   ],
+   [
+    0.171,
+    0.276,
+    0.239,
+    0.33,
+    "KSERMCE",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.900000000000006,
+  "i": 3
+ },
+ {
+  "title": "File:Whataburger (3247602002).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Whataburger_%283247602002%29.jpg/960px-Whataburger_%283247602002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4272,
+  "h": 2848,
+  "artist": "Marcus Quigmire from Florida, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_(3247602002).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.65,
+    0.488,
+    0.772,
+    0.542,
+    "WHNABLROER",
+    0.25,
+    0.67
+   ]
+  ],
+  "mh": 0.054,
+  "score": 19.400000000000006,
+  "i": 4
+ },
+ {
+  "title": "File:Whataburger à Lampasas, Texas le 14 février 2022.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Whataburger_%C3%A0_Lampasas%2C_Texas_le_14_f%C3%A9vrier_2022.jpg/960px-Whataburger_%C3%A0_Lampasas%2C_Texas_le_14_f%C3%A9vrier_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Oignon Roublard",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_%C3%A0_Lampasas,_Texas_le_14_f%C3%A9vrier_2022.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.322,
+    0.422,
+    0.489,
+    0.47,
+    "WHATABURCER",
+    0.97,
+    0.91
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 5
+ },
+ {
+  "title": "File:24 hour Whataburger.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/24_hour_Whataburger.jpg/960px-24_hour_Whataburger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1936,
+  "h": 2592,
+  "artist": "Kiddo27",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:24_hour_Whataburger.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.339,
+    0.386,
+    0.562,
+    0.425,
+    "WhataburCER",
+    0.41,
+    0.91
+   ],
+   [
+    0.361,
+    0.525,
+    0.528,
+    0.558,
+    "24 HOURS ",
+    0.65,
+    0
+   ],
+   [
+    0.393,
+    0.557,
+    0.479,
+    0.574,
+    "TPY THE",
+    0.3,
+    0
+   ],
+   [
+    0.382,
+    0.57,
+    0.496,
+    0.588,
+    "Mushroom",
+    0.69,
+    0
+   ],
+   [
+    0.401,
+    0.584,
+    0.468,
+    0.605,
+    "Swiss",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.039,
+  "score": 17.9,
+  "i": 6
+ },
+ {
+  "title": "File:Whataburger food.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Whataburger_food.jpg/960px-Whataburger_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5312,
+  "h": 2988,
+  "artist": "Whiskey5jda",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_food.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Whataburger 41st St Tulsa OK 2024-11-10 12-12-26.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Whataburger_41st_St_Tulsa_OK_2024-11-10_12-12-26.jpg/960px-Whataburger_41st_St_Tulsa_OK_2024-11-10_12-12-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6792,
+  "h": 3396,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_41st_St_Tulsa_OK_2024-11-10_12-12-26.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Whataburger S Peoria Ave Tulsa OK 2025-07-20 09-04-13.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Whataburger_S_Peoria_Ave_Tulsa_OK_2025-07-20_09-04-13.jpg/960px-Whataburger_S_Peoria_Ave_Tulsa_OK_2025-07-20_09-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3218,
+  "h": 1810,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_S_Peoria_Ave_Tulsa_OK_2025-07-20_09-04-13.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.796,
+    0.516,
+    0.851,
+    0.551,
+    "24HOURS",
+    0.65,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
+ }
+]

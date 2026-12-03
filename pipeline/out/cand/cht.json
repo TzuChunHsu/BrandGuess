@@ -1,74 +1,321 @@
 [
  {
-  "title": "File:Starbucks Zhan Qian Store 20070802.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Starbucks_Zhan_Qian_Store_20070802.jpg/330px-Starbucks_Zhan_Qian_Store_20070802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600,
-  "h": 1066,
-  "mime": "image/jpeg",
-  "artist": "kmf164",
+  "title": "File:Chunghwa Telecom MOD205 and extension cord (2446251338).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Chunghwa_Telecom_MOD205_and_extension_cord_%282446251338%29.jpg/960px-Chunghwa_Telecom_MOD205_and_extension_cord_%282446251338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2848,
+  "h": 2136,
+  "artist": "Person Lin",
   "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Starbucks_Zhan_Qian_Store_20070802.jpg",
-  "date": "2007-08-02 05:48:59",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_MOD205_and_extension_cord_(2446251338).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.353,
+    0.539,
+    0.496,
+    0.596,
+    "5中華雷信",
+    0.55,
+    0.75
+   ]
+  ],
+  "mh": 0.057,
+  "score": 19.699999999999996,
   "i": 0
  },
  {
-  "title": "File:Cosmed Baifu Store entrance 20100308.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Cosmed_Baifu_Store_entrance_20100308.jpg/330px-Cosmed_Baifu_Store_entrance_20100308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "mime": "image/jpeg",
+  "title": "File:CHT Sanyi Service Center, Mazda3 and CMC Delica 20170820.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/CHT_Sanyi_Service_Center%2C_Mazda3_and_CMC_Delica_20170820.jpg/960px-CHT_Sanyi_Service_Center%2C_Mazda3_and_CMC_Delica_20170820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4400,
+  "h": 3300,
   "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Cosmed_Baifu_Store_entrance_20100308.jpg",
-  "date": "2010-03-08 09:49",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CHT_Sanyi_Service_Center,_Mazda3_and_CMC_Delica_20170820.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.644,
+    0.485,
+    0.733,
+    0.53,
+    "中華電信",
+    0.48,
+    1.0
+   ]
+  ],
+  "mh": 0.045,
+  "score": 18.500000000000004,
   "i": 1
  },
  {
-  "title": "File:Sec. 2, Wenhua Rd., Banqiao-03.2024-03-05.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Sec._2%2C_Wenhua_Rd.%2C_Banqiao-03.2024-03-05.jpg/330px-Sec._2%2C_Wenhua_Rd.%2C_Banqiao-03.2024-03-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1158,
-  "h": 608,
-  "mime": "image/jpeg",
-  "artist": "阿道",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Sec._2,_Wenhua_Rd.,_Banqiao-03.2024-03-05.jpg",
-  "date": "2024-03-05 14:15:49",
+  "title": "File:Shilin Night Market Service Center, Chunghwa Telecom 20101227.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Shilin_Night_Market_Service_Center%2C_Chunghwa_Telecom_20101227.jpg/960px-Shilin_Night_Market_Service_Center%2C_Chunghwa_Telecom_20101227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Service_Center,_Chunghwa_Telecom_20101227.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.246,
+    0.591,
+    0.307,
+    0.628,
+    "MOD",
+    0.45,
+    0
+   ],
+   [
+    0.344,
+    0.622,
+    0.447,
+    0.667,
+    "中華電信",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.045,
+  "score": 18.500000000000004,
   "i": 2
  },
  {
-  "title": "File:Two Officers of Chunghwa Telecom Working at Minsheng Service Center 20180515.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Two_Officers_of_Chunghwa_Telecom_Working_at_Minsheng_Service_Center_20180515.jpg/330px-Two_Officers_of_Chunghwa_Telecom_Working_at_Minsheng_Service_Center_20180515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 4032,
-  "mime": "image/jpeg",
-  "artist": "玄史生",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Two_Officers_of_Chunghwa_Telecom_Working_at_Minsheng_Service_Center_20180515.jpg",
-  "date": "2018-05-15 20:46:32",
+  "title": "File:Chunghwa Telecom Anle Service Center 20160521.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chunghwa_Telecom_Anle_Service_Center_20160521.jpg/960px-Chunghwa_Telecom_Anle_Service_Center_20160521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_Anle_Service_Center_20160521.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:大倉中華電信機房.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%E5%A4%A7%E5%80%89%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E6%A9%9F%E6%88%BF.jpg/330px-%E5%A4%A7%E5%80%89%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E6%A9%9F%E6%88%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4080,
-  "h": 3072,
-  "mime": "image/jpeg",
-  "artist": "舟集 Boattoad",
+  "title": "File:Chunghwa Telecom Da'an Building 20180825.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Chunghwa_Telecom_Da%27an_Building_20180825.jpg/960px-Chunghwa_Telecom_Da%27an_Building_20180825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 4608,
+  "artist": "Solomon203",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%80%89%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E6%A9%9F%E6%88%BF.jpg",
-  "date": "2023-12-13 11:58:46",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_Da%27an_Building_20180825.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.061,
+    0.502,
+    0.106,
+    0.529,
+    "敦南",
+    0.78,
+    0
+   ],
+   [
+    0.06,
+    0.524,
+    0.104,
+    0.545,
+    "禹",
+    0.43,
+    0
+   ],
+   [
+    0.046,
+    0.593,
+    0.088,
+    0.611,
+    "2705",
+    0.92,
+    0
+   ],
+   [
+    0.043,
+    0.607,
+    0.085,
+    0.624,
+    "8899",
+    0.89,
+    0
+   ],
+   [
+    0.331,
+    0.481,
+    0.386,
+    0.512,
+    "_4{00",
+    0.42,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:大倉衛生室 04.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%A4%A7%E5%80%89%E8%A1%9B%E7%94%9F%E5%AE%A4_04.jpg/330px-%E5%A4%A7%E5%80%89%E8%A1%9B%E7%94%9F%E5%AE%A4_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4080,
-  "h": 3072,
-  "mime": "image/jpeg",
-  "artist": "舟集 Boattoad",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%80%89%E8%A1%9B%E7%94%9F%E5%AE%A4_04.jpg",
-  "date": "2023-12-13 14:00:54",
+  "title": "File:Chunghwa Telecom Keelung Business Office 20101110.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Chunghwa_Telecom_Keelung_Business_Office_20101110.jpg/960px-Chunghwa_Telecom_Keelung_Business_Office_20101110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1440,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_Keelung_Business_Office_20101110.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:Chunghwa Telecom MOD205 and extension cord (2445423713).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Chunghwa_Telecom_MOD205_and_extension_cord_%282445423713%29.jpg/960px-Chunghwa_Telecom_MOD205_and_extension_cord_%282445423713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2848,
+  "h": 2136,
+  "artist": "Person Lin",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_MOD205_and_extension_cord_(2445423713).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.525,
+    0.015,
+    0.561,
+    0.059,
+    "盥",
+    0.32,
+    0
+   ],
+   [
+    0.189,
+    0.589,
+    0.272,
+    0.633,
+    ")中#",
+    0.78,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:Chunghwa Telecom Nangang Data Center 20151031.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Chunghwa_Telecom_Nangang_Data_Center_20151031.jpg/960px-Chunghwa_Telecom_Nangang_Data_Center_20151031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom_Nangang_Data_Center_20151031.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.408,
+    0.511,
+    0.444,
+    0.556,
+    "8紫",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:General Building, Keelung Business Office, Chunghwa Telecom 20160521.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/General_Building%2C_Keelung_Business_Office%2C_Chunghwa_Telecom_20160521.jpg/960px-General_Building%2C_Keelung_Business_Office%2C_Chunghwa_Telecom_20160521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:General_Building,_Keelung_Business_Office,_Chunghwa_Telecom_20160521.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.807,
+    0.096,
+    0.957,
+    0.152,
+    "綜合大樓",
+    0.99,
+    0
+   ],
+   [
+    0.369,
+    0.574,
+    0.469,
+    0.619,
+    "位電視",
+    0.51,
+    0
+   ],
+   [
+    0.508,
+    0.581,
+    0.619,
+    0.63,
+    "選M0D",
+    0.89,
+    0
+   ],
+   [
+    0.636,
+    0.596,
+    0.675,
+    0.611,
+    "1",
+    0.24,
+    0
+   ],
+   [
+    0.615,
+    0.143,
+    0.644,
+    0.168,
+    "=1",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Shilin Night Market Service Center, Chunghwa Telecom 20190629.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Shilin_Night_Market_Service_Center%2C_Chunghwa_Telecom_20190629.jpg/960px-Shilin_Night_Market_Service_Center%2C_Chunghwa_Telecom_20190629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Service_Center,_Chunghwa_Telecom_20190629.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.249,
+    0.426,
+    0.444,
+    0.506,
+    "Mion真正讚!",
+    0.32,
+    0
+   ],
+   [
+    0.925,
+    0.678,
+    0.964,
+    0.689,
+    "1",
+    0.46,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

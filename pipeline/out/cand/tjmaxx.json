@@ -1,74 +1,284 @@
 [
  {
-  "title": "File:TJ Maxx, Chico (2026)-L1000940.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/TJ_Maxx%2C_Chico_%282026%29-L1000940.jpg/330px-TJ_Maxx%2C_Chico_%282026%29-L1000940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8915,
-  "h": 5572,
-  "mime": "image/jpeg",
-  "artist": "Frank Schulenburg",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx,_Chico_(2026)-L1000940.jpg",
-  "date": "2026-08-30 09:52:21",
+  "title": "File:TJ Maxx (15225566801).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TJ_Maxx_%2815225566801%29.jpg/960px-TJ_Maxx_%2815225566801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(15225566801).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.344,
+    0.015,
+    0.895,
+    0.305,
+    "wmaxx",
+    0.22,
+    0.73
+   ],
+   [
+    0.05,
+    0.283,
+    0.183,
+    0.381,
+    "#mox",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.29,
+  "score": 43.0,
   "i": 0
  },
  {
-  "title": "File:T.J. Maxx discount store entrance.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/T.J._Maxx_discount_store_entrance.jpg/330px-T.J._Maxx_discount_store_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6000,
-  "h": 4000,
-  "mime": "image/jpeg",
-  "artist": "Raman Shaunia",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_discount_store_entrance.jpg",
-  "date": "2025-05-20 18:03:47",
+  "title": "File:T.J. Maxx (Square One Mall) (51918682783).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/T.J._Maxx_%28Square_One_Mall%29_%2851918682783%29.jpg/960px-T.J._Maxx_%28Square_One_Mall%29_%2851918682783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Windham, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Square_One_Mall)_(51918682783).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.158,
+    0.333,
+    0.735,
+    0.565,
+    "tJMox",
+    0.3,
+    0.8
+   ],
+   [
+    0.653,
+    0.763,
+    0.689,
+    0.807,
+    "9",
+    0.34,
+    0
+   ],
+   [
+    0.711,
+    0.807,
+    0.742,
+    0.822,
+    "T",
+    0.46,
+    0
+   ]
+  ],
+  "mh": 0.232,
+  "score": 37.19999999999999,
   "i": 1
  },
  {
-  "title": "File:TJ Maxx Ypsilanti.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/TJ_Maxx_Ypsilanti.JPG/330px-TJ_Maxx_Ypsilanti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4730,
-  "h": 2912,
-  "mime": "image/jpeg",
-  "artist": "Dwight Burdette",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_Ypsilanti.JPG",
-  "date": "2010-04-11 14:32",
+  "title": "File:TJ Maxx- Manitowoc, WI - Flickr - MichaelSteeber (6).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TJ_Maxx-_Manitowoc%2C_WI_-_Flickr_-_MichaelSteeber_%286%29.jpg/960px-TJ_Maxx-_Manitowoc%2C_WI_-_Flickr_-_MichaelSteeber_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Michael Steeber from USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx-_Manitowoc,_WI_-_Flickr_-_MichaelSteeber_(6).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.249,
+    0.206,
+    0.762,
+    0.413,
+    "tmOx",
+    0.31,
+    0.67
+   ],
+   [
+    0.029,
+    0.531,
+    0.096,
+    0.561,
+    "Hmax",
+    0.34,
+    0.67
+   ],
+   [
+    0.762,
+    0.539,
+    0.793,
+    0.561,
+    "Soo",
+    0.47,
+    0
+   ],
+   [
+    0.329,
+    0.646,
+    0.382,
+    0.669,
+    "#max",
+    0.24,
+    1.0
+   ]
+  ],
+  "mh": 0.207,
+  "score": 34.7,
   "i": 2
  },
  {
-  "title": "File:TJ Maxx (14347306712).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/TJ_Maxx_%2814347306712%29.jpg/330px-TJ_Maxx_%2814347306712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1936,
-  "mime": "image/jpeg",
-  "artist": "Mike Mozart from Funny YouTube, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(14347306712).jpg",
-  "date": "2014-06-03 14:26",
+  "title": "File:TJ Maxx, Lake City Mall.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/TJ_Maxx%2C_Lake_City_Mall.JPG/960px-TJ_Maxx%2C_Lake_City_Mall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx,_Lake_City_Mall.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.324,
+    0.483,
+    0.396,
+    0.517,
+    "Tmax",
+    0.83,
+    0.89
+   ]
+  ],
+  "mh": 0.034,
+  "score": 17.400000000000002,
   "i": 3
  },
  {
-  "title": "File:T.J. Maxx, Valdosta, Halloween decorations 6 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/T.J._Maxx%2C_Valdosta%2C_Halloween_decorations_6_2025.jpg/330px-T.J._Maxx%2C_Valdosta%2C_Halloween_decorations_6_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 2048,
-  "mime": "image/jpeg",
-  "artist": "Mjrmtg",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx,_Valdosta,_Halloween_decorations_6_2025.jpg",
-  "date": "2025-07-27 12:10:09",
+  "title": "File:TJMaxx at Carriage Gate, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/TJMaxx_at_Carriage_Gate%2C_Tallahassee%2C_Florida.jpg/960px-TJMaxx_at_Carriage_Gate%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJMaxx_at_Carriage_Gate,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.751,
+    0.78,
+    0.807,
+    0.802,
+    "Tmaxx",
+    0.33,
+    0.91
+   ]
+  ],
+  "mh": 0.022,
+  "score": 16.200000000000003,
   "i": 4
  },
  {
-  "title": "File:T.J. Maxx, Valdosta, Halloween decorations 4 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/T.J._Maxx%2C_Valdosta%2C_Halloween_decorations_4_2025.jpg/330px-T.J._Maxx%2C_Valdosta%2C_Halloween_decorations_4_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 2048,
-  "mime": "image/jpeg",
-  "artist": "Mjrmtg",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx,_Valdosta,_Halloween_decorations_4_2025.jpg",
-  "date": "2025-07-27 12:05:35",
+  "title": "File:TJ Max Hattiesburg MS 2009.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/TJ_Max_Hattiesburg_MS_2009.jpg/960px-TJ_Max_Hattiesburg_MS_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 2304,
+  "artist": "hattiesburgmemory",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Max_Hattiesburg_MS_2009.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:T.J. Maxx (East Brook Mall, Mansfield, Connecticut) (46358929055).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/T.J._Maxx_%28East_Brook_Mall%2C_Mansfield%2C_Connecticut%29_%2846358929055%29.jpg/960px-T.J._Maxx_%28East_Brook_Mall%2C_Mansfield%2C_Connecticut%29_%2846358929055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4048,
+  "h": 3036,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(East_Brook_Mall,_Mansfield,_Connecticut)_(46358929055).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:T.J. Maxx (Killingly, Connecticut) (45956348154).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/T.J._Maxx_%28Killingly%2C_Connecticut%29_%2845956348154%29.jpg/960px-T.J._Maxx_%28Killingly%2C_Connecticut%29_%2845956348154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Killingly,_Connecticut)_(45956348154).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.32,
+    0.248,
+    0.88,
+    0.633,
+    "Timox",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:T.J. Maxx (Vernon, Connecticut) (37403714950).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/T.J._Maxx_%28Vernon%2C_Connecticut%29_%2837403714950%29.jpg/960px-T.J._Maxx_%28Vernon%2C_Connecticut%29_%2837403714950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Vernon,_Connecticut)_(37403714950).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:TJ Maxx (14989556752).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/TJ_Maxx_%2814989556752%29.jpg/960px-TJ_Maxx_%2814989556752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1581,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(14989556752).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.888,
+    0.693,
+    0.932,
+    0.725,
+    "shop",
+    0.98,
+    0
+   ],
+   [
+    0.89,
+    0.716,
+    0.954,
+    0.748,
+    "tax-Irce",
+    0.51,
+    0
+   ],
+   [
+    0.89,
+    0.739,
+    0.94,
+    0.77,
+    "today",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]
