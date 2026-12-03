@@ -1,652 +1,681 @@
 [
  {
-  "title": "File:Five Guys Burgers and Fries (7025300923).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Five_Guys_Burgers_and_Fries_%287025300923%29.jpg/960px-Five_Guys_Burgers_and_Fries_%287025300923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1024,
-  "h": 683,
-  "artist": "Jerry Huddleston from Hampton, Minnesota, US",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_Burgers_and_Fries_(7025300923).jpg",
+  "title": "File:Fresh Meadows Place td (2022-09-13) 21 - Five Guys.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fresh_Meadows_Place_td_%282022-09-13%29_21_-_Five_Guys.jpg/960px-Fresh_Meadows_Place_td_%282022-09-13%29_21_-_Five_Guys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fresh_Meadows_Place_td_(2022-09-13)_21_-_Five_Guys.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.382,
-    0.05,
-    0.535,
-    0.206,
-    "Five",
-    0.87,
-    1.0
+    0.355,
+    0.052,
+    0.57,
+    0.352,
+    "TuyS",
+    0.36,
+    0.67
    ],
    [
-    0.519,
-    0.055,
-    0.678,
-    0.208,
-    "GUY ",
-    0.41,
-    1.0
-   ],
-   [
-    0.415,
-    0.156,
-    0.549,
-    0.248,
-    "BURGERS",
-    0.98,
-    0
-   ],
-   [
-    0.582,
-    0.152,
-    0.655,
+    0.302,
     0.234,
-    "FRIE?",
-    0.26,
-    0
-   ],
-   [
-    0.537,
-    0.185,
-    0.595,
-    0.238,
-    "and",
-    1.0,
+    0.43,
+    0.424,
+    "TIVEZ",
+    0.23,
     0
    ]
   ],
-  "mh": 0.156,
-  "score": 29.599999999999998,
+  "mh": 0.3,
+  "score": 44.0,
   "i": 0
  },
  {
-  "title": "File:Idaho Potatoes for Five Guys.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Idaho_Potatoes_for_Five_Guys.jpg/960px-Idaho_Potatoes_for_Five_Guys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 4032,
-  "artist": "Oltnilhn",
+  "title": "File:Fresh Meadows Place td (2022-09-13) 31 - Five Guys.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Fresh_Meadows_Place_td_%282022-09-13%29_31_-_Five_Guys.jpg/960px-Fresh_Meadows_Place_td_%282022-09-13%29_31_-_Five_Guys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Idaho_Potatoes_for_Five_Guys.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fresh_Meadows_Place_td_(2022-09-13)_31_-_Five_Guys.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.517,
-    0.075,
-    0.794,
-    0.12,
-    "STANDAAD",
-    0.65,
+    0.935,
+    0.785,
+    0.993,
+    0.815,
+    "WALK ",
+    0.78,
     0
    ],
    [
-    0.224,
-    0.214,
-    0.858,
-    0.335,
-    "ive quys)",
-    0.26,
+    0.381,
+    0.18,
+    0.576,
+    0.409,
+    "TGUYS",
+    0.71,
     0.8
    ],
    [
-    0.3,
-    0.333,
-    0.564,
-    0.392,
-    "FrESK",
+    0.313,
+    0.293,
+    0.444,
+    0.461,
+    "FVET",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.229,
+  "score": 36.9,
+  "i": 1
+ },
+ {
+  "title": "File:2020-10-17 18 14 02 A chocolate milkshake from Five Guys in North Greenbush, Rensselaer County, New York.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2020-10-17_18_14_02_A_chocolate_milkshake_from_Five_Guys_in_North_Greenbush%2C_Rensselaer_County%2C_New_York.jpg/960px-2020-10-17_18_14_02_A_chocolate_milkshake_from_Five_Guys_in_North_Greenbush%2C_Rensselaer_County%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2020-10-17_18_14_02_A_chocolate_milkshake_from_Five_Guys_in_North_Greenbush,_Rensselaer_County,_New_York.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.328,
+    0.643,
+    0.633,
+    0.711,
+    "BHAKES",
+    0.82,
+    0
+   ],
+   [
+    0.356,
+    0.77,
+    0.608,
+    0.832,
+    "BHAKES",
     0.77,
     0
    ],
    [
-    0.0,
-    0.445,
-    0.072,
-    0.482,
-    "ES",
-    1.0,
-    0
-   ],
-   [
-    0.838,
-    0.395,
-    0.888,
-    0.505,
-    "6",
-    0.51,
-    0
-   ],
-   [
-    0.204,
-    0.457,
-    0.25,
-    0.583,
-    "1",
-    0.39,
-    0
-   ],
-   [
-    0.206,
-    0.588,
-    0.242,
-    0.698,
-    "1",
-    0.65,
-    0
-   ],
-   [
-    0.304,
-    0.622,
-    0.511,
-    0.677,
-    "IDAHOS",
-    0.52,
-    0
-   ],
-   [
-    0.525,
-    0.627,
-    0.844,
+    0.67,
+    0.578,
+    0.826,
     0.681,
-    "POTATOES",
-    0.99,
+    "Sh",
+    0.83,
     0
    ],
    [
-    0.551,
-    0.684,
-    0.832,
-    0.728,
-    "Packeed iu Idabo",
-    0.3,
-    0
-   ],
-   [
-    0.0,
-    0.581,
-    0.189,
-    0.9,
-    "0",
-    0.4,
-    0
-   ],
-   [
-    0.503,
-    0.811,
-    0.851,
-    0.851,
-    "Pnaduce Sordce Iubn",
-    0.26,
-    0
-   ],
-   [
-    0.528,
-    0.869,
-    0.725,
-    0.897,
-    "Idaho Fallr Idaho",
-    0.66,
-    0
-   ],
-   [
-    0.472,
-    0.9,
-    0.594,
-    0.925,
-    "NET wT",
-    0.41,
-    0
-   ],
-   [
-    0.601,
-    0.897,
-    0.707,
-    0.918,
-    "50 LBS:",
-    0.71,
-    0
-   ],
-   [
-    0.276,
-    0.917,
-    0.336,
-    0.936,
-    "Prsd",
-    0.36,
-    0
-   ],
-   [
+    0.462,
+    0.654,
+    0.806,
     0.8,
-    0.912,
-    0.842,
-    0.94,
-    "kg",
-    1.0,
+    "GUY",
+    0.82,
+    1.0
+   ],
+   [
+    0.261,
+    0.673,
+    0.458,
+    0.782,
+    "NE",
+    0.59,
     0
    ],
    [
-    0.404,
-    0.082,
-    0.517,
-    0.122,
-    "V\"\"",
-    0.45,
-    0
-   ],
-   [
-    0.239,
-    0.183,
-    0.275,
-    0.251,
-    "1",
-    0.75,
-    0
-   ],
-   [
-    0.133,
-    0.283,
-    0.265,
-    0.443,
-    "1",
-    0.98,
-    0
-   ],
-   [
-    0.56,
-    0.32,
-    0.853,
-    0.413,
-    "SELECI",
-    0.42,
-    0
-   ],
-   [
-    0.289,
-    0.838,
-    0.36,
-    0.869,
-    "'GROWN ",
-    0.34,
-    0
-   ],
-   [
-    0.72,
-    0.873,
-    0.801,
-    0.903,
-    "83401",
-    1.0,
-    0
-   ],
-   [
-    0.393,
-    0.896,
-    0.454,
-    0.922,
-    "~S.A:",
-    0.55,
-    0
-   ],
-   [
-    0.715,
-    0.901,
-    0.803,
-    0.935,
-    "22.7",
-    0.99,
-    0
-   ]
-  ],
-  "mh": 0.121,
-  "score": 26.1,
-  "i": 1
- },
- {
-  "title": "File:Five Guys corporate office.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Five_Guys_corporate_office.jpg/960px-Five_Guys_corporate_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2448,
-  "h": 3264,
-  "artist": "Compy book",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_corporate_office.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.372,
-    0.151,
-    0.486,
-    0.21,
-    "FFIVE GUTS",
-    0.21,
-    0.82
-   ],
-   [
-    0.735,
-    0.241,
-    0.811,
-    0.285,
-    "FIVE C",
-    0.21,
-    0
-   ],
-   [
-    0.786,
-    0.253,
-    0.864,
-    0.297,
-    "GuvS",
+    0.633,
+    0.714,
+    0.767,
+    0.807,
+    "ShA<",
     0.22,
-    0.67
+    0
    ]
   ],
-  "mh": 0.059,
-  "score": 19.9,
+  "mh": 0.146,
+  "score": 28.6,
   "i": 2
  },
  {
-  "title": "File:2020-04-19 18 54 47 A hamburger and french fries on a paper plate from Five Guys in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2020-04-19_18_54_47_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2020-04-19_18_54_47_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
+  "title": "File:Five Guys Triple Bacon Cheeseburger.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Five_Guys_Triple_Bacon_Cheeseburger.jpg/960px-Five_Guys_Triple_Bacon_Cheeseburger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5376,
   "h": 3024,
-  "artist": "Famartin",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2020-04-19_18_54_47_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "artist": "Kevin Jarrett",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_Triple_Bacon_Cheeseburger.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.124,
-    0.278,
-    0.172,
-    0.391,
-    "8",
-    0.78,
+    0.244,
+    0.309,
+    0.485,
+    0.449,
+    "IVE GUYS",
+    0.55,
+    1.0
+   ],
+   [
+    0.257,
+    0.417,
+    0.465,
+    0.509,
+    "THRGERS and FRIES",
+    0.53,
     0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.14,
+  "score": 28.0,
   "i": 3
  },
  {
-  "title": "File:2020-05-12 15 56 22 A hamburger and french fries on a paper plate from Five Guys in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2020-05-12_15_56_22_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2020-05-12_15_56_22_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Famartin",
+  "title": "File:HK 灣仔 Wan Chai 莊士頓道 Johnston Road shop USA Five Guys fast food Restaurant December 2018 LGM 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_01.jpg/960px-HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4160,
+  "h": 3120,
+  "artist": "Fanubzreo Liume",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2020-05-12_15_56_22_A_hamburger_and_french_fries_on_a_paper_plate_from_Five_Guys_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 4
- },
- {
-  "title": "File:Five Guys - December 2024 - Sarah Stierch 03.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Five_Guys_-_December_2024_-_Sarah_Stierch_03.jpg/960px-Five_Guys_-_December_2024_-_Sarah_Stierch_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2859,
-  "h": 2144,
-  "artist": "Missvain",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_-_December_2024_-_Sarah_Stierch_03.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 5
- },
- {
-  "title": "File:Five Guys - December 2024 - Sarah Stierch 04.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Five_Guys_-_December_2024_-_Sarah_Stierch_04.jpg/960px-Five_Guys_-_December_2024_-_Sarah_Stierch_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5712,
-  "h": 4284,
-  "artist": "Missvain",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_-_December_2024_-_Sarah_Stierch_04.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_01.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.385,
-    0.82,
-    0.426,
-    0.85,
-    "S",
-    0.34,
+    0.547,
+    0.052,
+    0.589,
+    0.115,
+    "B0",
+    0.83,
     0
    ],
    [
-    0.954,
-    0.876,
-    0.999,
-    0.902,
-    "JO",
-    0.41,
-    0
+    0.753,
+    0.52,
+    0.865,
+    0.602,
+    "'Gurs",
+    0.8,
+    0.67
    ],
    [
-    0.696,
-    0.887,
-    0.735,
-    0.917,
-    "To",
-    0.97,
-    0
+    0.031,
+    0.396,
+    0.218,
+    0.507,
+    "GuYS",
+    0.33,
+    1.0
    ],
    [
-    0.301,
-    0.329,
-    0.4,
-    0.455,
-    "Cel",
-    0.27,
-    0
-   ],
-   [
-    0.35,
-    0.656,
-    0.546,
-    0.746,
-    "JyS.com",
-    0.57,
-    0
-   ],
-   [
-    0.692,
-    0.739,
-    0.946,
-    0.846,
-    "WWWFIVE:",
-    0.97,
-    0
-   ],
-   [
-    0.471,
     0.772,
-    0.581,
-    0.817,
-    "PEANUTS",
-    0.51,
+    0.409,
+    0.904,
+    0.505,
+    "J SENSES",
+    0.89,
     0
    ],
    [
-    0.299,
-    0.78,
-    0.353,
-    0.816,
-    "El",
-    0.58,
-    0
-   ],
+    0.659,
+    0.506,
+    0.768,
+    0.59,
+    "FIVE",
+    0.49,
+    1.0
+   ]
+  ],
+  "mh": 0.111,
+  "score": 25.099999999999998,
+  "i": 4
+ },
+ {
+  "title": "File:HK 灣仔 Wan Chai 莊士頓道 Johnston Road shop USA Five Guys fast food Restaurant December 2018 LGM 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_02.jpg/960px-HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4160,
+  "h": 3120,
+  "artist": "Fanubzreo Liume",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_USA_Five_Guys_fast_food_Restaurant_December_2018_LGM_02.jpg",
+  "pre": 4,
+  "ocr": [
    [
-    0.399,
-    0.802,
-    0.483,
-    0.846,
-    "encic",
-    0.4,
-    0
-   ],
-   [
-    0.424,
-    0.826,
-    0.481,
-    0.863,
-    "NoT",
-    0.63,
-    0
-   ],
-   [
-    0.76,
-    0.867,
-    0.85,
-    0.918,
-    "PEANUTE",
-    0.47,
-    0
-   ],
-   [
-    0.624,
-    0.882,
-    0.79,
-    0.959,
-    "ReAction2",
+    0.475,
+    0.03,
+    0.519,
+    0.074,
+    "'Kons",
     0.23,
     0
    ],
    [
-    0.732,
-    0.891,
-    0.889,
-    0.967,
-    "POSSIbLe",
-    0.37,
+    0.765,
+    0.091,
+    0.851,
+    0.22,
+    "Ha",
+    0.26,
     0
    ],
    [
-    0.621,
-    0.9,
-    0.742,
-    0.965,
-    "Remove",
-    0.65,
-    0
-   ],
-   [
+    0.508,
+    0.47,
     0.785,
-    0.928,
-    0.91,
-    0.994,
-    "PlEA?E",
+    0.576,
+    "FIVE GUYS",
+    0.61,
+    1.0
+   ],
+   [
+    0.046,
+    0.628,
+    0.076,
+    0.65,
+    "OPD",
+    0.39,
+    0
+   ],
+   [
+    0.685,
+    0.348,
+    0.836,
+    0.455,
+    "SENSES",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.106,
+  "score": 24.599999999999998,
+  "i": 5
+ },
+ {
+  "title": "File:Five Guys, Merritt Island.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Five_Guys%2C_Merritt_Island.JPG/960px-Five_Guys%2C_Merritt_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Merritt_Island.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.724,
+    0.169,
+    0.754,
+    0.206,
+    "Re",
+    0.6,
+    0
+   ],
+   [
+    0.094,
+    0.508,
+    0.139,
+    0.525,
+    "DONom",
     0.3,
     0
    ],
    [
-    0.658,
-    0.932,
-    0.789,
-    1.007,
-    "83883",
-    0.34,
+    0.099,
+    0.544,
+    0.14,
+    0.573,
+    "ENTER",
+    0.98,
     0
    ],
    [
-    0.733,
-    0.933,
-    0.876,
-    1.005,
-    "PEAnUT?",
-    0.22,
-    0
-   ],
-   [
-    0.329,
-    0.943,
-    0.428,
-    1.018,
-    "29",
-    0.21,
-    0
-   ],
-   [
-    0.904,
-    0.965,
-    0.958,
-    1.002,
-    "Do",
-    0.38,
-    0
-   ],
-   [
-    0.449,
-    0.972,
-    0.506,
-    1.007,
-    "ce",
-    0.25,
-    0
+    0.69,
+    0.09,
+    0.78,
+    0.193,
+    "GUYS [",
+    0.27,
+    1.0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.103,
+  "score": 24.3,
   "i": 6
  },
  {
-  "title": "File:HK 灣仔 Wan Chai 莊士頓道 Johnston Road shop Five Guys Restaurant food 花生 Peanut December 2018 IX2 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_01.jpg/960px-HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2432,
-  "h": 3648,
-  "artist": "Luiusieea",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_01.jpg",
+  "title": "File:Five Guys, Capital Plaza, Thomasville Road, Tallahassee.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Five_Guys%2C_Capital_Plaza%2C_Thomasville_Road%2C_Tallahassee.JPG/960px-Five_Guys%2C_Capital_Plaza%2C_Thomasville_Road%2C_Tallahassee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Capital_Plaza,_Thomasville_Road,_Tallahassee.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.662,
-    0.127,
-    0.724,
-    0.142,
-    "1o0%k",
-    0.21,
+    0.0,
+    0.285,
+    0.153,
+    0.363,
+    "OBLS",
+    0.35,
     0
    ],
    [
-    0.66,
-    0.127,
-    0.801,
-    0.161,
-    "sgecleard\"",
-    0.69,
+    0.339,
+    0.244,
+    0.692,
+    0.344,
+    "FIVE aUYS",
+    0.26,
+    0.88
+   ],
+   [
+    0.394,
+    0.33,
+    0.636,
+    0.374,
+    "BURGERS and FRIES",
+    0.87,
     0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.1,
+  "score": 24.0,
   "i": 7
  },
  {
-  "title": "File:HK 灣仔 Wan Chai 莊士頓道 Johnston Road shop Five Guys Restaurant food 花生 Peanut December 2018 IX2 02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_02.jpg/960px-HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2432,
-  "h": 3648,
-  "artist": "Luiusieea",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_02.jpg",
+  "title": "File:Five Guys (38162667812).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Five_Guys_%2838162667812%29.jpg/960px-Five_Guys_%2838162667812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3872,
+  "h": 2592,
+  "artist": "Mr. Blue MauMau from USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_(38162667812).jpg",
   "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
+  "ocr": [
+   [
+    0.456,
+    0.481,
+    0.567,
+    0.548,
+    "FIVE",
+    0.54,
+    1.0
+   ],
+   [
+    0.444,
+    0.529,
+    0.579,
+    0.608,
+    "GUYS",
+    0.85,
+    1.0
+   ],
+   [
+    0.66,
+    0.571,
+    0.812,
+    0.604,
+    "BURGERS ana FRIES",
+    0.5,
+    0
+   ]
+  ],
+  "mh": 0.079,
+  "score": 21.899999999999995,
   "i": 8
  },
  {
-  "title": "File:HK 灣仔 Wan Chai 莊士頓道 Johnston Road shop Five Guys Restaurant food 花生 Peanut December 2018 IX2 03.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_03.jpg/960px-HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2432,
-  "artist": "Luiusieea",
+  "title": "File:Five Guys under construction, Valdosta.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Five_Guys_under_construction%2C_Valdosta.JPG/960px-Five_Guys_under_construction%2C_Valdosta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E7%81%A3%E4%BB%94_Wan_Chai_%E8%8E%8A%E5%A3%AB%E9%A0%93%E9%81%93_Johnston_Road_shop_Five_Guys_Restaurant_food_%E8%8A%B1%E7%94%9F_Peanut_December_2018_IX2_03.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_under_construction,_Valdosta.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.562,
+    0.363,
+    0.672,
+    0.437,
+    "Guys",
+    0.53,
+    1.0
+   ],
+   [
+    0.735,
+    0.367,
+    0.833,
+    0.442,
+    "(FVECUNS",
+    0.22,
+    0.67
+   ],
+   [
+    0.491,
+    0.379,
+    0.574,
+    0.442,
+    "FVE",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.5,
+  "i": 9
+ },
+ {
+  "title": "File:Five Guys restaurant in Dallas.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Five_Guys_restaurant_in_Dallas.jpg/960px-Five_Guys_restaurant_in_Dallas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "W3stfa11",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_restaurant_in_Dallas.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.164,
+    0.226,
+    0.238,
+    0.263,
+    "BURGERS",
+    0.28,
+    0
+   ],
+   [
+    0.222,
+    0.191,
+    0.333,
+    0.263,
+    "sGuys'",
+    0.67,
+    0.8
+   ],
+   [
+    0.497,
+    0.241,
+    0.633,
+    0.298,
+    "FWVE GUYS'",
+    0.33,
+    0.88
+   ],
+   [
+    0.767,
+    0.274,
+    0.89,
+    0.322,
+    "FIVE QUYS\"",
+    0.39,
+    0.88
+   ],
+   [
+    0.134,
+    0.176,
+    0.235,
+    0.248,
+    "FIVE",
+    0.69,
+    1.0
+   ]
+  ],
+  "mh": 0.072,
+  "score": 21.200000000000003,
+  "i": 10
+ },
+ {
+  "title": "File:Five Guys in Newton, MA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Five_Guys_in_Newton%2C_MA.jpg/960px-Five_Guys_in_Newton%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "Cran32",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_in_Newton,_MA.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.276,
+    0.264,
+    0.667,
+    0.334,
+    "FIVE GUYS",
+    0.77,
+    1.0
+   ],
+   [
+    0.853,
+    0.439,
+    0.951,
+    0.481,
+    "ONE",
+    0.99,
+    0
+   ],
+   [
+    0.857,
+    0.47,
+    0.951,
+    0.507,
+    "WAY",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.07,
+  "score": 21.0,
+  "i": 11
+ },
+ {
+  "title": "File:Five Guys Burgers, Athens.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Five_Guys_Burgers%2C_Athens.JPG/960px-Five_Guys_Burgers%2C_Athens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_Burgers,_Athens.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.0,
+    0.072,
+    0.057,
+    0.098,
+    "re Bjiljing",
+    0.35,
+    0
+   ],
+   [
+    0.251,
+    0.128,
+    0.288,
+    0.165,
+    "VED",
+    0.28,
+    0
+   ],
+   [
+    0.543,
+    0.387,
+    0.901,
+    0.454,
+    "FIVE GUYS BURGERS and FRIES",
+    0.69,
+    1.0
+   ],
+   [
+    0.443,
+    0.48,
+    0.529,
+    0.506,
+    "OrdER OHLINE",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.067,
+  "score": 20.7,
+  "i": 12
+ },
+ {
+  "title": "File:Five Guys, Bay St, Savannah.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Five_Guys%2C_Bay_St%2C_Savannah.jpg/960px-Five_Guys%2C_Bay_St%2C_Savannah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Bay_St,_Savannah.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.171,
+    0.594,
+    0.385,
+    0.627,
+    "'FIVE GUYS EURGERS ard FRIES",
+    0.26,
+    1.0
+   ]
+  ],
+  "mh": 0.033,
+  "score": 17.300000000000004,
+  "i": 13
+ },
+ {
+  "title": "File:Peanuts in a bin at Five Guys Restaurant in NJ.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Peanuts_in_a_bin_at_Five_Guys_Restaurant_in_NJ.JPG/960px-Peanuts_in_a_bin_at_Five_Guys_Restaurant_in_NJ.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2349,
+  "h": 1918,
+  "artist": "Tomwsulcer",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Peanuts_in_a_bin_at_Five_Guys_Restaurant_in_NJ.JPG",
   "pre": 4,
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 9
+  "i": 14
+ },
+ {
+  "title": "File:2019-09-21 18 16 52 A cheeseburger from Five Guys in North Greenbush, Rensselaer County, New York.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2019-09-21_18_16_52_A_cheeseburger_from_Five_Guys_in_North_Greenbush%2C_Rensselaer_County%2C_New_York.jpg/960px-2019-09-21_18_16_52_A_cheeseburger_from_Five_Guys_in_North_Greenbush%2C_Rensselaer_County%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2019-09-21_18_16_52_A_cheeseburger_from_Five_Guys_in_North_Greenbush,_Rensselaer_County,_New_York.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]

@@ -1,368 +1,754 @@
 [
  {
-  "title": "File:Ross Modesto, California 2.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ross_Modesto%2C_California_2.jpg/960px-Ross_Modesto%2C_California_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Ross Dress For Less in Kent, Washington - 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ross_Dress_For_Less_in_Kent%2C_Washington_-_2.jpg/960px-Ross_Dress_For_Less_in_Kent%2C_Washington_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
-  "h": 2812,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Modesto,_California_2.jpg",
+  "h": 3024,
+  "artist": "Roc0ast3r",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_in_Kent,_Washington_-_2.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.582,
-    0.38,
-    0.646,
-    0.452,
+    0.262,
+    0.865,
+    0.307,
+    0.894,
+    "726117",
+    0.39,
+    0
+   ],
+   [
+    0.228,
+    0.157,
+    0.686,
+    0.611,
+    "ross",
+    0.41,
+    1.0
+   ],
+   [
+    0.428,
+    0.476,
+    0.589,
+    0.644,
+    "Tor !",
+    0.24,
+    1.0
+   ],
+   [
+    0.543,
+    0.537,
+    0.679,
+    0.67,
+    "LLESS",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.454,
+  "score": 59.4,
+  "i": 0
+ },
+ {
+  "title": "File:Ross Dress For Less in Kent, Washington - 3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ross_Dress_For_Less_in_Kent%2C_Washington_-_3.jpg/960px-Ross_Dress_For_Less_in_Kent%2C_Washington_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Roc0ast3r",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_in_Kent,_Washington_-_3.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.283,
+    0.226,
+    0.726,
+    0.665,
+    "ros",
+    0.36,
+    1.0
+   ],
+   [
+    0.231,
+    0.419,
+    0.521,
+    0.654,
+    "DreSS",
+    0.34,
+    1.0
+   ],
+   [
+    0.588,
+    0.591,
+    0.726,
+    0.728,
+    "LLESS",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.439,
+  "score": 57.900000000000006,
+  "i": 1
+ },
+ {
+  "title": "File:Ross Dress For Less in Pittsburgh (former Phar-Mor) (9326027750).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ross_Dress_For_Less_in_Pittsburgh_%28former_Phar-Mor%29_%289326027750%29.jpg/960px-Ross_Dress_For_Less_in_Pittsburgh_%28former_Phar-Mor%29_%289326027750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Nicholas Eckhart from Elyria, Ohio, United States of America",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_in_Pittsburgh_(former_Phar-Mor)_(9326027750).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.216,
+    0.177,
+    0.583,
+    0.397,
+    "ross",
+    0.69,
+    1.0
+   ],
+   [
+    0.188,
+    0.365,
+    0.347,
+    0.463,
+    "Dizzss",
+    0.86,
+    0
+   ]
+  ],
+  "mh": 0.22,
+  "score": 36.0,
+  "i": 2
+ },
+ {
+  "title": "File:Ross Dress For Less East Wenatchee 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ross_Dress_For_Less_East_Wenatchee_1.jpg/960px-Ross_Dress_For_Less_East_Wenatchee_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4317,
+  "h": 3285,
+  "artist": "Thayne Tuason",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_East_Wenatchee_1.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.668,
+    0.152,
+    0.903,
+    0.366,
+    "LesS",
+    0.51,
+    1.0
+   ],
+   [
+    0.545,
+    0.26,
+    0.711,
+    0.437,
+    "'For",
+    0.25,
+    1.0
+   ],
+   [
+    0.341,
+    0.279,
+    0.608,
+    0.558,
+    "\"2055,",
+    0.42,
+    0
+   ]
+  ],
+  "mh": 0.214,
+  "score": 35.4,
+  "i": 3
+ },
+ {
+  "title": "File:Ross Dress For Less store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ross_Dress_For_Less_store.jpg/960px-Ross_Dress_For_Less_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2849,
+  "h": 2664,
+  "artist": "Wikideas1",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.541,
+    0.54,
+    0.77,
+    0.676,
+    "ross",
+    0.8,
+    1.0
+   ],
+   [
+    0.703,
+    0.594,
+    0.817,
+    0.673,
+    "LESS",
+    0.28,
+    1.0
+   ],
+   [
+    0.617,
+    0.624,
+    0.721,
+    0.7,
+    "Foiz",
+    0.51,
+    0
+   ],
+   [
+    0.471,
+    0.651,
+    0.636,
+    0.747,
+    "Drzzss",
+    0.45,
+    0
+   ]
+  ],
+  "mh": 0.136,
+  "score": 27.6,
+  "i": 4
+ },
+ {
+  "title": "File:Ross Dress for Less building in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ross_Dress_for_Less_building_in_Albany%2C_Oregon.jpg/960px-Ross_Dress_for_Less_building_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3448,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less_building_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.394,
+    0.214,
+    0.614,
+    0.318,
+    "ross",
+    0.69,
+    1.0
+   ]
+  ],
+  "mh": 0.104,
+  "score": 24.4,
+  "i": 5
+ },
+ {
+  "title": "File:Ross Dress for Less store - Hillsboro, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ross_Dress_for_Less_store_-_Hillsboro%2C_Oregon.jpg/960px-Ross_Dress_for_Less_store_-_Hillsboro%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1509,
+  "h": 890,
+  "artist": "Steve Morgan",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less_store_-_Hillsboro,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.665,
+    0.337,
+    0.783,
+    0.441,
+    "Less",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.104,
+  "score": 24.4,
+  "i": 6
+ },
+ {
+  "title": "File:Las Vegas 2008 10 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Las_Vegas_2008_10_-_panoramio.jpg/960px-Las_Vegas_2008_10_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "kl91711",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Las_Vegas_2008_10_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.565,
+    0.289,
+    0.739,
+    0.389,
+    "ross",
+    0.7,
+    1.0
+   ],
+   [
+    0.64,
+    0.365,
+    0.682,
+    0.391,
     "For",
     0.82,
     1.0
    ],
    [
-    0.458,
-    0.183,
-    0.736,
-    0.446,
-    "ross",
-    0.78,
-    1.0
-   ],
-   [
-    0.222,
-    0.192,
-    0.442,
-    0.482,
-    "72055",
-    0.93,
-    0
-   ],
-   [
-    0.328,
-    0.345,
-    0.408,
-    0.44,
-    "455",
-    0.26,
-    0
-   ],
-   [
-    0.631,
-    0.395,
-    0.712,
-    0.476,
-    "LESS",
-    0.3,
-    1.0
-   ]
-  ],
-  "mh": 0.263,
-  "score": 40.3,
-  "i": 0
- },
- {
-  "title": "File:Ross Store 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ross_Store_01.jpg/960px-Ross_Store_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2816,
-  "h": 2112,
-  "artist": "Miosotis Jade",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Store_01.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.396,
-    0.17,
-    0.721,
-    0.428,
-    "Coss",
-    0.41,
-    0.75
-   ],
-   [
-    0.307,
-    0.296,
-    0.544,
-    0.467,
-    "Dzess -",
-    0.25,
-    0
-   ],
-   [
-    0.518,
-    0.361,
-    0.654,
-    0.485,
-    "For ",
-    0.37,
-    1.0
-   ],
-   [
-    0.629,
-    0.396,
-    0.764,
-    0.513,
-    "Less",
-    0.96,
-    1.0
-   ]
-  ],
-  "mh": 0.258,
-  "score": 39.8,
-  "i": 1
- },
- {
-  "title": "File:Ross Modesto, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ross_Modesto%2C_California.jpg/960px-Ross_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3909,
-  "h": 2805,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Modesto,_California.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.261,
-    0.108,
-    0.728,
-    0.346,
-    "roSs",
-    0.5,
-    1.0
-   ],
-   [
-    0.218,
-    0.323,
-    0.779,
-    0.453,
-    "DrESS For LESS",
-    0.21,
-    1.0
-   ]
-  ],
-  "mh": 0.238,
-  "score": 37.8,
-  "i": 2
- },
- {
-  "title": "File:Ross Stockton, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ross_Stockton%2C_California.jpg/960px-Ross_Stockton%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Stockton,_California.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.128,
-    0.313,
-    0.451,
-    0.522,
-    "roSS",
-    0.63,
-    1.0
-   ],
-   [
+    0.558,
     0.433,
-    0.35,
-    0.718,
-    0.474,
-    "For LESS",
-    0.56,
+    0.756,
+    0.485,
+    "Silver City Plaza",
+    0.95,
+    0
+   ],
+   [
+    0.667,
+    0.509,
+    0.743,
+    0.546,
+    "pennys]",
+    0.65,
+    0
+   ],
+   [
+    0.701,
+    0.802,
+    0.735,
+    0.831,
+    "L",
+    0.34,
+    0
+   ],
+   [
+    0.679,
+    0.354,
+    0.732,
+    0.391,
+    "LeSS",
+    0.49,
     1.0
    ],
    [
-    0.478,
-    0.283,
-    0.665,
-    0.397,
-    "Drzess",
-    0.4,
+    0.576,
+    0.361,
+    0.642,
+    0.402,
+    "Drzss",
+    0.63,
     0
    ]
   ],
-  "mh": 0.209,
-  "score": 34.900000000000006,
-  "i": 3
- },
- {
-  "title": "File:ROSS, Englewood, CO.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/ROSS%2C_Englewood%2C_CO.jpg/960px-ROSS%2C_Englewood%2C_CO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2560,
-  "h": 1536,
-  "artist": "Xnatedawgx",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:ROSS,_Englewood,_CO.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.251,
-    0.227,
-    0.411,
-    0.398,
-    "Zoss",
-    0.79,
-    0.75
-   ]
-  ],
-  "mh": 0.171,
-  "score": 31.1,
-  "i": 4
- },
- {
-  "title": "File:Ross Dress for Less, Colorado Springs (54556049627).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ross_Dress_for_Less%2C_Colorado_Springs_%2854556049627%29.jpg/960px-Ross_Dress_for_Less%2C_Colorado_Springs_%2854556049627%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4637,
-  "h": 3060,
-  "artist": "Lumen Wilde",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less,_Colorado_Springs_(54556049627).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.393,
-    0.263,
-    0.649,
-    0.397,
-    "ross",
-    0.3,
-    1.0
-   ],
-   [
-    0.369,
-    0.387,
-    0.669,
-    0.454,
-    "Dress For Less",
-    0.53,
-    1.0
-   ]
-  ],
-  "mh": 0.134,
-  "score": 27.4,
-  "i": 5
- },
- {
-  "title": "File:Ross Dress for Less, Tallahassee Mall.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ross_Dress_for_Less%2C_Tallahassee_Mall.JPG/960px-Ross_Dress_for_Less%2C_Tallahassee_Mall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4320,
-  "h": 3240,
-  "artist": "Michael Rivera",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less,_Tallahassee_Mall.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.41,
-    0.291,
-    0.671,
-    0.417,
-    "ross",
-    0.47,
-    1.0
-   ],
-   [
-    0.451,
-    0.4,
-    0.693,
-    0.469,
-    "IS5 For Less",
-    0.23,
-    0
-   ]
-  ],
-  "mh": 0.126,
-  "score": 26.6,
-  "i": 6
- },
- {
-  "title": "File:Ross Dress for Less, Valdosta.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ross_Dress_for_Less%2C_Valdosta.JPG/960px-Ross_Dress_for_Less%2C_Valdosta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4320,
-  "h": 3240,
-  "artist": "Michael Rivera",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less,_Valdosta.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.375,
-    0.241,
-    0.586,
-    0.344,
-    "ross",
-    0.38,
-    1.0
-   ]
-  ],
-  "mh": 0.103,
-  "score": 24.299999999999997,
+  "mh": 0.1,
+  "score": 23.000000000000004,
   "i": 7
  },
  {
-  "title": "File:Ross Dress for Less, Gleason Place, Lake City.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ross_Dress_for_Less%2C_Gleason_Place%2C_Lake_City.jpg/960px-Ross_Dress_for_Less%2C_Gleason_Place%2C_Lake_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Aspen Dental, Gleason Place, Lake City.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Aspen_Dental%2C_Gleason_Place%2C_Lake_City.jpg/960px-Aspen_Dental%2C_Gleason_Place%2C_Lake_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 5184,
   "h": 3456,
   "artist": "Michael Rivera",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less,_Gleason_Place,_Lake_City.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:Aspen_Dental,_Gleason_Place,_Lake_City.jpg",
+  "pre": 3,
   "ocr": [
    [
-    0.439,
-    0.171,
-    0.622,
     0.271,
-    "ross",
-    0.61,
-    1.0
-   ]
-  ],
-  "mh": 0.1,
-  "score": 24.0,
-  "i": 8
- },
- {
-  "title": "File:Ross Store 02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ross_Store_02.jpg/960px-Ross_Store_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2112,
-  "h": 2816,
-  "artist": "Miosotis Jade",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Store_02.jpg",
-  "pre": 4,
-  "ocr": [
+    0.085,
+    0.34,
+    0.16,
+    "Place",
+    1.0,
+    0
+   ],
    [
-    0.172,
-    0.426,
-    0.478,
-    0.552,
-    "Dzzess",
+    0.179,
+    0.152,
+    0.322,
+    0.24,
+    "HOBBY",
+    1.0,
+    0
+   ],
+   [
+    0.203,
+    0.212,
+    0.331,
+    0.279,
+    "LOBBY",
+    0.6,
+    0
+   ],
+   [
+    0.204,
+    0.285,
+    0.321,
+    0.365,
+    "DICK $",
+    0.86,
+    0
+   ],
+   [
+    0.21,
+    0.348,
+    0.312,
+    0.373,
+    "SPORTINg Qood;",
     0.26,
     0
    ],
    [
-    0.446,
-    0.479,
-    0.625,
-    0.577,
-    "For 5",
+    0.19,
+    0.385,
+    0.335,
+    0.477,
+    "ROSS",
+    0.79,
+    1.0
+   ],
+   [
+    0.199,
+    0.46,
+    0.329,
+    0.494,
+    "DrzSS For Less",
+    0.3,
+    0.67
+   ],
+   [
+    0.283,
+    0.496,
+    0.347,
+    0.546,
+    "~NAILS |",
     0.2,
     0
    ],
    [
-    0.589,
+    0.283,
+    0.55,
+    0.333,
+    0.612,
+    "@e",
+    0.92,
+    0
+   ],
+   [
+    0.168,
+    0.067,
+    0.283,
+    0.16,
+    "Gleason F",
+    0.46,
+    0
+   ],
+   [
+    0.701,
+    0.299,
+    0.858,
+    0.386,
+    "AspeDerial",
+    0.84,
+    0
+   ]
+  ],
+  "mh": 0.092,
+  "score": 22.199999999999996,
+  "i": 8
+ },
+ {
+  "title": "File:New Ross Downtown Miami FL 2023.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/New_Ross_Downtown_Miami_FL_2023.jpg/960px-New_Ross_Downtown_Miami_FL_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:New_Ross_Downtown_Miami_FL_2023.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.619,
+    0.044,
+    0.664,
+    0.115,
+    "5",
+    0.7,
+    0
+   ],
+   [
+    0.469,
+    0.378,
+    0.519,
+    0.43,
+    "'Foz",
+    0.72,
+    0
+   ],
+   [
+    0.0,
+    0.585,
+    0.031,
+    0.633,
+    "T",
+    0.65,
+    0
+   ],
+   [
+    0.893,
+    0.194,
+    1.01,
+    0.289,
+    "Dizz",
+    0.99,
+    0
+   ],
+   [
     0.508,
-    0.765,
-    0.597,
-    "Less",
-    0.95,
+    0.354,
+    0.585,
+    0.418,
+    "'LESS",
+    0.32,
+    1.0
+   ],
+   [
+    0.409,
+    0.39,
+    0.481,
+    0.452,
+    "'Dzess",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.064,
+  "score": 19.4,
+  "i": 9
+ },
+ {
+  "title": "File:Ross Dress for Less.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ross_Dress_for_Less.jpg/960px-Ross_Dress_for_Less.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3343,
+  "h": 2507,
+  "artist": "Thomasfan1916",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.417,
+    0.422,
+    0.519,
+    0.481,
+    "r05",
+    0.2,
+    0
+   ],
+   [
+    0.388,
+    0.47,
+    0.514,
+    0.517,
+    "Dress For]",
+    0.2,
     1.0
    ]
   ],
-  "mh": 0.089,
-  "score": 22.9,
-  "i": 9
+  "mh": 0.047,
+  "score": 18.700000000000003,
+  "i": 10
+ },
+ {
+  "title": "File:Ross Dress For Less in Pittsburgh, Pennsylvania (9311814856).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ross_Dress_For_Less_in_Pittsburgh%2C_Pennsylvania_%289311814856%29.jpg/960px-Ross_Dress_For_Less_in_Pittsburgh%2C_Pennsylvania_%289311814856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Nicholas Eckhart from Elyria, Ohio, United States of America",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_in_Pittsburgh,_Pennsylvania_(9311814856).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.419,
+    0.456,
+    0.508,
+    0.5,
+    "ross",
+    0.58,
+    1.0
+   ],
+   [
+    0.415,
+    0.494,
+    0.512,
+    0.517,
+    "Drc S3tor LESS",
+    0.24,
+    0
+   ],
+   [
+    0.776,
+    0.506,
+    0.829,
+    0.531,
+    "Imports",
+    0.37,
+    0
+   ]
+  ],
+  "mh": 0.044,
+  "score": 18.4,
+  "i": 11
+ },
+ {
+  "title": "File:Mini Mall South Beach Florida 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mini_Mall_South_Beach_Florida_2025.jpg/960px-Mini_Mall_South_Beach_Florida_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2866,
+  "h": 3822,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mini_Mall_South_Beach_Florida_2025.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.411,
+    0.367,
+    0.581,
+    0.412,
+    "@oss]",
+    0.64,
+    1.0
+   ],
+   [
+    0.097,
+    0.498,
+    0.186,
+    0.523,
+    "BELoW",
+    0.37,
+    0
+   ],
+   [
+    0.758,
+    0.498,
+    0.861,
+    0.529,
+    "TOSS",
+    0.4,
+    0
+   ],
+   [
+    0.886,
+    0.5,
+    0.958,
+    0.525,
+    "ENTRENCE",
+    0.82,
+    0
+   ],
+   [
+    0.422,
+    0.512,
+    0.569,
+    0.538,
+    "five BE%W",
+    0.72,
+    0
+   ],
+   [
+    0.554,
+    0.543,
+    0.599,
+    0.555,
+    "EEoss",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.045,
+  "score": 17.5,
+  "i": 12
+ },
+ {
+  "title": "File:Route - panoramio (16).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Route_-_panoramio_%2816%29.jpg/960px-Route_-_panoramio_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "---=XEON=---",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Route_-_panoramio_(16).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.958,
+    0.219,
+    0.994,
+    0.289,
+    "5",
+    0.25,
+    0
+   ],
+   [
+    0.382,
+    0.324,
+    0.446,
+    0.361,
+    "Ross",
+    0.52,
+    1.0
+   ]
+  ],
+  "mh": 0.037,
+  "score": 16.699999999999996,
+  "i": 13
+ },
+ {
+  "title": "File:Mohawk Building - Portland, Oregon (2017).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mohawk_Building_-_Portland%2C_Oregon_%282017%29.jpg/960px-Mohawk_Building_-_Portland%2C_Oregon_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4870,
+  "h": 3224,
+  "artist": "Steve Morgan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mohawk_Building_-_Portland,_Oregon_(2017).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.41,
+    0.623,
+    0.457,
+    0.656,
+    "ROSS",
+    0.61,
+    1.0
+   ],
+   [
+    0.462,
+    0.614,
+    0.496,
+    0.644,
+    "EEss",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.033,
+  "score": 16.300000000000004,
+  "i": 14
+ },
+ {
+  "title": "File:Las Vegas, Nevada - Five Below, Party City and Ross Dress for Less at Maryland Parkway Suite B.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Las_Vegas%2C_Nevada_-_Five_Below%2C_Party_City_and_Ross_Dress_for_Less_at_Maryland_Parkway_Suite_B.jpg/960px-Las_Vegas%2C_Nevada_-_Five_Below%2C_Party_City_and_Ross_Dress_for_Less_at_Maryland_Parkway_Suite_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1619,
+  "h": 855,
+  "artist": "Alexis Jazz",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_Nevada_-_Five_Below,_Party_City_and_Ross_Dress_for_Less_at_Maryland_Parkway_Suite_B.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
