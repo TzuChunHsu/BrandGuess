@@ -1,74 +1,358 @@
 [
  {
-  "title": "File:CVS Pharmacy and liquor store in Foggy Bottom.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom.jpg/330px-CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8160,
-  "h": 6120,
-  "mime": "image/jpeg",
-  "artist": "Ser Amantio di Nicolao",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom.jpg",
-  "date": "29 July 2024 (accord",
+  "title": "File:CVSPharmacyCapeMayNJ.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/CVSPharmacyCapeMayNJ.jpg/960px-CVSPharmacyCapeMayNJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CVSPharmacyCapeMayNJ.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.331,
+    0.281,
+    0.369,
+    0.341,
+    "4",
+    0.28,
+    0
+   ],
+   [
+    0.124,
+    0.096,
+    0.355,
+    0.292,
+    "CVS",
+    0.86,
+    1.0
+   ],
+   [
+    0.12,
+    0.204,
+    0.357,
+    0.341,
+    "pharracy;",
+    0.92,
+    0.74
+   ]
+  ],
+  "mh": 0.196,
+  "score": 33.599999999999994,
   "i": 0
  },
  {
-  "title": "File:CVS Pharmacy and liquor store in Foggy Bottom 2.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom_2.jpg/330px-CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8160,
-  "h": 6120,
-  "mime": "image/jpeg",
-  "artist": "Ser Amantio di Nicolao",
+  "title": "File:CVS at Pensacola and Woodward from Woodward Avenue, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/CVS_at_Pensacola_and_Woodward_from_Woodward_Avenue%2C_Tallahassee%2C_Florida.jpg/960px-CVS_at_Pensacola_and_Woodward_from_Woodward_Avenue%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3222,
+  "h": 2400,
+  "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_and_liquor_store_in_Foggy_Bottom_2.jpg",
-  "date": "29 July 2024 (accord",
+  "desc": "https://commons.wikimedia.org/wiki/File:CVS_at_Pensacola_and_Woodward_from_Woodward_Avenue,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.353,
+    0.228,
+    0.646,
+    0.325,
+    "VS/pharmecy",
+    0.69,
+    0.86
+   ]
+  ],
+  "mh": 0.097,
+  "score": 23.700000000000003,
   "i": 1
  },
  {
-  "title": "File:CVS Pharmacy Store (16478876628).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/CVS_Pharmacy_Store_%2816478876628%29.jpg/330px-CVS_Pharmacy_Store_%2816478876628%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600,
-  "h": 1200,
-  "mime": "image/jpeg",
-  "artist": "Willis Lam",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_Store_(16478876628).jpg",
-  "date": "2014-11-20 10:35",
+  "title": "File:CVS at Pensacola and Woodward from Pensacola Street, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/CVS_at_Pensacola_and_Woodward_from_Pensacola_Street%2C_Tallahassee%2C_Florida.jpg/960px-CVS_at_Pensacola_and_Woodward_from_Pensacola_Street%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CVS_at_Pensacola_and_Woodward_from_Pensacola_Street,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.572,
+    0.411,
+    0.704,
+    0.507,
+    "CVS",
+    0.76,
+    1.0
+   ],
+   [
+    0.582,
+    0.485,
+    0.697,
+    0.531,
+    "Pianacy",
+    0.63,
+    0
+   ]
+  ],
+  "mh": 0.096,
+  "score": 23.6,
   "i": 2
  },
  {
-  "title": "File:CVS Pharmacy drug store in Oakland, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/CVS_Pharmacy_drug_store_in_Oakland%2C_California.jpg/330px-CVS_Pharmacy_drug_store_in_Oakland%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "Thomasfan1916",
+  "title": "File:Commerce August 2015 44 (CVS Pharmacy).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Commerce_August_2015_44_%28CVS_Pharmacy%29.jpg/960px-Commerce_August_2015_44_%28CVS_Pharmacy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Michael Barera",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_drug_store_in_Oakland,_California.jpg",
-  "date": "2026-10-24 14:42:48",
+  "desc": "https://commons.wikimedia.org/wiki/File:Commerce_August_2015_44_(CVS_Pharmacy).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.275,
+    0.408,
+    0.503,
+    0.502,
+    "IGvSlphanacy",
+    0.25,
+    0.7
+   ]
+  ],
+  "mh": 0.094,
+  "score": 23.400000000000002,
   "i": 3
  },
  {
-  "title": "File:CVS Pharmacy in Beech Grove.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/CVS_Pharmacy_in_Beech_Grove.jpg/330px-CVS_Pharmacy_in_Beech_Grove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 2268,
-  "mime": "image/jpeg",
-  "artist": "deathpallie325",
+  "title": "File:CVS at SouthWood, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CVS_at_SouthWood%2C_Tallahassee%2C_Florida.jpg/960px-CVS_at_SouthWood%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3092,
+  "h": 2448,
+  "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_in_Beech_Grove.jpg",
-  "date": "2022-09-06 17:26:05",
+  "desc": "https://commons.wikimedia.org/wiki/File:CVS_at_SouthWood,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.71,
+    0.395,
+    0.779,
+    0.465,
+    "CVS",
+    0.29,
+    1.0
+   ],
+   [
+    0.401,
+    0.732,
+    0.465,
+    0.76,
+    "Reddylce",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.07,
+  "score": 21.0,
   "i": 4
  },
  {
-  "title": "File:CVS in Southside Place.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/CVS_in_Southside_Place.jpg/330px-CVS_in_Southside_Place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 3072,
-  "mime": "image/jpeg",
-  "artist": "WhisperToMe",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:CVS_in_Southside_Place.jpg",
-  "date": "2020-10-30 17:33:28",
+  "title": "File:2015-03-31 01 11 01 CVS Pharmacy at night along Idaho Street (Nevada State Route 535 and Interstate 80 Business) in Elko, Nevada.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2015-03-31_01_11_01_CVS_Pharmacy_at_night_along_Idaho_Street_%28Nevada_State_Route_535_and_Interstate_80_Business%29_in_Elko%2C_Nevada.JPG/960px-2015-03-31_01_11_01_CVS_Pharmacy_at_night_along_Idaho_Street_%28Nevada_State_Route_535_and_Interstate_80_Business%29_in_Elko%2C_Nevada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2015-03-31_01_11_01_CVS_Pharmacy_at_night_along_Idaho_Street_(Nevada_State_Route_535_and_Interstate_80_Business)_in_Elko,_Nevada.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.361,
+    0.404,
+    0.436,
+    0.463,
+    "CVS",
+    0.54,
+    1.0
+   ],
+   [
+    0.338,
+    0.439,
+    0.453,
+    0.489,
+    "pharmacy",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.9,
   "i": 5
+ },
+ {
+  "title": "File:2015-03-16 14 42 03 CVS Pharmacy in Elko, Nevada.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2015-03-16_14_42_03_CVS_Pharmacy_in_Elko%2C_Nevada.JPG/960px-2015-03-16_14_42_03_CVS_Pharmacy_in_Elko%2C_Nevada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2015-03-16_14_42_03_CVS_Pharmacy_in_Elko,_Nevada.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.332,
+    0.48,
+    0.447,
+    0.526,
+    "pharmacy",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.046,
+  "score": 18.600000000000005,
+  "i": 6
+ },
+ {
+  "title": "File:CVS on Capital Circle NE, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CVS_on_Capital_Circle_NE%2C_Tallahassee%2C_Florida.jpg/960px-CVS_on_Capital_Circle_NE%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CVS_on_Capital_Circle_NE,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.444,
+    0.437,
+    0.517,
+    0.481,
+    "pharm",
+    0.87,
+    1.0
+   ]
+  ],
+  "mh": 0.044,
+  "score": 18.4,
+  "i": 7
+ },
+ {
+  "title": "File:20250722 135144 CVS Pharmacy - Welcome, Rite Aid (Bartell Drugs) 6932 customers.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20250722_135144_CVS_Pharmacy_-_Welcome%2C_Rite_Aid_%28Bartell_Drugs%29_6932_customers.jpg/960px-20250722_135144_CVS_Pharmacy_-_Welcome%2C_Rite_Aid_%28Bartell_Drugs%29_6932_customers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4160,
+  "h": 3120,
+  "artist": "Gayest Frogs",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20250722_135144_CVS_Pharmacy_-_Welcome,_Rite_Aid_(Bartell_Drugs)_6932_customers.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.228,
+    0.196,
+    0.376,
+    0.293,
+    "Start",
+    1.0,
+    0
+   ],
+   [
+    0.235,
+    0.27,
+    0.55,
+    0.387,
+    "extra todayi",
+    0.91,
+    0
+   ],
+   [
+    0.301,
+    0.376,
+    0.415,
+    0.413,
+    "up at che",
+    0.93,
+    0
+   ],
+   [
+    0.407,
+    0.361,
+    0.593,
+    0.431,
+    "EZz fr FRFE",
+    0.34,
+    0
+   ],
+   [
+    0.511,
+    0.496,
+    0.592,
+    0.556,
+    "(Aid 6932",
+    0.43,
+    0
+   ],
+   [
+    0.357,
+    0.191,
+    0.554,
+    0.322,
+    "saving",
+    0.75,
+    0
+   ],
+   [
+    0.466,
+    0.474,
+    0.567,
+    0.533,
+    "Welcome; ",
+    0.51,
+    0
+   ],
+   [
+    0.471,
+    0.52,
+    0.52,
+    0.567,
+    "Rite=",
+    0.36,
+    0
+   ],
+   [
+    0.474,
+    0.539,
+    0.578,
+    0.602,
+    "customers",
+    0.88,
+    0
+   ],
+   [
+    0.519,
+    0.728,
+    0.565,
+    0.77,
+    "muke",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Colorful bows for sale at CVS.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Colorful_bows_for_sale_at_CVS.jpg/960px-Colorful_bows_for_sale_at_CVS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Colorful_bows_for_sale_at_CVS.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

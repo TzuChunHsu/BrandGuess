@@ -1,0 +1,318 @@
+[
+ {
+  "title": "File:CoCo Ichibanya Kasugai Kachigawa 20200508.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/CoCo_Ichibanya_Kasugai_Kachigawa_20200508.jpg/960px-CoCo_Ichibanya_Kasugai_Kachigawa_20200508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5333,
+  "h": 3000,
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Kasugai_Kachigawa_20200508.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.339,
+    0.373,
+    0.44,
+    0.444,
+    "CoCo",
+    0.98,
+    1.0
+   ],
+   [
+    0.419,
+    0.346,
+    0.551,
+    0.472,
+    "志番屋",
+    0.25,
+    0.67
+   ],
+   [
+    0.632,
+    0.242,
+    0.708,
+    0.318,
+    "CoCo",
+    0.72,
+    1.0
+   ]
+  ],
+  "mh": 0.126,
+  "score": 26.6,
+  "i": 0
+ },
+ {
+  "title": "File:LC World Motosu 20160917-05.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LC_World_Motosu_20160917-05.jpg/960px-LC_World_Motosu_20160917-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LC_World_Motosu_20160917-05.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.54,
+    0.429,
+    0.657,
+    0.468,
+    "王埒",
+    0.42,
+    0
+   ],
+   [
+    0.499,
+    0.464,
+    0.632,
+    0.479,
+    "TE| 058-323.#033",
+    0.35,
+    0
+   ],
+   [
+    0.501,
+    0.516,
+    0.674,
+    0.551,
+    "CC耄番屋",
+    0.21,
+    0.67
+   ],
+   [
+    0.499,
+    0.545,
+    0.635,
+    0.562,
+    "TEL 058-320.2333",
+    0.61,
+    0
+   ],
+   [
+    0.526,
+    0.566,
+    0.635,
+    0.579,
+    "11:00~24;00",
+    0.59,
+    0
+   ],
+   [
+    0.524,
+    0.594,
+    0.674,
+    0.627,
+    "田左力屋",
+    0.3,
+    0
+   ],
+   [
+    0.885,
+    0.614,
+    0.99,
+    0.627,
+    "1",
+    0.93,
+    0
+   ],
+   [
+    0.499,
+    0.623,
+    0.635,
+    0.638,
+    "TE| 058.320.4187",
+    0.39,
+    0
+   ],
+   [
+    0.631,
+    0.641,
+    0.667,
+    0.648,
+    "1!30",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.035,
+  "score": 16.500000000000004,
+  "i": 1
+ },
+ {
+  "title": "File:CoCo Ichibanya Bike 20160820.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CoCo_Ichibanya_Bike_20160820.jpg/960px-CoCo_Ichibanya_Bike_20160820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Bike_20160820.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:CoCo Ichibanya Drive-through 20170103.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/CoCo_Ichibanya_Drive-through_20170103.jpg/960px-CoCo_Ichibanya_Drive-through_20170103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "円周率３パーセント (Enshuritsu 3 percent)",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Drive-through_20170103.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:ココイチベーカリー サンロード店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg/960px-%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3175,
+  "h": 1968,
+  "artist": "Kyu3a",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.265,
+    0.267,
+    0.393,
+    0.336,
+    "coCoCH",
+    0.43,
+    0
+   ],
+   [
+    0.293,
+    0.316,
+    0.361,
+    0.361,
+    "BHKERY",
+    0.31,
+    0
+   ],
+   [
+    0.582,
+    0.37,
+    0.649,
+    0.41,
+    "noiil",
+    0.24,
+    0
+   ],
+   [
+    0.202,
+    -0.0,
+    0.328,
+    0.112,
+    "cocoiCHl",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ },
+ {
+  "title": "File:CoCo Ichibanya NishiBiwajima 20140527.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/CoCo_Ichibanya_NishiBiwajima_20140527.JPG/960px-CoCo_Ichibanya_NishiBiwajima_20140527.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4288,
+  "h": 3216,
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_NishiBiwajima_20140527.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.585,
+    0.376,
+    0.638,
+    0.402,
+    "GnGn",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 5
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20130425.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Asacyan",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.004,
+    0.623,
+    0.021,
+    0.644,
+    "直",
+    0.97,
+    0
+   ],
+   [
+    0.433,
+    0.646,
+    0.489,
+    0.67,
+    "0",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20180929.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2400,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20201213.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 2763,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20210605.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2080,
+  "h": 1560,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
+ }
+]

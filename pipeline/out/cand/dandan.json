@@ -1,74 +1,320 @@
 [
  {
-  "title": "File:丹丹漢堡 (24967956825).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_%2824967956825%29.jpg/330px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_%2824967956825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Bevis Chen from 台中, 台灣",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_(24967956825).jpg",
-  "date": "2016-02-10 16:06",
+  "title": "File:MiNe-5DII 107-0384UG (36283734044).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MiNe-5DII_107-0384UG_%2836283734044%29.jpg/960px-MiNe-5DII_107-0384UG_%2836283734044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3240,
+  "h": 2160,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MiNe-5DII_107-0384UG_(36283734044).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.439,
+    0.017,
+    0.483,
+    0.067,
+    "93",
+    0.99,
+    0
+   ],
+   [
+    0.578,
+    0.006,
+    0.715,
+    0.094,
+    "新早安",
+    0.27,
+    0
+   ],
+   [
+    0.732,
+    0.135,
+    0.799,
+    0.219,
+    "85",
+    0.99,
+    0
+   ],
+   [
+    0.694,
+    0.321,
+    0.799,
+    0.362,
+    "611-5533",
+    0.63,
+    0
+   ],
+   [
+    0.126,
+    0.338,
+    0.256,
+    0.452,
+    "Liun漢堡",
+    0.36,
+    0.67
+   ]
+  ],
+  "mh": 0.114,
+  "score": 24.4,
   "i": 0
  },
  {
-  "title": "File:丹丹漢堡 Dain Dain Burger (25321934629).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2825321934629%29.jpg/330px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2825321934629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 2340,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin from Chiayi County, Taiwan",
+  "title": "File:Dandan Hamburg L1040687 (37194246026).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dandan_Hamburg_L1040687_%2837194246026%29.jpg/960px-Dandan_Hamburg_L1040687_%2837194246026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "大頭家族 from Taipei, Taiwan",
   "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_(25321934629).jpg",
-  "date": "2016-11-12 14:41",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_L1040687_(37194246026).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.907,
+    0.785,
+    1.005,
+    0.827,
+    "888-PN'",
+    0.37,
+    0
+   ],
+   [
+    0.182,
+    0.809,
+    0.302,
+    0.85,
+    "40|:5797",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 1
  },
  {
-  "title": "File:丹丹漢堡 Dain Dain Burger (30841132052).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2830841132052%29.jpg/330px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2830841132052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 2340,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin from Chiayi County, Taiwan",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_(30841132052).jpg",
-  "date": "2016-11-10 18:44",
+  "title": "File:Dandan Hamburg Qixian Store 20160831.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Dandan_Hamburg_Qixian_Store_20160831.jpg/960px-Dandan_Hamburg_Qixian_Store_20160831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 4608,
+  "artist": "Sinchen.Lin",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Qixian_Store_20160831.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.146,
+    -0.031,
+    0.419,
+    0.129,
+    "4糞",
+    0.21,
+    0
+   ],
+   [
+    0.647,
+    0.243,
+    0.758,
+    0.316,
+    "125<323",
+    0.21,
+    0
+   ],
+   [
+    0.013,
+    0.58,
+    0.122,
+    0.627,
+    "人行道",
+    0.87,
+    0
+   ],
+   [
+    0.857,
+    0.59,
+    0.965,
+    0.621,
+    "211=0928",
+    0.71,
+    0
+   ],
+   [
+    0.003,
+    0.602,
+    0.122,
+    0.653,
+    "勿停椴車",
+    0.52,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 2
  },
  {
-  "title": "File:丹丹漢堡 Dain Dain Burger (30957912775).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2830957912775%29.jpg/330px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2830957912775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 2340,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin from Chiayi County, Taiwan",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_(30957912775).jpg",
-  "date": "2016-11-12 14:56",
+  "title": "File:Dandan Hamburg Sizihwan Store 20081229.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dandan_Hamburg_Sizihwan_Store_20081229.jpg/960px-Dandan_Hamburg_Sizihwan_Store_20081229.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1440,
+  "h": 1080,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20081229.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 3
  },
  {
-  "title": "File:丹丹漢堡 Dain Dain Burger (25321935069).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2825321935069%29.jpg/330px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_%2825321935069%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 2340,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin from Chiayi County, Taiwan",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_Dain_Dain_Burger_(25321935069).jpg",
-  "date": "2016-11-10 18:43",
+  "title": "File:Dandan Hamburg Sizihwan Store 20090831.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Dandan_Hamburg_Sizihwan_Store_20090831.jpg/960px-Dandan_Hamburg_Sizihwan_Store_20090831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2430,
+  "h": 1620,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20090831.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.24,
+    0.431,
+    0.265,
+    0.477,
+    "淫",
+    0.68,
+    0
+   ],
+   [
+    0.328,
+    0.446,
+    0.372,
+    0.525,
+    "32",
+    0.99,
+    0
+   ],
+   [
+    0.519,
+    0.45,
+    0.564,
+    0.5,
+    "u9",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 4
  },
  {
-  "title": "File:Dan Dan Burger chicken nuggets in Madou (30957913265).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dan_Dan_Burger_chicken_nuggets_in_Madou_%2830957913265%29.jpg/330px-Dan_Dan_Burger_chicken_nuggets_in_Madou_%2830957913265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4160,
-  "h": 2340,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dan_Dan_Burger_chicken_nuggets_in_Madou_(30957913265).jpg",
-  "date": "2016-11-12 14:55",
+  "title": "File:Dandan Hamburg Sizihwan Store 20111204.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dandan_Hamburg_Sizihwan_Store_20111204.jpg/960px-Dandan_Hamburg_Sizihwan_Store_20111204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2160,
+  "h": 1620,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20111204.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.15,
+    0.378,
+    0.183,
+    0.422,
+    "堡",
+    0.43,
+    0
+   ],
+   [
+    0.282,
+    0.346,
+    0.338,
+    0.417,
+    "35.",
+    0.75,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 5
+ },
+ {
+  "title": "File:Dandan Hamburg Sizihwan Store 20120429.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Dandan_Hamburg_Sizihwan_Store_20120429.jpg/960px-Dandan_Hamburg_Sizihwan_Store_20120429.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Nagono",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20120429.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.0,
+    0.413,
+    0.024,
+    0.457,
+    "伺",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:Sizihwan Station sign and Dandan Hamburg Sizihwan Store 20111204.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sizihwan_Station_sign_and_Dandan_Hamburg_Sizihwan_Store_20111204.jpg/960px-Sizihwan_Station_sign_and_Dandan_Hamburg_Sizihwan_Store_20111204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2160,
+  "h": 1620,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sizihwan_Station_sign_and_Dandan_Hamburg_Sizihwan_Store_20111204.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.932,
+    0.394,
+    0.996,
+    0.42,
+    "\"#:521",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:高雄 陽明路 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E9%AB%98%E9%9B%84_%E9%99%BD%E6%98%8E%E8%B7%AF_-_panoramio.jpg/960px-%E9%AB%98%E9%9B%84_%E9%99%BD%E6%98%8E%E8%B7%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Foxy Who \\(^∀^)/",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84_%E9%99%BD%E6%98%8E%E8%B7%AF_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:丹丹漢堡 (22089182235).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_%2822089182235%29.jpg/960px-%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_%2822089182235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1952,
+  "h": 2592,
+  "artist": "jeff~",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1_(22089182235).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]

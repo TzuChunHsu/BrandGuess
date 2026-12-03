@@ -1,0 +1,63 @@
+[
+ {
+  "title": "File:Nanjing East Road Station Exit in Eveing 20090802.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nanjing_East_Road_Station_Exit_in_Eveing_20090802.jpg/960px-Nanjing_East_Road_Station_Exit_in_Eveing_20090802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nanjing_East_Road_Station_Exit_in_Eveing_20090802.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:CAFE!N Minquan Shop 20250629.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/CAFE%21N_Minquan_Shop_20250629.jpg/960px-CAFE%21N_Minquan_Shop_20250629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2889,
+  "h": 2167,
+  "artist": "Heeheemalu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CAFE!N_Minquan_Shop_20250629.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.174,
+    0.128,
+    0.218,
+    0.161,
+    "DEEP",
+    0.6,
+    0
+   ],
+   [
+    0.294,
+    0.446,
+    0.488,
+    0.528,
+    "CAFEIN",
+    0.59,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Mercedes-Benz W123 in Taiwan.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mercedes-Benz_W123_in_Taiwan.jpg/960px-Mercedes-Benz_W123_in_Taiwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Rutger van der Maar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W123_in_Taiwan.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ }
+]
