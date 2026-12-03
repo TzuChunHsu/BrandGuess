@@ -168,81 +168,27 @@
   "i": 3
  },
  {
-  "title": "File:東森房屋天母Sogo加盟店 20080717.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%E6%9D%B1%E6%A3%AE%E6%88%BF%E5%B1%8B%E5%A4%A9%E6%AF%8DSogo%E5%8A%A0%E7%9B%9F%E5%BA%97_20080717.jpg/960px-%E6%9D%B1%E6%A3%AE%E6%88%BF%E5%B1%8B%E5%A4%A9%E6%AF%8DSogo%E5%8A%A0%E7%9B%9F%E5%BA%97_20080717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "artist": "Tianmu peter",
+  "title": "File:ETTV SNG DY-6317 20101002b.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/ETTV_SNG_DY-6317_20101002b.jpg/960px-ETTV_SNG_DY-6317_20101002b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
   "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%A3%AE%E6%88%BF%E5%B1%8B%E5%A4%A9%E6%AF%8DSogo%E5%8A%A0%E7%9B%9F%E5%BA%97_20080717.jpg",
-  "pre": 3,
+  "desc": "https://commons.wikimedia.org/wiki/File:ETTV_SNG_DY-6317_20101002b.jpg",
+  "pre": 0,
   "ocr": [
    [
-    0.0,
-    0.044,
-    0.031,
-    0.115,
-    "2",
-    1.0,
-    0
-   ],
-   [
-    0.772,
-    0.03,
-    0.844,
-    0.152,
-    "@.",
-    0.3,
-    0
-   ],
-   [
-    0.592,
-    0.648,
-    0.778,
-    0.693,
-    "EASTERN REALTy",
-    0.79,
-    0
-   ],
-   [
-    0.089,
-    0.863,
-    0.122,
-    1.0,
-    "央",
-    0.27,
-    0
-   ],
-   [
-    0.78,
-    0.132,
-    0.874,
-    0.487,
-    "並",
-    0.2,
-    0
-   ],
-   [
-    0.243,
-    0.23,
-    0.505,
-    0.405,
-    "天日蒙宅",
-    0.55,
-    0
-   ],
-   [
-    0.466,
-    0.263,
-    0.705,
-    0.428,
-    "透天別墅",
-    0.99,
-    0
+    0.565,
+    0.435,
+    0.688,
+    0.513,
+    "東森電視",
+    0.7,
+    1.0
    ]
   ],
-  "mh": 0.0,
-  "score": 3,
+  "mh": 0.078,
+  "score": 17.8,
   "i": 4
  },
  {
@@ -342,5 +288,136 @@
   "mh": 0.0,
   "score": 3,
   "i": 9
+ },
+ {
+  "title": "File:杏林二路街景.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%E6%9D%8F%E6%9E%97%E4%BA%8C%E8%B7%AF%E8%A1%97%E6%99%AF.jpg/960px-%E6%9D%8F%E6%9E%97%E4%BA%8C%E8%B7%AF%E8%A1%97%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Kiyoteru Awaji",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9D%8F%E6%9E%97%E4%BA%8C%E8%B7%AF%E8%A1%97%E6%99%AF.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.111,
+    0.504,
+    0.239,
+    0.563,
+    "北社區",
+    0.5,
+    0
+   ],
+   [
+    0.001,
+    0.209,
+    0.224,
+    0.363,
+    "杏林二路",
+    0.62,
+    0
+   ],
+   [
+    0.008,
+    0.293,
+    0.133,
+    0.398,
+    "XingLin",
+    0.91,
+    0
+   ],
+   [
+    0.106,
+    0.319,
+    0.205,
+    0.398,
+    "i2ndRd.",
+    0.94,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 10
+ },
+ {
+  "title": "File:ETtoday Nangang Office and EBC Nangang Studio entrance 20180101.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/ETtoday_Nangang_Office_and_EBC_Nangang_Studio_entrance_20180101.jpg/960px-ETtoday_Nangang_Office_and_EBC_Nangang_Studio_entrance_20180101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:ETtoday_Nangang_Office_and_EBC_Nangang_Studio_entrance_20180101.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 11
+ },
+ {
+  "title": "File:ETtoday Nangang Office and EBC Nangang Studio 20180101.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20180101.jpg/960px-ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20180101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20180101.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 12
+ },
+ {
+  "title": "File:U-Life ETtoday EBC in Nangang entry 20161031.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/U-Life_ETtoday_EBC_in_Nangang_entry_20161031.jpg/960px-U-Life_ETtoday_EBC_in_Nangang_entry_20161031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2800,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:U-Life_ETtoday_EBC_in_Nangang_entry_20161031.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 13
+ },
+ {
+  "title": "File:ETtoday Nangang Office and EBC Nangang Studio 20171210a.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20171210a.jpg/960px-ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20171210a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:ETtoday_Nangang_Office_and_EBC_Nangang_Studio_20171210a.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.504,
+    0.252,
+    0.653,
+    0.407,
+    "ETtocey",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 14
+ },
+ {
+  "title": "File:EBC and CTBC Bank banner on Chung Sheng Building 20200711.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/EBC_and_CTBC_Bank_banner_on_Chung_Sheng_Building_20200711.jpg/960px-EBC_and_CTBC_Bank_banner_on_Chung_Sheng_Building_20200711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EBC_and_CTBC_Bank_banner_on_Chung_Sheng_Building_20200711.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 15
  }
 ]

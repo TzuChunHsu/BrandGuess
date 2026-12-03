@@ -1,5 +1,29 @@
 [
  {
+  "title": "File:上海商業儲蓄銀行董事長陳光甫先生.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%E4%B8%8A%E6%B5%B7%E5%95%86%E6%A5%AD%E5%84%B2%E8%93%84%E9%8A%80%E8%A1%8C%E8%91%A3%E4%BA%8B%E9%95%B7%E9%99%B3%E5%85%89%E7%94%AB%E5%85%88%E7%94%9F.jpg/960px-%E4%B8%8A%E6%B5%B7%E5%95%86%E6%A5%AD%E5%84%B2%E8%93%84%E9%8A%80%E8%A1%8C%E8%91%A3%E4%BA%8B%E9%95%B7%E9%99%B3%E5%85%89%E7%94%AB%E5%85%88%E7%94%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1518,
+  "h": 2166,
+  "artist": "銀行通訊",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%95%86%E6%A5%AD%E5%84%B2%E8%93%84%E9%8A%80%E8%A1%8C%E8%91%A3%E4%BA%8B%E9%95%B7%E9%99%B3%E5%85%89%E7%94%AB%E5%85%88%E7%94%9F.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.156,
+    0.949,
+    0.846,
+    0.989,
+    "生先甫光陳長事董行銀蓄儲業商海上",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.04,
+  "score": 15.000000000000004,
+  "i": 0
+ },
+ {
   "title": "File:上海商業儲蓄銀行 上海銀行大樓 20080305.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E4%B8%8A%E6%B5%B7%E5%95%86%E6%A5%AD%E5%84%B2%E8%93%84%E9%8A%80%E8%A1%8C_%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E5%A4%A7%E6%A8%93_20080305.jpg/960px-%E4%B8%8A%E6%B5%B7%E5%95%86%E6%A5%AD%E5%84%B2%E8%93%84%E9%8A%80%E8%A1%8C_%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E5%A4%A7%E6%A8%93_20080305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2592,
@@ -33,13 +57,13 @@
     0.678,
     0.617,
     "pukif",
-    0.89,
+    0.9,
     0
    ]
   ],
   "mh": 0.0,
   "score": 3,
-  "i": 0
+  "i": 1
  },
  {
   "title": "File:上海商業儲蓄銀行天母分行前 20080530.jpg",
@@ -53,7 +77,59 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 1
+  "i": 2
+ },
+ {
+  "title": "File:旧上海銀行 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E6%97%A7%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C_-_panoramio.jpg/960px-%E6%97%A7%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2784,
+  "h": 1568,
+  "artist": "Iizuka 龍",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:旧香港上海銀行長崎支店記念館 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_-_panoramio.jpg/960px-%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "sk01",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_-_panoramio.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.872,
+    0.407,
+    0.947,
+    0.456,
+    "Mobil",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ },
+ {
+  "title": "File:旧香港上海銀行長崎支店記念館 Feb 17, 2019.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_Feb_17%2C_2019.jpg/960px-%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_Feb_17%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3888,
+  "h": 2592,
+  "artist": "kagawa_ymg",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%A6%99%E6%B8%AF%E4%B8%8A%E6%B5%B7%E9%8A%80%E8%A1%8C%E9%95%B7%E5%B4%8E%E6%94%AF%E5%BA%97%E8%A8%98%E5%BF%B5%E9%A4%A8_Feb_17,_2019.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 5
  },
  {
   "title": "File:Shanghai Bank HQ 20240611.jpg",
@@ -67,7 +143,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 2
+  "i": 6
  },
  {
   "title": "File:Shanghai Bank HQ 20240624.jpg",
@@ -81,7 +157,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 3
+  "i": 7
  },
  {
   "title": "File:Shanghai Bank Tower, Shanghai Commercial and Savings Bank 20101213.jpg",
@@ -95,7 +171,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 4
+  "i": 8
  },
  {
   "title": "File:Shanghai Bank Tower, Shanghai Commercial and Savings Bank 20121007.jpg",
@@ -109,31 +185,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 5
- },
- {
-  "title": "File:SCSB Nangang Branch at Nangang Century Square 20210209.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/SCSB_Nangang_Branch_at_Nangang_Century_Square_20210209.jpg/960px-SCSB_Nangang_Branch_at_Nangang_Century_Square_20210209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4912,
-  "h": 2763,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:SCSB_Nangang_Branch_at_Nangang_Century_Square_20210209.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.038,
-    0.511,
-    0.074,
-    0.551,
-    "_1_",
-    0.36,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 6
+  "i": 9
  },
  {
   "title": "File:SCSB World Trade Center Branch and zebra crossing 20120714.jpg",
@@ -166,21 +218,7 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 7
- },
- {
-  "title": "File:SCSB Minsheng Building 20131001.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/SCSB_Minsheng_Building_20131001.jpg/960px-SCSB_Minsheng_Building_20131001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600,
-  "h": 1600,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:SCSB_Minsheng_Building_20131001.jpg",
-  "pre": 2,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 2,
-  "i": 8
+  "i": 10
  },
  {
   "title": "File:Sanmin Branch, SCSB and Hall 41, The Church in Taipei 20120204.jpg",
@@ -207,7 +245,7 @@
     0.783,
     0.016,
     "4 25",
-    0.24,
+    0.29,
     0
    ],
    [
@@ -215,8 +253,8 @@
     0.069,
     0.856,
     0.179,
-    "台 此市召會第四十二聚會所",
-    0.2,
+    "台此市召會第四十二聚會所",
+    0.31,
     0
    ],
    [
@@ -240,6 +278,82 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 9
+  "i": 11
+ },
+ {
+  "title": "File:SCSB Minsheng Building 20131001.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/SCSB_Minsheng_Building_20131001.jpg/960px-SCSB_Minsheng_Building_20131001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1600,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SCSB_Minsheng_Building_20131001.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 12
+ },
+ {
+  "title": "File:Wu Deng Jiang & SCSB Sanchong Branch 20200725.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Wu_Deng_Jiang_%26_SCSB_Sanchong_Branch_20200725.jpg/960px-Wu_Deng_Jiang_%26_SCSB_Sanchong_Branch_20200725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wu_Deng_Jiang_%26_SCSB_Sanchong_Branch_20200725.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.104,
+    0.7,
+    0.243,
+    0.731,
+    "Wu  Deng Jiang",
+    0.71,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 13
+ },
+ {
+  "title": "File:SCSB Nan King East Road Branch 20161031.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/SCSB_Nan_King_East_Road_Branch_20161031.jpg/960px-SCSB_Nan_King_East_Road_Branch_20161031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2400,
+  "h": 1800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SCSB_Nan_King_East_Road_Branch_20161031.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.054,
+    0.583,
+    0.099,
+    0.617,
+    "163",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 14
+ },
+ {
+  "title": "File:SCSB Nangang Branch at Nangang Century Square 20100928.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SCSB_Nangang_Branch_at_Nangang_Century_Square_20100928.jpg/960px-SCSB_Nangang_Branch_at_Nangang_Century_Square_20100928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SCSB_Nangang_Branch_at_Nangang_Century_Square_20100928.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 15
  }
 ]
