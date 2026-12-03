@@ -1,422 +1,501 @@
 [
  {
-  "title": "File:The Coral Reefer Band playing A Pirate Looks at Forty at the PNC Bank Arts Center 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Coral_Reefer_Band_playing_A_Pirate_Looks_at_Forty_at_the_PNC_Bank_Arts_Center_2025.jpg/960px-The_Coral_Reefer_Band_playing_A_Pirate_Looks_at_Forty_at_the_PNC_Bank_Arts_Center_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Jonathan Schilling",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:The_Coral_Reefer_Band_playing_A_Pirate_Looks_at_Forty_at_the_PNC_Bank_Arts_Center_2025.jpg",
+  "title": "File:PNC Corporate Headquarters - Pittsburgh (48171777871).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/PNC_Corporate_Headquarters_-_Pittsburgh_%2848171777871%29.jpg/960px-PNC_Corporate_Headquarters_-_Pittsburgh_%2848171777871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6318,
+  "h": 4225,
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Corporate_Headquarters_-_Pittsburgh_(48171777871).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.331,
-    0.07,
-    0.61,
-    0.23,
-    "PNCBANk",
-    0.35,
+    0.351,
+    0.349,
+    0.736,
+    0.606,
+    "PNC",
+    1.0,
     1.0
    ],
    [
-    0.806,
-    0.128,
-    0.907,
-    0.207,
-    "Zaf",
-    0.28,
+    0.357,
+    0.575,
+    0.628,
+    0.678,
+    "Corporate ",
+    0.63,
+    0
+   ],
+   [
+    0.35,
+    0.631,
+    0.725,
+    0.757,
+    "Headquarter;",
+    0.37,
     0
    ]
   ],
-  "mh": 0.16,
-  "score": 30.0,
+  "mh": 0.257,
+  "score": 39.7,
   "i": 0
  },
  {
-  "title": "File:PNC Bank Branch in Pittsburgh (52848744773).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/PNC_Bank_Branch_in_Pittsburgh_%2852848744773%29.jpg/960px-PNC_Bank_Branch_in_Pittsburgh_%2852848744773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 7952,
-  "h": 5304,
-  "artist": "Tony Webster",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Branch_in_Pittsburgh_(52848744773).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.49,
-    0.581,
-    0.532,
-    0.61,
-    "19031",
-    0.48,
-    0
-   ],
-   [
-    0.314,
-    0.662,
-    0.811,
-    0.821,
-    "PNCBANK",
-    0.79,
-    1.0
-   ]
-  ],
-  "mh": 0.159,
-  "score": 29.89999999999999,
-  "i": 1
- },
- {
-  "title": "File:PNC bank ATMs.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/PNC_bank_ATMs.JPG/960px-PNC_bank_ATMs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3072,
-  "h": 2304,
-  "artist": "myself ( User:Piotrus )",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_bank_ATMs.JPG",
-  "pre": 4,
-  "ocr": [
-   [
-    0.317,
-    0.0,
-    0.467,
-    0.081,
-    "DANK",
-    1.0,
-    0
-   ],
-   [
-    0.694,
-    0.052,
-    0.775,
-    0.141,
-    "\"BaNk]",
-    0.47,
-    1.0
-   ],
-   [
-    0.613,
-    0.028,
-    0.722,
-    0.135,
-    "PNCE",
-    0.87,
-    0
-   ],
-   [
-    0.842,
-    0.098,
-    0.946,
-    0.183,
-    "JPNCBH|",
-    0.26,
-    0
-   ],
-   [
-    0.213,
-    0.622,
-    0.305,
-    0.676,
-    "PNCBANK",
-    0.87,
-    1.0
-   ]
-  ],
-  "mh": 0.089,
-  "score": 22.9,
-  "i": 2
- },
- {
-  "title": "File:Coral Reefer Band introductions at PNC Bank Arts Center 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Coral_Reefer_Band_introductions_at_PNC_Bank_Arts_Center_2025.jpg/960px-Coral_Reefer_Band_introductions_at_PNC_Bank_Arts_Center_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:EWF Shining Star PNC 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/EWF_Shining_Star_PNC_2024.jpg/960px-EWF_Shining_Star_PNC_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
   "h": 3024,
   "artist": "Jonathan Schilling",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Coral_Reefer_Band_introductions_at_PNC_Bank_Arts_Center_2025.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:EWF_Shining_Star_PNC_2024.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.379,
+    0.411,
     0.135,
-    0.646,
-    0.217,
+    0.635,
+    0.215,
     "PNCBANK",
-    0.62,
+    0.69,
     1.0
    ],
    [
-    0.421,
-    0.198,
-    0.649,
-    0.27,
-    "ArtsCenter",
-    0.73,
-    0
-   ],
-   [
-    0.25,
-    0.444,
-    0.643,
-    0.572,
-    "CORAL' REEFER BAND",
-    0.49,
+    0.44,
+    0.194,
+    0.631,
+    0.254,
+    "Arts Center",
+    0.74,
     0
    ]
   ],
-  "mh": 0.082,
-  "score": 22.2,
-  "i": 3
+  "mh": 0.08,
+  "score": 22.0,
+  "i": 1
  },
  {
-  "title": "File:PNC Bank (8209719045).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/PNC_Bank_%288209719045%29.jpg/960px-PNC_Bank_%288209719045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Paul Sableman from St. Louis, MO",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_(8209719045).jpg",
+  "title": "File:EWF Fantasy PNC 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/EWF_Fantasy_PNC_2024.jpg/960px-EWF_Fantasy_PNC_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Jonathan Schilling",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EWF_Fantasy_PNC_2024.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.268,
-    0.457,
-    0.458,
-    0.533,
+    0.336,
+    0.159,
+    0.565,
+    0.235,
     "PNCBANK",
-    0.66,
+    1.0,
     1.0
+   ],
+   [
+    0.369,
+    0.219,
+    0.561,
+    0.27,
+    "ArtsCenter",
+    0.99,
+    0
    ]
   ],
   "mh": 0.076,
-  "score": 21.6,
+  "score": 21.599999999999998,
+  "i": 2
+ },
+ {
+  "title": "File:PNC Bank Mariemont OH USA.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PNC_Bank_Mariemont_OH_USA.JPG/960px-PNC_Bank_Mariemont_OH_USA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2304,
+  "artist": "Ed! (talk) (Hall of Fame)",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Mariemont_OH_USA.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.133,
+    0.43,
+    0.289,
+    0.478,
+    "PNCBANK",
+    1.0,
+    1.0
+   ],
+   [
+    0.335,
+    0.576,
+    0.376,
+    0.602,
+    "6902",
+    0.98,
+    0
+   ],
+   [
+    0.746,
+    0.556,
+    0.917,
+    0.631,
+    "PNCBANK",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.499999999999996,
+  "i": 3
+ },
+ {
+  "title": "File:EWF Chicago Got to Get You into My Life PNC 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/EWF_Chicago_Got_to_Get_You_into_My_Life_PNC_2024.jpg/960px-EWF_Chicago_Got_to_Get_You_into_My_Life_PNC_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Jonathan Schilling",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EWF_Chicago_Got_to_Get_You_into_My_Life_PNC_2024.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.357,
+    0.106,
+    0.582,
+    0.176,
+    "PNCBANK",
+    0.99,
+    1.0
+   ],
+   [
+    0.389,
+    0.159,
+    0.578,
+    0.22,
+    "Arts Center",
+    0.87,
+    0
+   ]
+  ],
+  "mh": 0.07,
+  "score": 21.0,
   "i": 4
  },
  {
-  "title": "File:PNC Bank Corporate Office Pittsburgh.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/PNC_Bank_Corporate_Office_Pittsburgh.jpg/960px-PNC_Bank_Corporate_Office_Pittsburgh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5440,
-  "h": 3858,
-  "artist": "Tony Webster",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Corporate_Office_Pittsburgh.jpg",
+  "title": "File:EWF September PNC 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/EWF_September_PNC_2024.jpg/960px-EWF_September_PNC_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Jonathan Schilling",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EWF_September_PNC_2024.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.379,
-    0.292,
-    0.468,
-    0.362,
-    "PNC",
-    0.72,
-    1.0
+    0.36,
+    0.157,
+    0.588,
+    0.224,
+    "PNCBAANK",
+    0.49,
+    0.93
    ]
   ],
-  "mh": 0.07,
-  "score": 21.0,
+  "mh": 0.067,
+  "score": 20.7,
   "i": 5
  },
  {
-  "title": "File:2020-07-16 11 34 10 View south along New Jersey State Route 444 (Garden State Parkway) at Exit 116 (PNC Bank Arts Center) in Holmdel Township, Monmouth County, New Jersey.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2020-07-16_11_34_10_View_south_along_New_Jersey_State_Route_444_%28Garden_State_Parkway%29_at_Exit_116_%28PNC_Bank_Arts_Center%29_in_Holmdel_Township%2C_Monmouth_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Famartin",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2020-07-16_11_34_10_View_south_along_New_Jersey_State_Route_444_(Garden_State_Parkway)_at_Exit_116_(PNC_Bank_Arts_Center)_in_Holmdel_Township,_Monmouth_County,_New_Jersey.jpg",
+  "title": "File:PNC Bank, Chevy Chase, DC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/PNC_Bank%2C_Chevy_Chase%2C_DC.jpg/960px-PNC_Bank%2C_Chevy_Chase%2C_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3670,
+  "h": 2525,
+  "artist": "Dclemens1971",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank,_Chevy_Chase,_DC.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.143,
-    0.059,
-    0.247,
-    0.107,
-    "ExIT 114",
-    0.55,
+    0.0,
+    0.042,
+    0.057,
+    0.067,
+    "HLLL",
+    0.29,
     0
    ],
    [
-    0.507,
-    0.078,
-    0.69,
-    0.148,
-    "PNC Bank",
-    0.98,
+    0.675,
+    0.271,
+    0.754,
+    0.329,
+    "PNC",
+    1.0,
     1.0
    ],
    [
-    0.104,
-    0.122,
-    0.233,
-    0.18,
-    "Holmdel",
+    0.676,
+    0.313,
+    0.769,
+    0.372,
+    "BANK",
     1.0,
-    0
+    1.0
    ],
    [
-    0.494,
-    0.13,
-    0.706,
-    0.189,
-    "Arts Center",
-    0.73,
-    0
+    0.424,
+    0.543,
+    0.512,
+    0.572,
+    "FNGCBANK",
+    0.36,
+    0.8
    ],
    [
-    0.079,
-    0.17,
-    0.256,
-    0.228,
-    "Middletown",
+    0.418,
+    0.604,
+    0.462,
+    0.644,
+    "5530",
     1.0,
-    0
-   ],
-   [
-    0.151,
-    0.228,
-    0.212,
-    0.261,
-    "MILES",
-    0.99,
-    0
-   ],
-   [
-    0.524,
-    0.248,
-    0.678,
-    0.298,
-    "Exit ONLY",
-    0.82,
     0
    ]
   ],
-  "mh": 0.07,
-  "score": 21.0,
+  "mh": 0.059,
+  "score": 19.9,
   "i": 6
  },
  {
-  "title": "File:PNC Bank - Cranberry TWP, PA - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/PNC_Bank_-_Cranberry_TWP%2C_PA_-_panoramio.jpg/960px-PNC_Bank_-_Cranberry_TWP%2C_PA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "artist": "v343790",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_-_Cranberry_TWP,_PA_-_panoramio.jpg",
+  "title": "File:PNC Bank Media PA.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/PNC_Bank_Media_PA.JPG/960px-PNC_Bank_Media_PA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3721,
+  "h": 2791,
+  "artist": "Smallbones",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Media_PA.JPG",
   "pre": 4,
   "ocr": [
    [
-    0.575,
-    0.294,
-    0.711,
-    0.348,
-    "PNC BANK",
-    0.64,
+    0.167,
+    0.547,
+    0.274,
+    0.605,
+    "PNCBANK",
+    0.78,
     1.0
    ]
   ],
-  "mh": 0.054,
-  "score": 19.4,
+  "mh": 0.058,
+  "score": 19.799999999999994,
   "i": 7
  },
  {
-  "title": "File:2020-07-11 15 09 46 View north along New Jersey State Route 444 (Garden State Parkway) at Exit 116 (PNC Bank Arts Center) in Holmdel Township, Monmouth County, New Jersey.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2020-07-11_15_09_46_View_north_along_New_Jersey_State_Route_444_%28Garden_State_Parkway%29_at_Exit_116_%28PNC_Bank_Arts_Center%29_in_Holmdel_Township%2C_Monmouth_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:2022-07-02 08 31 58 The south side of the Ewing Branch of PNC Bank along Mercer County Route 622 (North Olden Avenue) at Mercer County Route 636 (Parkside Avenue) in Ewing Township, Mercer County, New Jersey.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2022-07-02_08_31_58_The_south_side_of_the_Ewing_Branch_of_PNC_Bank_along_Mercer_County_Route_622_%28North_Olden_Avenue%29_at_Mercer_County_Route_636_%28Parkside_Avenue%29_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
   "h": 3024,
   "artist": "Famartin",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:2020-07-11_15_09_46_View_north_along_New_Jersey_State_Route_444_(Garden_State_Parkway)_at_Exit_116_(PNC_Bank_Arts_Center)_in_Holmdel_Township,_Monmouth_County,_New_Jersey.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:2022-07-02_08_31_58_The_south_side_of_the_Ewing_Branch_of_PNC_Bank_along_Mercer_County_Route_622_(North_Olden_Avenue)_at_Mercer_County_Route_636_(Parkside_Avenue)_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.082,
-    0.08,
-    0.135,
-    0.109,
-    "LEFT",
-    1.0,
-    0
-   ],
-   [
-    0.528,
-    0.085,
-    0.694,
-    0.137,
-    "PNC Bank",
-    1.0,
-    1.0
-   ],
-   [
-    0.107,
-    0.12,
-    0.278,
-    0.178,
-    "CROSSOVER",
-    0.98,
-    0
-   ],
-   [
-    0.288,
     0.131,
-    0.321,
-    0.161,
-    "To",
-    0.75,
-    0
-   ],
-   [
-    0.514,
-    0.133,
-    0.708,
-    0.189,
-    "Arts Center",
-    1.0,
-    0
-   ],
-   [
-    0.069,
-    0.156,
-    0.357,
-    0.224,
-    "EXPRESS ROADWAY",
-    1.0,
-    0
-   ],
-   [
-    0.201,
-    0.22,
-    0.246,
-    0.25,
-    "MILE",
-    0.99,
-    0
+    0.363,
+    0.21,
+    0.42,
+    "NCBANK",
+    0.56,
+    1.0
    ]
   ],
-  "mh": 0.052,
-  "score": 19.2,
+  "mh": 0.057,
+  "score": 19.7,
   "i": 8
  },
  {
-  "title": "File:PNC Park exterior at dusk May 2019.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/PNC_Park_exterior_at_dusk_May_2019.jpg/960px-PNC_Park_exterior_at_dusk_May_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5823,
-  "h": 3882,
-  "artist": "Y2kcrazyjoker4",
+  "title": "File:2022-07-02 08 32 28 The west side of the Ewing Branch of PNC Bank along Mercer County Route 622 (North Olden Avenue) at Mercer County Route 636 (Parkside Avenue) in Ewing Township, Mercer County, New Jersey.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2022-07-02_08_32_28_The_west_side_of_the_Ewing_Branch_of_PNC_Bank_along_Mercer_County_Route_622_%28North_Olden_Avenue%29_at_Mercer_County_Route_636_%28Parkside_Avenue%29_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Famartin",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Park_exterior_at_dusk_May_2019.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:2022-07-02_08_32_28_The_west_side_of_the_Ewing_Branch_of_PNC_Bank_along_Mercer_County_Route_622_(North_Olden_Avenue)_at_Mercer_County_Route_636_(Parkside_Avenue)_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.262,
-    0.644,
-    0.332,
-    0.673,
-    "PNc PaRk",
-    0.42,
+    0.826,
+    0.376,
+    0.882,
+    0.413,
+    "PNCBH",
+    0.79,
+    0.67
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.699999999999996,
+  "i": 9
+ },
+ {
+  "title": "File:PNC Bank - Dupont Circle branch.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/PNC_Bank_-_Dupont_Circle_branch.JPG/960px-PNC_Bank_-_Dupont_Circle_branch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3035,
+  "h": 2171,
+  "artist": "AgnosticPreachersKid",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_-_Dupont_Circle_branch.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.176,
+    0.15,
+    0.279,
+    0.184,
+    "PNC BANK",
+    0.56,
+    1.0
+   ],
+   [
+    0.14,
+    0.181,
+    0.312,
+    0.212,
+    "DUPONT CIRCLE @RANCH",
+    0.67,
+    0
+   ]
+  ],
+  "mh": 0.034,
+  "score": 17.4,
+  "i": 10
+ },
+ {
+  "title": "File:PNC-Park-exterior-in-evening-May-2020.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/PNC-Park-exterior-in-evening-May-2020.jpg/960px-PNC-Park-exterior-in-evening-May-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Y2kcrazyjoker4",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC-Park-exterior-in-evening-May-2020.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.229,
+    0.627,
+    0.299,
+    0.656,
+    "PNc RARk",
+    0.21,
     0.71
    ]
   ],
   "mh": 0.029,
   "score": 16.900000000000002,
-  "i": 9
+  "i": 11
+ },
+ {
+  "title": "File:PNC Bank - Marshall Street, Allegan (50056280363).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/PNC_Bank_-_Marshall_Street%2C_Allegan_%2850056280363%29.jpg/960px-PNC_Bank_-_Marshall_Street%2C_Allegan_%2850056280363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Kzoo Cowboy",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_-_Marshall_Street,_Allegan_(50056280363).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.585,
+    0.343,
+    0.674,
+    0.372,
+    "PNCDANK",
+    0.72,
+    0.86
+   ]
+  ],
+  "mh": 0.029,
+  "score": 16.9,
+  "i": 12
+ },
+ {
+  "title": "File:PNC Bank, 6044 Gateway Blvd E, El Paso, TX 2022-05-29.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/PNC_Bank%2C_6044_Gateway_Blvd_E%2C_El_Paso%2C_TX_2022-05-29.jpg/960px-PNC_Bank%2C_6044_Gateway_Blvd_E%2C_El_Paso%2C_TX_2022-05-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2149,
+  "h": 2065,
+  "artist": "Xnatedawgx",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank,_6044_Gateway_Blvd_E,_El_Paso,_TX_2022-05-29.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.385,
+    0.822,
+    0.44,
+    0.848,
+    "6044",
+    1.0,
+    0
+   ],
+   [
+    0.754,
+    0.837,
+    0.826,
+    0.857,
+    "PNCBANK",
+    0.97,
+    1.0
+   ],
+   [
+    0.461,
+    0.051,
+    0.673,
+    0.205,
+    "PPNC",
+    0.79,
+    0
+   ],
+   [
+    0.292,
+    0.091,
+    0.38,
+    0.185,
+    "N",
+    0.71,
+    0
+   ]
+  ],
+  "mh": 0.02,
+  "score": 16.0,
+  "i": 13
+ },
+ {
+  "title": "File:Allman Brothers Band at PNCBank Arts Center with Junior Mack 8-15-2008.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Allman_Brothers_Band_at_PNCBank_Arts_Center_with_Junior_Mack_8-15-2008.jpg/960px-Allman_Brothers_Band_at_PNCBank_Arts_Center_with_Junior_Mack_8-15-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2304,
+  "h": 1536,
+  "artist": "Jonathan Schilling",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Allman_Brothers_Band_at_PNCBank_Arts_Center_with_Junior_Mack_8-15-2008.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 14
+ },
+ {
+  "title": "File:Allman Brothers Band merchandise area and Instant Live CD pickup at PNC Bank Arts Center 8-15-2008.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Allman_Brothers_Band_merchandise_area_and_Instant_Live_CD_pickup_at_PNC_Bank_Arts_Center_8-15-2008.jpg/960px-Allman_Brothers_Band_merchandise_area_and_Instant_Live_CD_pickup_at_PNC_Bank_Arts_Center_8-15-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2304,
+  "h": 1536,
+  "artist": "Jonathan Schilling",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Allman_Brothers_Band_merchandise_area_and_Instant_Live_CD_pickup_at_PNC_Bank_Arts_Center_8-15-2008.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]

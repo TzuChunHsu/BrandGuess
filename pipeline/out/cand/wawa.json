@@ -1,181 +1,530 @@
 [
  {
-  "title": "File:Wawa Gas Station Wildwood New Jersey 2023 (53117194641).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Wawa_Gas_Station_Wildwood_New_Jersey_2023_%2853117194641%29.jpg/960px-Wawa_Gas_Station_Wildwood_New_Jersey_2023_%2853117194641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8984,
-  "h": 5344,
-  "artist": "Anthony Quintano from Mount Laurel, United States",
+  "title": "File:Wawa in Wildwood, New Jersey.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Wawa_in_Wildwood%2C_New_Jersey.jpg/960px-Wawa_in_Wildwood%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 767,
+  "artist": "LancerEvolution",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Gas_Station_Wildwood_New_Jersey_2023_(53117194641).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_in_Wildwood,_New_Jersey.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.549,
-    0.591,
-    0.651,
-    0.675,
-    "(WAWA",
-    0.23,
-    1.0
+    0.339,
+    0.586,
+    0.453,
+    0.686,
+    "WA",
+    1.0,
+    0.67
    ],
    [
-    0.142,
-    0.404,
-    0.293,
-    0.53,
-    "WAWA",
-    0.85,
+    0.748,
+    0.258,
+    0.99,
+    0.455,
+    "(AWA",
+    0.32,
     1.0
    ]
   ],
-  "mh": 0.126,
-  "score": 26.6,
+  "mh": 0.197,
+  "score": 33.7,
   "i": 0
  },
  {
-  "title": "File:Wawa store, Crawfordville, Florida.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Wawa_store%2C_Crawfordville%2C_Florida.jpg/960px-Wawa_store%2C_Crawfordville%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3231,
-  "h": 2423,
-  "artist": "The Bushranger",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_store,_Crawfordville,_Florida.jpg",
+  "title": "File:Wawa Grand Opening Miami (47021464784).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wawa_Grand_Opening_Miami_%2847021464784%29.jpg/960px-Wawa_Grand_Opening_Miami_%2847021464784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar from Miami, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Grand_Opening_Miami_(47021464784).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.507,
-    0.309,
-    0.751,
-    0.435,
+    0.367,
+    0.237,
+    0.525,
+    0.341,
+    "Wawa",
+    1.0,
+    1.0
+   ],
+   [
+    0.842,
+    0.4,
+    1.0,
+    0.444,
+    "RScHO",
+    0.58,
+    0
+   ],
+   [
+    0.257,
+    0.533,
+    0.459,
+    0.691,
+    "Wawa",
+    0.56,
+    1.0
+   ]
+  ],
+  "mh": 0.158,
+  "score": 29.79999999999999,
+  "i": 1
+ },
+ {
+  "title": "File:Wawa (53589295252).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Wawa_%2853589295252%29.jpg/960px-Wawa_%2853589295252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3744,
+  "h": 2106,
+  "artist": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_(53589295252).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.153,
+    0.23,
+    0.357,
+    0.38,
     "Wawa",
     1.0,
     1.0
    ]
   ],
-  "mh": 0.126,
-  "score": 26.6,
-  "i": 1
- },
- {
-  "title": "File:Wawa HQ visitors entrance.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wawa_HQ_visitors_entrance.JPG/960px-Wawa_HQ_visitors_entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4012,
-  "h": 2675,
-  "artist": "Smallbones",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_HQ_visitors_entrance.JPG",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.15,
+  "score": 29.0,
   "i": 2
  },
  {
-  "title": "File:Wawa Store 452.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Wawa_Store_452.jpg/960px-Wawa_Store_452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 3072,
-  "artist": "WhisperToMe",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Store_452.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 3
- },
- {
-  "title": "File:WawaStore452-1.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/WawaStore452-1.jpg/960px-WawaStore452-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 3072,
-  "artist": "WhisperToMe",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WawaStore452-1.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 4
- },
- {
-  "title": "File:WawaStore452.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/WawaStore452.jpg/960px-WawaStore452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4096,
-  "h": 3072,
-  "artist": "WhisperToMe",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:WawaStore452.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 5
- },
- {
-  "title": "File:Access road to former Wawa station from U.S. Route 1 with missing bridge over Chester Creek in 2017.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Access_road_to_former_Wawa_station_from_U.S._Route_1_with_missing_bridge_over_Chester_Creek_in_2017.jpg/960px-Access_road_to_former_Wawa_station_from_U.S._Route_1_with_missing_bridge_over_Chester_Creek_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Rocky B.",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Access_road_to_former_Wawa_station_from_U.S._Route_1_with_missing_bridge_over_Chester_Creek_in_2017.jpg",
+  "title": "File:Wawa in Audubon (13958853426).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wawa_in_Audubon_%2813958853426%29.jpg/960px-Wawa_in_Audubon_%2813958853426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4272,
+  "h": 2848,
+  "artist": "Montgomery County Planning Commission",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_in_Audubon_(13958853426).jpg",
   "pre": 4,
   "ocr": [
    [
-    0.844,
-    0.407,
-    0.878,
-    0.419,
-    "uhiuge",
-    0.57,
+    0.193,
+    0.29,
+    0.426,
+    0.431,
+    "Wawa",
+    0.96,
+    1.0
+   ],
+   [
+    0.536,
+    0.317,
+    0.708,
+    0.379,
+    "FQOD MARRET",
+    0.6,
     0
    ]
   ],
-  "mh": 0.0,
-  "score": 4,
+  "mh": 0.141,
+  "score": 28.1,
+  "i": 3
+ },
+ {
+  "title": "File:Wawa exterior on 9th Ave N, St. Petersburg, Florida, US, on 31 January 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Wawa_exterior_on_9th_Ave_N%2C_St._Petersburg%2C_Florida%2C_US%2C_on_31_January_2025.jpg/960px-Wawa_exterior_on_9th_Ave_N%2C_St._Petersburg%2C_Florida%2C_US%2C_on_31_January_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 2592,
+  "artist": "MatthewHoobin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_exterior_on_9th_Ave_N,_St._Petersburg,_Florida,_US,_on_31_January_2025.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.329,
+    0.284,
+    0.475,
+    0.405,
+    "Wlawa",
+    0.31,
+    0.89
+   ]
+  ],
+  "mh": 0.121,
+  "score": 26.100000000000005,
+  "i": 4
+ },
+ {
+  "title": "File:WawaWildwoodNJ2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/WawaWildwoodNJ2.jpg/960px-WawaWildwoodNJ2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:WawaWildwoodNJ2.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.536,
+    0.327,
+    0.685,
+    0.427,
+    "WAWA",
+    0.49,
+    1.0
+   ]
+  ],
+  "mh": 0.1,
+  "score": 24.0,
+  "i": 5
+ },
+ {
+  "title": "File:Urban Wawa in Washington, DC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Urban_Wawa_in_Washington%2C_DC.jpg/960px-Urban_Wawa_in_Washington%2C_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2814,
+  "h": 2218,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Urban_Wawa_in_Washington,_DC.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.386,
+    0.292,
+    0.592,
+    0.391,
+    "WaWa",
+    0.74,
+    1.0
+   ]
+  ],
+  "mh": 0.099,
+  "score": 23.900000000000006,
   "i": 6
  },
  {
-  "title": "File:Looking at the access road and parking lot for former Wawa station from tracks in 2017.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Looking_at_the_access_road_and_parking_lot_for_former_Wawa_station_from_tracks_in_2017.jpg/960px-Looking_at_the_access_road_and_parking_lot_for_former_Wawa_station_from_tracks_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Rocky B.",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Looking_at_the_access_road_and_parking_lot_for_former_Wawa_station_from_tracks_in_2017.jpg",
+  "title": "File:Wawa - Convenience Store - Tenleytown Washington DC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wawa_-_Convenience_Store_-_Tenleytown_Washington_DC.jpg/960px-Wawa_-_Convenience_Store_-_Tenleytown_Washington_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7017,
+  "h": 4833,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_-_Convenience_Store_-_Tenleytown_Washington_DC.jpg",
   "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
+  "ocr": [
+   [
+    0.472,
+    0.806,
+    0.644,
+    0.903,
+    "Wawa",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.097,
+  "score": 23.699999999999996,
   "i": 7
  },
  {
-  "title": "File:Looking at the tracks from the site of the former Wawa station building in 2017.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Looking_at_the_tracks_from_the_site_of_the_former_Wawa_station_building_in_2017.jpg/960px-Looking_at_the_tracks_from_the_site_of_the_former_Wawa_station_building_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Rocky B.",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Looking_at_the_tracks_from_the_site_of_the_former_Wawa_station_building_in_2017.jpg",
+  "title": "File:Wawa at N 50th St, Tampa, Florida, May 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wawa_at_N_50th_St%2C_Tampa%2C_Florida%2C_May_2025.jpg/960px-Wawa_at_N_50th_St%2C_Tampa%2C_Florida%2C_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 2296,
+  "artist": "MatthewHoobin",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_at_N_50th_St,_Tampa,_Florida,_May_2025.jpg",
   "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
+  "ocr": [
+   [
+    0.386,
+    0.365,
+    0.496,
+    0.457,
+    "Wawa",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.092,
+  "score": 23.200000000000003,
   "i": 8
  },
  {
-  "title": "File:Looking down former Octoraro Branch from Wawa station platform in 2017.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Looking_down_former_Octoraro_Branch_from_Wawa_station_platform_in_2017.jpg/960px-Looking_down_former_Octoraro_Branch_from_Wawa_station_platform_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:WaWa Gas Station (50515077271).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/WaWa_Gas_Station_%2850515077271%29.jpg/960px-WaWa_Gas_Station_%2850515077271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
   "h": 3024,
-  "artist": "Rocky B.",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Looking_down_former_Octoraro_Branch_from_Wawa_station_platform_in_2017.jpg",
+  "artist": "Rob Olivera",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:WaWa_Gas_Station_(50515077271).jpg",
   "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
+  "ocr": [
+   [
+    0.433,
+    0.38,
+    0.525,
+    0.45,
+    "wawa",
+    0.75,
+    1.0
+   ]
+  ],
+  "mh": 0.07,
+  "score": 21.0,
   "i": 9
+ },
+ {
+  "title": "File:Wawa Food Market Williamsburg, VA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Wawa_Food_Market_Williamsburg%2C_VA.jpg/960px-Wawa_Food_Market_Williamsburg%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Aaron F. Stone",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Food_Market_Williamsburg,_VA.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.425,
+    0.346,
+    0.524,
+    0.415,
+    "Wawa",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.069,
+  "score": 20.9,
+  "i": 10
+ },
+ {
+  "title": "File:Joe Graf Jr in 2023 at Wawa in Ramsey, New Jersey.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Joe_Graf_Jr_in_2023_at_Wawa_in_Ramsey%2C_New_Jersey.jpg/960px-Joe_Graf_Jr_in_2023_at_Wawa_in_Ramsey%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1576,
+  "h": 1837,
+  "artist": "Nygjoe13",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Joe_Graf_Jr_in_2023_at_Wawa_in_Ramsey,_New_Jersey.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.467,
+    0.124,
+    0.624,
+    0.185,
+    "Wawa",
+    0.99,
+    1.0
+   ],
+   [
+    0.312,
+    0.921,
+    0.435,
+    0.964,
+    "Na has",
+    0.95,
+    0
+   ],
+   [
+    0.419,
+    0.967,
+    0.521,
+    1.0,
+    "Wawa",
+    0.95,
+    1.0
+   ],
+   [
+    0.511,
+    0.954,
+    0.588,
+    0.995,
+    "has ",
+    0.39,
+    0
+   ]
+  ],
+  "mh": 0.061,
+  "score": 20.1,
+  "i": 11
+ },
+ {
+  "title": "File:Wawa store at 6th and Chestnut streets Philadelphia.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wawa_store_at_6th_and_Chestnut_streets_Philadelphia.jpeg/960px-Wawa_store_at_6th_and_Chestnut_streets_Philadelphia.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_store_at_6th_and_Chestnut_streets_Philadelphia.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.447,
+    0.563,
+    0.547,
+    0.622,
+    "Wawa'",
+    0.41,
+    1.0
+   ],
+   [
+    0.194,
+    0.752,
+    0.251,
+    0.785,
+    "Wawa",
+    0.7,
+    1.0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.900000000000006,
+  "i": 12
+ },
+ {
+  "title": "File:Wawa station in Montgomery County, Pennsylvania.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wawa_station_in_Montgomery_County%2C_Pennsylvania.jpg/960px-Wawa_station_in_Montgomery_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5076,
+  "h": 3784,
+  "artist": "Montgomery County Planning Commission",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_station_in_Montgomery_County,_Pennsylvania.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.453,
+    0.458,
+    0.55,
+    0.514,
+    "Wawa",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.056,
+  "score": 19.6,
+  "i": 13
+ },
+ {
+  "title": "File:Wawa - Gasoline (Petrol) Station about 2 km from my house. (7352335472).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Wawa_-_Gasoline_%28Petrol%29_Station_about_2_km_from_my_house._%287352335472%29.jpg/960px-Wawa_-_Gasoline_%28Petrol%29_Station_about_2_km_from_my_house._%287352335472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Donald West from Charleston, South Carolina, United States of America",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_-_Gasoline_(Petrol)_Station_about_2_km_from_my_house._(7352335472).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.346,
+    0.288,
+    0.382,
+    0.318,
+    "3for",
+    0.43,
+    0
+   ],
+   [
+    0.343,
+    0.31,
+    0.385,
+    0.34,
+    "5300",
+    0.51,
+    0
+   ],
+   [
+    0.693,
+    0.34,
+    0.732,
+    0.366,
+    "{31",
+    0.26,
+    0
+   ],
+   [
+    0.421,
+    0.556,
+    0.49,
+    0.593,
+    "Wawa",
+    1.0,
+    1.0
+   ],
+   [
+    0.418,
+    0.576,
+    0.575,
+    0.632,
+    "Gasoline",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.699999999999992,
+  "i": 14
+ },
+ {
+  "title": "File:Wawa Dairy Farms.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wawa_Dairy_Farms.JPG/960px-Wawa_Dairy_Farms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4271,
+  "h": 3203,
+  "artist": "Smallbones",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wawa_Dairy_Farms.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.424,
+    0.302,
+    0.482,
+    0.331,
+    "Wawa",
+    0.81,
+    1.0
+   ],
+   [
+    0.49,
+    0.302,
+    0.549,
+    0.331,
+    "DATRY",
+    0.52,
+    0
+   ],
+   [
+    0.557,
+    0.302,
+    0.615,
+    0.331,
+    "FARMS",
+    0.88,
+    0
+   ],
+   [
+    0.832,
+    0.343,
+    0.888,
+    0.372,
+    "Wawa",
+    0.71,
+    1.0
+   ],
+   [
+    0.0,
+    0.652,
+    0.106,
+    0.741,
+    "RA",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.029,
+  "score": 16.900000000000002,
+  "i": 15
  }
 ]
