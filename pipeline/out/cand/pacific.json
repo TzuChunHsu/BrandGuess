@@ -1,0 +1,95 @@
+[
+ {
+  "title": "File:Pacific Realtor Keelung Qidu Store 20260722 183120.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pacific_Realtor_Keelung_Qidu_Store_20260722_183120.jpg/960px-Pacific_Realtor_Keelung_Qidu_Store_20260722_183120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2520,
+  "h": 1890,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pacific_Realtor_Keelung_Qidu_Store_20260722_183120.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.468,
+    0.113,
+    0.52,
+    0.156,
+    "8811",
+    0.66,
+    0
+   ],
+   [
+    0.382,
+    0.121,
+    0.481,
+    0.179,
+    "02-2455-",
+    0.96,
+    0
+   ],
+   [
+    0.079,
+    0.132,
+    0.31,
+    0.283,
+    "太平洋房屋",
+    0.75,
+    1.0
+   ]
+  ],
+  "mh": 0.151,
+  "score": 27.099999999999994,
+  "i": 0
+ },
+ {
+  "title": "File:Pacific Realtor Keelung Qidu Store 20220507.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pacific_Realtor_Keelung_Qidu_Store_20220507.jpg/960px-Pacific_Realtor_Keelung_Qidu_Store_20220507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4352,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pacific_Realtor_Keelung_Qidu_Store_20220507.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.318,
+    0.106,
+    0.682,
+    0.22,
+    "太平洋房屋",
+    1.0,
+    1.0
+   ],
+   [
+    0.419,
+    0.256,
+    0.714,
+    0.3,
+    "萬吉地產行 02-2455-8811",
+    0.69,
+    0
+   ],
+   [
+    0.733,
+    0.252,
+    0.883,
+    0.296,
+    "基隆七堵加盟店",
+    0.99,
+    0
+   ],
+   [
+    0.907,
+    0.622,
+    0.933,
+    0.728,
+    "*",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.114,
+  "score": 23.4,
+  "i": 1
+ }
+]

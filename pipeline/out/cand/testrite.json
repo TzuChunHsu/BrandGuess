@@ -1,58 +1,116 @@
 [
  {
-  "title": "File:特力屋內湖店 20061213.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg/960px-%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1024,
-  "h": 768,
-  "artist": "The original uploader was Aco at Chinese Wikipedia .",
+  "title": "File:南崁 特力家居 Decor House - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg/960px-%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Foxy Who \\(^∀^)/",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E7%89%B9%E5%8A%9B%E5%B1%8B%E5%85%A7%E6%B9%96%E5%BA%97_20061213.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%B4%81_%E7%89%B9%E5%8A%9B%E5%AE%B6%E5%B1%85_Decor_House_-_panoramio.jpg",
   "pre": 3,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 3,
+  "ocr": [
+   [
+    0.85,
+    0.415,
+    0.936,
+    0.467,
+    "DA/ DAY",
+    0.66,
+    0
+   ],
+   [
+    0.885,
+    0.528,
+    0.94,
+    0.554,
+    "Li",
+    0.24,
+    0
+   ],
+   [
+    0.763,
+    0.181,
+    0.917,
+    0.289,
+    "特力家居",
+    0.56,
+    0.67
+   ],
+   [
+    0.467,
+    0.201,
+    0.588,
+    0.308,
+    "DECO",
+    0.84,
+    0
+   ],
+   [
+    0.827,
+    0.221,
+    0.925,
+    0.3,
+    "18283",
+    0.24,
+    0
+   ],
+   [
+    0.211,
+    0.243,
+    0.5,
+    0.474,
+    "特力家居",
+    0.99,
+    0.67
+   ],
+   [
+    0.466,
+    0.259,
+    0.574,
+    0.37,
+    "Hoi",
+    0.51,
+    0
+   ],
+   [
+    0.784,
+    0.394,
+    0.835,
+    0.437,
+    "Clilo",
+    0.66,
+    0
+   ],
+   [
+    0.739,
+    0.441,
+    0.839,
+    0.49,
+    "GoRGtols",
+    0.26,
+    0
+   ],
+   [
+    0.846,
+    0.459,
+    0.952,
+    0.522,
+    "pHlLlp5",
+    0.49,
+    0
+   ],
+   [
+    0.868,
+    0.615,
+    0.95,
+    0.665,
+    "poLARis",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.231,
+  "score": 36.099999999999994,
   "i": 0
- },
- {
-  "title": "File:士林特力屋Hola - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg/960px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "artist": "Tianmu peter",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio.jpg",
-  "pre": 3,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 3,
-  "i": 1
- },
- {
-  "title": "File:士林特力屋Hola - panoramio (2).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg/960px-%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "artist": "Tianmu peter",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A3%AB%E6%9E%97%E7%89%B9%E5%8A%9B%E5%B1%8BHola_-_panoramio_(2).jpg",
-  "pre": 3,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 3,
-  "i": 2
- },
- {
-  "title": "File:台北市市街取景 - panoramio - Tianmu peter (15).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_%2815%29.jpg/960px-%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2592,
-  "h": 1944,
-  "artist": "Tianmu peter",
-  "license": "CC BY 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%B8%82%E8%A1%97%E5%8F%96%E6%99%AF_-_panoramio_-_Tianmu_peter_(15).jpg",
-  "pre": 2,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 2,
-  "i": 3
  }
 ]
