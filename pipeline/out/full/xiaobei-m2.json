@@ -1,0 +1,46 @@
+{
+ "key": "xiaobei-m2",
+ "id": "xiaobei",
+ "rg": "tw",
+ "title": "File:Ningxia Store, Showba Department Store at night 20231027.jpg",
+ "w": 1600,
+ "h": 899,
+ "artist": "Bahnfrend",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ningxia_Store,_Showba_Department_Store_at_night_20231027.jpg",
+ "boxes": [
+  [
+   855,
+   85,
+   881,
+   158,
+   "9",
+   0.9
+  ],
+  [
+   838,
+   165,
+   878,
+   191,
+   "01",
+   0.48
+  ],
+  [
+   450,
+   216,
+   730,
+   330,
+   "小北百貨2",
+   0.83
+  ],
+  [
+   1201,
+   328,
+   1241,
+   351,
+   "24",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

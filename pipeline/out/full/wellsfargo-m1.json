@@ -1,0 +1,30 @@
+{
+ "key": "wellsfargo-m1",
+ "id": "wellsfargo",
+ "rg": "us",
+ "title": "File:Wells Fargo - Maplewood, MN - panoramio (1).jpg",
+ "w": 1600,
+ "h": 1142,
+ "artist": "Gabriel Vanslette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_-_Maplewood,_MN_-_panoramio_(1).jpg",
+ "boxes": [
+  [
+   353,
+   188,
+   778,
+   336,
+   "WELLS",
+   1.0
+  ],
+  [
+   360,
+   311,
+   770,
+   446,
+   "FARGO",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

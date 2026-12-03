@@ -1,0 +1,30 @@
+{
+ "key": "dennys-m3",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:Denny's Sylmar, California.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_Sylmar,_California.jpg",
+ "boxes": [
+  [
+   761,
+   278,
+   1018,
+   381,
+   "Dennys]",
+   0.97
+  ],
+  [
+   648,
+   418,
+   1131,
+   490,
+   "AMERICA $ DINER",
+   0.81
+  ]
+ ],
+ "src": "commons"
+}

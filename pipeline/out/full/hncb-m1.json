@@ -1,0 +1,22 @@
+{
+ "key": "hncb-m1",
+ "id": "hncb",
+ "rg": "tw",
+ "title": "File:Hangzhou South Road side, Nanmen Branch, Hua Nan Bank 20090625.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "kyonkyonnowa",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hangzhou_South_Road_side,_Nanmen_Branch,_Hua_Nan_Bank_20090625.jpg",
+ "boxes": [
+  [
+   573,
+   296,
+   1463,
+   423,
+   "華南銀行",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

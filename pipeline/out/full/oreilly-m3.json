@@ -1,0 +1,86 @@
+{
+ "key": "oreilly-m3",
+ "id": "oreilly",
+ "rg": "us",
+ "title": "File:O'Reilly Auto Parts Ripon, California.jpg",
+ "w": 1600,
+ "h": 1134,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:O%27Reilly_Auto_Parts_Ripon,_California.jpg",
+ "boxes": [
+  [
+   891,
+   336,
+   1270,
+   458,
+   "AUTO PARTS",
+   0.53
+  ],
+  [
+   526,
+   553,
+   613,
+   603,
+   "2895",
+   0.84
+  ],
+  [
+   676,
+   563,
+   756,
+   613,
+   "20057",
+   0.49
+  ],
+  [
+   973,
+   573,
+   1046,
+   620,
+   "2514",
+   0.93
+  ],
+  [
+   1106,
+   583,
+   1163,
+   623,
+   "5152",
+   0.63
+  ],
+  [
+   541,
+   708,
+   588,
+   728,
+   "FREE",
+   0.95
+  ],
+  [
+   701,
+   705,
+   741,
+   728,
+   "FREE",
+   0.96
+  ],
+  [
+   991,
+   708,
+   1041,
+   731,
+   "EREE <",
+   0.29
+  ],
+  [
+   562,
+   245,
+   896,
+   438,
+   "Oreilly",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

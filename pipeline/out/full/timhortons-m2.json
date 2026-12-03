@@ -1,0 +1,38 @@
+{
+ "key": "timhortons-m2",
+ "id": "timhortons",
+ "rg": "us",
+ "title": "File:Tim Hortons storefront 2527 Lebanon Pike Nashville TN September 2025.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Artaxerxes",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg",
+ "boxes": [
+  [
+   545,
+   983,
+   1148,
+   1135,
+   "Tn Hottous",
+   0.46
+  ],
+  [
+   686,
+   1120,
+   1003,
+   1170,
+   "Copfee € BaKERY",
+   0.2
+  ],
+  [
+   968,
+   1345,
+   1011,
+   1371,
+   "imt",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

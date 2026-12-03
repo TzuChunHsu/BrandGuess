@@ -1,0 +1,46 @@
+{
+ "key": "yuanta-m2",
+ "id": "yuanta",
+ "rg": "tw",
+ "title": "File:Datong Branch, Yuanta Bank 20161210.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Datong_Branch,_Yuanta_Bank_20161210.jpg",
+ "boxes": [
+  [
+   710,
+   171,
+   1081,
+   286,
+   "元大銀行",
+   0.98
+  ],
+  [
+   878,
+   261,
+   1065,
+   291,
+   "Yuanfa Bank",
+   0.92
+  ],
+  [
+   1085,
+   261,
+   1158,
+   285,
+   "大閂分行",
+   0.22
+  ],
+  [
+   1418,
+   561,
+   1465,
+   595,
+   "66",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "tjmaxx-m1",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:T.J. Maxx (Square One Mall) (51918682783).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Windham, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_(Square_One_Mall)_(51918682783).jpg",
+ "boxes": [
+  [
+   248,
+   405,
+   1176,
+   673,
+   "TJmcx",
+   0.18
+  ],
+  [
+   1043,
+   910,
+   1100,
+   953,
+   "(gift",
+   0.54
+  ],
+  [
+   1050,
+   946,
+   1096,
+   960,
+   "betler",
+   0.38
+  ],
+  [
+   405,
+   961,
+   465,
+   981,
+   "Hax",
+   0.64
+  ],
+  [
+   888,
+   968,
+   955,
+   988,
+   "Hma",
+   0.24
+  ],
+  [
+   1135,
+   968,
+   1205,
+   991,
+   "Hmox",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "marshalls-m1",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshall's Store, Bethel, CT (14983789566).jpg",
+ "w": 1600,
+ "h": 970,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_Store,_Bethel,_CT_(14983789566).jpg",
+ "boxes": [
+  [
+   366,
+   148,
+   1106,
+   436,
+   "Marshalls",
+   0.54
+  ],
+  [
+   1163,
+   533,
+   1350,
+   576,
+   "Mvarshalls",
+   0.61
+  ],
+  [
+   801,
+   548,
+   878,
+   615,
+   "HYE",
+   0.22
+  ],
+  [
+   1038,
+   591,
+   1125,
+   615,
+   "TILFRFE",
+   0.16
+  ],
+  [
+   1038,
+   608,
+   1125,
+   631,
+   "SHOPTNG;",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

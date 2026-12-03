@@ -1,0 +1,46 @@
+{
+ "key": "skbank-m2",
+ "id": "skbank",
+ "rg": "tw",
+ "title": "File:East Taipei Branch, Shin Kong Bank 20240428.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:East_Taipei_Branch,_Shin_Kong_Bank_20240428.jpg",
+ "boxes": [
+  [
+   1053,
+   333,
+   1183,
+   373,
+   "東台北分行",
+   1.0
+  ],
+  [
+   230,
+   335,
+   463,
+   421,
+   "新光銀行",
+   1.0
+  ],
+  [
+   453,
+   363,
+   640,
+   406,
+   "Shin Kong Bank",
+   0.69
+  ],
+  [
+   100,
+   388,
+   211,
+   436,
+   "新光金控",
+   0.9
+  ]
+ ],
+ "src": "commons"
+}

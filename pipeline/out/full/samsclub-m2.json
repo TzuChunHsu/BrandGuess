@@ -1,0 +1,86 @@
+{
+ "key": "samsclub-m2",
+ "id": "samsclub",
+ "rg": "us",
+ "title": "File:Sam's Club (Newington, Connecticut) (51583906964).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sam%27s_Club_(Newington,_Connecticut)_(51583906964).jpg",
+ "boxes": [
+  [
+   640,
+   523,
+   813,
+   606,
+   "Sams",
+   0.73
+  ],
+  [
+   1346,
+   556,
+   1471,
+   588,
+   "Pharmacy",
+   1.0
+  ],
+  [
+   685,
+   591,
+   781,
+   618,
+   "CLU B\"",
+   0.96
+  ],
+  [
+   118,
+   685,
+   185,
+   711,
+   "Liquor",
+   0.78
+  ],
+  [
+   561,
+   745,
+   608,
+   768,
+   "Exit ",
+   0.86
+  ],
+  [
+   815,
+   748,
+   918,
+   775,
+   "Welcome",
+   0.82
+  ],
+  [
+   718,
+   785,
+   775,
+   808,
+   "3465",
+   1.0
+  ],
+  [
+   131,
+   791,
+   185,
+   821,
+   "(STOP)",
+   0.83
+  ],
+  [
+   1355,
+   805,
+   1415,
+   838,
+   "STOP",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

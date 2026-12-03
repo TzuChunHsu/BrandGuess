@@ -1,0 +1,38 @@
+{
+ "key": "px-m1",
+ "id": "px",
+ "rg": "tw",
+ "title": "File:PX Mart Songshan Sanmin Store New Open 20160319.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PX_Mart_Songshan_Sanmin_Store_New_Open_20160319.jpg",
+ "boxes": [
+  [
+   1290,
+   310,
+   1360,
+   360,
+   "=聯",
+   0.98
+  ],
+  [
+   891,
+   390,
+   1056,
+   453,
+   "母親節預購",
+   0.47
+  ],
+  [
+   590,
+   170,
+   1211,
+   374,
+   "全聯福利中心",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

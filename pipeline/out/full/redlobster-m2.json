@@ -1,0 +1,22 @@
+{
+ "key": "redlobster-m2",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:Red Lobster, Coral Springs (2606916063).jpg",
+ "w": 1600,
+ "h": 1062,
+ "artist": "Ryan",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Red_Lobster,_Coral_Springs_(2606916063).jpg",
+ "boxes": [
+  [
+   628,
+   518,
+   1188,
+   658,
+   "Red Lobster",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "petco-m3",
+ "id": "petco",
+ "rg": "us",
+ "title": "File:Petco (14767596416).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Petco_(14767596416).jpg",
+ "boxes": [
+  [
+   820,
+   426,
+   883,
+   470,
+   "Md",
+   0.15
+  ],
+  [
+   591,
+   486,
+   1066,
+   670,
+   "Petoo",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

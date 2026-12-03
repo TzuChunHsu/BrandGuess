@@ -1,0 +1,30 @@
+{
+ "key": "lanew-m2",
+ "id": "lanew",
+ "rg": "tw",
+ "title": "File:Taichung Meicun Store, La New International 20240316.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taichung_Meicun_Store,_La_New_International_20240316.jpg",
+ "boxes": [
+  [
+   745,
+   641,
+   785,
+   671,
+   "135",
+   0.94
+  ],
+  [
+   1250,
+   306,
+   1359,
+   374,
+   "LAEW",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

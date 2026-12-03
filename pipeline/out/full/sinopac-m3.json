@@ -1,0 +1,78 @@
+{
+ "key": "sinopac-m3",
+ "id": "sinopac",
+ "rg": "tw",
+ "title": "File:Bank SinoPac Wanhua Branch and Chuan-yeh Meatballs 20260310.jpg",
+ "w": 1600,
+ "h": 1393,
+ "artist": "阿道",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bank_SinoPac_Wanhua_Branch_and_Chuan-yeh_Meatballs_20260310.jpg",
+ "boxes": [
+  [
+   1001,
+   361,
+   1051,
+   395,
+   "E=",
+   0.83
+  ],
+  [
+   231,
+   651,
+   298,
+   711,
+   "川(",
+   0.21
+  ],
+  [
+   121,
+   675,
+   198,
+   745,
+   "川",
+   1.0
+  ],
+  [
+   331,
+   671,
+   405,
+   748,
+   "業",
+   1.0
+  ],
+  [
+   753,
+   846,
+   1170,
+   970,
+   "永豐針行",
+   0.42
+  ],
+  [
+   1130,
+   1043,
+   1200,
+   1053,
+   "1",
+   0.27
+  ],
+  [
+   1501,
+   1188,
+   1538,
+   1221,
+   "0",
+   0.68
+  ],
+  [
+   1335,
+   881,
+   1556,
+   1021,
+   "永豐銀行",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

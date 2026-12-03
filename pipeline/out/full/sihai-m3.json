@@ -1,0 +1,46 @@
+{
+ "key": "sihai-m3",
+ "id": "sihai",
+ "rg": "tw",
+ "title": "File:YuLoong Zhongxiao Store closed 20181117.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:YuLoong_Zhongxiao_Store_closed_20181117.jpg",
+ "boxes": [
+  [
+   303,
+   390,
+   680,
+   483,
+   "四海遊龍",
+   1.0
+  ],
+  [
+   931,
+   400,
+   1428,
+   480,
+   "鍋 貼 專 賣 店",
+   0.91
+  ],
+  [
+   196,
+   463,
+   268,
+   486,
+   "Tuloong",
+   0.51
+  ],
+  [
+   928,
+   461,
+   1416,
+   506,
+   "訂贓專線 : 2647-1668(忠孝店)",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

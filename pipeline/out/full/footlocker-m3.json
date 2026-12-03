@@ -1,0 +1,30 @@
+{
+ "key": "footlocker-m3",
+ "id": "footlocker",
+ "rg": "us",
+ "title": "File:Foot Locker (54572069011).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "ajay_suresh",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Foot_Locker_(54572069011).jpg",
+ "boxes": [
+  [
+   323,
+   193,
+   938,
+   316,
+   "Foot locker",
+   0.66
+  ],
+  [
+   921,
+   435,
+   975,
+   458,
+   "s8W",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

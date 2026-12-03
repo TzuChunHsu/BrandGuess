@@ -1,0 +1,38 @@
+{
+ "key": "aldi-m1",
+ "id": "aldi",
+ "rg": "us",
+ "title": "File:New Aldi Miami FL November 2023 - exterior.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:New_Aldi_Miami_FL_November_2023_-_exterior.jpg",
+ "boxes": [
+  [
+   601,
+   258,
+   1035,
+   361,
+   "IIA ALDI",
+   0.55
+  ],
+  [
+   1118,
+   1025,
+   1178,
+   1085,
+   "Ma ",
+   0.35
+  ],
+  [
+   1378,
+   1018,
+   1531,
+   1128,
+   "ALDI",
+   0.76
+  ]
+ ],
+ "src": "commons"
+}

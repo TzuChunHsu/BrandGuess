@@ -1,0 +1,22 @@
+{
+ "key": "mobil-m1",
+ "id": "mobil",
+ "rg": "us",
+ "title": "File:Mobil Sign, Magnolia Service Station, Daisy L Gaton Bates Drive and Park Street, Little Rock, AR.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "w_lemay",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mobil_Sign,_Magnolia_Service_Station,_Daisy_L_Gaton_Bates_Drive_and_Park_Street,_Little_Rock,_AR.jpg",
+ "boxes": [
+  [
+   434,
+   297,
+   1273,
+   796,
+   "Mobil",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "churchs-m1",
+ "id": "churchs",
+ "rg": "us",
+ "title": "File:Church's Chicken (11701691893).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Clotee Pridgen Allochuku from Sherman Oaks, California, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Church%27s_Chicken_(11701691893).jpg",
+ "boxes": [
+  [
+   1283,
+   220,
+   1503,
+   343,
+   "duds",
+   0.4
+  ],
+  [
+   855,
+   515,
+   898,
+   541,
+   "'CLUB_",
+   0.33
+  ],
+  [
+   265,
+   521,
+   335,
+   551,
+   "Jedik",
+   0.17
+  ],
+  [
+   1113,
+   513,
+   1170,
+   566,
+   "999",
+   0.9
+  ],
+  [
+   955,
+   521,
+   1031,
+   595,
+   "299",
+   1.0
+  ],
+  [
+   1116,
+   563,
+   1173,
+   610,
+   "1499",
+   0.89
+  ],
+  [
+   848,
+   568,
+   911,
+   628,
+   "329",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

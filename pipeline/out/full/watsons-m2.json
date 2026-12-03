@@ -1,0 +1,22 @@
+{
+ "key": "watsons-m2",
+ "id": "watsons",
+ "rg": "tw",
+ "title": "File:Watsons Baifu Store 20210629.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Watsons_Baifu_Store_20210629.jpg",
+ "boxes": [
+  [
+   723,
+   550,
+   1110,
+   633,
+   "Wotsons",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

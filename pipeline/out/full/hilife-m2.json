@@ -1,0 +1,54 @@
+{
+ "key": "hilife-m2",
+ "id": "hilife",
+ "rg": "tw",
+ "title": "File:Hi-Life Taipei Akihabara Store and Kymco Super Jockey 126-MUY 20221030.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Akihabara_Store_and_Kymco_Super_Jockey_126-MUY_20221030.jpg",
+ "boxes": [
+  [
+   1156,
+   336,
+   1316,
+   388,
+   "良基電腦",
+   0.98
+  ],
+  [
+   1330,
+   330,
+   1448,
+   373,
+   "請上2樓",
+   0.64
+  ],
+  [
+   475,
+   355,
+   636,
+   423,
+   "萊爾富",
+   0.9
+  ],
+  [
+   811,
+   341,
+   1071,
+   410,
+   "北市秋葉原店",
+   0.99
+  ],
+  [
+   1423,
+   730,
+   1470,
+   780,
+   "腦",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

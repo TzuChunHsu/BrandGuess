@@ -1,0 +1,38 @@
+{
+ "key": "fivebelow-m1",
+ "id": "fivebelow",
+ "rg": "us",
+ "title": "File:Five Below Store (14788103032).jpg",
+ "w": 1600,
+ "h": 1048,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Below_Store_(14788103032).jpg",
+ "boxes": [
+  [
+   230,
+   178,
+   1418,
+   431,
+   "fiVeBELoW",
+   0.21
+  ],
+  [
+   455,
+   416,
+   1238,
+   516,
+   "hot stuff: cool prices:",
+   0.64
+  ],
+  [
+   101,
+   901,
+   215,
+   928,
+   "Elft € rds?",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "chilis-m2",
+ "id": "chilis",
+ "rg": "us",
+ "title": "File:Chili’s Grill & Bar, Chico (2026)-L1000821.jpg",
+ "w": 1600,
+ "h": 1000,
+ "artist": "Frank Schulenburg",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chili%E2%80%99s_Grill_%26_Bar,_Chico_(2026)-L1000821.jpg",
+ "boxes": [
+  [
+   580,
+   173,
+   816,
+   308,
+   "chilis",
+   0.99
+  ],
+  [
+   735,
+   535,
+   761,
+   628,
+   "8",
+   0.83
+  ]
+ ],
+ "src": "commons"
+}

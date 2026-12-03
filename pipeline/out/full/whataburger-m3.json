@@ -1,0 +1,22 @@
+{
+ "key": "whataburger-m3",
+ "id": "whataburger",
+ "rg": "us",
+ "title": "File:Whataburger S Peoria Ave Tulsa OK 2025-07-20 09-04-13.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Whataburger_S_Peoria_Ave_Tulsa_OK_2025-07-20_09-04-13.jpg",
+ "boxes": [
+  [
+   1270,
+   460,
+   1364,
+   497,
+   "24 HOURS ",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

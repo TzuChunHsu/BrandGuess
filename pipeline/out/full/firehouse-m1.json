@@ -1,0 +1,78 @@
+{
+ "key": "firehouse-m1",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:New Firehouse Subs South Beach (17153761087).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Phillip Pessar from Miami, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:New_Firehouse_Subs_South_Beach_(17153761087).jpg",
+ "boxes": [
+  [
+   90,
+   270,
+   270,
+   310,
+   "Marcus < Millicha",
+   0.43
+  ],
+  [
+   583,
+   215,
+   1080,
+   350,
+   "FIREHOUSE",
+   0.96
+  ],
+  [
+   90,
+   303,
+   273,
+   346,
+   "FOR SALE",
+   0.77
+  ],
+  [
+   738,
+   295,
+   925,
+   368,
+   "SuBS",
+   0.16
+  ],
+  [
+   198,
+   348,
+   268,
+   371,
+   "Gabiiel & ",
+   0.21
+  ],
+  [
+   83,
+   366,
+   273,
+   406,
+   "(7861522-7059 67361522-76",
+   0.26
+  ],
+  [
+   1091,
+   585,
+   1158,
+   611,
+   "OPEN",
+   0.2
+  ],
+  [
+   1181,
+   628,
+   1248,
+   661,
+   "Fire",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

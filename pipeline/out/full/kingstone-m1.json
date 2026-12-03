@@ -1,0 +1,30 @@
+{
+ "key": "kingstone-m1",
+ "id": "kingstone",
+ "rg": "tw",
+ "title": "File:金石文化廣場天母店 20120401.jpg",
+ "w": 1600,
+ "h": 899,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%9F%B3%E6%96%87%E5%8C%96%E5%BB%A3%E5%A0%B4%E5%A4%A9%E6%AF%8D%E5%BA%97_20120401.jpg",
+ "boxes": [
+  [
+   108,
+   300,
+   293,
+   346,
+   "KINGSTONE",
+   0.99
+  ],
+  [
+   1198,
+   295,
+   1361,
+   365,
+   "天母店",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

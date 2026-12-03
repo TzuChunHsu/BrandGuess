@@ -1,0 +1,22 @@
+{
+ "key": "firstbank-m1",
+ "id": "firstbank",
+ "rg": "tw",
+ "title": "File:First Bank, Penghu Branch 01.jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "舟集 Boattoad",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:First_Bank,_Penghu_Branch_01.jpg",
+ "boxes": [
+  [
+   126,
+   246,
+   891,
+   386,
+   "第一銀行 First Bank",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

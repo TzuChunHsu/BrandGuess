@@ -1,0 +1,30 @@
+{
+ "key": "jiffylube-m1",
+ "id": "jiffylube",
+ "rg": "us",
+ "title": "File:Jiffy Lube on 10th Street - Hillsboro, Oregon.JPG",
+ "w": 1600,
+ "h": 1171,
+ "artist": "M.O. Stevens",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jiffy_Lube_on_10th_Street_-_Hillsboro,_Oregon.JPG",
+ "boxes": [
+  [
+   880,
+   476,
+   1126,
+   605,
+   ")jiffylube",
+   0.98
+  ],
+  [
+   980,
+   846,
+   1023,
+   983,
+   "8",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

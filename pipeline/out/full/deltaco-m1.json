@@ -1,0 +1,54 @@
+{
+ "key": "deltaco-m1",
+ "id": "deltaco",
+ "rg": "us",
+ "title": "File:Del Taco, Centerville.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco,_Centerville.jpg",
+ "boxes": [
+  [
+   888,
+   466,
+   1033,
+   531,
+   "Deltaco [",
+   0.6
+  ],
+  [
+   960,
+   538,
+   1031,
+   561,
+   ":To OrdeR",
+   0.19
+  ],
+  [
+   925,
+   551,
+   968,
+   578,
+   "Made",
+   0.43
+  ],
+  [
+   55,
+   173,
+   531,
+   373,
+   "Deltaco",
+   0.95
+  ],
+  [
+   733,
+   462,
+   881,
+   553,
+   "[Deltaco",
+   0.56
+  ]
+ ],
+ "src": "commons"
+}

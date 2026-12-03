@@ -1,0 +1,46 @@
+{
+ "key": "kgi-m2",
+ "id": "kgi",
+ "rg": "tw",
+ "title": "File:Keelung Branch, KGI Bank 20170624b.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Branch,_KGI_Bank_20170624b.jpg",
+ "boxes": [
+  [
+   510,
+   116,
+   888,
+   238,
+   "凱基銀行",
+   1.0
+  ],
+  [
+   910,
+   166,
+   1076,
+   216,
+   "KGI BANK",
+   0.75
+  ],
+  [
+   0,
+   398,
+   48,
+   421,
+   "ILER",
+   0.22
+  ],
+  [
+   1055,
+   391,
+   1101,
+   421,
+   "iit",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

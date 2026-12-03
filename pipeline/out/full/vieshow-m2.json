@@ -1,0 +1,62 @@
+{
+ "key": "vieshow-m2",
+ "id": "vieshow",
+ "rg": "tw",
+ "title": "File:Taipei Nan Shan Plaza, Taipei 101 and Vieshow Cinemas Taipei Xinyi 20190825.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "毛貓大少爺",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Nan_Shan_Plaza,_Taipei_101_and_Vieshow_Cinemas_Taipei_Xinyi_20190825.jpg",
+ "boxes": [
+  [
+   565,
+   1775,
+   966,
+   1868,
+   "VIESHOW",
+   0.94
+  ],
+  [
+   685,
+   1856,
+   853,
+   1903,
+   "CINEM AS",
+   0.35
+  ],
+  [
+   1018,
+   1966,
+   1176,
+   2028,
+   "改變向前走",
+   0.93
+  ],
+  [
+   1038,
+   2018,
+   1091,
+   2051,
+   "車案",
+   0.21
+  ],
+  [
+   1266,
+   2103,
+   1316,
+   2116,
+   "1",
+   0.36
+  ],
+  [
+   1323,
+   2094,
+   1371,
+   2114,
+   "1",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

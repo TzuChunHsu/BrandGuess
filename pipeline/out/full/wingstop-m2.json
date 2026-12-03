@@ -1,0 +1,38 @@
+{
+ "key": "wingstop-m2",
+ "id": "wingstop",
+ "rg": "us",
+ "title": "File:Wingstop Location (Tulsa, Oklahoma, November 8, 2026).jpg",
+ "w": 1600,
+ "h": 1983,
+ "artist": "OWaunTon",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wingstop_Location_(Tulsa,_Oklahoma,_November_8,_2026).jpg",
+ "boxes": [
+  [
+   611,
+   1361,
+   681,
+   1391,
+   "FIVE",
+   0.98
+  ],
+  [
+   606,
+   1390,
+   690,
+   1440,
+   "Ll",
+   0.21
+  ],
+  [
+   376,
+   635,
+   1229,
+   944,
+   "WING STOP?",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

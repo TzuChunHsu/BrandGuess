@@ -1,0 +1,70 @@
+{
+ "key": "fpcc-m2",
+ "id": "fpcc",
+ "rg": "tw",
+ "title": "File:Formosa Oil Banqiao Wenhua Road Station 20171028.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Formosa_Oil_Banqiao_Wenhua_Road_Station_20171028.jpg",
+ "boxes": [
+  [
+   351,
+   500,
+   583,
+   626,
+   "MOSA",
+   0.18
+  ],
+  [
+   388,
+   755,
+   475,
+   785,
+   "3#1.1..#",
+   0.16
+  ],
+  [
+   1358,
+   778,
+   1425,
+   805,
+   "車加油",
+   0.46
+  ],
+  [
+   1333,
+   833,
+   1426,
+   873,
+   "悠遊卡",
+   0.94
+  ],
+  [
+   468,
+   299,
+   729,
+   430,
+   "台塑石油",
+   1.0
+  ],
+  [
+   1072,
+   308,
+   1262,
+   439,
+   "塑石油",
+   0.99
+  ],
+  [
+   923,
+   465,
+   1206,
+   619,
+   "台塑石油",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

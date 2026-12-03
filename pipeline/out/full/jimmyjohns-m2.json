@@ -1,0 +1,94 @@
+{
+ "key": "jimmyjohns-m2",
+ "id": "jimmyjohns",
+ "rg": "us",
+ "title": "File:Jimmy John's, corner entrance in recent building DSC00806 01.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Dankarl",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jimmy_John%27s,_corner_entrance_in_recent_building_DSC00806_01.jpg",
+ "boxes": [
+  [
+   325,
+   218,
+   958,
+   331,
+   "JIMMY JOHN'S",
+   0.7
+  ],
+  [
+   1011,
+   338,
+   1081,
+   425,
+   "0",
+   0.27
+  ],
+  [
+   345,
+   488,
+   575,
+   511,
+   "FRcAKY Fast! FrcAKY Goodi",
+   0.16
+  ],
+  [
+   658,
+   488,
+   885,
+   511,
+   "Mama approved cateringi",
+   0.39
+  ],
+  [
+   366,
+   560,
+   486,
+   600,
+   "FR E €",
+   0.62
+  ],
+  [
+   361,
+   583,
+   480,
+   630,
+   "SMELLS",
+   0.99
+  ],
+  [
+   758,
+   568,
+   871,
+   675,
+   "Fe",
+   0.3
+  ],
+  [
+   648,
+   815,
+   745,
+   848,
+   "Kickin;",
+   0.3
+  ],
+  [
+   701,
+   888,
+   738,
+   915,
+   "EESH",
+   0.58
+  ],
+  [
+   695,
+   908,
+   738,
+   935,
+   "IERE!",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

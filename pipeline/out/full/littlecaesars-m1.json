@@ -1,0 +1,54 @@
+{
+ "key": "littlecaesars-m1",
+ "id": "littlecaesars",
+ "rg": "us",
+ "title": "File:Little Caesars Pizza Natchitoches 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Wikilester 3",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Little_Caesars_Pizza_Natchitoches_01.jpg",
+ "boxes": [
+  [
+   108,
+   455,
+   158,
+   478,
+   "@lcm",
+   0.37
+  ],
+  [
+   611,
+   325,
+   1195,
+   505,
+   "LileCacsars",
+   0.57
+  ],
+  [
+   935,
+   698,
+   978,
+   721,
+   "OPEM |",
+   0.22
+  ],
+  [
+   1141,
+   695,
+   1211,
+   725,
+   "ZONE",
+   0.99
+  ],
+  [
+   935,
+   765,
+   971,
+   788,
+   "Au",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

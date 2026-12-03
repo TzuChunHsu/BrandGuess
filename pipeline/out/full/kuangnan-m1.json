@@ -1,0 +1,78 @@
+{
+ "key": "kuangnan-m1",
+ "id": "kuangnan",
+ "rg": "tw",
+ "title": "File:Kuang Nan Fashion Shop Taoyuan Chenggong Store 20240309.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kuang_Nan_Fashion_Shop_Taoyuan_Chenggong_Store_20240309.jpg",
+ "boxes": [
+  [
+   0,
+   148,
+   195,
+   248,
+   "型3F",
+   0.21
+  ],
+  [
+   0,
+   233,
+   173,
+   273,
+   "E MIN HAIR",
+   0.25
+  ],
+  [
+   680,
+   196,
+   913,
+   320,
+   "光南;",
+   0.45
+  ],
+  [
+   0,
+   460,
+   156,
+   543,
+   "]菜房",
+   0.45
+  ],
+  [
+   530,
+   466,
+   1050,
+   556,
+   "KUAGNANT",
+   0.65
+  ],
+  [
+   1571,
+   428,
+   1598,
+   505,
+   "]",
+   0.25
+  ],
+  [
+   623,
+   538,
+   971,
+   601,
+   "fashion shop",
+   0.77
+  ],
+  [
+   0,
+   790,
+   73,
+   833,
+   "W口",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

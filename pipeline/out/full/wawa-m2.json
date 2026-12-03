@@ -1,0 +1,22 @@
+{
+ "key": "wawa-m2",
+ "id": "wawa",
+ "rg": "us",
+ "title": "File:Wawa store, Crawfordville, Florida.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wawa_store,_Crawfordville,_Florida.jpg",
+ "boxes": [
+  [
+   815,
+   371,
+   1203,
+   526,
+   "Wawa",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,62 @@
+{
+ "key": "heb-m2",
+ "id": "heb",
+ "rg": "us",
+ "title": "File:Boerne HEB 01.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Jonmallard",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Boerne_HEB_01.jpg",
+ "boxes": [
+  [
+   875,
+   393,
+   1190,
+   538,
+   "plusl",
+   0.58
+  ],
+  [
+   236,
+   643,
+   315,
+   671,
+   "@RD",
+   0.16
+  ],
+  [
+   665,
+   615,
+   1196,
+   700,
+   "Eharma6Y",
+   0.28
+  ],
+  [
+   138,
+   661,
+   316,
+   716,
+   "you.com",
+   0.4
+  ],
+  [
+   150,
+   703,
+   316,
+   743,
+   "curbside",
+   0.99
+  ],
+  [
+   78,
+   745,
+   410,
+   800,
+   "Belivery now available:",
+   0.7
+  ]
+ ],
+ "src": "commons"
+}

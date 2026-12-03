@@ -1,0 +1,22 @@
+{
+ "key": "dollargeneral-m2",
+ "id": "dollargeneral",
+ "rg": "us",
+ "title": "File:DG Market, Bartow GA.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "John Phelan",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:DG_Market,_Bartow_GA.jpg",
+ "boxes": [
+  [
+   746,
+   388,
+   992,
+   533,
+   "Imarket",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

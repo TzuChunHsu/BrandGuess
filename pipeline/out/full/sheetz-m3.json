@@ -1,0 +1,38 @@
+{
+ "key": "sheetz-m3",
+ "id": "sheetz",
+ "rg": "us",
+ "title": "File:Sheetz westminster MD (21014151505).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Elyse Horvath",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sheetz_westminster_MD_(21014151505).jpg",
+ "boxes": [
+  [
+   653,
+   316,
+   800,
+   370,
+   "Sheetz",
+   1.0
+  ],
+  [
+   801,
+   328,
+   948,
+   361,
+   "open 24 hours",
+   0.99
+  ],
+  [
+   315,
+   718,
+   365,
+   748,
+   "49",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "speedway-m1",
+ "id": "speedway",
+ "rg": "us",
+ "title": "File:Speedway station on a rainy night, NY 300 outside Newburgh.jpg",
+ "w": 1600,
+ "h": 898,
+ "artist": "Daniel Case",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Speedway_station_on_a_rainy_night,_NY_300_outside_Newburgh.jpg",
+ "boxes": [
+  [
+   1260,
+   196,
+   1476,
+   304,
+   "Speedway",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

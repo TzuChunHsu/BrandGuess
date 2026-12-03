@@ -1,0 +1,54 @@
+{
+ "key": "sharetea-m1",
+ "id": "sharetea",
+ "rg": "tw",
+ "title": "File:HK SYP Sai Ying Pun 屈地街 Whitty Street August 2018 SSG sidewalk shop ShareTea n visitors.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "LYUIOCMH",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HK_SYP_Sai_Ying_Pun_%E5%B1%88%E5%9C%B0%E8%A1%97_Whitty_Street_August_2018_SSG_sidewalk_shop_ShareTea_n_visitors.jpg",
+ "boxes": [
+  [
+   0,
+   228,
+   115,
+   288,
+   "NESS",
+   0.53
+  ],
+  [
+   526,
+   406,
+   570,
+   420,
+   "1",
+   0.5
+  ],
+  [
+   1165,
+   425,
+   1221,
+   448,
+   "H0.1",
+   0.7
+  ],
+  [
+   330,
+   460,
+   421,
+   490,
+   "Tomato",
+   1.0
+  ],
+  [
+   16,
+   473,
+   60,
+   513,
+   "痊",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

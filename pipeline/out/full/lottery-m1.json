@@ -1,0 +1,38 @@
+{
+ "key": "lottery-m1",
+ "id": "lottery",
+ "rg": "tw",
+ "title": "File:Taiwan Lottery betting shop banner 20131207.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Lottery_betting_shop_banner_20131207.jpg",
+ "boxes": [
+  [
+   313,
+   373,
+   500,
+   416,
+   "關懷-希望-愛",
+   0.58
+  ],
+  [
+   528,
+   361,
+   1128,
+   551,
+   "公益彩券",
+   0.99
+  ],
+  [
+   196,
+   498,
+   358,
+   560,
+   "公益彩券",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

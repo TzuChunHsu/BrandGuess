@@ -1,0 +1,94 @@
+{
+ "key": "publix-m2",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:Publix MetroWest Village 9-25-2025 - 2.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Publix_MetroWest_Village_9-25-2025_-_2.jpg",
+ "boxes": [
+  [
+   778,
+   388,
+   811,
+   428,
+   "&",
+   0.95
+  ],
+  [
+   1528,
+   388,
+   1598,
+   411,
+   "RESERVE",
+   0.99
+  ],
+  [
+   1533,
+   403,
+   1598,
+   433,
+   "PARKIN",
+   1.0
+  ],
+  [
+   46,
+   386,
+   238,
+   493,
+   "STO?",
+   0.67
+  ],
+  [
+   733,
+   563,
+   945,
+   655,
+   "eror",
+   0.35
+  ],
+  [
+   828,
+   711,
+   871,
+   731,
+   "Now",
+   0.76
+  ],
+  [
+   833,
+   730,
+   873,
+   743,
+   "oden",
+   0.61
+  ],
+  [
+   613,
+   223,
+   1046,
+   434,
+   "Publix",
+   0.97
+  ],
+  [
+   665,
+   361,
+   786,
+   434,
+   "OOD",
+   0.18
+  ],
+  [
+   806,
+   381,
+   1013,
+   463,
+   "Fharmacy",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

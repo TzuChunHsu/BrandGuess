@@ -1,0 +1,30 @@
+{
+ "key": "chipotle-m1",
+ "id": "chipotle",
+ "rg": "us",
+ "title": "File:Chipotle Mexican Grill in Ontario, Oregon (54088151084).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Rick Obst",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_in_Ontario,_Oregon_(54088151084).jpg",
+ "boxes": [
+  [
+   323,
+   220,
+   621,
+   389,
+   "\"ICHIPoTLE |",
+   0.41
+  ],
+  [
+   1145,
+   308,
+   1404,
+   434,
+   "CHIPOILE",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

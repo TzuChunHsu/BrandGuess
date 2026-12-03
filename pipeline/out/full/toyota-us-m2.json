@@ -1,0 +1,30 @@
+{
+ "key": "toyota-us-m2",
+ "id": "toyota",
+ "rg": "us",
+ "title": "File:O'Brien Toyota.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "deathpallie325",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:O%27Brien_Toyota.jpg",
+ "boxes": [
+  [
+   448,
+   291,
+   680,
+   371,
+   "TOYOTA",
+   0.79
+  ],
+  [
+   835,
+   301,
+   1028,
+   361,
+   "0 BRIEN",
+   0.86
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "papajohns-m3",
+ "id": "papajohns",
+ "rg": "us",
+ "title": "File:Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Infrogmation",
+ "license": "CC BY 2.5",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg",
+ "boxes": [
+  [
+   736,
+   250,
+   890,
+   373,
+   "QM",
+   0.34
+  ],
+  [
+   1225,
+   315,
+   1318,
+   388,
+   "MA",
+   0.27
+  ],
+  [
+   841,
+   211,
+   933,
+   261,
+   "PIZZA",
+   0.2
+  ],
+  [
+   848,
+   241,
+   1041,
+   401,
+   "M",
+   0.83
+  ],
+  [
+   1198,
+   276,
+   1306,
+   346,
+   "TRAcy",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

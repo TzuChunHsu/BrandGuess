@@ -1,0 +1,22 @@
+{
+ "key": "circlek-m3",
+ "id": "circlek",
+ "rg": "us",
+ "title": "File:Circle K - W. Lovell Street, Kalamazoo (49872918857).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Kzoo Cowboy",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Circle_K_-_W._Lovell_Street,_Kalamazoo_(49872918857).jpg",
+ "boxes": [
+  [
+   616,
+   410,
+   660,
+   453,
+   "4",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "bww-m3",
+ "id": "bww",
+ "rg": "us",
+ "title": "File:Buffalo Wild Wings restaurant in Ritchie, Maryland 02.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Buffalo_Wild_Wings_restaurant_in_Ritchie,_Maryland_02.jpg",
+ "boxes": [
+  [
+   835,
+   705,
+   875,
+   725,
+   "1630",
+   0.87
+  ],
+  [
+   513,
+   716,
+   573,
+   766,
+   "50",
+   1.0
+  ],
+  [
+   650,
+   438,
+   838,
+   524,
+   "BUFFALO ,",
+   0.43
+  ],
+  [
+   815,
+   466,
+   926,
+   538,
+   "Wild '",
+   0.68
+  ],
+  [
+   900,
+   481,
+   1026,
+   554,
+   "WINGS",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

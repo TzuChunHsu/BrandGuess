@@ -1,0 +1,30 @@
+{
+ "key": "pandaexpress-m2",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Panda Express - Fort Wayne, IN (50980684496).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Ambrosia LaFluer",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_-_Fort_Wayne,_IN_(50980684496).jpg",
+ "boxes": [
+  [
+   205,
+   500,
+   426,
+   568,
+   "PANDA EXPRESS",
+   0.6
+  ],
+  [
+   1208,
+   336,
+   1304,
+   438,
+   "0",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

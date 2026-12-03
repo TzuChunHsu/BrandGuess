@@ -1,0 +1,38 @@
+{
+ "key": "sunoco-m1",
+ "id": "sunoco",
+ "rg": "us",
+ "title": "File:Sunoco at Daytona (4992045250).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nick Ares from Auburn, CA, United States",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sunoco_at_Daytona_(4992045250).jpg",
+ "boxes": [
+  [
+   487,
+   137,
+   805,
+   347,
+   "sundcD",
+   0.26
+  ],
+  [
+   1120,
+   155,
+   1389,
+   336,
+   "SUNOCD",
+   0.91
+  ],
+  [
+   -17,
+   318,
+   126,
+   421,
+   "HARI:",
+   0.22
+  ]
+ ],
+ "src": "commons"
+}
