@@ -1,231 +1,202 @@
 [
  {
-  "title": "File:Tim Hortons Coffee-LambertvilleMI.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tim_Hortons_Coffee-LambertvilleMI.jpg/960px-Tim_Hortons_Coffee-LambertvilleMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600,
-  "h": 1200,
-  "artist": "GlassCity09",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_Coffee-LambertvilleMI.jpg",
-  "pre": 1,
+  "title": "File:2014 0209 Heat Texas039 (50510854436).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2014_0209_Heat_Texas039_%2850510854436%29.jpg/960px-2014_0209_Heat_Texas039_%2850510854436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "TheAHL",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2014_0209_Heat_Texas039_(50510854436).jpg",
+  "pre": 0,
   "ocr": [
    [
-    0.5,
-    0.52,
-    0.669,
-    0.695,
-    "Hott",
-    0.73,
-    0
-   ],
-   [
-    0.338,
-    0.545,
-    0.524,
-    0.709,
-    "(im",
-    0.47,
+    0.431,
+    0.254,
+    0.594,
+    0.454,
+    "IM",
+    0.25,
     0.67
-   ],
-   [
-    0.51,
-    0.667,
-    0.626,
-    0.751,
-    "ERESH",
-    0.61,
-    0
    ]
   ],
-  "mh": 0.164,
-  "score": 27.39999999999999,
+  "mh": 0.2,
+  "score": 30.0,
   "i": 0
  },
  {
-  "title": "File:Tim Hortons in Winnipeg, MB, Canada.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tim_Hortons_in_Winnipeg%2C_MB%2C_Canada.jpg/960px-Tim_Hortons_in_Winnipeg%2C_MB%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5330,
-  "h": 3553,
-  "artist": "Quintin Soloviev",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_in_Winnipeg,_MB,_Canada.jpg",
-  "pre": 4,
+  "title": "File:Future Tim Horton Hells Kitchen 2025 jeh.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Future_Tim_Horton_Hells_Kitchen_2025_jeh.jpg/960px-Future_Tim_Horton_Hells_Kitchen_2025_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Jim.henderson",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Future_Tim_Horton_Hells_Kitchen_2025_jeh.jpg",
+  "pre": 2,
   "ocr": [
    [
-    0.538,
-    0.085,
-    0.743,
-    0.16,
-    "Tm Hottons",
-    0.5,
-    0.84
-   ],
-   [
-    0.533,
-    0.208,
-    0.742,
-    0.267,
-    "ALWAYS FRESH",
-    1.0,
+    0.089,
+    0.089,
+    0.136,
+    0.133,
+    "038",
+    0.26,
     0
    ],
    [
-    0.558,
-    0.338,
-    0.722,
-    0.392,
-    "DRIVE THRU",
-    0.94,
+    0.467,
+    0.256,
+    0.542,
+    0.352,
+    "ITet",
+    0.24,
     0
+   ],
+   [
+    0.401,
+    0.32,
+    0.462,
+    0.387,
+    "\"'Boon",
+    0.23,
+    0
+   ],
+   [
+    0.069,
+    0.359,
+    0.147,
+    0.407,
+    "Vendys",
+    0.88,
+    0
+   ],
+   [
+    0.521,
+    0.214,
+    0.686,
+    0.34,
+    "Hottons]",
+    0.57,
+    0.71
    ]
   ],
-  "mh": 0.075,
-  "score": 21.5,
+  "mh": 0.126,
+  "score": 24.6,
   "i": 1
  },
  {
-  "title": "File:Tim Hortons storefront 2527 Lebanon Pike Nashville TN September 2025.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg/960px-Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 4032,
-  "artist": "Artaxerxes",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg",
+  "title": "File:A Tim Horton's in NYC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/A_Tim_Horton%27s_in_NYC.jpg/960px-A_Tim_Horton%27s_in_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1400,
+  "h": 932,
+  "artist": "Jazz Guy from New Jersey, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_Tim_Horton%27s_in_NYC.jpg",
   "pre": 3,
   "ocr": [
    [
-    0.34,
-    0.461,
-    0.718,
-    0.532,
-    "THottons",
-    0.32,
-    0.78
+    0.379,
+    0.123,
+    0.457,
+    0.148,
+    "Aloys Fresh",
+    0.46,
+    0
    ],
    [
-    0.428,
-    0.523,
-    0.628,
-    0.548,
-    "coffee & Bakery",
-    0.36,
+    0.646,
+    0.177,
+    0.743,
+    0.219,
+    "coffee &",
+    1.0,
+    0
+   ],
+   [
+    0.633,
+    0.205,
+    0.757,
+    0.259,
+    "bake shop",
+    0.71,
+    0
+   ],
+   [
+    0.892,
+    0.697,
+    1.0,
+    0.747,
+    "@in Hotton",
+    0.43,
+    0.67
+   ],
+   [
+    0.949,
+    0.762,
+    1.0,
+    0.795,
+    "Warm",
+    1.0,
+    0
+   ],
+   [
+    0.908,
+    0.781,
+    1.0,
+    0.831,
+    "Breakfa",
+    0.85,
+    0
+   ],
+   [
+    0.762,
+    0.862,
+    0.801,
+    0.904,
+    "Fe",
+    0.26,
     0
    ]
   ],
-  "mh": 0.071,
-  "score": 20.1,
+  "mh": 0.05,
+  "score": 18.000000000000004,
   "i": 2
  },
  {
-  "title": "File:Abandoned Tim Hortons in Connecticut.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Abandoned_Tim_Hortons_in_Connecticut.jpg/960px-Abandoned_Tim_Hortons_in_Connecticut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6764,
-  "h": 4831,
-  "artist": "Quintin Soloviev",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Abandoned_Tim_Hortons_in_Connecticut.jpg",
+  "title": "File:Tim Hortons @ African American Heritage Corridor, Buffalo, New York - 20210616.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tim_Hortons_%40_African_American_Heritage_Corridor%2C_Buffalo%2C_New_York_-_20210616.jpg/960px-Tim_Hortons_%40_African_American_Heritage_Corridor%2C_Buffalo%2C_New_York_-_20210616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3266,
+  "h": 1837,
+  "artist": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_@_African_American_Heritage_Corridor,_Buffalo,_New_York_-_20210616.jpg",
   "pre": 3,
-  "ocr": [
-   [
-    0.161,
-    0.449,
-    0.218,
-    0.502,
-    "Tim",
-    0.88,
-    1.0
-   ],
-   [
-    0.135,
-    0.479,
-    0.242,
-    0.551,
-    "Hottows",
-    0.48,
-    0
-   ]
-  ],
-  "mh": 0.053,
-  "score": 18.299999999999997,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 3
  },
  {
-  "title": "File:-CRÈMEBOSTON (14040975468).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/-CR%C3%88MEBOSTON_%2814040975468%29.jpg/960px--CR%C3%88MEBOSTON_%2814040975468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1536,
-  "h": 1912,
-  "artist": "Coastal Elite from Halifax, Canada",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:-CR%C3%88MEBOSTON_(14040975468).jpg",
+  "title": "File:Tim Hortons (14596774506).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tim_Hortons_%2814596774506%29.jpg/960px-Tim_Hortons_%2814596774506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Random Retail",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_(14596774506).jpg",
   "pre": 3,
-  "ocr": [
-   [
-    0.932,
-    0.135,
-    1.0,
-    0.204,
-    "120",
-    0.6,
-    0
-   ],
-   [
-    0.293,
-    0.176,
-    0.519,
-    0.234,
-    "BOSTON,",
-    0.98,
-    0
-   ],
-   [
-    0.297,
-    0.221,
-    0.558,
-    0.277,
-    "ON VA LES",
-    1.0,
-    0
-   ],
-   [
-    0.3,
-    0.265,
-    0.529,
-    0.323,
-    "MANGER",
-    0.97,
-    0
-   ],
-   [
-    0.338,
-    0.718,
-    0.475,
-    0.758,
-    "(im Hoiton)",
-    0.31,
-    0.78
-   ],
-   [
-    0.332,
-    0.638,
-    0.45,
-    0.663,
-    "#CREMEDOSTON",
-    0.7,
-    0
-   ]
-  ],
-  "mh": 0.04,
-  "score": 17.000000000000004,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 4
  },
  {
-  "title": "File:Tim Hortons front Cheektowaga NY 2025-09-03 10-40-01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tim_Hortons_front_Cheektowaga_NY_2025-09-03_10-40-01.jpg/960px-Tim_Hortons_front_Cheektowaga_NY_2025-09-03_10-40-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3759,
-  "h": 2114,
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_front_Cheektowaga_NY_2025-09-03_10-40-01.jpg",
+  "title": "File:Constructing a Tim Hortons in North Tonawanda, NY -a.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Constructing_a_Tim_Hortons_in_North_Tonawanda%2C_NY_-a.jpg/960px-Constructing_a_Tim_Hortons_in_North_Tonawanda%2C_NY_-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Lee from North Tonawanda",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Constructing_a_Tim_Hortons_in_North_Tonawanda,_NY_-a.jpg",
   "pre": 3,
   "ocr": [],
   "mh": 0.0,
@@ -233,17 +204,366 @@
   "i": 5
  },
  {
-  "title": "File:Tim Hortons (15348559918).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tim_Hortons_%2815348559918%29.jpg/960px-Tim_Hortons_%2815348559918%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "artist": "Random Retail",
+  "title": "File:Tim Hortons 919015, 849 Young St, Tonawanda, NY.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tim_Hortons_919015%2C_849_Young_St%2C_Tonawanda%2C_NY.jpg/960px-Tim_Hortons_919015%2C_849_Young_St%2C_Tonawanda%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 1020,
+  "artist": "Curtis Anderson from Buffalo, NY, US",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_(15348559918).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_919015,_849_Young_St,_Tonawanda,_NY.jpg",
   "pre": 3,
   "ocr": [],
   "mh": 0.0,
   "score": 3,
   "i": 6
+ },
+ {
+  "title": "File:I-190 and Broderick Park from Tim Hortons parking lot, Niagara Street, Buffalo, New York - 20210123.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/I-190_and_Broderick_Park_from_Tim_Hortons_parking_lot%2C_Niagara_Street%2C_Buffalo%2C_New_York_-_20210123.jpg/960px-I-190_and_Broderick_Park_from_Tim_Hortons_parking_lot%2C_Niagara_Street%2C_Buffalo%2C_New_York_-_20210123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3898,
+  "h": 2337,
+  "artist": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:I-190_and_Broderick_Park_from_Tim_Hortons_parking_lot,_Niagara_Street,_Buffalo,_New_York_-_20210123.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 7
+ },
+ {
+  "title": "File:TimHortons NY.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/TimHortons_NY.JPG/960px-TimHortons_NY.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Hans-Jürgen Hübner",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TimHortons_NY.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.322,
+    0.0,
+    0.417,
+    0.041,
+    "DALLAS",
+    1.0,
+    0
+   ],
+   [
+    0.483,
+    0.011,
+    0.578,
+    0.056,
+    "DALLAS",
+    1.0,
+    0
+   ],
+   [
+    0.315,
+    0.024,
+    0.426,
+    0.094,
+    "BBQ",
+    0.27,
+    0
+   ],
+   [
+    0.475,
+    0.035,
+    0.585,
+    0.119,
+    "BBBQ",
+    0.39,
+    0
+   ],
+   [
+    0.51,
+    0.109,
+    0.554,
+    0.139,
+    "RBS",
+    0.82,
+    0
+   ],
+   [
+    0.436,
+    0.33,
+    0.469,
+    0.378,
+    "B",
+    0.81,
+    0
+   ],
+   [
+    0.483,
+    0.333,
+    0.517,
+    0.378,
+    "A",
+    0.99,
+    0
+   ],
+   [
+    0.531,
+    0.333,
+    0.569,
+    0.381,
+    "M",
+    0.83,
+    0
+   ],
+   [
+    0.581,
+    0.337,
+    0.658,
+    0.389,
+    "B R",
+    0.58,
+    0
+   ],
+   [
+    0.0,
+    0.428,
+    0.09,
+    0.457,
+    "DALLAS",
+    1.0,
+    0
+   ],
+   [
+    0.764,
+    0.311,
+    0.919,
+    0.448,
+    "ids]",
+    0.84,
+    0
+   ],
+   [
+    0.0,
+    0.456,
+    0.053,
+    0.511,
+    "B8",
+    0.78,
+    0
+   ],
+   [
+    0.551,
+    0.524,
+    0.653,
+    0.576,
+    "RIcc",
+    0.22,
+    0
+   ],
+   [
+    0.0,
+    0.382,
+    0.093,
+    0.433,
+    "JvUw",
+    0.46,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:Fredonia Runs on Tim's (16479785725).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Fredonia_Runs_on_Tim%27s_%2816479785725%29.jpg/960px-Fredonia_Runs_on_Tim%27s_%2816479785725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Michael Scialdone",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fredonia_Runs_on_Tim%27s_(16479785725).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.24,
+    0.65,
+    0.407,
+    0.717,
+    "(i Hotow",
+    0.39,
+    0
+   ],
+   [
+    0.312,
+    0.717,
+    0.365,
+    0.756,
+    "BAKE",
+    0.95,
+    0
+   ],
+   [
+    0.259,
+    0.734,
+    0.304,
+    0.766,
+    "Cafe",
+    0.5,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
+ },
+ {
+  "title": "File:Exterior view, New York State Thruway Clarence Service Area, Clarence, New York - 20210717.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Exterior_view%2C_New_York_State_Thruway_Clarence_Service_Area%2C_Clarence%2C_New_York_-_20210717.jpg/960px-Exterior_view%2C_New_York_State_Thruway_Clarence_Service_Area%2C_Clarence%2C_New_York_-_20210717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3850,
+  "h": 2310,
+  "artist": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Exterior_view,_New_York_State_Thruway_Clarence_Service_Area,_Clarence,_New_York_-_20210717.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.225,
+    0.429,
+    0.287,
+    0.479,
+    "Hottovs",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 10
+ },
+ {
+  "title": "File:White Plains Station Renewal Project (51646901993).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/White_Plains_Station_Renewal_Project_%2851646901993%29.jpg/960px-White_Plains_Station_Renewal_Project_%2851646901993%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Metropolitan Transportation Authority of the State of New York from United States of America",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:White_Plains_Station_Renewal_Project_(51646901993).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.585,
+    0.25,
+    0.638,
+    0.276,
+    "Tin Bits",
+    0.37,
+    0
+   ],
+   [
+    0.604,
+    0.328,
+    0.646,
+    0.361,
+    "Nlo",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 11
+ },
+ {
+  "title": "File:Goodness in a Building (17685411106).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Goodness_in_a_Building_%2817685411106%29.jpg/960px-Goodness_in_a_Building_%2817685411106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Michael Scialdone",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Goodness_in_a_Building_(17685411106).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.443,
+    0.413,
+    0.504,
+    0.443,
+    "Hotton",
+    0.56,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 12
+ },
+ {
+  "title": "File:2014 0304 Heat Texas047 (50510885666).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2014_0304_Heat_Texas047_%2850510885666%29.jpg/960px-2014_0304_Heat_Texas047_%2850510885666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1152,
+  "artist": "TheAHL",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2014_0304_Heat_Texas047_(50510885666).jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.0,
+    0.719,
+    0.024,
+    0.783,
+    "m",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 13
+ },
+ {
+  "title": "File:2014 0305 Heat Texas042 (50511046297).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2014_0305_Heat_Texas042_%2850511046297%29.jpg/960px-2014_0305_Heat_Texas042_%2850511046297%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3083,
+  "h": 1734,
+  "artist": "TheAHL",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2014_0305_Heat_Texas042_(50511046297).jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.022,
+    0.652,
+    0.089,
+    0.731,
+    "UN",
+    0.99,
+    0
+   ],
+   [
+    0.805,
+    0.454,
+    0.992,
+    0.716,
+    "W",
+    0.87,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 14
+ },
+ {
+  "title": "File:The Fort of Tim Horton (8593522).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_Fort_of_Tim_Horton_%288593522%29.jpg/960px-The_Fort_of_Tim_Horton_%288593522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Daniel Nugent",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_Fort_of_Tim_Horton_(8593522).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 15
  }
 ]

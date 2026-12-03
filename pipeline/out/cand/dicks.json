@@ -1,431 +1,620 @@
 [
  {
-  "title": "File:Dick's Sporting Goods (Crossgates Mall, Albany, New York) (29603763197).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dick%27s_Sporting_Goods_%28Crossgates_Mall%2C_Albany%2C_New_York%29_%2829603763197%29.jpg/960px-Dick%27s_Sporting_Goods_%28Crossgates_Mall%2C_Albany%2C_New_York%29_%2829603763197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "title": "File:Dick’s Sporting Goods Dadeland Station Miami Florida Feb 2018.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Dick%E2%80%99s_Sporting_Goods_Dadeland_Station_Miami_Florida_Feb_2018.jpg/960px-Dick%E2%80%99s_Sporting_Goods_Dadeland_Station_Miami_Florida_Feb_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
   "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_(Crossgates_Mall,_Albany,_New_York)_(29603763197).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%E2%80%99s_Sporting_Goods_Dadeland_Station_Miami_Florida_Feb_2018.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.465,
-    0.865,
-    0.532,
-    0.894,
-    "BEST PRICE",
-    0.94,
+    0.692,
+    0.248,
+    0.758,
+    0.396,
+    "5",
+    0.51,
     0
    ],
    [
-    0.464,
-    0.885,
-    0.6,
-    0.944,
-    "CUAR INTEE",
+    0.775,
+    0.315,
+    0.839,
+    0.374,
+    "1948",
+    1.0,
+    0
+   ],
+   [
+    0.406,
+    0.352,
+    0.762,
+    0.457,
+    "SPORTING GooDs",
+    0.63,
+    1.0
+   ],
+   [
+    0.474,
+    0.557,
+    0.51,
+    0.583,
+    "8364",
+    0.97,
+    0
+   ],
+   [
+    0.387,
+    0.145,
+    0.704,
+    0.418,
+    "DICK",
+    0.94,
+    1.0
+   ],
+   [
+    0.225,
+    0.208,
+    0.354,
+    0.291,
+    "1948",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.273,
+  "score": 41.3,
+  "i": 0
+ },
+ {
+  "title": "File:Dick’s Sporting Goods, Chico (2026)-L1000818.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Dick%E2%80%99s_Sporting_Goods%2C_Chico_%282026%29-L1000818.jpg/960px-Dick%E2%80%99s_Sporting_Goods%2C_Chico_%282026%29-L1000818.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 9012,
+  "h": 5632,
+  "artist": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%E2%80%99s_Sporting_Goods,_Chico_(2026)-L1000818.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.236,
+    0.201,
+    0.514,
+    0.457,
+    "DICK S",
+    0.65,
+    1.0
+   ],
+   [
+    0.392,
+    0.415,
+    0.5,
+    0.487,
+    "GOODS",
+    0.97,
+    1.0
+   ],
+   [
+    0.256,
+    0.433,
+    0.39,
+    0.509,
+    "SPORTING",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.256,
+  "score": 39.6,
+  "i": 1
+ },
+ {
+  "title": "File:Metropolitan Woodhaven Shopping Center td (2022-01-04) 05 - Dick's Sporting Goods.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Metropolitan_Woodhaven_Shopping_Center_td_%282022-01-04%29_05_-_Dick%27s_Sporting_Goods.jpg/960px-Metropolitan_Woodhaven_Shopping_Center_td_%282022-01-04%29_05_-_Dick%27s_Sporting_Goods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Metropolitan_Woodhaven_Shopping_Center_td_(2022-01-04)_05_-_Dick%27s_Sporting_Goods.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.388,
+    0.281,
+    0.903,
+    0.535,
+    "DICK S",
+    0.31,
+    1.0
+   ],
+   [
+    0.39,
+    0.515,
+    0.707,
+    0.594,
+    "SPORTING",
+    0.72,
+    1.0
+   ],
+   [
+    0.729,
+    0.519,
+    0.935,
+    0.594,
+    "GOODS",
+    0.78,
+    1.0
+   ],
+   [
+    0.822,
+    0.675,
+    0.919,
+    0.725,
+    "INOw OPENT",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.254,
+  "score": 39.4,
+  "i": 2
+ },
+ {
+  "title": "File:Dick's Sporting Goods, St. Johns Town Center.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Dick%27s_Sporting_Goods%2C_St._Johns_Town_Center.jpg/960px-Dick%27s_Sporting_Goods%2C_St._Johns_Town_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods,_St._Johns_Town_Center.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.31,
+    0.252,
+    0.662,
+    0.44,
+    "DTCKS",
+    0.52,
+    0.8
+   ],
+   [
+    0.404,
+    0.86,
+    0.449,
+    0.894,
+    "BEST ",
+    0.89,
+    0
+   ],
+   [
+    0.528,
+    0.892,
+    0.578,
+    0.958,
+    "EEL",
+    0.37,
+    0
+   ]
+  ],
+  "mh": 0.188,
+  "score": 32.8,
+  "i": 3
+ },
+ {
+  "title": "File:Dick's Sporting Goods - Cranberry TWP, PA - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dick%27s_Sporting_Goods_-_Cranberry_TWP%2C_PA_-_panoramio.jpg/960px-Dick%27s_Sporting_Goods_-_Cranberry_TWP%2C_PA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "v343790",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_-_Cranberry_TWP,_PA_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.354,
+    0.281,
+    0.567,
+    0.428,
+    "DICK $",
+    0.5,
+    1.0
+   ],
+   [
+    0.372,
+    0.396,
+    0.561,
+    0.444,
+    "Clolhing and Sporling Goods",
+    0.65,
+    0
+   ]
+  ],
+  "mh": 0.147,
+  "score": 28.699999999999996,
+  "i": 4
+ },
+ {
+  "title": "File:Dick's Sporting Goods, Gleason Place, Lake City.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dick%27s_Sporting_Goods%2C_Gleason_Place%2C_Lake_City.jpg/960px-Dick%27s_Sporting_Goods%2C_Gleason_Place%2C_Lake_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods,_Gleason_Place,_Lake_City.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.346,
+    0.235,
+    0.56,
+    0.36,
+    "DICKS",
+    0.62,
+    1.0
+   ],
+   [
+    0.354,
+    0.36,
+    0.465,
+    0.394,
+    "SPORTING",
+    0.99,
+    1.0
+   ],
+   [
+    0.474,
+    0.36,
+    0.551,
+    0.39,
+    "GOODs",
+    0.52,
+    1.0
+   ],
+   [
+    0.404,
+    0.598,
+    0.499,
+    0.635,
+    "GUAN UNTEE",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.125,
+  "score": 26.5,
+  "i": 5
+ },
+ {
+  "title": "File:Dick's House of Sport Dadeland Mall entrance May 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dick%27s_House_of_Sport_Dadeland_Mall_entrance_May_2025.jpg/960px-Dick%27s_House_of_Sport_Dadeland_Mall_entrance_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3572,
+  "h": 2678,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_House_of_Sport_Dadeland_Mall_entrance_May_2025.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.211,
+    0.296,
+    0.278,
+    0.356,
+    "1948",
+    0.49,
+    0
+   ],
+   [
+    0.343,
+    0.272,
+    0.568,
+    0.394,
+    "DICK $",
+    0.44,
+    1.0
+   ],
+   [
+    0.633,
+    0.296,
+    0.703,
+    0.356,
+    "2025",
     0.98,
     0
    ],
    [
-    0.378,
-    0.283,
-    0.682,
-    0.489,
-    "DICK S",
-    0.56,
+    0.307,
+    0.391,
+    0.601,
+    0.428,
+    "HOUSE OF SPORT MIAMI",
+    0.72,
+    0
+   ]
+  ],
+  "mh": 0.122,
+  "score": 26.2,
+  "i": 6
+ },
+ {
+  "title": "File:Dick's Sporting Goods - Galleria at Pittsburgh Mills Taretum, PA April 2021 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum%2C_PA_April_2021_2.jpg/960px-Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum%2C_PA_April_2021_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 1960,
+  "artist": "Mike Kalasnik",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum,_PA_April_2021_2.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.415,
+    0.186,
+    0.551,
+    0.306,
+    "DICK $",
+    0.74,
     1.0
    ],
    [
-    0.393,
-    0.417,
-    0.562,
-    0.494,
-    "SPORTIng",
+    0.424,
+    0.294,
+    0.546,
+    0.334,
+    "SPORTINg Goods",
+    0.4,
+    1.0
+   ]
+  ],
+  "mh": 0.12,
+  "score": 26.0,
+  "i": 7
+ },
+ {
+  "title": "File:Dick's Sporting Goods - Galleria at Pittsburgh Mills Taretum, PA April 2021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum%2C_PA_April_2021.jpg/960px-Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum%2C_PA_April_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 1960,
+  "artist": "Mike Kalasnik",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_-_Galleria_at_Pittsburgh_Mills_Taretum,_PA_April_2021.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.443,
+    0.209,
+    0.571,
+    0.317,
+    "DIC\" S",
+    0.34,
+    0.89
+   ]
+  ],
+  "mh": 0.108,
+  "score": 24.8,
+  "i": 8
+ },
+ {
+  "title": "File:Dick's Sporting Goods at Tallahassee Shopping Center.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Dick%27s_Sporting_Goods_at_Tallahassee_Shopping_Center.jpg/960px-Dick%27s_Sporting_Goods_at_Tallahassee_Shopping_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_at_Tallahassee_Shopping_Center.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.353,
+    0.381,
+    0.528,
+    0.474,
+    "DICK$",
+    0.63,
+    1.0
+   ],
+   [
+    0.36,
+    0.476,
+    0.524,
+    0.502,
+    "SPORTING Goods",
     0.65,
     1.0
    ]
   ],
-  "mh": 0.206,
-  "score": 34.6,
-  "i": 0
+  "mh": 0.093,
+  "score": 23.299999999999997,
+  "i": 9
  },
  {
-  "title": "File:Dick's Sporting Goods Vintage Faire Mall Modesto, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Dick%27s_Sporting_Goods_Vintage_Faire_Mall_Modesto%2C_California.jpg/960px-Dick%27s_Sporting_Goods_Vintage_Faire_Mall_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3292,
-  "h": 2534,
-  "artist": "TaurusEmerald",
+  "title": "File:Dick's Sporting Goods at Pier Park North, Panama City Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Dick%27s_Sporting_Goods_at_Pier_Park_North%2C_Panama_City_Beach.jpg/960px-Dick%27s_Sporting_Goods_at_Pier_Park_North%2C_Panama_City_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1652,
+  "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_Vintage_Faire_Mall_Modesto,_California.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_at_Pier_Park_North,_Panama_City_Beach.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.297,
-    0.116,
-    0.708,
-    0.303,
+    0.494,
+    0.291,
+    0.592,
+    0.379,
+    "DICK $",
+    0.41,
+    1.0
+   ]
+  ],
+  "mh": 0.088,
+  "score": 22.800000000000004,
+  "i": 10
+ },
+ {
+  "title": "File:Dicks Sporting Goods Oakwood Mall Terrytown LA March 2018.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Dicks_Sporting_Goods_Oakwood_Mall_Terrytown_LA_March_2018.jpg/960px-Dicks_Sporting_Goods_Oakwood_Mall_Terrytown_LA_March_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3888,
+  "artist": "Infrogmation of New Orleans",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dicks_Sporting_Goods_Oakwood_Mall_Terrytown_LA_March_2018.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.401,
+    0.306,
+    0.546,
+    0.387,
     "DICK $",
     0.58,
     1.0
    ],
    [
-    0.306,
-    0.292,
-    0.533,
-    0.347,
-    "SPORTING",
-    1.0,
-    1.0
-   ],
-   [
-    0.547,
-    0.291,
-    0.703,
-    0.345,
-    "GOODS",
-    0.94,
-    1.0
-   ]
-  ],
-  "mh": 0.187,
-  "score": 32.7,
-  "i": 1
- },
- {
-  "title": "File:Dick's Sporting Goods (Newington, Connecticut) (51583901944).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dick%27s_Sporting_Goods_%28Newington%2C_Connecticut%29_%2851583901944%29.jpg/960px-Dick%27s_Sporting_Goods_%28Newington%2C_Connecticut%29_%2851583901944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5152,
-  "h": 3864,
-  "artist": "JJBers from Willimantic, Connecticut, USA",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_(Newington,_Connecticut)_(51583901944).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.326,
     0.406,
-    0.649,
-    0.569,
-    "DICK $",
-    1.0,
-    1.0
-   ],
-   [
-    0.338,
-    0.569,
-    0.636,
-    0.62,
-    "SPORTING GOODS",
-    0.89,
-    1.0
-   ],
-   [
-    0.086,
-    0.763,
-    0.172,
-    0.807,
-    "DICK 5",
-    0.38,
-    0.8
-   ]
-  ],
-  "mh": 0.163,
-  "score": 30.299999999999994,
-  "i": 2
- },
- {
-  "title": "File:Dick's Sporting Goods (51788958805).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dick%27s_Sporting_Goods_%2851788958805%29.jpg/960px-Dick%27s_Sporting_Goods_%2851788958805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2504,
-  "h": 1409,
-  "artist": "ajay_suresh",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_(51788958805).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.388,
-    0.141,
-    0.621,
-    0.299,
-    "DICK$",
-    0.94,
-    1.0
-   ],
-   [
+    0.37,
+    0.485,
     0.396,
-    0.299,
-    0.518,
-    0.338,
-    "SPORTing",
-    0.26,
+    "sporting",
+    0.63,
     1.0
    ],
    [
-    0.529,
-    0.299,
-    0.612,
-    0.338,
-    "GOOds",
-    0.68,
-    1.0
-   ]
-  ],
-  "mh": 0.158,
-  "score": 29.8,
-  "i": 3
- },
- {
-  "title": "File:Dick's Sporting Goods.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Dick%27s_Sporting_Goods.jpg/960px-Dick%27s_Sporting_Goods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4179,
-  "h": 2786,
-  "artist": "Anthony92931",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.354,
-    0.16,
-    0.621,
-    0.315,
-    "DICKS",
-    0.94,
-    1.0
-   ],
-   [
-    0.362,
-    0.288,
-    0.611,
-    0.342,
-    "SPORTING GOODs",
-    0.53,
-    1.0
-   ]
-  ],
-  "mh": 0.155,
-  "score": 29.5,
-  "i": 4
- },
- {
-  "title": "File:Dick's St Entrance 7682.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dick%27s_St_Entrance_7682.jpg/960px-Dick%27s_St_Entrance_7682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 3072,
-  "artist": "Chris Light",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_St_Entrance_7682.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.351,
-    0.206,
-    0.55,
-    0.342,
-    "DICK $",
-    0.44,
-    1.0
-   ]
-  ],
-  "mh": 0.136,
-  "score": 27.6,
-  "i": 5
- },
- {
-  "title": "File:Dick's Sporting Goods exterior in Knoxville, Tennessee.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dick%27s_Sporting_Goods_exterior_in_Knoxville%2C_Tennessee.jpg/960px-Dick%27s_Sporting_Goods_exterior_in_Knoxville%2C_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2746,
-  "h": 3246,
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_exterior_in_Knoxville,_Tennessee.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.358,
-    0.274,
-    0.621,
-    0.387,
-    "DICK $",
-    0.68,
-    1.0
-   ],
-   [
-    0.372,
-    0.411,
-    0.603,
-    0.442,
-    "HOUSE OF SpoRt",
-    0.32,
-    0
-   ],
-   [
-    0.0,
-    0.722,
-    0.036,
-    0.769,
-    "8",
-    0.94,
-    0
-   ]
-  ],
-  "mh": 0.113,
-  "score": 25.299999999999997,
-  "i": 6
- },
- {
-  "title": "File:Dick Sporting Goods South Park Mall.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dick_Sporting_Goods_South_Park_Mall.jpg/960px-Dick_Sporting_Goods_South_Park_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "SunDawn",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick_Sporting_Goods_South_Park_Mall.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.432,
-    0.069,
-    0.651,
-    0.18,
-    "DICK-S",
-    0.42,
-    1.0
-   ],
-   [
-    0.438,
-    0.165,
-    0.643,
-    0.194,
-    "SPORTING Goods",
-    0.41,
-    1.0
-   ],
-   [
-    0.486,
-    0.463,
-    0.592,
-    0.519,
-    "DiCRS",
-    0.62,
-    0.8
-   ]
-  ],
-  "mh": 0.111,
-  "score": 25.099999999999998,
-  "i": 7
- },
- {
-  "title": "File:Congressional Plaza Oxygen Dicks Rockville MD 2023-06-02 08-43-25.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Congressional_Plaza_Oxygen_Dicks_Rockville_MD_2023-06-02_08-43-25.jpg/960px-Congressional_Plaza_Oxygen_Dicks_Rockville_MD_2023-06-02_08-43-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 8256,
-  "h": 4644,
-  "artist": "G. Edward Johnson",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Congressional_Plaza_Oxygen_Dicks_Rockville_MD_2023-06-02_08-43-25.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.535,
-    0.269,
-    0.626,
-    0.378,
-    "Dlcks ",
-    0.32,
-    0.8
-   ]
-  ],
-  "mh": 0.109,
-  "score": 24.9,
-  "i": 8
- },
- {
-  "title": "File:Dick's Sporting Goods at Deptford Mall.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Dick%27s_Sporting_Goods_at_Deptford_Mall.jpg/960px-Dick%27s_Sporting_Goods_at_Deptford_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3344,
-  "h": 2508,
-  "artist": "Plana96",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_at_Deptford_Mall.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.411,
-    0.293,
-    0.464,
-    0.337,
-    "EVERYE",
-    0.62,
-    0
-   ],
-   [
-    0.451,
-    0.267,
-    0.672,
-    0.341,
-    "YSEASONSTARTSAT DICKS",
-    0.65,
-    1.0
-   ],
-   [
-    0.246,
-    0.302,
-    0.34,
-    0.383,
-    "DcK",
-    0.96,
-    0.75
-   ],
-   [
-    0.311,
-    0.374,
-    0.35,
-    0.385,
-    "us",
-    0.29,
-    0
-   ],
-   [
-    0.321,
-    0.298,
-    0.724,
-    0.409,
-    "$ OPEMNNGFALL 2020",
-    0.4,
-    0
-   ],
-   [
-    0.331,
-    0.504,
-    0.492,
-    0.548,
-    "SHop Now ONLINE AT",
-    0.41,
-    0
-   ],
-   [
+    0.49,
+    0.376,
     0.543,
-    0.517,
-    0.588,
-    0.55,
-    "COM",
-    0.93,
-    0
-   ],
-   [
-    0.484,
-    0.506,
-    0.546,
-    0.553,
-    "Dicks",
-    0.87,
+    0.402,
+    "Goods",
+    0.85,
     1.0
    ]
   ],
   "mh": 0.081,
   "score": 22.1,
-  "i": 9
+  "i": 11
+ },
+ {
+  "title": "File:Former Joe's now Dick's - Tualatin, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Former_Joe%27s_now_Dick%27s_-_Tualatin%2C_Oregon.JPG/960px-Former_Joe%27s_now_Dick%27s_-_Tualatin%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3141,
+  "h": 1985,
+  "artist": "M.O. Stevens",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Former_Joe%27s_now_Dick%27s_-_Tualatin,_Oregon.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.44,
+    0.591,
+    0.54,
+    0.67,
+    "DICK ",
+    0.71,
+    1.0
+   ],
+   [
+    0.447,
+    0.681,
+    0.508,
+    0.699,
+    "sportino",
+    0.2,
+    0
+   ],
+   [
+    0.514,
+    0.681,
+    0.544,
+    0.699,
+    "GooC",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.079,
+  "score": 21.900000000000006,
+  "i": 12
+ },
+ {
+  "title": "File:Dick's Sporting Goods, Gainesville.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dick%27s_Sporting_Goods%2C_Gainesville.jpg/960px-Dick%27s_Sporting_Goods%2C_Gainesville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods,_Gainesville.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.411,
+    0.34,
+    0.532,
+    0.419,
+    "DICK 5",
+    0.54,
+    0.8
+   ]
+  ],
+  "mh": 0.079,
+  "score": 21.899999999999995,
+  "i": 13
+ },
+ {
+  "title": "File:Dick's Sporting Goods - Davenport - Iowa (52942763031).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Dick%27s_Sporting_Goods_-_Davenport_-_Iowa_%2852942763031%29.jpg/960px-Dick%27s_Sporting_Goods_-_Davenport_-_Iowa_%2852942763031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8631,
+  "h": 6012,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_-_Davenport_-_Iowa_(52942763031).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.474,
+    0.289,
+    0.61,
+    0.365,
+    "DICKS",
+    0.93,
+    1.0
+   ]
+  ],
+  "mh": 0.076,
+  "score": 21.6,
+  "i": 14
+ },
+ {
+  "title": "File:COstco and Dick's - Westfield Wheaton.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/COstco_and_Dick%27s_-_Westfield_Wheaton.jpg/960px-COstco_and_Dick%27s_-_Westfield_Wheaton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:COstco_and_Dick%27s_-_Westfield_Wheaton.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.101,
+    0.341,
+    0.293,
+    0.435,
+    "3568",
+    0.42,
+    0
+   ],
+   [
+    0.724,
+    0.457,
+    0.826,
+    0.524,
+    "DICK $",
+    0.49,
+    1.0
+   ]
+  ],
+  "mh": 0.067,
+  "score": 20.7,
+  "i": 15
  }
 ]

@@ -1,332 +1,844 @@
 [
  {
-  "title": "File:Del Taco, Centerville.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Del_Taco%2C_Centerville.jpg/960px-Del_Taco%2C_Centerville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5184,
-  "h": 3456,
-  "artist": "Michael Rivera",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco,_Centerville.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.556,
-    0.442,
-    0.642,
-    0.492,
-    "deltaco",
-    0.76,
-    1.0
-   ],
-   [
-    0.035,
-    0.165,
-    0.329,
-    0.352,
-    "Deltaco",
-    0.94,
-    1.0
-   ]
-  ],
-  "mh": 0.187,
-  "score": 32.699999999999996,
-  "i": 0
- },
- {
-  "title": "File:Del Taco Southgate, MI (51224508255).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Del_Taco_Southgate%2C_MI_%2851224508255%29.jpg/960px-Del_Taco_Southgate%2C_MI_%2851224508255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 1960,
-  "artist": "Mike Kalasnik from Unionville, CT, USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Southgate,_MI_(51224508255).jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.46,
-    0.22,
-    0.642,
-    0.36,
-    "Deltaco",
-    0.61,
-    1.0
-   ],
-   [
-    0.749,
-    0.346,
-    0.865,
-    0.449,
-    "verizon",
-    0.83,
-    0
-   ]
-  ],
-  "mh": 0.14,
-  "score": 28.0,
-  "i": 1
- },
- {
-  "title": "File:A Del Taco restaurant in Las Vegas, Nevada.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A_Del_Taco_restaurant_in_Las_Vegas%2C_Nevada.jpg/960px-A_Del_Taco_restaurant_in_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3304,
-  "h": 2242,
-  "artist": "Harrison Keely",
+  "title": "File:Del Taco monument sign in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Del_Taco_monument_sign_in_Albany%2C_Oregon.jpg/960px-Del_Taco_monument_sign_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4342,
+  "h": 2234,
+  "artist": "Rick Obst",
   "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:A_Del_Taco_restaurant_in_Las_Vegas,_Nevada.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_monument_sign_in_Albany,_Oregon.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.282,
-    0.359,
-    0.464,
-    0.49,
-    "Deltaco",
-    0.91,
-    1.0
-   ]
-  ],
-  "mh": 0.131,
-  "score": 27.1,
-  "i": 2
- },
- {
-  "title": "File:Del Taco Santa Nella, California.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Del_Taco_Santa_Nella%2C_California.jpg/960px-Del_Taco_Santa_Nella%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3478,
-  "h": 2326,
-  "artist": "TaurusEmerald",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Santa_Nella,_California.jpg",
-  "pre": 4,
-  "ocr": [
+    0.576,
+    0.203,
+    0.796,
+    0.365,
+    "VALUE",
+    0.96,
+    0
+   ],
    [
-    0.665,
-    0.409,
-    0.71,
-    0.442,
-    "OPEN",
+    0.594,
+    0.351,
+    0.772,
+    0.497,
+    "MENU",
     1.0,
     0
    ],
    [
-    0.026,
-    0.732,
-    0.088,
-    0.774,
-    "ICE",
-    0.45,
+    0.186,
+    0.405,
+    0.431,
+    0.611,
+    "DEL",
+    0.99,
+    1.0
+   ],
+   [
+    0.578,
+    0.476,
+    0.821,
+    0.646,
+    "STARTS_",
+    0.77,
     0
    ],
    [
-    0.237,
-    0.229,
-    0.405,
-    0.342,
-    "DELTaCO",
-    0.47,
+    0.138,
+    0.551,
+    0.442,
+    0.814,
+    "TACO",
+    0.81,
     1.0
+   ],
+   [
+    0.631,
+    0.627,
+    0.803,
+    0.778,
+    "ATSI",
+    0.55,
+    0
    ]
   ],
-  "mh": 0.113,
-  "score": 25.300000000000004,
-  "i": 3
+  "mh": 0.263,
+  "score": 40.29999999999999,
+  "i": 0
  },
  {
-  "title": "File:Del Taco, Dothan.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Del_Taco%2C_Dothan.JPG/960px-Del_Taco%2C_Dothan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 3456,
-  "artist": "Michael Rivera",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco,_Dothan.JPG",
-  "pre": 4,
+  "title": "File:Taco Nights sign for Del Taco in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Taco_Nights_sign_for_Del_Taco_in_Albany%2C_Oregon.jpg/960px-Taco_Nights_sign_for_Del_Taco_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3064,
+  "h": 4592,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taco_Nights_sign_for_Del_Taco_in_Albany,_Oregon.jpg",
+  "pre": 1,
   "ocr": [
    [
-    0.735,
-    0.491,
-    0.821,
-    0.52,
-    "Drive- {L",
-    0.6,
+    0.233,
+    0.131,
+    0.811,
+    0.269,
+    "TACOA",
+    0.26,
+    0.67
+   ],
+   [
+    0.451,
+    0.253,
+    0.593,
+    0.277,
+    "3PM-IIPM",
+    0.77,
     0
    ],
    [
-    0.69,
-    0.57,
-    0.81,
-    0.596,
-    "ichicKeNROLLER",
+    0.371,
+    0.273,
+    0.66,
+    0.318,
+    "TUESDAY",
+    0.94,
+    0
+   ],
+   [
+    0.594,
+    0.458,
+    0.778,
+    0.506,
+    "'B4E*600",
     0.23,
     0
    ],
    [
-    0.665,
-    0.412,
-    0.856,
-    0.505,
-    "Deltaco",
-    0.77,
-    1.0
-   ]
-  ],
-  "mh": 0.093,
-  "score": 23.300000000000004,
-  "i": 4
- },
- {
-  "title": "File:Del Taco Grand National Dr, Orlando, FL 1 (34190124105).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Del_Taco_Grand_National_Dr%2C_Orlando%2C_FL_1_%2834190124105%29.jpg/960px-Del_Taco_Grand_National_Dr%2C_Orlando%2C_FL_1_%2834190124105%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 1836,
-  "artist": "Mike Kalasnik from Jersey City, USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Grand_National_Dr,_Orlando,_FL_1_(34190124105).jpg",
-  "pre": 4,
-  "ocr": [
+    0.456,
+    0.504,
+    0.592,
+    0.528,
+    "3PM-I1PM",
+    0.42,
+    0
+   ],
    [
-    0.517,
-    0.217,
-    0.646,
-    0.296,
-    "DELTACO",
-    0.99,
-    1.0
-   ]
-  ],
-  "mh": 0.079,
-  "score": 21.9,
-  "i": 5
- },
- {
-  "title": "File:Del-Taco-Denton.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Del-Taco-Denton.jpg/960px-Del-Taco-Denton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 1952,
-  "artist": "Jonesdr77 ( talk )",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del-Taco-Denton.jpg",
-  "pre": 4,
-  "ocr": [
+    0.351,
+    0.52,
+    0.678,
+    0.566,
+    "THURSDAY",
+    0.98,
+    0
+   ],
    [
-    0.453,
-    0.212,
-    0.588,
-    0.288,
-    "DELTAco",
-    0.65,
-    1.0
+    0.421,
+    0.724,
+    0.488,
+    0.737,
+    "CHICKEN",
+    0.8,
+    0
+   ],
+   [
+    0.431,
+    0.708,
+    0.542,
+    0.738,
+    "GRILLEDoS",
+    0.2,
+    0
+   ],
+   [
+    0.546,
+    0.699,
+    0.656,
+    0.738,
+    "4o0",
+    0.2,
+    0
    ]
   ],
-  "mh": 0.076,
-  "score": 21.599999999999998,
-  "i": 6
+  "mh": 0.138,
+  "score": 24.8,
+  "i": 1
  },
  {
-  "title": "File:Del Taco on Apalachee Parkway, Tallahassee, Florida.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Del_Taco_on_Apalachee_Parkway%2C_Tallahassee%2C_Florida.jpg/960px-Del_Taco_on_Apalachee_Parkway%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2970,
-  "h": 1632,
-  "artist": "The Bushranger",
+  "title": "File:Federal Way, United States Dec 05, 2020 04-04-00 PM.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Federal_Way%2C_United_States_Dec_05%2C_2020_04-04-00_PM.jpeg/960px-Federal_Way%2C_United_States_Dec_05%2C_2020_04-04-00_PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2710,
+  "h": 3613,
+  "artist": "Senapa",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_on_Apalachee_Parkway,_Tallahassee,_Florida.jpg",
-  "pre": 4,
+  "desc": "https://commons.wikimedia.org/wiki/File:Federal_Way,_United_States_Dec_05,_2020_04-04-00_PM.jpeg",
+  "pre": 3,
   "ocr": [
    [
-    0.9,
-    0.384,
-    0.979,
-    0.455,
-    "Deltaco",
-    0.54,
+    0.315,
+    0.252,
+    0.679,
+    0.345,
+    "DelTaco",
+    0.58,
     1.0
    ],
    [
-    0.769,
-    0.53,
-    0.878,
-    0.591,
-    "IDeltaco ",
-    0.24,
+    0.025,
+    0.638,
+    0.089,
+    0.669,
+    "AL",
+    0.75,
+    0
+   ],
+   [
+    0.0,
+    0.668,
+    0.015,
+    0.695,
+    "3",
+    0.77,
+    0
+   ]
+  ],
+  "mh": 0.093,
+  "score": 22.299999999999997,
+  "i": 2
+ },
+ {
+  "title": "File:Entrance to Del Taco restaurant in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Entrance_to_Del_Taco_restaurant_in_Albany%2C_Oregon.jpg/960px-Entrance_to_Del_Taco_restaurant_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3064,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_to_Del_Taco_restaurant_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.538,
+    0.222,
+    0.69,
+    0.297,
+    "DelTaCO",
+    0.34,
+    1.0
+   ],
+   [
+    0.879,
+    0.655,
+    0.91,
+    0.684,
+    "Divo",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.5,
+  "i": 3
+ },
+ {
+  "title": "File:Del Taco Smyrna, GA (7802232480).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Del_Taco_Smyrna%2C_GA_%287802232480%29.jpg/960px-Del_Taco_Smyrna%2C_GA_%287802232480%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Mike Kalasnik from Jersey City, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Smyrna,_GA_(7802232480).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.324,
+    0.309,
+    0.374,
+    0.346,
+    "The",
+    1.0,
+    0
+   ],
+   [
+    0.42,
+    0.316,
+    0.521,
+    0.374,
+    "Deltaco",
+    0.69,
     1.0
    ]
   ],
-  "mh": 0.071,
-  "score": 21.1,
-  "i": 7
+  "mh": 0.058,
+  "score": 19.8,
+  "i": 4
  },
  {
-  "title": "File:Del Taco Smyrna, GA (15049834282).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Del_Taco_Smyrna%2C_GA_%2815049834282%29.jpg/960px-Del_Taco_Smyrna%2C_GA_%2815049834282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3049,
-  "h": 1488,
-  "artist": "Mike Kalasnik from Havertown, PA, USA",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Smyrna,_GA_(15049834282).jpg",
+  "title": "File:View west in Yucca Valley CA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/View_west_in_Yucca_Valley_CA.jpg/960px-View_west_in_Yucca_Valley_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 2356,
+  "artist": "Downtowngal",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:View_west_in_Yucca_Valley_CA.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.917,
+    0.356,
+    0.978,
+    0.422,
+    "Del",
+    0.93,
+    1.0
+   ],
+   [
+    0.914,
+    0.402,
+    0.983,
+    0.468,
+    "Taco",
+    0.47,
+    1.0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 19.6,
+  "i": 5
+ },
+ {
+  "title": "File:Del Taco Manteca, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Del_Taco_Manteca%2C_California.jpg/960px-Del_Taco_Manteca%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2707,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Manteca,_California.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.633,
-    0.335,
-    0.722,
-    0.403,
-    "[deltacu",
-    0.33,
+    0.692,
+    0.34,
+    0.778,
+    0.393,
+    "Dellaco",
+    0.49,
     0.86
    ]
   ],
-  "mh": 0.068,
-  "score": 20.8,
-  "i": 8
+  "mh": 0.053,
+  "score": 19.299999999999997,
+  "i": 6
  },
  {
-  "title": "File:Main Street Del Taco, San Diego.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Main_Street_Del_Taco%2C_San_Diego.jpg/960px-Main_Street_Del_Taco%2C_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Del Taco Los Angeles.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Del_Taco_Los_Angeles.jpg/960px-Del_Taco_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
   "h": 3024,
-  "artist": "RightCowLeftCoast",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Main_Street_Del_Taco,_San_Diego.jpg",
+  "artist": "Self",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Los_Angeles.jpg",
   "pre": 4,
   "ocr": [
    [
-    0.904,
-    0.294,
-    0.957,
-    0.376,
-    "2",
+    0.678,
+    0.404,
+    0.767,
+    0.456,
+    "Oeltaco",
+    0.59,
+    0.86
+   ],
+   [
+    0.551,
+    0.472,
+    0.588,
+    0.502,
+    "231",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.052,
+  "score": 19.2,
+  "i": 7
+ },
+ {
+  "title": "File:DelTaco (14382999581).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DelTaco_%2814382999581%29.jpg/960px-DelTaco_%2814382999581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2711,
+  "h": 2092,
+  "artist": "Clotee Pridgen Allochuku from Sherman Oaks, California, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DelTaco_(14382999581).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.0,
+    0.509,
+    0.018,
+    0.585,
+    "1",
+    0.42,
+    0
+   ],
+   [
+    0.517,
+    0.601,
+    0.656,
+    0.651,
+    "DeLTacO",
+    0.42,
+    1.0
+   ],
+   [
+    0.393,
+    0.826,
+    0.468,
+    0.854,
+    "5 Opinion",
     0.31,
     0
    ],
    [
-    0.536,
-    0.444,
-    0.629,
-    0.504,
-    "DElTaco",
-    0.5,
-    1.0
-   ],
-   [
-    0.229,
-    0.517,
-    0.271,
-    0.543,
-    "2804",
-    0.55,
+    0.257,
+    0.933,
+    0.321,
+    0.969,
+    "PIBz",
+    0.47,
     0
    ],
    [
-    0.029,
-    0.672,
-    0.074,
-    0.698,
-    "Dely",
-    0.39,
+    0.258,
+    0.968,
+    0.324,
+    1.0,
+    "IsportS",
+    0.57,
     0
    ]
   ],
-  "mh": 0.06,
-  "score": 20.0,
+  "mh": 0.05,
+  "score": 19.000000000000004,
+  "i": 8
+ },
+ {
+  "title": "File:The Del Taco restaurant in Albany, Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_Del_Taco_restaurant_in_Albany%2C_Oregon.jpg/960px-The_Del_Taco_restaurant_in_Albany%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3064,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_Del_Taco_restaurant_in_Albany,_Oregon.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.601,
+    0.26,
+    0.679,
+    0.301,
+    "Delaco",
+    0.3,
+    0.92
+   ]
+  ],
+  "mh": 0.041,
+  "score": 18.099999999999998,
   "i": 9
+ },
+ {
+  "title": "File:Del Taco Smyrna, GA 4 (51351701580).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Del_Taco_Smyrna%2C_GA_4_%2851351701580%29.jpg/960px-Del_Taco_Smyrna%2C_GA_4_%2851351701580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 1960,
+  "artist": "Mike Kalasnik from Unionville, CT, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Smyrna,_GA_4_(51351701580).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.229,
+    0.26,
+    0.285,
+    0.311,
+    "INJURY",
+    0.97,
+    0
+   ],
+   [
+    0.532,
+    0.403,
+    0.593,
+    0.443,
+    "Deltaco",
+    0.52,
+    1.0
+   ],
+   [
+    0.217,
+    0.189,
+    0.368,
+    0.314,
+    "MONTLICK",
+    0.96,
+    0
+   ],
+   [
+    0.279,
+    0.277,
+    0.364,
+    0.343,
+    "ATTORNETS]",
+    0.2,
+    0
+   ]
+  ],
+  "mh": 0.04,
+  "score": 18.0,
+  "i": 10
+ },
+ {
+  "title": "File:Starr 071227-1007 Washingtonia sp..jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Starr_071227-1007_Washingtonia_sp..jpg/960px-Starr_071227-1007_Washingtonia_sp..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2816,
+  "h": 2112,
+  "artist": "Forest & Kim Starr",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Starr_071227-1007_Washingtonia_sp..jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.872,
+    0.441,
+    0.989,
+    0.489,
+    "Dellaco",
+    0.67,
+    0.86
+   ],
+   [
+    0.124,
+    0.676,
+    0.19,
+    0.713,
+    "DEL",
+    0.96,
+    1.0
+   ],
+   [
+    0.111,
+    0.704,
+    0.192,
+    0.752,
+    "Taco",
+    0.44,
+    1.0
+   ],
+   [
+    0.574,
+    0.769,
+    0.624,
+    0.794,
+    "Do Not ",
+    0.42,
+    0
+   ],
+   [
+    0.543,
+    0.776,
+    0.618,
+    0.813,
+    "Pco Ented",
+    0.37,
+    0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 17.800000000000004,
+  "i": 11
+ },
+ {
+  "title": "File:Del Taco Rock Hill, SC 3 (7009930629).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Del_Taco_Rock_Hill%2C_SC_3_%287009930629%29.jpg/960px-Del_Taco_Rock_Hill%2C_SC_3_%287009930629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Mike Kalasnik from Jersey City, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Del_Taco_Rock_Hill,_SC_3_(7009930629).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.64,
+    0.424,
+    0.715,
+    0.457,
+    "'DELTaco ",
+    0.68,
+    1.0
+   ]
+  ],
+  "mh": 0.033,
+  "score": 17.300000000000004,
+  "i": 12
+ },
+ {
+  "title": "File:Formerly Del Taco. Yermo, CA. (28966510130).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Formerly_Del_Taco._Yermo%2C_CA._%2828966510130%29.jpg/960px-Formerly_Del_Taco._Yermo%2C_CA._%2828966510130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 2304,
+  "artist": "Kathy Drasky from San Francisco, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Formerly_Del_Taco._Yermo,_CA._(28966510130).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.665,
+    0.494,
+    0.735,
+    0.527,
+    "BurGER",
+    0.75,
+    0
+   ],
+   [
+    0.676,
+    0.519,
+    0.721,
+    0.548,
+    "DEN",
+    0.97,
+    0
+   ],
+   [
+    0.329,
+    0.556,
+    0.393,
+    0.581,
+    "Tamales",
+    0.84,
+    0
+   ],
+   [
+    0.411,
+    0.544,
+    0.482,
+    0.579,
+    "burRITOS",
+    0.85,
+    0
+   ],
+   [
+    0.501,
+    0.544,
+    0.549,
+    0.569,
+    "TacOS",
+    0.42,
+    0.67
+   ],
+   [
+    0.099,
+    0.573,
+    0.168,
+    0.602,
+    "Pastrami",
+    0.65,
+    0
+   ],
+   [
+    0.854,
+    0.665,
+    0.896,
+    0.694,
+    "'Daive",
+    0.23,
+    0
+   ],
+   [
+    0.857,
+    0.685,
+    0.893,
+    0.71,
+    "Thau",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.025,
+  "score": 15.499999999999991,
+  "i": 13
+ },
+ {
+  "title": "File:DelTacoMapUSA2023.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/DelTacoMapUSA2023.png/960px-DelTacoMapUSA2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5285,
+  "h": 3762,
+  "artist": "Strongbad1982",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DelTacoMapUSA2023.png",
+  "pre": 2,
+  "ocr": [
+   [
+    0.118,
+    0.104,
+    0.149,
+    0.131,
+    "WA",
+    1.0,
+    0
+   ],
+   [
+    0.265,
+    0.154,
+    0.296,
+    0.182,
+    "MT",
+    0.94,
+    0
+   ],
+   [
+    0.388,
+    0.162,
+    0.418,
+    0.186,
+    "ND",
+    1.0,
+    0
+   ],
+   [
+    0.096,
+    0.193,
+    0.126,
+    0.225,
+    "OR",
+    1.0,
+    0
+   ],
+   [
+    0.462,
+    0.201,
+    0.493,
+    0.229,
+    "MN",
+    1.0,
+    0
+   ],
+   [
+    0.271,
+    0.264,
+    0.304,
+    0.291,
+    "WY",
+    0.27,
+    0
+   ],
+   [
+    0.64,
+    0.338,
+    0.671,
+    0.365,
+    "OH",
+    0.89,
+    0
+   ],
+   [
+    0.676,
+    0.381,
+    0.71,
+    0.404,
+    "WV",
+    0.97,
+    0
+   ],
+   [
+    0.493,
+    0.404,
+    0.526,
+    0.436,
+    "Mo",
+    0.61,
+    0
+   ],
+   [
+    0.715,
+    0.447,
+    0.746,
+    0.475,
+    "NC",
+    0.99,
+    0
+   ],
+   [
+    0.424,
+    0.486,
+    0.454,
+    0.514,
+    "OK",
+    0.71,
+    0
+   ],
+   [
+    0.276,
+    0.506,
+    0.31,
+    0.533,
+    "NM",
+    0.99,
+    0
+   ],
+   [
+    0.554,
+    0.549,
+    0.585,
+    0.58,
+    "MS",
+    0.9,
+    0
+   ],
+   [
+    0.501,
+    0.721,
+    0.596,
+    0.748,
+    "States with",
+    0.82,
+    0
+   ],
+   [
+    0.61,
+    0.721,
+    0.679,
+    0.748,
+    "Del Taco",
+    1.0,
+    1.0
+   ],
+   [
+    0.504,
+    0.748,
+    0.574,
+    0.775,
+    "Location",
+    0.69,
+    0
+   ]
+  ],
+  "mh": 0.027,
+  "score": 14.700000000000003,
+  "i": 14
+ },
+ {
+  "title": "File:Crawfordville Del Taco and Starbucks under construction.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Crawfordville_Del_Taco_and_Starbucks_under_construction.jpg/960px-Crawfordville_Del_Taco_and_Starbucks_under_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1992,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Crawfordville_Del_Taco_and_Starbucks_under_construction.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 15
  }
 ]
