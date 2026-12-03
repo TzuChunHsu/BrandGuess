@@ -592,6 +592,7 @@ def lama():
     keys = [k for i, k in enumerate(REQ['keys']) if i % nsh == shard]
     if not keys:
         return
+    os.makedirs('pipeline/lama/data', exist_ok=True)
     subprocess.run([sys.executable, '-u', 'pipeline/lama/tools/build-photos.py', 'pipeline/out', 'pipeline/lama/tools/mask-review.json', *keys], check=True)
     B = OUT + '/build'
     os.makedirs(B + '/shots', exist_ok=True)
