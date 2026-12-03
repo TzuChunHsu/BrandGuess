@@ -1,0 +1,54 @@
+{
+ "key": "ross-r1",
+ "id": "ross",
+ "rg": "us",
+ "title": "File:Ross Dress For Less in Pittsburgh (former Phar-Mor) (9326027750).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Nicholas Eckhart from Elyria, Ohio, United States of America",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_For_Less_in_Pittsburgh_(former_Phar-Mor)_(9326027750).jpg",
+ "boxes": [
+  [
+   551,
+   416,
+   746,
+   530,
+   "For",
+   0.44
+  ],
+  [
+   821,
+   878,
+   868,
+   901,
+   "Icz less",
+   0.23
+  ],
+  [
+   352,
+   208,
+   927,
+   471,
+   "ross",
+   0.84
+  ],
+  [
+   748,
+   384,
+   1003,
+   510,
+   "Less",
+   0.97
+  ],
+  [
+   305,
+   440,
+   554,
+   555,
+   "Dizzss",
+   0.79
+  ]
+ ],
+ "src": "commons"
+}

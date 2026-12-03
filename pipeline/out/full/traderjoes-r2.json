@@ -1,0 +1,22 @@
+{
+ "key": "traderjoes-r2",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe's (155034180).jpg",
+ "w": 1000,
+ "h": 735,
+ "artist": "Allan Ferguson",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_(155034180).jpg",
+ "boxes": [
+  [
+   235,
+   229,
+   757,
+   308,
+   "TRADER JOBS",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

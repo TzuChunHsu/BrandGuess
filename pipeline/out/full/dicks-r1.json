@@ -1,0 +1,38 @@
+{
+ "key": "dicks-r1",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Dick’s Sporting Goods, Chico (2026)-L1000818.jpg",
+ "w": 1600,
+ "h": 1000,
+ "artist": "Frank Schulenburg",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dick%E2%80%99s_Sporting_Goods,_Chico_(2026)-L1000818.jpg",
+ "boxes": [
+  [
+   381,
+   207,
+   810,
+   444,
+   "DICK S",
+   0.6
+  ],
+  [
+   628,
+   417,
+   803,
+   487,
+   "GOODS",
+   0.97
+  ],
+  [
+   412,
+   438,
+   624,
+   508,
+   "SPORTING",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "firehouse-r3",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:Firehouse Subs, Douglas, Georgia.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mjrmtg",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Firehouse_Subs,_Douglas,_Georgia.jpg",
+ "boxes": [
+  [
+   445,
+   278,
+   813,
+   405,
+   "FIREHOUSE)",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

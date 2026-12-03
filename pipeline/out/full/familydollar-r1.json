@@ -1,0 +1,46 @@
+{
+ "key": "familydollar-r1",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "File:Family Dollar, Alachua.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar,_Alachua.JPG",
+ "boxes": [
+  [
+   465,
+   335,
+   743,
+   430,
+   "FAMILY",
+   1.0
+  ],
+  [
+   770,
+   336,
+   1053,
+   430,
+   "DDLLAR",
+   0.55
+  ],
+  [
+   901,
+   688,
+   938,
+   708,
+   "5.70",
+   0.61
+  ],
+  [
+   1055,
+   688,
+   1095,
+   711,
+   "560 [",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

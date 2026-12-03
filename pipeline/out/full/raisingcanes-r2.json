@@ -1,0 +1,54 @@
+{
+ "key": "raisingcanes-r2",
+ "id": "raisingcanes",
+ "rg": "us",
+ "title": "File:Raising Cane's Chicken Fingers, Metairie, Louisiana - 5817 Airline Drive, Cane's 177 - The Training Camp.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Spatms",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_Chicken_Fingers,_Metairie,_Louisiana_-_5817_Airline_Drive,_Cane%27s_177_-_The_Training_Camp.jpg",
+ "boxes": [
+  [
+   245,
+   353,
+   595,
+   540,
+   "Canes",
+   0.63
+  ],
+  [
+   375,
+   498,
+   548,
+   525,
+   "CHICKEN FINGERS'",
+   0.61
+  ],
+  [
+   345,
+   668,
+   395,
+   695,
+   "Fumn7",
+   0.16
+  ],
+  [
+   371,
+   735,
+   431,
+   758,
+   "Open",
+   0.54
+  ],
+  [
+   1161,
+   811,
+   1318,
+   835,
+   "CHICKEN FINGERS >",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "wawa-r2",
+ "id": "wawa",
+ "rg": "us",
+ "title": "File:Wawa in Audubon (13958853426).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Montgomery County Planning Commission",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wawa_in_Audubon_(13958853426).jpg",
+ "boxes": [
+  [
+   311,
+   311,
+   681,
+   461,
+   "Wawa",
+   1.0
+  ],
+  [
+   861,
+   338,
+   1138,
+   405,
+   "FQOD MARRET\"",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

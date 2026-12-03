@@ -1,0 +1,30 @@
+{
+ "key": "petsmart-r3",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "File:Petsmart with Banfield - Hillsboro, Oregon.JPG",
+ "w": 1600,
+ "h": 952,
+ "artist": "M.O. Stevens",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Petsmart_with_Banfield_-_Hillsboro,_Oregon.JPG",
+ "boxes": [
+  [
+   988,
+   503,
+   1166,
+   551,
+   "PETSHOTEL",
+   0.84
+  ],
+  [
+   1400,
+   493,
+   1576,
+   546,
+   "Banfield",
+   0.65
+  ]
+ ],
+ "src": "commons"
+}

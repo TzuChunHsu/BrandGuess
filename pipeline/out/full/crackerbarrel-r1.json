@@ -1,0 +1,38 @@
+{
+ "key": "crackerbarrel-r1",
+ "id": "crackerbarrel",
+ "rg": "us",
+ "title": "File:Cracker Barrell Brentwood, Tennessee.jpg",
+ "w": 1600,
+ "h": 1227,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cracker_Barrell_Brentwood,_Tennessee.jpg",
+ "boxes": [
+  [
+   758,
+   315,
+   916,
+   378,
+   "Racker",
+   0.69
+  ],
+  [
+   773,
+   355,
+   928,
+   435,
+   "BARRe)",
+   0.41
+  ],
+  [
+   698,
+   445,
+   878,
+   471,
+   "Old Country Store",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

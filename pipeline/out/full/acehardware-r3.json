@@ -1,0 +1,38 @@
+{
+ "key": "acehardware-r3",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Ace Hardware Storefront.jpg",
+ "w": 1600,
+ "h": 859,
+ "artist": "Connor J Williams",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ace_Hardware_Storefront.jpg",
+ "boxes": [
+  [
+   610,
+   243,
+   813,
+   376,
+   "CE",
+   0.97
+  ],
+  [
+   605,
+   351,
+   803,
+   418,
+   "Hauar",
+   0.23
+  ],
+  [
+   811,
+   428,
+   1053,
+   478,
+   "ESTHM HARDWARE",
+   0.51
+  ]
+ ],
+ "src": "commons"
+}

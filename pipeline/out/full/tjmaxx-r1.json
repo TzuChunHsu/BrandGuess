@@ -1,0 +1,62 @@
+{
+ "key": "tjmaxx-r1",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:T.J. Maxx Modesto, California.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_Modesto,_California.jpg",
+ "boxes": [
+  [
+   740,
+   798,
+   808,
+   831,
+   "shop",
+   1.0
+  ],
+  [
+   868,
+   798,
+   925,
+   821,
+   "we're",
+   0.55
+  ],
+  [
+   868,
+   818,
+   921,
+   841,
+   "open",
+   0.91
+  ],
+  [
+   610,
+   906,
+   688,
+   938,
+   "tjmax",
+   0.31
+  ],
+  [
+   871,
+   905,
+   941,
+   928,
+   "Tmox",
+   0.29
+  ],
+  [
+   490,
+   221,
+   1321,
+   561,
+   "tiMox",
+   0.4
+  ]
+ ],
+ "src": "commons"
+}

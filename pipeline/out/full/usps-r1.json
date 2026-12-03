@@ -1,0 +1,30 @@
+{
+ "key": "usps-r1",
+ "id": "usps",
+ "rg": "us",
+ "title": "File:United States Postal Service HQ - LEnfant Plaza West Bldg - Washington DC - entrance.JPG",
+ "w": 1600,
+ "h": 1036,
+ "artist": "Tim1965",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Service_HQ_-_LEnfant_Plaza_West_Bldg_-_Washington_DC_-_entrance.JPG",
+ "boxes": [
+  [
+   121,
+   586,
+   1516,
+   776,
+   "UNITED STATES POSTAL bervice]",
+   0.51
+  ],
+  [
+   795,
+   395,
+   1014,
+   541,
+   "475",
+   0.45
+  ]
+ ],
+ "src": "commons"
+}
