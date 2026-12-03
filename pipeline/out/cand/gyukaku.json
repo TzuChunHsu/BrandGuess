@@ -1,0 +1,110 @@
+[
+ {
+  "title": "File:NGO Tenpaku Nonami 2-chome 20230128-04.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/NGO_Tenpaku_Nonami_2-chome_20230128-04.jpg/960px-NGO_Tenpaku_Nonami_2-chome_20230128-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "円周率３パーセント",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:NGO_Tenpaku_Nonami_2-chome_20230128-04.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.528,
+    0.646,
+    0.861,
+    0.758,
+    "Gyu-Kaku",
+    0.7,
+    1.0
+   ],
+   [
+    0.686,
+    0.846,
+    0.783,
+    0.9,
+    "Emonxan-",
+    0.21,
+    0
+   ],
+   [
+    0.115,
+    0.873,
+    0.135,
+    0.931,
+    "并",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.112,
+  "score": 24.2,
+  "i": 0
+ },
+ {
+  "title": "File:Gyu-kaku Yakiniku Fuxing Store 20140527.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gyu-kaku_Yakiniku_Fuxing_Store_20140527.jpg/960px-Gyu-kaku_Yakiniku_Fuxing_Store_20140527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "玄史生",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gyu-kaku_Yakiniku_Fuxing_Store_20140527.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.776,
+    0.391,
+    0.832,
+    0.424,
+    "ralarrodr",
+    0.2,
+    0
+   ],
+   [
+    0.56,
+    0.431,
+    0.7,
+    0.481,
+    "日本燒肉專門店",
+    0.4,
+    0.67
+   ]
+  ],
+  "mh": 0.05,
+  "score": 18.0,
+  "i": 1
+ },
+ {
+  "title": "File:Gyu-Kaku-Imaike-Nagoya.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gyu-Kaku-Imaike-Nagoya.jpg/960px-Gyu-Kaku-Imaike-Nagoya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "HQA02330",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gyu-Kaku-Imaike-Nagoya.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.657,
+    0.217,
+    0.676,
+    0.261,
+    "0",
+    0.48,
+    0
+   ],
+   [
+    0.712,
+    0.348,
+    0.769,
+    0.565,
+    "^",
+    0.57,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ }
+]
