@@ -1,74 +1,373 @@
 [
  {
-  "title": "File:Costco Zhongli Store 20150806.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Costco_Zhongli_Store_20150806.jpg/330px-Costco_Zhongli_Store_20150806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1249,
-  "h": 678,
-  "mime": "image/jpeg",
-  "artist": "Fabad",
+  "title": "File:Costco - Irvine, CA, USA (2013) 02.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Costco_-_Irvine%2C_CA%2C_USA_%282013%29_02.JPG/960px-Costco_-_Irvine%2C_CA%2C_USA_%282013%29_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4512,
+  "h": 3000,
+  "artist": "Nandaro",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Costco_Zhongli_Store_20150806.jpg",
-  "date": "2015-08-06",
+  "desc": "https://commons.wikimedia.org/wiki/File:Costco_-_Irvine,_CA,_USA_(2013)_02.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.512,
+    0.266,
+    0.753,
+    0.402,
+    "cosce",
+    0.36,
+    0.8
+   ]
+  ],
+  "mh": 0.136,
+  "score": 27.6,
   "i": 0
  },
  {
-  "title": "File:20260918 Costco Hangzhou Store.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/20260918_Costco_Hangzhou_Store.jpg/330px-20260918_Costco_Hangzhou_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1800,
-  "h": 1200,
-  "mime": "image/jpeg",
-  "artist": "Windmemories",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:20260918_Costco_Hangzhou_Store.jpg",
-  "date": "2026-09-18 11:16:38",
+  "title": "File:Costco locations.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Costco_locations.png/960px-Costco_locations.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 14017,
+  "h": 7708,
+  "artist": "Wikideas1",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Costco_locations.png",
+  "pre": 4,
+  "ocr": [
+   [
+    0.683,
+    0.01,
+    0.911,
+    0.076,
+    "Costco Locations",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 20.6,
   "i": 1
  },
  {
-  "title": "File:Entrance to Costco store with ID scanners installed.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Entrance_to_Costco_store_with_ID_scanners_installed.jpg/330px-Entrance_to_Costco_store_with_ID_scanners_installed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 4032,
-  "mime": "image/jpeg",
-  "artist": "Nielsoncaetanosalmeron",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_to_Costco_store_with_ID_scanners_installed.jpg",
-  "date": "2024-10-24 14:45:46",
+  "title": "File:Costco SSF gas station 3.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Costco_SSF_gas_station_3.JPG/960px-Costco_SSF_gas_station_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "BrokenSphere",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Costco_SSF_gas_station_3.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.738,
+    0.357,
+    0.771,
+    0.387,
+    "E",
+    0.62,
+    0
+   ],
+   [
+    0.726,
+    0.502,
+    0.785,
+    0.539,
+    "OPEN",
+    1.0,
+    0
+   ],
+   [
+    0.772,
+    0.719,
+    0.881,
+    0.763,
+    "[PLEASE",
+    0.64,
+    0
+   ],
+   [
+    0.789,
+    0.759,
+    0.867,
+    0.804,
+    "Pull to",
+    1.0,
+    0
+   ],
+   [
+    0.781,
+    0.796,
+    0.875,
+    0.841,
+    "Forward",
+    1.0,
+    0
+   ],
+   [
+    0.794,
+    0.833,
+    0.864,
+    0.881,
+    "Pump",
+    1.0,
+    0
+   ],
+   [
+    0.719,
+    0.4,
+    0.787,
+    0.437,
+    "cosce",
+    0.58,
+    0.8
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.699999999999996,
   "i": 2
  },
  {
-  "title": "File:Costco Chiayi Store 20130901.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Costco_Chiayi_Store_20130901.jpg/330px-Costco_Chiayi_Store_20130901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2252,
-  "h": 1501,
-  "mime": "image/jpeg",
-  "artist": "Mk2010",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Costco_Chiayi_Store_20130901.jpg",
-  "date": "2013-09-01 15:29:09",
+  "title": "File:Costcoheadquarters.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Costcoheadquarters.jpg/960px-Costcoheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Coolcaesar",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Costcoheadquarters.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:Costco Hsinchu Store 20140701.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Costco_Hsinchu_Store_20140701.jpg/330px-Costco_Hsinchu_Store_20140701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 6016,
-  "h": 4000,
-  "mime": "image/jpeg",
-  "artist": "Jeffreyjhang",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Costco_Hsinchu_Store_20140701.jpg",
-  "date": "2014-07-01",
+  "title": "File:8 ft Costco bear.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/8_ft_Costco_bear.jpg/960px-8_ft_Costco_bear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2368,
+  "h": 3200,
+  "artist": "Mark Gunn",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:8_ft_Costco_bear.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:Costco Xizhi Store e-invoice 20180210.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Costco_Xizhi_Store_e-invoice_20180210.jpg/330px-Costco_Xizhi_Store_e-invoice_20180210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1620,
-  "h": 2160,
-  "mime": "image/jpeg",
-  "artist": "Solomon203",
+  "title": "File:$1.5 hot-dog combo at Costco Wholesale Queens, October 21 2023, New York 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_2.jpg/960px-%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Deans Charbal",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Costco_Xizhi_Store_e-invoice_20180210.jpg",
-  "date": "2018-02-10 12:17:46",
+  "desc": "https://commons.wikimedia.org/wiki/File:$1.5_hot-dog_combo_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_2.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:$1.5 hot-dog combo at Costco Wholesale Queens, October 21 2023, New York 3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_3.jpg/960px-%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Deans Charbal",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:$1.5_hot-dog_combo_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_3.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:$1.5 hot-dog combo at Costco Wholesale Queens, October 21 2023, New York.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York.jpg/960px-%241.5_hot-dog_combo_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Deans Charbal",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:$1.5_hot-dog_combo_at_Costco_Wholesale_Queens,_October_21_2023,_New_York.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.728,
+    0.285,
+    0.943,
+    0.534,
+    "9",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Food_court_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_2.jpg/960px-Food_court_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Deans Charbal",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Food_court_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_2.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.665,
+    0.428,
+    0.718,
+    0.494,
+    "149",
+    0.95,
+    0
+   ],
+   [
+    0.779,
+    0.402,
+    0.829,
+    0.476,
+    "89",
+    0.81,
+    0
+   ],
+   [
+    0.593,
+    0.457,
+    0.618,
+    0.509,
+    "4",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Food_court_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_3.jpg/960px-Food_court_at_Costco_Wholesale_Queens%2C_October_21_2023%2C_New_York_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Deans Charbal",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Food_court_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_3.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.851,
+    0.269,
+    0.871,
+    0.324,
+    "8",
+    0.97,
+    0
+   ],
+   [
+    0.26,
+    0.357,
+    0.279,
+    0.406,
+    "@",
+    0.25,
+    0
+   ],
+   [
+    0.607,
+    0.394,
+    0.638,
+    0.424,
+    "1.99",
+    0.89,
+    0
+   ],
+   [
+    0.721,
+    0.365,
+    0.793,
+    0.443,
+    "149",
+    1.0,
+    0
+   ],
+   [
+    0.896,
+    0.339,
+    0.954,
+    0.42,
+    "69",
+    0.5,
+    0
+   ],
+   [
+    0.26,
+    0.398,
+    0.276,
+    0.439,
+    "8",
+    0.99,
+    0
+   ],
+   [
+    0.471,
+    0.413,
+    0.504,
+    0.45,
+    "290",
+    0.86,
+    0
+   ],
+   [
+    0.557,
+    0.406,
+    0.588,
+    0.431,
+    "249",
+    1.0,
+    0
+   ],
+   [
+    0.847,
+    0.419,
+    0.921,
+    0.45,
+    "0-420 cal;",
+    0.47,
+    0
+   ],
+   [
+    0.257,
+    0.435,
+    0.357,
+    0.517,
+    "3",
+    0.79,
+    0
+   ],
+   [
+    0.371,
+    0.424,
+    0.438,
+    0.502,
+    "150",
+    0.66,
+    0
+   ],
+   [
+    0.393,
+    0.565,
+    0.443,
+    0.602,
+    "PICK UP\"",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]
