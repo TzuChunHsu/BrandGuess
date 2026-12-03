@@ -96,30 +96,6 @@
   "i": 0
  },
  {
-  "title": "File:Wunshan Gouzihkou Post Office 20110604.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Wunshan_Gouzihkou_Post_Office_20110604.jpg/960px-Wunshan_Gouzihkou_Post_Office_20110604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wunshan_Gouzihkou_Post_Office_20110604.jpg",
-  "pre": 2,
-  "ocr": [
-   [
-    0.146,
-    0.246,
-    0.306,
-    0.374,
-    "郵 局",
-    0.95,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 2,
-  "i": 1
- },
- {
   "title": "File:有巢氏搆木為巢（廿一史通俗衍義）.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%E6%9C%89%E5%B7%A2%E6%B0%8F%E6%90%86%E6%9C%A8%E7%82%BA%E5%B7%A2%EF%BC%88%E5%BB%BF%E4%B8%80%E5%8F%B2%E9%80%9A%E4%BF%97%E8%A1%8D%E7%BE%A9%EF%BC%89.jpg/960px-%E6%9C%89%E5%B7%A2%E6%B0%8F%E6%90%86%E6%9C%A8%E7%82%BA%E5%B7%A2%EF%BC%88%E5%BB%BF%E4%B8%80%E5%8F%B2%E9%80%9A%E4%BF%97%E8%A1%8D%E7%BE%A9%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 2327,
@@ -131,6 +107,6 @@
   "ocr": [],
   "mh": 0.0,
   "score": 1,
-  "i": 2
+  "i": 1
  }
 ]
