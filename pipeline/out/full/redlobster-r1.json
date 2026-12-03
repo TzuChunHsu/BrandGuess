@@ -1,0 +1,22 @@
+{
+ "key": "redlobster-r1",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:Red Lobster (14148708700).jpg",
+ "w": 1600,
+ "h": 1075,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Red_Lobster_(14148708700).jpg",
+ "boxes": [
+  [
+   270,
+   536,
+   821,
+   663,
+   "REL LOBSTER",
+   0.69
+  ]
+ ],
+ "src": "commons"
+}

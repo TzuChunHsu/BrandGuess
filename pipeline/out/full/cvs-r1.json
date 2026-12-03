@@ -1,0 +1,54 @@
+{
+ "key": "cvs-r1",
+ "id": "cvs",
+ "rg": "us",
+ "title": "File:CVS Pharmacy in San Francisco.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "DestinationFearFan",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy_in_San_Francisco.jpg",
+ "boxes": [
+  [
+   715,
+   1068,
+   771,
+   1095,
+   "FREE'",
+   0.92
+  ],
+  [
+   181,
+   288,
+   388,
+   454,
+   "Cvs",
+   0.3
+  ],
+  [
+   120,
+   336,
+   368,
+   499,
+   "pharmacy'",
+   0.48
+  ],
+  [
+   717,
+   1038,
+   817,
+   1074,
+   "Schedulo =",
+   0.51
+  ],
+  [
+   731,
+   1079,
+   851,
+   1115,
+   "vaccination",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

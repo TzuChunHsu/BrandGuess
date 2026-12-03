@@ -1,0 +1,62 @@
+{
+ "key": "jerseymikes-r1",
+ "id": "jerseymikes",
+ "rg": "us",
+ "title": "File:Puyallup, United States Aug 11, 2020 07-20-25 PM.jpeg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Senapa",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Puyallup,_United_States_Aug_11,_2020_07-20-25_PM.jpeg",
+ "boxes": [
+  [
+   391,
+   278,
+   1116,
+   405,
+   "Jetey Mikes SuBs",
+   0.3
+  ],
+  [
+   1478,
+   621,
+   1535,
+   648,
+   "LH",
+   0.26
+  ],
+  [
+   871,
+   691,
+   965,
+   725,
+   "@OPEN",
+   0.54
+  ],
+  [
+   561,
+   698,
+   661,
+   761,
+   "43",
+   0.44
+  ],
+  [
+   11,
+   755,
+   41,
+   795,
+   "S",
+   0.6
+  ],
+  [
+   12,
+   695,
+   37,
+   733,
+   "1",
+   0.52
+  ]
+ ],
+ "src": "commons"
+}

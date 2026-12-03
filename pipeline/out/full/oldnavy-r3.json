@@ -1,0 +1,22 @@
+{
+ "key": "oldnavy-r3",
+ "id": "oldnavy",
+ "rg": "us",
+ "title": "File:Old Navy, Valdosta.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Old_Navy,_Valdosta.JPG",
+ "boxes": [
+  [
+   801,
+   488,
+   1038,
+   558,
+   "JOLD NAVY",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

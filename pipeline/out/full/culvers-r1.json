@@ -1,0 +1,38 @@
+{
+ "key": "culvers-r1",
+ "id": "culvers",
+ "rg": "us",
+ "title": "File:Culver’s st george utah.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Masohpotato",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Culver%E2%80%99s_st_george_utah.jpg",
+ "boxes": [
+  [
+   643,
+   213,
+   936,
+   340,
+   "Onluers",
+   0.39
+  ],
+  [
+   770,
+   483,
+   866,
+   526,
+   "1586",
+   1.0
+  ],
+  [
+   831,
+   675,
+   878,
+   698,
+   "01",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

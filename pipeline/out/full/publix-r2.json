@@ -1,0 +1,38 @@
+{
+ "key": "publix-r2",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:Publix South Blvd Early May 2024.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "City Dweller 2",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Publix_South_Blvd_Early_May_2024.jpg",
+ "boxes": [
+  [
+   1493,
+   643,
+   1533,
+   656,
+   "SUIL",
+   0.27
+  ],
+  [
+   1286,
+   280,
+   1613,
+   420,
+   "SUPERCY",
+   0.42
+  ],
+  [
+   500,
+   310,
+   751,
+   458,
+   "Qvblik",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

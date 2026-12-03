@@ -1,0 +1,46 @@
+{
+ "key": "pandaexpress-r2",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Panda Express Chinese Restaurant (48609531448).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Panda_Express_Chinese_Restaurant_(48609531448).jpg",
+ "boxes": [
+  [
+   775,
+   325,
+   811,
+   351,
+   "EXp",
+   0.4
+  ],
+  [
+   391,
+   671,
+   431,
+   691,
+   "MOVE |",
+   0.18
+  ],
+  [
+   835,
+   328,
+   1041,
+   438,
+   "PANDA",
+   0.9
+  ],
+  [
+   838,
+   380,
+   1071,
+   494,
+   "EEXPRESS",
+   0.56
+  ]
+ ],
+ "src": "commons"
+}

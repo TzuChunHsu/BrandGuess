@@ -1,0 +1,38 @@
+{
+ "key": "tdbank-r2",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "File:From the Q53 SBS td (2019-06-04) 013 - TD Bank Howard Beach.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:From_the_Q53_SBS_td_(2019-06-04)_013_-_TD_Bank_Howard_Beach.jpg",
+ "boxes": [
+  [
+   41,
+   418,
+   115,
+   495,
+   "T",
+   0.79
+  ],
+  [
+   796,
+   380,
+   1048,
+   473,
+   "Tpark",
+   0.46
+  ],
+  [
+   538,
+   585,
+   591,
+   605,
+   "162-02",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

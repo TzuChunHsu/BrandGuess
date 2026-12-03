@@ -1,0 +1,30 @@
+{
+ "key": "hardees-r1",
+ "id": "hardees",
+ "rg": "us",
+ "title": "File:Hardee's, Lakeland.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hardee%27s,_Lakeland.JPG",
+ "boxes": [
+  [
+   921,
+   416,
+   1108,
+   486,
+   "dlondees",
+   0.89
+  ],
+  [
+   281,
+   465,
+   318,
+   495,
+   "0",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

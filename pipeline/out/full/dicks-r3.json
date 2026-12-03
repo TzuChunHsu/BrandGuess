@@ -1,0 +1,38 @@
+{
+ "key": "dicks-r3",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Dick's Sporting Goods - Cranberry TWP, PA - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "v343790",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_-_Cranberry_TWP,_PA_-_panoramio.jpg",
+ "boxes": [
+  [
+   821,
+   355,
+   891,
+   475,
+   "5",
+   0.77
+  ],
+  [
+   588,
+   471,
+   898,
+   531,
+   "Clothing and Sporting Goods",
+   0.98
+  ],
+  [
+   575,
+   345,
+   824,
+   516,
+   "DICK'",
+   0.56
+  ]
+ ],
+ "src": "commons"
+}

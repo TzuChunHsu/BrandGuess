@@ -1,0 +1,54 @@
+{
+ "key": "pnc-r2",
+ "id": "pnc",
+ "rg": "us",
+ "title": "File:PNC Bank, Chevy Chase, DC.jpg",
+ "w": 1600,
+ "h": 1101,
+ "artist": "Dclemens1971",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank,_Chevy_Chase,_DC.jpg",
+ "boxes": [
+  [
+   1081,
+   303,
+   1206,
+   365,
+   "PNC",
+   0.55
+  ],
+  [
+   1081,
+   343,
+   1233,
+   413,
+   "BANK",
+   0.72
+  ],
+  [
+   1028,
+   405,
+   1228,
+   435,
+   "Drive-Up ATM & Teller",
+   0.54
+  ],
+  [
+   678,
+   598,
+   818,
+   628,
+   "PNCBANK",
+   0.99
+  ],
+  [
+   666,
+   666,
+   740,
+   706,
+   "5530",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "tjmaxx-r3",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:T.J. Maxx, Tifton Mall.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx,_Tifton_Mall.JPG",
+ "boxes": [
+  [
+   626,
+   416,
+   1076,
+   546,
+   "tl-mox",
+   0.15
+  ],
+  [
+   1445,
+   541,
+   1551,
+   575,
+   "classes",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}
