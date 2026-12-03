@@ -1,0 +1,30 @@
+{
+ "key": "pandaexpress-r3",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:MTA Woodhaven Bl Metropolitan Av 38 - Panda Express.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MTA_Woodhaven_Bl_Metropolitan_Av_38_-_Panda_Express.jpg",
+ "boxes": [
+  [
+   628,
+   376,
+   1200,
+   460,
+   "PANDA EXPRESS",
+   0.99
+  ],
+  [
+   1456,
+   373,
+   1600,
+   456,
+   "sleep",
+   0.51
+  ]
+ ],
+ "src": "commons"
+}

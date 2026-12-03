@@ -1,0 +1,38 @@
+{
+ "key": "valero-r1",
+ "id": "valero",
+ "rg": "us",
+ "title": "File:Valero Lebec, California.jpg",
+ "w": 1600,
+ "h": 1073,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Valero_Lebec,_California.jpg",
+ "boxes": [
+  [
+   838,
+   541,
+   898,
+   568,
+   "Valero",
+   1.0
+  ],
+  [
+   161,
+   581,
+   248,
+   605,
+   "Foop Suc",
+   0.31
+  ],
+  [
+   659,
+   206,
+   935,
+   371,
+   "Valero",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

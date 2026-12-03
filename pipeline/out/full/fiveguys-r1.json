@@ -1,0 +1,54 @@
+{
+ "key": "fiveguys-r1",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:Fresh Meadows Place td (2022-09-13) 31 - Five Guys.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Fresh_Meadows_Place_td_(2022-09-13)_31_-_Five_Guys.jpg",
+ "boxes": [
+  [
+   1143,
+   0,
+   1420,
+   173,
+   "G",
+   0.63
+  ],
+  [
+   1121,
+   471,
+   1251,
+   545,
+   "E401s",
+   0.17
+  ],
+  [
+   1501,
+   838,
+   1598,
+   868,
+   "WALK-E",
+   0.35
+  ],
+  [
+   500,
+   193,
+   909,
+   493,
+   "TFEGUYS",
+   0.39
+  ],
+  [
+   378,
+   542,
+   442,
+   589,
+   "NE",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

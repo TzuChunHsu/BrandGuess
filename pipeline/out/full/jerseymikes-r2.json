@@ -1,0 +1,62 @@
+{
+ "key": "jerseymikes-r2",
+ "id": "jerseymikes",
+ "rg": "us",
+ "title": "File:Auburn, United States Aug 16, 2020 05-25-02 PM.jpeg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Senapa",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Auburn,_United_States_Aug_16,_2020_05-25-02_PM.jpeg",
+ "boxes": [
+  [
+   363,
+   418,
+   1288,
+   588,
+   "Jeey Mikes SuBs",
+   0.67
+  ],
+  [
+   110,
+   836,
+   511,
+   938,
+   "WE'RE OPEN",
+   0.73
+  ],
+  [
+   1146,
+   990,
+   1280,
+   1040,
+   "IEN",
+   0.2
+  ],
+  [
+   103,
+   1025,
+   493,
+   1080,
+   "KM Take-out & Delivery",
+   0.48
+  ],
+  [
+   1053,
+   1130,
+   1190,
+   1223,
+   "FREE",
+   0.37
+  ],
+  [
+   495,
+   1251,
+   545,
+   1275,
+   "OPEN ",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

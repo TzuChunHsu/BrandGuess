@@ -1,0 +1,54 @@
+{
+ "key": "publix-r3",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:New Publix West Miami (27457168365).jpg",
+ "w": 1600,
+ "h": 1201,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:New_Publix_West_Miami_(27457168365).jpg",
+ "boxes": [
+  [
+   610,
+   346,
+   1040,
+   476,
+   "Publix",
+   1.0
+  ],
+  [
+   626,
+   466,
+   753,
+   516,
+   "FOOD",
+   0.9
+  ],
+  [
+   790,
+   458,
+   1025,
+   518,
+   "PHARMACY",
+   0.95
+  ],
+  [
+   318,
+   775,
+   388,
+   801,
+   "Openl",
+   0.67
+  ],
+  [
+   251,
+   768,
+   319,
+   798,
+   "Wote",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

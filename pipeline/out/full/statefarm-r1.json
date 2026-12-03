@@ -1,0 +1,86 @@
+{
+ "key": "statefarm-r1",
+ "id": "statefarm",
+ "rg": "us",
+ "title": "File:Hillsboro, Oregon (November 2020) - 27.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Another Believer",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hillsboro,_Oregon_(November_2020)_-_27.jpg",
+ "boxes": [
+  [
+   360,
+   266,
+   615,
+   355,
+   "StateFarm",
+   0.98
+  ],
+  [
+   870,
+   231,
+   1225,
+   351,
+   "DEMOCRUATS ",
+   0.55
+  ],
+  [
+   350,
+   340,
+   560,
+   395,
+   "ADAHKSARE",
+   0.28
+  ],
+  [
+   1085,
+   501,
+   1215,
+   575,
+   "BID",
+   1.0
+  ],
+  [
+   875,
+   638,
+   951,
+   665,
+   "Merkley",
+   0.67
+  ],
+  [
+   808,
+   665,
+   938,
+   691,
+   "DEMOCRATS",
+   1.0
+  ],
+  [
+   315,
+   708,
+   448,
+   731,
+   "Home * Life * Health",
+   0.64
+  ],
+  [
+   568,
+   708,
+   681,
+   731,
+   "Bank . Business",
+   0.61
+  ],
+  [
+   835,
+   708,
+   891,
+   738,
+   "(vote|",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

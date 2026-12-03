@@ -1,0 +1,54 @@
+{
+ "key": "deltaco-r1",
+ "id": "deltaco",
+ "rg": "us",
+ "title": "File:Federal Way, United States Dec 05, 2020 04-04-00 PM.jpeg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Senapa",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Federal_Way,_United_States_Dec_05,_2020_04-04-00_PM.jpeg",
+ "boxes": [
+  [
+   513,
+   543,
+   1091,
+   723,
+   "DElTaco.",
+   0.58
+  ],
+  [
+   1196,
+   1293,
+   1253,
+   1306,
+   "HESEAWED",
+   0.2
+  ],
+  [
+   1198,
+   1305,
+   1235,
+   1325,
+   "parki",
+   0.17
+  ],
+  [
+   45,
+   1361,
+   195,
+   1428,
+   "ALY",
+   0.38
+  ],
+  [
+   0,
+   1413,
+   218,
+   1493,
+   "deza3on1",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

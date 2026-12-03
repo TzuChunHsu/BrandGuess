@@ -1,0 +1,22 @@
+{
+ "key": "heb-r1",
+ "id": "heb",
+ "rg": "us",
+ "title": "File:HEB Meyerland (second floor).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HEB_Meyerland_(second_floor).jpg",
+ "boxes": [
+  [
+   889,
+   507,
+   1104,
+   596,
+   "Wekome",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

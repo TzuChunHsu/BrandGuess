@@ -1,0 +1,30 @@
+{
+ "key": "hardees-r2",
+ "id": "hardees",
+ "rg": "us",
+ "title": "File:Hardee's, Virginia Ave, Tifton.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hardee%27s,_Virginia_Ave,_Tifton.JPG",
+ "boxes": [
+  [
+   475,
+   196,
+   536,
+   228,
+   "L8d",
+   0.16
+  ],
+  [
+   888,
+   291,
+   1051,
+   351,
+   "Hlaudees ",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

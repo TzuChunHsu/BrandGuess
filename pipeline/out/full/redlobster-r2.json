@@ -1,0 +1,54 @@
+{
+ "key": "redlobster-r2",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:Red Lobster Cross County Shopping Center April 2012 (cropped).jpg",
+ "w": 1600,
+ "h": 1008,
+ "artist": "Anthony22",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Red_Lobster_Cross_County_Shopping_Center_April_2012_(cropped).jpg",
+ "boxes": [
+  [
+   330,
+   376,
+   450,
+   416,
+   "'ESF TIsh",
+   0.18
+  ],
+  [
+   585,
+   325,
+   990,
+   433,
+   "RED LOBSTER",
+   0.98
+  ],
+  [
+   771,
+   401,
+   915,
+   431,
+   "LIVE LOBSTER",
+   0.98
+  ],
+  [
+   655,
+   408,
+   778,
+   435,
+   "FRESH FISH .",
+   0.89
+  ],
+  [
+   1471,
+   761,
+   1515,
+   781,
+   "Crab",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

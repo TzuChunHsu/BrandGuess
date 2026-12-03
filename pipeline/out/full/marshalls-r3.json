@@ -1,0 +1,22 @@
+{
+ "key": "marshalls-r3",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshall's store entrance in Albany, Oregon.jpg",
+ "w": 1600,
+ "h": 1198,
+ "artist": "Rick Obst",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshall%27s_store_entrance_in_Albany,_Oregon.jpg",
+ "boxes": [
+  [
+   430,
+   291,
+   1218,
+   505,
+   "Marshalls",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

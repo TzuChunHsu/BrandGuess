@@ -1,0 +1,38 @@
+{
+ "key": "cvs-r2",
+ "id": "cvs",
+ "rg": "us",
+ "title": "File:CVS N Tarrant Davis.jpg",
+ "w": 1600,
+ "h": 786,
+ "artist": "Smarty9108",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CVS_N_Tarrant_Davis.jpg",
+ "boxes": [
+  [
+   715,
+   255,
+   791,
+   288,
+   "9200",
+   1.0
+  ],
+  [
+   701,
+   315,
+   815,
+   375,
+   "Cvs",
+   0.73
+  ],
+  [
+   183,
+   200,
+   471,
+   363,
+   "|cusfpharmar",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}
