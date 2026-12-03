@@ -1,0 +1,46 @@
+{
+ "key": "bafang-p5",
+ "id": "bafang",
+ "rg": "tw",
+ "title": "File:Bafang Yunji Songshan Sanmin Store 20220620 night.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Songshan_Sanmin_Store_20220620_night.jpg",
+ "boxes": [
+  [
+   746,
+   180,
+   976,
+   303,
+   "`集",
+   0.23
+  ],
+  [
+   126,
+   533,
+   285,
+   618,
+   "蒲瓜",
+   1.0
+  ],
+  [
+   273,
+   570,
+   420,
+   610,
+   "鋁貼.水皎",
+   0.24
+  ],
+  [
+   36,
+   916,
+   133,
+   960,
+   "|E8:713",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

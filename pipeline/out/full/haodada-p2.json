@@ -1,0 +1,94 @@
+{
+ "key": "haodada-p2",
+ "id": "haodada",
+ "rg": "tw",
+ "title": "File:Ximen Store, Hot-Star Large Fried Chicken 20210605.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ximen_Store,_Hot-Star_Large_Fried_Chicken_20210605.jpg",
+ "boxes": [
+  [
+   270,
+   136,
+   403,
+   183,
+   "DIAN DIAN",
+   0.51
+  ],
+  [
+   435,
+   153,
+   623,
+   256,
+   "TEA",
+   1.0
+  ],
+  [
+   785,
+   230,
+   1050,
+   313,
+   "HOT-STAR",
+   0.71
+  ],
+  [
+   1190,
+   280,
+   1256,
+   323,
+   "Fried",
+   1.0
+  ],
+  [
+   0,
+   398,
+   41,
+   421,
+   "凹",
+   0.23
+  ],
+  [
+   970,
+   676,
+   1043,
+   730,
+   "TEA",
+   1.0
+  ],
+  [
+   1110,
+   698,
+   1191,
+   726,
+   "HoT STAR",
+   0.23
+  ],
+  [
+   763,
+   88,
+   1401,
+   328,
+   "蒙大大雞排",
+   0.19
+  ],
+  [
+   1068,
+   261,
+   1163,
+   323,
+   "Large",
+   1.0
+  ],
+  [
+   1275,
+   285,
+   1376,
+   341,
+   "Chicken",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

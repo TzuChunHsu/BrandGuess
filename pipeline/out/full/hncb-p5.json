@@ -1,0 +1,46 @@
+{
+ "key": "hncb-p5",
+ "id": "hncb",
+ "rg": "tw",
+ "title": "File:Jan Cheng Branch, Hua Nan Bank 20200801.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jan_Cheng_Branch,_Hua_Nan_Bank_20200801.jpg",
+ "boxes": [
+  [
+   38,
+   418,
+   78,
+   448,
+   "Ti-",
+   0.2
+  ],
+  [
+   520,
+   520,
+   603,
+   560,
+   "HUl MMN",
+   0.29
+  ],
+  [
+   1481,
+   808,
+   1541,
+   921,
+   "囂",
+   0.93
+  ],
+  [
+   592,
+   502,
+   655,
+   543,
+   "BANK",
+   0.91
+  ]
+ ],
+ "src": "commons"
+}

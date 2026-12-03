@@ -1,0 +1,22 @@
+{
+ "key": "feib-p4",
+ "id": "feib",
+ "rg": "tw",
+ "title": "File:FEIB Taipei Chung Hsiao Branch and Zhongxiao East Road zebra crossing 20120714.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:FEIB_Taipei_Chung_Hsiao_Branch_and_Zhongxiao_East_Road_zebra_crossing_20120714.jpg",
+ "boxes": [
+  [
+   820,
+   405,
+   948,
+   435,
+   "_#110.55",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

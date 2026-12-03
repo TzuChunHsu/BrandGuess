@@ -1,0 +1,70 @@
+{
+ "key": "ubot-p3",
+ "id": "ubot",
+ "rg": "tw",
+ "title": "File:UBOT light boxes on Noble Building 20180616.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:UBOT_light_boxes_on_Noble_Building_20180616.jpg",
+ "boxes": [
+  [
+   281,
+   541,
+   451,
+   575,
+   "UMlON BANK",
+   0.47
+  ],
+  [
+   600,
+   411,
+   1208,
+   591,
+   "聯邦銀行",
+   1.0
+  ],
+  [
+   540,
+   688,
+   953,
+   748,
+   "台北分行在此為您服務",
+   0.97
+  ],
+  [
+   536,
+   741,
+   718,
+   801,
+   "營業項目",
+   1.0
+  ],
+  [
+   533,
+   833,
+   951,
+   896,
+   "財富管理及保管箱出租",
+   1.0
+  ],
+  [
+   0,
+   1081,
+   105,
+   1148,
+   "P",
+   0.62
+  ],
+  [
+   51,
+   1175,
+   95,
+   1198,
+   "3",
+   0.75
+  ]
+ ],
+ "src": "commons"
+}

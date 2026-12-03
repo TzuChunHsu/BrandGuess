@@ -1,0 +1,54 @@
+{
+ "key": "hsbc-p3",
+ "id": "hsbc",
+ "rg": "tw",
+ "title": "File:HSBC Guangfu Branch 20120129.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HSBC_Guangfu_Branch_20120129.jpg",
+ "boxes": [
+  [
+   1160,
+   416,
+   1220,
+   430,
+   "1",
+   0.32
+  ],
+  [
+   586,
+   556,
+   706,
+   603,
+   "HSBC",
+   1.0
+  ],
+  [
+   763,
+   553,
+   886,
+   603,
+   "涯 豐",
+   0.33
+  ],
+  [
+   1065,
+   558,
+   1186,
+   613,
+   "HSBC",
+   1.0
+  ],
+  [
+   1233,
+   570,
+   1346,
+   620,
+   "涯豐",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

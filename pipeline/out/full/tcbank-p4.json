@@ -1,0 +1,38 @@
+{
+ "key": "tcbank-p4",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:20250409 163844 Taichung Bank Wuri branch.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Saimmx",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:20250409_163844_Taichung_Bank_Wuri_branch.jpg",
+ "boxes": [
+  [
+   1216,
+   333,
+   1266,
+   413,
+   "$",
+   0.26
+  ],
+  [
+   753,
+   716,
+   1145,
+   838,
+   "台中銀行",
+   0.26
+  ],
+  [
+   1136,
+   780,
+   1240,
+   820,
+   "鳥日分行",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

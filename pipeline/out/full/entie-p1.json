@@ -1,0 +1,38 @@
+{
+ "key": "entie-p1",
+ "id": "entie",
+ "rg": "tw",
+ "title": "File:Song Shan Branch, EnTie Commercial Bank and Kymco Grand King 20120714.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Song_Shan_Branch,_EnTie_Commercial_Bank_and_Kymco_Grand_King_20120714.jpg",
+ "boxes": [
+  [
+   415,
+   408,
+   1091,
+   490,
+   "EnTie Commercial Bank",
+   0.98
+  ],
+  [
+   423,
+   540,
+   543,
+   593,
+   "0:3%",
+   0.74
+  ],
+  [
+   421,
+   591,
+   518,
+   618,
+   "HOHET",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "mzc-p1",
+ "id": "mzc",
+ "rg": "tw",
+ "title": "File:早安美芝城 南門店.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Macc2635678",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E5%AE%89%E7%BE%8E%E8%8A%9D%E5%9F%8E_%E5%8D%97%E9%96%80%E5%BA%97.jpg",
+ "boxes": [
+  [
+   483,
+   63,
+   980,
+   203,
+   "早安美芝城.",
+   0.98
+  ],
+  [
+   1010,
+   85,
+   1598,
+   188,
+   "Good Morning",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

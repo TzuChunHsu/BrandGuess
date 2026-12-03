@@ -1,0 +1,78 @@
+{
+ "key": "imei-p7",
+ "id": "imei",
+ "rg": "tw",
+ "title": "File:I-Mei Foods Jinshan South Store 20131003.jpg",
+ "w": 900,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:I-Mei_Foods_Jinshan_South_Store_20131003.jpg",
+ "boxes": [
+  [
+   155,
+   10,
+   304,
+   42,
+   "SHABU-SHABU",
+   1.0
+  ],
+  [
+   191,
+   317,
+   241,
+   337,
+   "1MEl",
+   0.22
+  ],
+  [
+   268,
+   268,
+   555,
+   352,
+   "義美食品",
+   0.99
+  ],
+  [
+   735,
+   315,
+   777,
+   329,
+   "Cul5li1",
+   0.18
+  ],
+  [
+   290,
+   341,
+   527,
+   382,
+   "I Mci Foods",
+   0.55
+  ],
+  [
+   647,
+   367,
+   677,
+   381,
+   "Cil",
+   0.4
+  ],
+  [
+   705,
+   367,
+   741,
+   381,
+   "日READ",
+   0.73
+  ],
+  [
+   333,
+   463,
+   375,
+   483,
+   "樣的",
+   0.84
+  ]
+ ],
+ "src": "commons"
+}

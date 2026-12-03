@@ -1,0 +1,46 @@
+{
+ "key": "tcbank-p6",
+ "id": "tcbank",
+ "rg": "tw",
+ "title": "File:Neili Branch, Taichung Bank 20211114.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Neili_Branch,_Taichung_Bank_20211114.jpg",
+ "boxes": [
+  [
+   908,
+   198,
+   945,
+   221,
+   "五大",
+   0.28
+  ],
+  [
+   696,
+   290,
+   740,
+   416,
+   "台",
+   0.24
+  ],
+  [
+   700,
+   430,
+   740,
+   483,
+   "策",
+   0.27
+  ],
+  [
+   698,
+   585,
+   741,
+   611,
+   "出`",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

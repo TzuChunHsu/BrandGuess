@@ -1,0 +1,30 @@
+{
+ "key": "entie-p3",
+ "id": "entie",
+ "rg": "tw",
+ "title": "File:Lu Chou Branch, EnTie Commercial Bank 20191124a.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lu_Chou_Branch,_EnTie_Commercial_Bank_20191124a.jpg",
+ "boxes": [
+  [
+   566,
+   233,
+   1096,
+   286,
+   "EnTie Commercial Bank",
+   0.81
+  ],
+  [
+   691,
+   408,
+   748,
+   438,
+   "ati",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

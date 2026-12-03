@@ -1,0 +1,30 @@
+{
+ "key": "jiguang-p6",
+ "id": "jiguang",
+ "rg": "tw",
+ "title": "File:Taipei Ximen Store, J&G Fried Chicken 20210206.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Ximen_Store,_J%26G_Fried_Chicken_20210206.jpg",
+ "boxes": [
+  [
+   335,
+   240,
+   665,
+   303,
+   "U&C FRIED CHICKEN",
+   0.55
+  ],
+  [
+   508,
+   505,
+   756,
+   590,
+   "開運半半",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}
