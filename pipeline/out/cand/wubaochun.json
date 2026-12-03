@@ -33,20 +33,6 @@
   "i": 0
  },
  {
-  "title": "File:Entrance view of Wupaochun Bakery Taichung, as taken on 29 January 2021.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Entrance_view_of_Wupaochun_Bakery_Taichung%2C_as_taken_on_29_January_2021.jpg/960px-Entrance_view_of_Wupaochun_Bakery_Taichung%2C_as_taken_on_29_January_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "Kai3952",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_view_of_Wupaochun_Bakery_Taichung,_as_taken_on_29_January_2021.jpg",
-  "pre": 4,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 4,
-  "i": 1
- },
- {
   "title": "File:Wupaochun Bakery Taichung entrance, as taken on 29 January 2021.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Wupaochun_Bakery_Taichung_entrance%2C_as_taken_on_29_January_2021.jpg/960px-Wupaochun_Bakery_Taichung_entrance%2C_as_taken_on_29_January_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4000,
@@ -58,21 +44,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 2
- },
- {
-  "title": "File:Wu Pao Chun Bakery in Kaohsiung 20161201.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Wu_Pao_Chun_Bakery_in_Kaohsiung_20161201.jpg/960px-Wu_Pao_Chun_Bakery_in_Kaohsiung_20161201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4000,
-  "h": 3000,
-  "artist": "姜明雄",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wu_Pao_Chun_Bakery_in_Kaohsiung_20161201.jpg",
-  "pre": 3,
-  "ocr": [],
-  "mh": 0.0,
-  "score": 3,
-  "i": 3
+  "i": 1
  },
  {
   "title": "File:Wu Pao Chun Bakery.JPG",
@@ -86,7 +58,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 4
+  "i": 2
  },
  {
   "title": "File:吳寶春Pháng店 - panoramio.jpg",
@@ -100,7 +72,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 5
+  "i": 3
  },
  {
   "title": "File:Wupaochun Bakery Taichung, as taken on 29 January 2021.jpg",
@@ -124,7 +96,7 @@
   ],
   "mh": 0.0,
   "score": 2,
-  "i": 6
+  "i": 4
  },
  {
   "title": "File:Wu Pao Chun Bakery in Singapore 20230331.jpg",
@@ -138,7 +110,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 2,
-  "i": 7
+  "i": 5
  },
  {
   "title": "File:Taiwan Litchi Rose Champion Bread 20130629.jpg",
@@ -180,7 +152,7 @@
   ],
   "mh": 0.0,
   "score": 1,
-  "i": 8
+  "i": 6
  },
  {
   "title": "File:12.02 總統接見2016UIBC組織世界麵包年度最佳烘焙師吳寶春.png",
@@ -193,53 +165,153 @@
   "pre": 1,
   "ocr": [
    [
-    0.711,
-    0.0,
-    0.911,
-    0.096,
-    "(5+",
-    0.46,
+    0.462,
+    0.023,
+    0.542,
+    0.235,
+    "_",
+    0.66,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 1,
+  "i": 7
+ },
+ {
+  "title": "File:12.02 2016UIBC組織世界麵包年度最佳烘焙師吳寶春來府.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/12.02_2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E4%BE%86%E5%BA%9C.png/960px-12.02_2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E4%BE%86%E5%BA%9C.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E4%BE%86%E5%BA%9C.png",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 8
+ },
+ {
+  "title": "File:12.02 總統接受2016UIBC組織世界麵包年度最佳烘焙師吳寶春的贈禮.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E5%8F%972016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E7%9A%84%E8%B4%88%E7%A6%AE.png/960px-12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E5%8F%972016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E7%9A%84%E8%B4%88%E7%A6%AE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E5%8F%972016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E7%9A%84%E8%B4%88%E7%A6%AE.png",
+  "pre": 1,
+  "ocr": [
+   [
+    0.315,
+    0.077,
+    0.376,
+    0.16,
+    "1",
+    0.98,
     0
    ],
    [
-    0.875,
-    0.058,
-    0.914,
-    0.15,
-    "`",
-    0.22,
-    0
-   ],
-   [
-    0.883,
-    0.221,
-    0.95,
-    0.325,
-    "`",
-    0.93,
-    0
-   ],
-   [
-    0.655,
-    0.078,
-    0.793,
-    0.177,
-    "12#",
-    0.25,
-    0
-   ],
-   [
-    0.424,
-    0.115,
-    0.48,
-    0.275,
-    "@",
-    0.34,
+    0.49,
+    0.585,
+    0.59,
+    0.615,
+    "11",
+    0.28,
     0
    ]
   ],
   "mh": 0.0,
   "score": 1,
   "i": 9
+ },
+ {
+  "title": "File:12.02 總統接見「2016UIBC組織世界麵包年度最佳烘焙師吳寶春及台北市糕餅商業同業公會幹部」.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D.png/960px-12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D.png",
+  "pre": 1,
+  "ocr": [
+   [
+    0.646,
+    0.306,
+    0.676,
+    0.348,
+    "1",
+    0.49,
+    0
+   ],
+   [
+    0.685,
+    0.344,
+    0.715,
+    0.377,
+    "心`",
+    0.54,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 1,
+  "i": 10
+ },
+ {
+  "title": "File:12.02 總統贈禮給2016UIBC組織世界麵包年度最佳烘焙師吳寶春 (31330454146).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/12.02_%E7%B8%BD%E7%B5%B1%E8%B4%88%E7%A6%AE%E7%B5%A62016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5_%2831330454146%29.jpg/960px-12.02_%E7%B8%BD%E7%B5%B1%E8%B4%88%E7%A6%AE%E7%B5%A62016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5_%2831330454146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_%E7%B8%BD%E7%B5%B1%E8%B4%88%E7%A6%AE%E7%B5%A62016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5_(31330454146).jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 11
+ },
+ {
+  "title": "File:12.02 總統接見「2016UIBC組織世界麵包年度最佳烘焙師吳寶春及台北市糕餅商業同業公會幹部」時,聽取建言 (30559079903).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D%E6%99%82%2C%E8%81%BD%E5%8F%96%E5%BB%BA%E8%A8%80_%2830559079903%29.jpg/960px-12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D%E6%99%82%2C%E8%81%BD%E5%8F%96%E5%BB%BA%E8%A8%80_%2830559079903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D%E6%99%82,%E8%81%BD%E5%8F%96%E5%BB%BA%E8%A8%80_(30559079903).jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 12
+ },
+ {
+  "title": "File:12.02 總統接見「2016UIBC組織世界麵包年度最佳烘焙師吳寶春及台北市糕餅商業同業公會幹部」時,與來訪者相互交流 (31222758062).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D%E6%99%82%2C%E8%88%87%E4%BE%86%E8%A8%AA%E8%80%85%E7%9B%B8%E4%BA%92%E4%BA%A4%E6%B5%81_%2831222758062%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "artist": "總統府",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:12.02_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C2016UIBC%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E9%BA%B5%E5%8C%85%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E7%83%98%E7%84%99%E5%B8%AB%E5%90%B3%E5%AF%B6%E6%98%A5%E5%8F%8A%E5%8F%B0%E5%8C%97%E5%B8%82%E7%B3%95%E9%A4%85%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%83%E5%B9%B9%E9%83%A8%E3%80%8D%E6%99%82,%E8%88%87%E4%BE%86%E8%A8%AA%E8%80%85%E7%9B%B8%E4%BA%92%E4%BA%A4%E6%B5%81_(31222758062).jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 13
+ },
+ {
+  "title": "File:Yang Chiu-hsing, Wu Pao-chun, etc.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Yang_Chiu-hsing%2C_Wu_Pao-chun%2C_etc.jpg/960px-Yang_Chiu-hsing%2C_Wu_Pao-chun%2C_etc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 684,
+  "artist": "小興 蠟筆",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Yang_Chiu-hsing,_Wu_Pao-chun,_etc.jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 14
  }
 ]
