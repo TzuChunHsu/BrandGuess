@@ -1,74 +1,386 @@
 [
  {
   "title": "File:Dollar general store union Grove wi.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dollar_general_store_union_Grove_wi.jpg/330px-Dollar_general_store_union_Grove_wi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dollar_general_store_union_Grove_wi.jpg/960px-Dollar_general_store_union_Grove_wi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1713,
   "h": 1074,
-  "mime": "image/jpeg",
   "artist": "Ceeren",
   "license": "CC0",
   "desc": "https://commons.wikimedia.org/wiki/File:Dollar_general_store_union_Grove_wi.jpg",
-  "date": "28 January 2026 (acc",
+  "pre": 4,
+  "ocr": [
+   [
+    0.746,
+    0.319,
+    0.919,
+    0.412,
+    "DOLLAR",
+    0.95,
+    1.0
+   ],
+   [
+    0.738,
+    0.372,
+    0.933,
+    0.467,
+    "GENERAL",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.095,
+  "score": 23.500000000000004,
   "i": 0
  },
  {
-  "title": "File:Dollar General, Barstow.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Dollar_General%2C_Barstow.jpg/330px-Dollar_General%2C_Barstow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "YosemiteYamper",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Barstow.jpg",
-  "date": "2023-09-27 12:37:07",
+  "title": "File:Dollar General Market Clarksville, TN (7259537954).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dollar_General_Market_Clarksville%2C_TN_%287259537954%29.jpg/960px-Dollar_General_Market_Clarksville%2C_TN_%287259537954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3060,
+  "h": 2144,
+  "artist": "Mike Kalasnik from Fort Mill, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Market_Clarksville,_TN_(7259537954).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.293,
+    0.109,
+    0.439,
+    0.184,
+    "DOLLAR",
+    0.71,
+    1.0
+   ],
+   [
+    0.253,
+    0.091,
+    0.831,
+    0.418,
+    "arket",
+    0.94,
+    0
+   ],
+   [
+    0.379,
+    0.525,
+    0.438,
+    0.549,
+    "Coupom",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.5,
   "i": 1
  },
  {
-  "title": "File:Dollar General Sapulpa OIK 2026-09-15 09-51-53.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg/330px-Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5208,
-  "h": 2930,
-  "mime": "image/jpeg",
-  "artist": "G. Edward Johnson",
+  "title": "File:DG Market + pOpshelf, Lakeland, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/DG_Market_%2B_pOpshelf%2C_Lakeland%2C_Florida.jpg/960px-DG_Market_%2B_pOpshelf%2C_Lakeland%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Pokemonprime",
   "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Sapulpa_OIK_2026-09-15_09-51-53.jpg",
-  "date": "Taken on 15 Septembe",
+  "desc": "https://commons.wikimedia.org/wiki/File:DG_Market_%2B_pOpshelf,_Lakeland,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.339,
+    0.411,
+    0.4,
+    0.47,
+    "DG",
+    0.67,
+    1.0
+   ],
+   [
+    0.4,
+    0.385,
+    0.594,
+    0.485,
+    "market-",
+    0.44,
+    0
+   ],
+   [
+    0.35,
+    0.474,
+    0.504,
+    0.544,
+    "popshelf",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.9,
   "i": 2
  },
  {
-  "title": "File:Dollar General in St Augustine, FL.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dollar_General_in_St_Augustine%2C_FL.jpg/330px-Dollar_General_in_St_Augustine%2C_FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Computermusic1999 (Nicholas Osorio)",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_in_St_Augustine,_FL.jpg",
-  "date": "2020-10-11",
+  "title": "File:Dollar General Market, Bronson.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dollar_General_Market%2C_Bronson.jpg/960px-Dollar_General_Market%2C_Bronson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Market,_Bronson.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.262,
+    0.335,
+    0.293,
+    0.377,
+    "DG",
+    0.65,
+    1.0
+   ],
+   [
+    0.282,
+    0.308,
+    0.364,
+    0.383,
+    "imarket |",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.042,
+  "score": 18.2,
   "i": 3
  },
  {
-  "title": "File:Dollar General, Hartford, New York.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dollar_General%2C_Hartford%2C_New_York.jpg/330px-Dollar_General%2C_Hartford%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5184,
-  "h": 3456,
-  "mime": "image/jpeg",
-  "artist": "Tyler A. McNeil",
+  "title": "File:Dollar General Market Ripon, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dollar_General_Market_Ripon%2C_California.jpg/960px-Dollar_General_Market_Ripon%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3226,
+  "h": 1974,
+  "artist": "TaurusEmerald",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Hartford,_New_York.jpg",
-  "date": "2022-05-03 16:47:29",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Market_Ripon,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.374,
+    0.143,
+    0.526,
+    0.18,
+    "DOLLAR GENERAL",
+    1.0,
+    1.0
+   ],
+   [
+    0.349,
+    0.127,
+    0.681,
+    0.332,
+    "market",
+    0.76,
+    0
+   ],
+   [
+    0.119,
+    0.452,
+    0.326,
+    0.548,
+    "Grocery",
+    1.0,
+    0
+   ],
+   [
+    0.369,
+    0.464,
+    0.406,
+    0.523,
+    "D",
+    0.53,
+    0
+   ],
+   [
+    0.443,
+    0.448,
+    0.593,
+    0.534,
+    "Home",
+    1.0,
+    0
+   ],
+   [
+    0.708,
+    0.45,
+    0.904,
+    0.55,
+    "Apparel",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.700000000000003,
   "i": 4
  },
  {
-  "title": "File:Dollar General Store in Minersville, PA.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Dollar_General_Store_in_Minersville%2C_PA.JPG/330px-Dollar_General_Store_in_Minersville%2C_PA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 3456,
-  "mime": "image/jpeg",
-  "artist": "Shuvaev",
+  "title": "File:DG Market, Bristol, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/DG_Market%2C_Bristol%2C_Florida.jpg/960px-DG_Market%2C_Bristol%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2636,
+  "h": 1548,
+  "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Store_in_Minersville,_PA.JPG",
-  "date": "2015-08-22",
+  "desc": "https://commons.wikimedia.org/wiki/File:DG_Market,_Bristol,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.457,
+    0.461,
+    0.488,
+    0.494,
+    "DG",
+    0.93,
+    1.0
+   ],
+   [
+    0.489,
+    0.44,
+    0.594,
+    0.506,
+    "market",
+    0.74,
+    0
+   ],
+   [
+    0.739,
+    0.574,
+    0.815,
+    0.617,
+    "Now OPEN:",
+    0.39,
+    0
+   ]
+  ],
+  "mh": 0.033,
+  "score": 17.299999999999997,
   "i": 5
+ },
+ {
+  "title": "File:Dollar General Market, Harvey Vickers Road, Coffee County.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Dollar_General_Market%2C_Harvey_Vickers_Road%2C_Coffee_County.jpg/960px-Dollar_General_Market%2C_Harvey_Vickers_Road%2C_Coffee_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dollar_General_Market,_Harvey_Vickers_Road,_Coffee_County.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.474,
+    0.374,
+    0.512,
+    0.395,
+    "DG",
+    0.97,
+    1.0
+   ],
+   [
+    0.506,
+    0.342,
+    0.658,
+    0.403,
+    "Imarket",
+    0.74,
+    0
+   ]
+  ],
+  "mh": 0.021,
+  "score": 16.1,
+  "i": 6
+ },
+ {
+  "title": "File:DG Market on Fred George Road, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/DG_Market_on_Fred_George_Road%2C_Tallahassee%2C_Florida.jpg/960px-DG_Market_on_Fred_George_Road%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DG_Market_on_Fred_George_Road,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.662,
+    0.657,
+    0.743,
+    0.687,
+    "Mow HrInc",
+    0.21,
+    0
+   ],
+   [
+    0.348,
+    0.447,
+    0.462,
+    0.544,
+    "Jmarket",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:DG Market, Bartow GA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/DG_Market%2C_Bartow_GA.jpg/960px-DG_Market%2C_Bartow_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "John Phelan",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DG_Market,_Bartow_GA.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.462,
+    0.322,
+    0.62,
+    0.445,
+    "Jmarket",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:DG Market, Blountstown, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/DG_Market%2C_Blountstown%2C_Florida.jpg/960px-DG_Market%2C_Blountstown%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2925,
+  "h": 2005,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DG_Market,_Blountstown,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.225,
+    0.425,
+    0.292,
+    0.522,
+    "IpG",
+    0.26,
+    0
+   ],
+   [
+    0.274,
+    0.358,
+    0.51,
+    0.54,
+    "Jmarket",
+    0.86,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

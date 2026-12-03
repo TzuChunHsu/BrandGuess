@@ -1,74 +1,365 @@
 [
  {
-  "title": "File:Donki Kyobashi Osaka.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Donki_Kyobashi_Osaka.jpg/330px-Donki_Kyobashi_Osaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3840,
-  "h": 2160,
-  "mime": "image/jpeg",
-  "artist": "Mr.ちゅらさん",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Donki_Kyobashi_Osaka.jpg",
-  "date": "Taken on 17 February",
+  "title": "File:TransGlobe Taipei Hope Square main entrance at night 20230402.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/TransGlobe_Taipei_Hope_Square_main_entrance_at_night_20230402.jpg/960px-TransGlobe_Taipei_Hope_Square_main_entrance_at_night_20230402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4928,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TransGlobe_Taipei_Hope_Square_main_entrance_at_night_20230402.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.81,
+    0.396,
+    0.96,
+    0.488,
+    "DOMK",
+    0.29,
+    0.67
+   ],
+   [
+    0.729,
+    0.514,
+    0.949,
+    0.597,
+    "61希望園地下-階",
+    0.52,
+    0
+   ]
+  ],
+  "mh": 0.092,
+  "score": 22.199999999999996,
   "i": 0
  },
  {
-  "title": "File:Don Don Donki Nangang.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Don_Don_Donki_Nangang.jpg/330px-Don_Don_Donki_Nangang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "mime": "image/jpeg",
-  "artist": "JonnyGURU",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Don_Don_Donki_Nangang.jpg",
-  "date": "2024-02-24",
+  "title": "File:Niku no Mansei, Ushi no Eki shop at Don Quijote Akihabara (肉の万世 牛の駅 本店直売所, ドン・キホーテ 秋葉原) (2009-08-07 17.27.15 by Ryo FUKAsawa).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Niku_no_Mansei%2C_Ushi_no_Eki_shop_at_Don_Quijote_Akihabara_%28%E8%82%89%E3%81%AE%E4%B8%87%E4%B8%96_%E7%89%9B%E3%81%AE%E9%A7%85_%E6%9C%AC%E5%BA%97%E7%9B%B4%E5%A3%B2%E6%89%80%2C_%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86_%E7%A7%8B%E8%91%89%E5%8E%9F%29_%282009-08-07_17.27.15_by_Ryo_FUKAsawa%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1728,
+  "h": 1152,
+  "artist": "Ryo FUKAsawa from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Niku_no_Mansei,_Ushi_no_Eki_shop_at_Don_Quijote_Akihabara_(%E8%82%89%E3%81%AE%E4%B8%87%E4%B8%96_%E7%89%9B%E3%81%AE%E9%A7%85_%E6%9C%AC%E5%BA%97%E7%9B%B4%E5%A3%B2%E6%89%80,_%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86_%E7%A7%8B%E8%91%89%E5%8E%9F)_(2009-08-07_17.27.15_by_Ryo_FUKAsawa).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.531,
+    0.121,
+    0.626,
+    0.183,
+    "激安0殿堂",
+    0.9,
+    0.75
+   ],
+   [
+    0.751,
+    0.219,
+    0.862,
+    0.262,
+    "Miku no mansei",
+    0.82,
+    0
+   ],
+   [
+    0.79,
+    0.427,
+    0.835,
+    0.456,
+    "FLD0",
+    0.51,
+    0
+   ],
+   [
+    0.754,
+    0.448,
+    0.896,
+    0.49,
+    "FLQOR GuIDE",
+    0.24,
+    0
+   ],
+   [
+    0.714,
+    0.475,
+    0.897,
+    0.525,
+    "FLoOR GUIDE",
+    0.47,
+    0
+   ],
+   [
+    0.665,
+    0.506,
+    0.907,
+    0.59,
+    "FLOOR GUIDE",
+    0.61,
+    0
+   ],
+   [
+    0.675,
+    0.604,
+    0.714,
+    0.654,
+    "8F",
+    0.99,
+    0
+   ],
+   [
+    0.542,
+    0.775,
+    0.653,
+    0.838,
+    "590.590",
+    0.54,
+    0
+   ],
+   [
+    0.856,
+    0.084,
+    0.99,
+    0.175,
+    "本店直芫所",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.062,
+  "score": 20.2,
   "i": 1
  },
  {
-  "title": "File:Maruhan&Donki Shinsekai.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maruhan%26Donki_Shinsekai.jpg/330px-Maruhan%26Donki_Shinsekai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2472,
-  "h": 1678,
-  "mime": "image/jpeg",
-  "artist": "Mr.ちゅらさん",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Maruhan%26Donki_Shinsekai.jpg",
-  "date": "Taken on 11 May 2023",
+  "title": "File:ドン・キホーテ 町田駅前店 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86_%E7%94%BA%E7%94%B0%E9%A7%85%E5%89%8D%E5%BA%97_-_panoramio.jpg/960px-%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86_%E7%94%BA%E7%94%B0%E9%A7%85%E5%89%8D%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 3448,
+  "artist": "運転太郎",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86_%E7%94%BA%E7%94%B0%E9%A7%85%E5%89%8D%E5%BA%97_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.099,
+    0.482,
+    0.135,
+    0.516,
+    "lo;",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 2
  },
  {
-  "title": "File:Don Quijote Shinjuku.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Don_Quijote_Shinjuku.JPG/330px-Don_Quijote_Shinjuku.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2259,
-  "h": 3438,
-  "mime": "image/jpeg",
-  "artist": "Kakidai",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Shinjuku.JPG",
-  "date": "2012-06-08",
+  "title": "File:ドン・キホーテ環七方南町店（杉並区）.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%92%B0%E4%B8%83%E6%96%B9%E5%8D%97%E7%94%BA%E5%BA%97%EF%BC%88%E6%9D%89%E4%B8%A6%E5%8C%BA%EF%BC%89.JPG/960px-%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%92%B0%E4%B8%83%E6%96%B9%E5%8D%97%E7%94%BA%E5%BA%97%EF%BC%88%E6%9D%89%E4%B8%A6%E5%8C%BA%EF%BC%89.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Suginami",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%92%B0%E4%B8%83%E6%96%B9%E5%8D%97%E7%94%BA%E5%BA%97%EF%BC%88%E6%9D%89%E4%B8%A6%E5%8C%BA%EF%BC%89.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:Don Quichote Roppongi.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Don_Quichote_Roppongi.jpg/330px-Don_Quichote_Roppongi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3456,
-  "h": 4608,
-  "mime": "image/jpeg",
-  "artist": "Syced",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Don_Quichote_Roppongi.jpg",
-  "date": "Taken on 22 March 20",
+  "title": "File:Don Quijote Gifu Yanagase branch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Don_Quijote_Gifu_Yanagase_branch.jpg/960px-Don_Quijote_Gifu_Yanagase_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5763,
+  "h": 3832,
+  "artist": "Narutanu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Gifu_Yanagase_branch.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.592,
+    0.084,
+    0.633,
+    0.138,
+    "3",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:Mega donki (52931578848).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Mega_donki_%2852931578848%29.jpg/330px-Mega_donki_%2852931578848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "lazy fri13th",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Mega_donki_(52931578848).jpg",
-  "date": "2023-05-22 15:44",
+  "title": "File:Don Quijote Hikone Store 20240119.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Don_Quijote_Hikone_Store_20240119.jpg/960px-Don_Quijote_Hikone_Store_20240119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3636,
+  "h": 2424,
+  "artist": "先従隗始",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Hikone_Store_20240119.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:HK KCD 紅磡 Hung Hom 黃埔花園 Whampoa Garden shop Don Don Donki Store May 2026 R12S 05.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/HK_KCD_%E7%B4%85%E7%A3%A1_Hung_Hom_%E9%BB%83%E5%9F%94%E8%8A%B1%E5%9C%92_Whampoa_Garden_shop_Don_Don_Donki_Store_May_2026_R12S_05.jpg/960px-HK_KCD_%E7%B4%85%E7%A3%A1_Hung_Hom_%E9%BB%83%E5%9F%94%E8%8A%B1%E5%9C%92_Whampoa_Garden_shop_Don_Don_Donki_Store_May_2026_R12S_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "WMboeOO PPYEE",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_KCD_%E7%B4%85%E7%A3%A1_Hung_Hom_%E9%BB%83%E5%9F%94%E8%8A%B1%E5%9C%92_Whampoa_Garden_shop_Don_Don_Donki_Store_May_2026_R12S_05.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.779,
+    0.935,
+    0.901,
+    0.965,
+    "2026,05.06",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:2021-01-23 DON DON DONKI Ximen Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2021-01-23_DON_DON_DONKI_Ximen_Store.jpg/960px-2021-01-23_DON_DON_DONKI_Ximen_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4908,
+  "h": 3251,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2021-01-23_DON_DON_DONKI_Ximen_Store.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Opening DON DON DONKI Kaohsiung Talee Store 2023-12-07.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Opening_DON_DON_DONKI_Kaohsiung_Talee_Store_2023-12-07.jpg/960px-Opening_DON_DON_DONKI_Kaohsiung_Talee_Store_2023-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Tze Chiang Hao",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Opening_DON_DON_DONKI_Kaohsiung_Talee_Store_2023-12-07.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.099,
+    0.507,
+    0.135,
+    0.526,
+    "$",
+    0.88,
+    0
+   ],
+   [
+    0.101,
+    0.524,
+    0.121,
+    0.547,
+    "艾",
+    0.94,
+    0
+   ],
+   [
+    0.093,
+    0.566,
+    0.112,
+    0.589,
+    "三",
+    1.0,
+    0
+   ],
+   [
+    0.003,
+    0.617,
+    0.044,
+    0.648,
+    "和:",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Omusu-bito Akihabara shop, Don Quijote Akihabara Store (おむす人 秋葉原店, ドン・キホーテ秋葉原1F) (2010-07-30 21.01.15 by Graham Stanley).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Omusu-bito_Akihabara_shop%2C_Don_Quijote_Akihabara_Store_%28%E3%81%8A%E3%82%80%E3%81%99%E4%BA%BA_%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%2C_%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%A7%8B%E8%91%89%E5%8E%9F1F%29_%282010-07-30_21.01.15_by_Graham_Stanley%29.jpg/960px-Omusu-bito_Akihabara_shop%2C_Don_Quijote_Akihabara_Store_%28%E3%81%8A%E3%82%80%E3%81%99%E4%BA%BA_%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%2C_%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%A7%8B%E8%91%89%E5%8E%9F1F%29_%282010-07-30_21.01.15_by_Graham_Stanley%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2176,
+  "artist": "Graham Stanley from Barcelona, Spain",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Omusu-bito_Akihabara_shop,_Don_Quijote_Akihabara_Store_(%E3%81%8A%E3%82%80%E3%81%99%E4%BA%BA_%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97,_%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%E7%A7%8B%E8%91%89%E5%8E%9F1F)_(2010-07-30_21.01.15_by_Graham_Stanley).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.899,
+    0.348,
+    0.954,
+    0.377,
+    "1#280",
+    0.82,
+    0
+   ],
+   [
+    0.229,
+    0.41,
+    0.29,
+    0.452,
+    "280#",
+    0.36,
+    0
+   ],
+   [
+    0.907,
+    0.444,
+    0.946,
+    0.477,
+    "10;",
+    0.38,
+    0
+   ],
+   [
+    0.524,
+    0.652,
+    0.543,
+    0.706,
+    "鬯",
+    0.59,
+    0
+   ],
+   [
+    0.644,
+    0.8,
+    0.692,
+    0.85,
+    "doo",
+    0.74,
+    0
+   ],
+   [
+    0.472,
+    0.823,
+    0.543,
+    0.877,
+    "1#280",
+    0.83,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

@@ -1,74 +1,374 @@
 [
  {
-  "title": "File:MC HotDog with Adidas microphone 20120504.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/MC_HotDog_with_Adidas_microphone_20120504.jpg/330px-MC_HotDog_with_Adidas_microphone_20120504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1000,
-  "h": 1500,
-  "mime": "image/jpeg",
-  "artist": "邱鈺鋒",
+  "title": "File:HK 鑽石山 Diamond Hill 荷里活廣場 Plaza Hollywood 商場 mall shop Adidas clothing December 2020 SS2 14.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/HK_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BB%A3%E5%A0%B4_Plaza_Hollywood_%E5%95%86%E5%A0%B4_mall_shop_Adidas_clothing_December_2020_SS2_14.jpg/960px-HK_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BB%A3%E5%A0%B4_Plaza_Hollywood_%E5%95%86%E5%A0%B4_mall_shop_Adidas_clothing_December_2020_SS2_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 3096,
+  "artist": "Domust Jellifrea",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:MC_HotDog_with_Adidas_microphone_20120504.jpg",
-  "date": "2012-05-04 14:51:37",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BB%A3%E5%A0%B4_Plaza_Hollywood_%E5%95%86%E5%A0%B4_mall_shop_Adidas_clothing_December_2020_SS2_14.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.475,
+    0.15,
+    0.793,
+    0.33,
+    "ddidos",
+    0.59,
+    0.67
+   ],
+   [
+    0.864,
+    0.557,
+    0.976,
+    0.646,
+    "SALE",
+    0.99,
+    0
+   ],
+   [
+    0.085,
+    0.669,
+    0.107,
+    0.713,
+    "三",
+    0.38,
+    0
+   ]
+  ],
+  "mh": 0.18,
+  "score": 32.0,
   "i": 0
  },
  {
-  "title": "File:Herzogenaurach adidas 2.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Herzogenaurach_adidas_2.JPG/330px-Herzogenaurach_adidas_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Hkrishna608",
+  "title": "File:HK TW 荃灣 Tsuen Wan 圓敦圍 Yuen Tun Circuit 荃灣廣場 Tsuen Wan Plaza mall shop clothing October 2021 SS2 38.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_38.jpg/960px-HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 3096,
+  "artist": "Haauwgaou Mauwoo 19perh",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Herzogenaurach_adidas_2.JPG",
-  "date": "2015-06-06 15:33:02",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_38.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.124,
+    0.069,
+    0.247,
+    0.157,
+    "Adidas",
+    0.63,
+    1.0
+   ],
+   [
+    0.117,
+    0.121,
+    0.218,
+    0.192,
+    "新張誌慶",
+    0.33,
+    0
+   ],
+   [
+    0.206,
+    0.145,
+    0.293,
+    0.211,
+    "生意與隆",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.088,
+  "score": 21.799999999999997,
   "i": 1
  },
  {
-  "title": "File:Herzogenaurach adidas 3.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Herzogenaurach_adidas_3.JPG/330px-Herzogenaurach_adidas_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Hkrishna608",
+  "title": "File:HK TW 荃灣 Tsuen Wan 圓敦圍 Yuen Tun Circuit 荃灣廣場 Tsuen Wan Plaza mall shop clothing October 2021 SS2 39.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_39.jpg/960px-HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 3096,
+  "artist": "Haauwgaou Mauwoo 19perh",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Herzogenaurach_adidas_3.JPG",
-  "date": "2015-06-06 15:33:06",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E5%9C%93%E6%95%A6%E5%9C%8D_Yuen_Tun_Circuit_%E8%8D%83%E7%81%A3%E5%BB%A3%E5%A0%B4_Tsuen_Wan_Plaza_mall_shop_clothing_October_2021_SS2_39.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.632,
+    0.072,
+    0.729,
+    0.139,
+    "WanKee",
+    0.92,
+    0
+   ],
+   [
+    0.747,
+    0.215,
+    0.853,
+    0.27,
+    "Hong Kong",
+    0.89,
+    0
+   ],
+   [
+    0.96,
+    0.472,
+    1.0,
+    0.509,
+    "HOU",
+    0.23,
+    0
+   ],
+   [
+    0.717,
+    0.036,
+    0.81,
+    0.107,
+    "Group",
+    1.0,
+    0
+   ],
+   [
+    0.641,
+    0.112,
+    0.841,
+    0.231,
+    "Congratulation!",
+    1.0,
+    0
+   ],
+   [
+    0.694,
+    0.235,
+    0.757,
+    0.285,
+    "adidas",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 18.0,
   "i": 2
  },
  {
-  "title": "File:TW 台灣 Taiwan TPE 台北市 Taipei City 中正區 Zhongzheng District 中山北路 Zhongshan North Road 南京西路 Nanjing West Road morning August 2019 IX2 41.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/TW_%E5%8F%B0%E7%81%A3_Taiwan_TPE_%E5%8F%B0%E5%8C%97%E5%B8%82_Taipei_City_%E4%B8%AD%E6%AD%A3%E5%8D%80_Zhongzheng_District_%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF_Zhongshan_North_Road_%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF_Nanjing_West_Road_morning_August_2019_IX2_41.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2432,
-  "mime": "image/jpeg",
-  "artist": "Diamo Laung Bobpuao",
+  "title": "File:HK TW 荃灣 Tsuen Wan 荃華街 3 Tsuen Wah Street 悅來坊 Panda Hotel Place 商場 mall shop January 2022 Px3 006.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%8D%83%E8%8F%AF%E8%A1%97_3_Tsuen_Wah_Street_%E6%82%85%E4%BE%86%E5%9D%8A_Panda_Hotel_Place_%E5%95%86%E5%A0%B4_mall_shop_January_2022_Px3_006.jpg/960px-HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%8D%83%E8%8F%AF%E8%A1%97_3_Tsuen_Wah_Street_%E6%82%85%E4%BE%86%E5%9D%8A_Panda_Hotel_Place_%E5%95%86%E5%A0%B4_mall_shop_January_2022_Px3_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Blclkpfooda mbaop6",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_TPE_%E5%8F%B0%E5%8C%97%E5%B8%82_Taipei_City_%E4%B8%AD%E6%AD%A3%E5%8D%80_Zhongzheng_District_%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF_Zhongshan_North_Road_%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF_Nanjing_West_Road_morning_August_2019_IX2_41.jpg",
-  "date": "2019-08-14 09:43:10",
+  "desc": "https://commons.wikimedia.org/wiki/File:HK_TW_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%8D%83%E8%8F%AF%E8%A1%97_3_Tsuen_Wah_Street_%E6%82%85%E4%BE%86%E5%9D%8A_Panda_Hotel_Place_%E5%95%86%E5%A0%B4_mall_shop_January_2022_Px3_006.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.553,
+    0.545,
+    0.679,
+    0.655,
+    "new",
+    0.91,
+    0
+   ],
+   [
+    0.653,
+    0.546,
+    0.987,
+    0.73,
+    "balance",
+    0.72,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
   "i": 3
  },
  {
-  "title": "File:Herzogenaurach adidas.JPG",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Herzogenaurach_adidas.JPG/330px-Herzogenaurach_adidas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Hkrishna608",
+  "title": "File:SZ 深圳市 Shenzhen 福田區 Futian CoCo Park shopping mall April 2019 IX2 41.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_CoCo_Park_shopping_mall_April_2019_IX2_41.jpg/960px-SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_CoCo_Park_shopping_mall_April_2019_IX2_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Wongzhua Siamz",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Herzogenaurach_adidas.JPG",
-  "date": "2015-06-06 15:32:59",
+  "desc": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_CoCo_Park_shopping_mall_April_2019_IX2_41.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 4
  },
  {
-  "title": "File:Jeremy Lin Adidas.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jeremy_Lin_Adidas.jpg/330px-Jeremy_Lin_Adidas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4835,
-  "h": 3478,
-  "mime": "image/jpeg",
-  "artist": "Gene Wang",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Jeremy_Lin_Adidas.jpg",
-  "date": "2017-07-16 15:12:48",
+  "title": "File:天母西路街景 - panoramio - Tianmu peter (7).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%E5%A4%A9%E6%AF%8D%E8%A5%BF%E8%B7%AF%E8%A1%97%E6%99%AF_-_panoramio_-_Tianmu_peter_%287%29.jpg/960px-%E5%A4%A9%E6%AF%8D%E8%A5%BF%E8%B7%AF%E8%A1%97%E6%99%AF_-_panoramio_-_Tianmu_peter_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%AF%8D%E8%A5%BF%E8%B7%AF%E8%A1%97%E6%99%AF_-_panoramio_-_Tianmu_peter_(7).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 5
+ },
+ {
+  "title": "File:迎風河濱足球聯誼賽 (8) (8062942075).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E8%BF%8E%E9%A2%A8%E6%B2%B3%E6%BF%B1%E8%B6%B3%E7%90%83%E8%81%AF%E8%AA%BC%E8%B3%BD_%288%29_%288062942075%29.jpg/960px-%E8%BF%8E%E9%A2%A8%E6%B2%B3%E6%BF%B1%E8%B6%B3%E7%90%83%E8%81%AF%E8%AA%BC%E8%B3%BD_%288%29_%288062942075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3123,
+  "h": 1948,
+  "artist": "David Sun",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%8E%E9%A2%A8%E6%B2%B3%E6%BF%B1%E8%B6%B3%E7%90%83%E8%81%AF%E8%AA%BC%E8%B3%BD_(8)_(8062942075).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.01,
+    0.02,
+    0.149,
+    0.051,
+    "PHOTO BY David Sin",
+    0.37,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 6
+ },
+ {
+  "title": "File:TW 台灣 Taiwan TPE 台北市 Taipei City 中正區 Zhongzheng District 中山北路 Zhongshan North Road 南京西路 Nanjing West Road morning August 2019 IX2 41.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/TW_%E5%8F%B0%E7%81%A3_Taiwan_TPE_%E5%8F%B0%E5%8C%97%E5%B8%82_Taipei_City_%E4%B8%AD%E6%AD%A3%E5%8D%80_Zhongzheng_District_%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF_Zhongshan_North_Road_%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF_Nanjing_West_Road_morning_August_2019_IX2_41.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Diamo Laung Bobpuao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_TPE_%E5%8F%B0%E5%8C%97%E5%B8%82_Taipei_City_%E4%B8%AD%E6%AD%A3%E5%8D%80_Zhongzheng_District_%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF_Zhongshan_North_Road_%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF_Nanjing_West_Road_morning_August_2019_IX2_41.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 7
+ },
+ {
+  "title": "File:2023 Taipei Marathon Training Camp presented by Adidas.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2023_Taipei_Marathon_Training_Camp_presented_by_Adidas.jpeg/960px-2023_Taipei_Marathon_Training_Camp_presented_by_Adidas.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4224,
+  "h": 2376,
+  "artist": "SUNSmania41",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2023_Taipei_Marathon_Training_Camp_presented_by_Adidas.jpeg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.368,
+    0.21,
+    0.619,
+    0.291,
+    "臺北馬拉松 AR訓練營",
+    0.86,
+    0
+   ],
+   [
+    0.225,
+    0.558,
+    0.522,
+    0.921,
+    "4?",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 8
+ },
+ {
+  "title": "File:Cheng, Tzu-chien at Banqiao Stadium.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cheng%2C_Tzu-chien_at_Banqiao_Stadium.jpg/960px-Cheng%2C_Tzu-chien_at_Banqiao_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "SUNSmania41",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cheng,_Tzu-chien_at_Banqiao_Stadium.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.833,
+    0.227,
+    0.906,
+    0.252,
+    "NEW",
+    0.99,
+    0
+   ],
+   [
+    0.556,
+    0.238,
+    0.622,
+    0.262,
+    "NEW",
+    0.97,
+    0
+   ],
+   [
+    0.821,
+    0.244,
+    0.919,
+    0.273,
+    "TAIPEl",
+    0.7,
+    0
+   ],
+   [
+    0.54,
+    0.255,
+    0.633,
+    0.282,
+    "TAIPEl",
+    0.44,
+    0
+   ],
+   [
+    0.838,
+    0.268,
+    0.904,
+    0.289,
+    "NE叫",
+    0.3,
+    0
+   ],
+   [
+    0.556,
+    0.275,
+    0.619,
+    0.3,
+    "NEW",
+    0.97,
+    0
+   ],
+   [
+    0.536,
+    0.291,
+    0.64,
+    0.32,
+    "POWER",
+    0.96,
+    0
+   ],
+   [
+    0.817,
+    0.285,
+    0.925,
+    0.31,
+    "PoWER",
+    0.69,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 1,
+  "i": 9
  }
 ]
