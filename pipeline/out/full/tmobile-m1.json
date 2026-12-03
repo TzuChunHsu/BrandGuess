@@ -1,0 +1,46 @@
+{
+ "key": "tmobile-m1",
+ "id": "tmobile",
+ "rg": "us",
+ "title": "File:T-Mobile Shop Pleasanton, California.jpg",
+ "w": 1600,
+ "h": 2005,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:T-Mobile_Shop_Pleasanton,_California.jpg",
+ "boxes": [
+  [
+   408,
+   455,
+   1116,
+   623,
+   "F - Mobile\"",
+   0.66
+  ],
+  [
+   256,
+   1493,
+   323,
+   1540,
+   "EG",
+   0.32
+  ],
+  [
+   406,
+   1500,
+   480,
+   1550,
+   "BG",
+   0.17
+  ],
+  [
+   543,
+   1510,
+   616,
+   1553,
+   "5G1",
+   0.53
+  ]
+ ],
+ "src": "commons"
+}

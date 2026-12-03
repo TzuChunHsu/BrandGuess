@@ -1,0 +1,22 @@
+{
+ "key": "traderjoes-m1",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "File:Trader Joe's.JPG",
+ "w": 1600,
+ "h": 1017,
+ "artist": "Anthony92931",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s.JPG",
+ "boxes": [
+  [
+   268,
+   276,
+   1310,
+   436,
+   "TRADER J033",
+   0.22
+  ]
+ ],
+ "src": "commons"
+}

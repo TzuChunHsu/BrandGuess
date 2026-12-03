@@ -1,0 +1,30 @@
+{
+ "key": "mywoo-m1",
+ "id": "mywoo",
+ "rg": "tw",
+ "title": "File:我家牛排高雄中華店 20250310.jpg",
+ "w": 1187,
+ "h": 860,
+ "artist": "阿道",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%88%91%E5%AE%B6%E7%89%9B%E6%8E%92%E9%AB%98%E9%9B%84%E4%B8%AD%E8%8F%AF%E5%BA%97_20250310.jpg",
+ "boxes": [
+  [
+   393,
+   373,
+   843,
+   467,
+   "我 家 牛 排",
+   0.92
+  ],
+  [
+   891,
+   430,
+   1038,
+   463,
+   "1@!11:221-53",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

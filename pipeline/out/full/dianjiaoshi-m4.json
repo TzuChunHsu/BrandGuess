@@ -1,0 +1,38 @@
+{
+ "key": "dianjiaoshi-m4",
+ "id": "dianjiaoshi",
+ "rg": "tw",
+ "title": "File:桃園 墊腳石文具百貨廣場 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92_%E5%A2%8A%E8%85%B3%E7%9F%B3%E6%96%87%E5%85%B7%E7%99%BE%E8%B2%A8%E5%BB%A3%E5%A0%B4_-_panoramio.jpg",
+ "boxes": [
+  [
+   1100,
+   595,
+   1421,
+   701,
+   "手工藝DIY",
+   0.24
+  ],
+  [
+   1538,
+   581,
+   1600,
+   655,
+   "C",
+   0.97
+  ],
+  [
+   75,
+   718,
+   241,
+   778,
+   "2=#3(",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

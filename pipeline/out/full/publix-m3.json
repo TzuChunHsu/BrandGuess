@@ -1,0 +1,38 @@
+{
+ "key": "publix-m3",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:Publix MetroWest Village 9-25-2025.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Publix_MetroWest_Village_9-25-2025.jpg",
+ "boxes": [
+  [
+   621,
+   203,
+   1173,
+   371,
+   "Publix",
+   0.94
+  ],
+  [
+   645,
+   350,
+   1155,
+   416,
+   "Food & PHARMACY",
+   0.7
+  ],
+  [
+   750,
+   573,
+   1048,
+   676,
+   "WECO €",
+   0.26
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "speedway-m2",
+ "id": "speedway",
+ "rg": "us",
+ "title": "File:Speedway gas station, Old Clyattville Rd., Lowndes County.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mjrmtg",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Speedway_gas_station,_Old_Clyattville_Rd.,_Lowndes_County.jpg",
+ "boxes": [
+  [
+   781,
+   571,
+   868,
+   595,
+   "Speedway",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

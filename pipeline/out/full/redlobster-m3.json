@@ -1,0 +1,38 @@
+{
+ "key": "redlobster-m3",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:A Red Lobster seafood restaurant in Chattanooga, Tennessee 05.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Red_Lobster_seafood_restaurant_in_Chattanooga,_Tennessee_05.jpg",
+ "boxes": [
+  [
+   353,
+   376,
+   1223,
+   510,
+   "RED HOBSTER",
+   0.73
+  ],
+  [
+   1560,
+   750,
+   1600,
+   790,
+   "JC",
+   0.87
+  ],
+  [
+   1546,
+   803,
+   1600,
+   906,
+   "R",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

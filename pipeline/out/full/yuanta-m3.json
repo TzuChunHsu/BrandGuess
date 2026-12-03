@@ -1,0 +1,22 @@
+{
+ "key": "yuanta-m3",
+ "id": "yuanta",
+ "rg": "tw",
+ "title": "File:Huashan Branch, Yuanta Bank 20200711.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Huashan_Branch,_Yuanta_Bank_20200711.jpg",
+ "boxes": [
+  [
+   668,
+   365,
+   1035,
+   471,
+   "元大銀行",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

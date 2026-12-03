@@ -1,0 +1,30 @@
+{
+ "key": "hncb-m2",
+ "id": "hncb",
+ "rg": "tw",
+ "title": "File:Shipai Branch, Hua Nan Bank 20111224.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Shipai_Branch,_Hua_Nan_Bank_20111224.jpg",
+ "boxes": [
+  [
+   533,
+   635,
+   675,
+   686,
+   "WA NN BANK",
+   0.37
+  ],
+  [
+   1001,
+   611,
+   1243,
+   713,
+   "南銀吊",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

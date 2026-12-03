@@ -1,0 +1,54 @@
+{
+ "key": "chilis-m3",
+ "id": "chilis",
+ "rg": "us",
+ "title": "File:Chili's, Encino, CA - panoramio (1).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Clotee Pridgen Alloc…",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chili%27s,_Encino,_CA_-_panoramio_(1).jpg",
+ "boxes": [
+  [
+   746,
+   230,
+   946,
+   500,
+   "'S",
+   0.34
+  ],
+  [
+   1350,
+   683,
+   1416,
+   726,
+   "us",
+   0.61
+  ],
+  [
+   427,
+   263,
+   669,
+   426,
+   "chilis",
+   1.0
+  ],
+  [
+   218,
+   300,
+   368,
+   406,
+   "17240 ",
+   0.8
+  ],
+  [
+   1398,
+   658,
+   1539,
+   726,
+   "bank",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

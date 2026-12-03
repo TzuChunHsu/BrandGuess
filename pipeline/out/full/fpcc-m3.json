@@ -1,0 +1,46 @@
+{
+ "key": "fpcc-m3",
+ "id": "fpcc",
+ "rg": "tw",
+ "title": "File:Sanmin West Road Station, Sure Petrol Station 20230611.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sanmin_West_Road_Station,_Sure_Petrol_Station_20230611.jpg",
+ "boxes": [
+  [
+   551,
+   455,
+   721,
+   521,
+   "加油站",
+   1.0
+  ],
+  [
+   1193,
+   693,
+   1240,
+   736,
+   "1",
+   0.93
+  ],
+  [
+   106,
+   255,
+   274,
+   326,
+   "FOMOSA",
+   0.29
+  ],
+  [
+   1058,
+   480,
+   1176,
+   551,
+   "加油站",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

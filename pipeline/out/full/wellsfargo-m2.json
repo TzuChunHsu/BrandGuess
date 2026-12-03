@@ -1,0 +1,46 @@
+{
+ "key": "wellsfargo-m2",
+ "id": "wellsfargo",
+ "rg": "us",
+ "title": "File:Wells Fargo Bank in Cheyenne Wyoming (54000011678).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Bank_in_Cheyenne_Wyoming_(54000011678).jpg",
+ "boxes": [
+  [
+   247,
+   441,
+   414,
+   531,
+   "WELLS ",
+   0.4
+  ],
+  [
+   515,
+   443,
+   701,
+   543,
+   "WELLS",
+   1.0
+  ],
+  [
+   248,
+   494,
+   409,
+   581,
+   "FARGO",
+   1.0
+  ],
+  [
+   515,
+   495,
+   696,
+   589,
+   "FARGO ",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

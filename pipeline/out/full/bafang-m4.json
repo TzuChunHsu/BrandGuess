@@ -1,0 +1,54 @@
+{
+ "key": "bafang-m4",
+ "id": "bafang",
+ "rg": "tw",
+ "title": "File:Bafang Yunji Taoyuan Zhonghua Store 20211120.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Taoyuan_Zhonghua_Store_20211120.jpg",
+ "boxes": [
+  [
+   603,
+   300,
+   948,
+   366,
+   "鍋貼水鉸專賣店",
+   0.6
+  ],
+  [
+   1083,
+   313,
+   1360,
+   363,
+   "訂購專線:332-3200",
+   0.96
+  ],
+  [
+   10,
+   493,
+   63,
+   550,
+   "全",
+   0.95
+  ],
+  [
+   0,
+   573,
+   50,
+   640,
+   "見.",
+   0.52
+  ],
+  [
+   0,
+   720,
+   50,
+   780,
+   "民",
+   0.39
+  ]
+ ],
+ "src": "commons"
+}

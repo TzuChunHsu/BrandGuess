@@ -1,0 +1,70 @@
+{
+ "key": "fatdaddy-m6",
+ "id": "fatdaddy",
+ "rg": "tw",
+ "title": "File:Keelung Ren-ai Store, Fat Daddy American Fried Chicken 20220626.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_20220626.jpg",
+ "boxes": [
+  [
+   195,
+   938,
+   593,
+   1113,
+   "胖老爹",
+   0.79
+  ],
+  [
+   771,
+   950,
+   1276,
+   1125,
+   "美式炸雞",
+   1.0
+  ],
+  [
+   298,
+   1091,
+   1180,
+   1186,
+   "訂購專線:0966-222259",
+   0.96
+  ],
+  [
+   593,
+   1173,
+   900,
+   1213,
+   "#11#:0933-533322",
+   0.46
+  ],
+  [
+   808,
+   1478,
+   858,
+   1498,
+   "1",
+   0.17
+  ],
+  [
+   1375,
+   1511,
+   1448,
+   1588,
+   "機",
+   0.98
+  ],
+  [
+   1378,
+   1611,
+   1448,
+   1685,
+   "車",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

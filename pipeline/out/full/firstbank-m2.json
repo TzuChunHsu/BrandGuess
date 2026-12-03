@@ -1,0 +1,38 @@
+{
+ "key": "firstbank-m2",
+ "id": "firstbank",
+ "rg": "tw",
+ "title": "File:First Bank, Penghu Branch 07.jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "舟集 Boattoad",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:First_Bank,_Penghu_Branch_07.jpg",
+ "boxes": [
+  [
+   433,
+   368,
+   1001,
+   468,
+   "第一銀行 First Bank",
+   0.89
+  ],
+  [
+   1113,
+   396,
+   1253,
+   443,
+   "澎湖分行",
+   1.0
+  ],
+  [
+   940,
+   606,
+   1040,
+   656,
+   "ATM",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

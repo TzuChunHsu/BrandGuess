@@ -1,0 +1,30 @@
+{
+ "key": "wubaochun-m1",
+ "id": "wubaochun",
+ "rg": "tw",
+ "title": "File:Entrance view of Wupaochun Bakery Taichung, as taken on 29 January 2021.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Kai3952",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Entrance_view_of_Wupaochun_Bakery_Taichung,_as_taken_on_29_January_2021.jpg",
+ "boxes": [
+  [
+   680,
+   713,
+   743,
+   726,
+   "4",
+   0.75
+  ],
+  [
+   693,
+   746,
+   736,
+   760,
+   "[",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

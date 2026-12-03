@@ -1,0 +1,30 @@
+{
+ "key": "toyota-us-m3",
+ "id": "toyota",
+ "rg": "us",
+ "title": "File:Beck Toyota.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "deathpallie325",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Beck_Toyota.jpg",
+ "boxes": [
+  [
+   276,
+   286,
+   470,
+   350,
+   "TOYOTA",
+   1.0
+  ],
+  [
+   1175,
+   318,
+   1305,
+   378,
+   "BECK",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

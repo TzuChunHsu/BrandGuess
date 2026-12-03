@@ -1,0 +1,30 @@
+{
+ "key": "petsmart-m3",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "File:PetSmart (East Hartford, Connecticut) (51183749591).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_(East_Hartford,_Connecticut)_(51183749591).jpg",
+ "boxes": [
+  [
+   330,
+   486,
+   1115,
+   675,
+   "BEISMART",
+   0.27
+  ],
+  [
+   338,
+   645,
+   678,
+   718,
+   "PETSHOTEL",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

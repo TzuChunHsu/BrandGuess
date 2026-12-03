@@ -1,0 +1,30 @@
+{
+ "key": "cht-m1",
+ "id": "cht",
+ "rg": "tw",
+ "title": "File:CHT Sanyi Service Center, Mazda3 and CMC Delica 20170820.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CHT_Sanyi_Service_Center,_Mazda3_and_CMC_Delica_20170820.jpg",
+ "boxes": [
+  [
+   1185,
+   585,
+   1241,
+   605,
+   "4=",
+   0.17
+  ],
+  [
+   1033,
+   583,
+   1173,
+   633,
+   "中華電信",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

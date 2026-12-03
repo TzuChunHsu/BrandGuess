@@ -1,0 +1,46 @@
+{
+ "key": "wafflehouse-m1",
+ "id": "wafflehouse",
+ "rg": "us",
+ "title": "File:MVI 2861 Waffle House in Fort Worth.jpg",
+ "w": 1280,
+ "h": 720,
+ "artist": "Billy Hathorn",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MVI_2861_Waffle_House_in_Fort_Worth.jpg",
+ "boxes": [
+  [
+   286,
+   216,
+   690,
+   318,
+   "WAFFLE",
+   1.0
+  ],
+  [
+   758,
+   224,
+   1084,
+   328,
+   "HOUSE",
+   0.99
+  ],
+  [
+   1134,
+   457,
+   1220,
+   513,
+   "15u",
+   0.47
+  ],
+  [
+   1166,
+   489,
+   1220,
+   537,
+   "551",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

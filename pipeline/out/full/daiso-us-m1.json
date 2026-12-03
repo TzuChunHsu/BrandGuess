@@ -1,0 +1,62 @@
+{
+ "key": "daiso-us-m1",
+ "id": "daiso",
+ "rg": "us",
+ "title": "File:Daiso, Daly City.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "BrokenSphere",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Daiso,_Daly_City.JPG",
+ "boxes": [
+  [
+   555,
+   233,
+   1103,
+   406,
+   "DA[SO",
+   0.17
+  ],
+  [
+   685,
+   363,
+   953,
+   455,
+   "J A P A N",
+   0.86
+  ],
+  [
+   820,
+   780,
+   893,
+   820,
+   "146",
+   0.99
+  ],
+  [
+   715,
+   928,
+   765,
+   948,
+   "JOAM-",
+   0.5
+  ],
+  [
+   735,
+   941,
+   771,
+   965,
+   "9pmi",
+   0.16
+  ],
+  [
+   715,
+   958,
+   765,
+   978,
+   "IOAM -",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

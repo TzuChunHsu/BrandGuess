@@ -1,0 +1,22 @@
+{
+ "key": "net-m2",
+ "id": "net",
+ "rg": "tw",
+ "title": "File:NET岡山二店 20220330.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Lumery",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:NET%E5%B2%A1%E5%B1%B1%E4%BA%8C%E5%BA%97_20220330.jpg",
+ "boxes": [
+  [
+   353,
+   280,
+   612,
+   433,
+   "NET",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

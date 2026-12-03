@@ -1,0 +1,30 @@
+{
+ "key": "elpolloloco-m2",
+ "id": "elpolloloco",
+ "rg": "us",
+ "title": "File:ElPolloLocoHouston.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:ElPolloLocoHouston.JPG",
+ "boxes": [
+  [
+   442,
+   418,
+   564,
+   496,
+   "[ooo",
+   0.32
+  ],
+  [
+   323,
+   437,
+   466,
+   525,
+   "aPolllol",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

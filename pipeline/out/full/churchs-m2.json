@@ -1,0 +1,30 @@
+{
+ "key": "churchs-m2",
+ "id": "churchs",
+ "rg": "us",
+ "title": "File:Church's Chicken restaurant Saskatoon.JPG",
+ "w": 1600,
+ "h": 1297,
+ "artist": "",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Church%27s_Chicken_restaurant_Saskatoon.JPG",
+ "boxes": [
+  [
+   1290,
+   808,
+   1410,
+   870,
+   "BLazing",
+   0.37
+  ],
+  [
+   1293,
+   870,
+   1410,
+   923,
+   "FUNVORS",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

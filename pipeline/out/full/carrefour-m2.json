@@ -1,0 +1,22 @@
+{
+ "key": "carrefour-m2",
+ "id": "carrefour",
+ "rg": "tw",
+ "title": "File:Carrefour Hyper Markets Kaohsiung Nantzu Store.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Lumery",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Kaohsiung_Nantzu_Store.jpg",
+ "boxes": [
+  [
+   785,
+   413,
+   1023,
+   483,
+   "Carrefour",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

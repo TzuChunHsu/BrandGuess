@@ -1,0 +1,22 @@
+{
+ "key": "autozone-m3",
+ "id": "autozone",
+ "rg": "us",
+ "title": "File:Auto Zone sign.JPG",
+ "w": 1600,
+ "h": 900,
+ "artist": "AntonioMartin",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Auto_Zone_sign.JPG",
+ "boxes": [
+  [
+   678,
+   276,
+   931,
+   420,
+   "Autol",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

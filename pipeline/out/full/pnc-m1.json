@@ -1,0 +1,22 @@
+{
+ "key": "pnc-m1",
+ "id": "pnc",
+ "rg": "us",
+ "title": "File:PNC Bank (8209719045).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Paul Sableman from St. Louis, MO",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PNC_Bank_(8209719045).jpg",
+ "boxes": [
+  [
+   435,
+   553,
+   731,
+   635,
+   "PNCBANK",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

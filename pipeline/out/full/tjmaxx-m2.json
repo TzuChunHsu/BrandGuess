@@ -1,0 +1,94 @@
+{
+ "key": "tjmaxx-m2",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:TJ Maxx- Manitowoc, WI - Flickr - MichaelSteeber (6).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Steeber from USA",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx-_Manitowoc,_WI_-_Flickr_-_MichaelSteeber_(6).jpg",
+ "boxes": [
+  [
+   398,
+   250,
+   1230,
+   490,
+   "tmex",
+   0.21
+  ],
+  [
+   1110,
+   593,
+   1270,
+   643,
+   "TJina |",
+   0.43
+  ],
+  [
+   41,
+   638,
+   148,
+   671,
+   "wmax",
+   0.42
+  ],
+  [
+   1121,
+   648,
+   1178,
+   671,
+   "com",
+   0.99
+  ],
+  [
+   1185,
+   648,
+   1271,
+   671,
+   "ng soo",
+   0.16
+  ],
+  [
+   1465,
+   635,
+   1571,
+   668,
+   "Tmax",
+   0.58
+  ],
+  [
+   345,
+   778,
+   425,
+   805,
+   "timox",
+   0.3
+  ],
+  [
+   528,
+   775,
+   608,
+   801,
+   "Tjmax",
+   0.47
+  ],
+  [
+   1015,
+   771,
+   1095,
+   801,
+   "Tjmox",
+   0.17
+  ],
+  [
+   1196,
+   770,
+   1275,
+   801,
+   "timax",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

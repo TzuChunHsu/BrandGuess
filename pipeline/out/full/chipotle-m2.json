@@ -1,0 +1,62 @@
+{
+ "key": "chipotle-m2",
+ "id": "chipotle",
+ "rg": "us",
+ "title": "File:Chipotle Mexican Grill Manteca, California.jpg",
+ "w": 1600,
+ "h": 1098,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Manteca,_California.jpg",
+ "boxes": [
+  [
+   620,
+   223,
+   948,
+   358,
+   "Chipotle",
+   1.0
+  ],
+  [
+   608,
+   345,
+   810,
+   388,
+   "MEXICAN",
+   1.0
+  ],
+  [
+   821,
+   351,
+   955,
+   385,
+   "GRILL",
+   0.55
+  ],
+  [
+   0,
+   388,
+   131,
+   458,
+   "NGS",
+   0.98
+  ],
+  [
+   0,
+   641,
+   105,
+   668,
+   "Iow OPEN",
+   0.41
+  ],
+  [
+   1038,
+   665,
+   1075,
+   685,
+   "444",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

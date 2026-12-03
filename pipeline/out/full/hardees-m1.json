@@ -1,0 +1,62 @@
+{
+ "key": "hardees-m1",
+ "id": "hardees",
+ "rg": "us",
+ "title": "File:Hardee's Red Burrito, Starke.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hardee%27s_Red_Burrito,_Starke.jpg",
+ "boxes": [
+  [
+   713,
+   348,
+   876,
+   420,
+   "Hlandeea",
+   0.26
+  ],
+  [
+   1308,
+   388,
+   1368,
+   415,
+   "53.99",
+   0.99
+  ],
+  [
+   783,
+   435,
+   858,
+   468,
+   "BURRLO]",
+   0.45
+  ],
+  [
+   1243,
+   246,
+   1499,
+   349,
+   "dlandees",
+   0.79
+  ],
+  [
+   1373,
+   327,
+   1439,
+   350,
+   "icnou",
+   0.19
+  ],
+  [
+   1347,
+   346,
+   1460,
+   394,
+   "~PLATTER",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

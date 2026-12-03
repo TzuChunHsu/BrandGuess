@@ -1,0 +1,38 @@
+{
+ "key": "yungching-m3",
+ "id": "yungching",
+ "rg": "tw",
+ "title": "File:MRT Ximen Store, Yung Ching Rehouse 20210605a.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:MRT_Ximen_Store,_Yung_Ching_Rehouse_20210605a.jpg",
+ "boxes": [
+  [
+   165,
+   295,
+   470,
+   400,
+   "永|房屋",
+   0.15
+  ],
+  [
+   546,
+   333,
+   683,
+   373,
+   "7704-0091",
+   0.85
+  ],
+  [
+   876,
+   291,
+   1171,
+   406,
+   "永慶片屋",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "wunong-m1",
+ "id": "wunong",
+ "rg": "tw",
+ "title": "File:Unocha Taipei Yuanshan Store 20240512.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Unocha_Taipei_Yuanshan_Store_20240512.jpg",
+ "boxes": [
+  [
+   343,
+   100,
+   390,
+   143,
+   "鳥",
+   0.98
+  ],
+  [
+   401,
+   98,
+   505,
+   128,
+   "TAllAN",
+   0.87
+  ],
+  [
+   0,
+   146,
+   66,
+   200,
+   "念店",
+   0.93
+  ],
+  [
+   343,
+   140,
+   390,
+   186,
+   "弄",
+   1.0
+  ],
+  [
+   531,
+   88,
+   1021,
+   198,
+   "UNOCHA",
+   0.72
+  ],
+  [
+   595,
+   328,
+   791,
+   391,
+   "金萱風華",
+   0.97
+  ],
+  [
+   648,
+   401,
+   691,
+   421,
+   "4",
+   0.72
+  ]
+ ],
+ "src": "commons"
+}

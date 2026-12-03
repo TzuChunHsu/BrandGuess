@@ -1,0 +1,62 @@
+{
+ "key": "kingstone-m2",
+ "id": "kingstone",
+ "rg": "tw",
+ "title": "File:Kingstone Taoyuan Station store 20131103.jpg",
+ "w": 1600,
+ "h": 899,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Kingstone_Taoyuan_Station_store_20131103.jpg",
+ "boxes": [
+  [
+   120,
+   0,
+   190,
+   40,
+   "Gjun",
+   0.92
+  ],
+  [
+   55,
+   108,
+   101,
+   280,
+   ";",
+   0.38
+  ],
+  [
+   1043,
+   300,
+   1355,
+   391,
+   "桃園站前店",
+   0.63
+  ],
+  [
+   1120,
+   396,
+   1341,
+   480,
+   "生活工場",
+   1.0
+  ],
+  [
+   1456,
+   416,
+   1516,
+   463,
+   "B1",
+   0.98
+  ],
+  [
+   1176,
+   540,
+   1216,
+   586,
+   "8",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

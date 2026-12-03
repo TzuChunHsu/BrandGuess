@@ -1,0 +1,86 @@
+{
+ "key": "kfc-m1",
+ "id": "kfc",
+ "rg": "tw",
+ "title": "File:KFC Taipei E-Mei Restaurant 20190504.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:KFC_Taipei_E-Mei_Restaurant_20190504.jpg",
+ "boxes": [
+  [
+   675,
+   181,
+   918,
+   281,
+   "KFC",
+   0.98
+  ],
+  [
+   238,
+   318,
+   275,
+   348,
+   "KFc",
+   0.3
+  ],
+  [
+   560,
+   780,
+   796,
+   866,
+   "KKIC",
+   0.3
+  ],
+  [
+   0,
+   883,
+   63,
+   933,
+   "dalt",
+   0.29
+  ],
+  [
+   438,
+   938,
+   635,
+   965,
+   "H0T-5TAR",
+   0.43
+  ],
+  [
+   671,
+   938,
+   745,
+   961,
+   "Large",
+   0.57
+  ],
+  [
+   791,
+   935,
+   861,
+   958,
+   "Fried",
+   0.98
+  ],
+  [
+   891,
+   931,
+   991,
+   955,
+   "Ghicken",
+   0.5
+  ],
+  [
+   365,
+   1135,
+   425,
+   1168,
+   "丘丘",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

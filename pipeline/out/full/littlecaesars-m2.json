@@ -1,0 +1,22 @@
+{
+ "key": "littlecaesars-m2",
+ "id": "littlecaesars",
+ "rg": "us",
+ "title": "File:Little Caesars Pizza Natchitoches 02.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Wikilester 3",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Little_Caesars_Pizza_Natchitoches_02.jpg",
+ "boxes": [
+  [
+   831,
+   311,
+   1598,
+   465,
+   "Little Caesars",
+   0.86
+  ]
+ ],
+ "src": "commons"
+}

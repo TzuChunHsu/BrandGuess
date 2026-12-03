@@ -1,0 +1,54 @@
+{
+ "key": "sephora-m1",
+ "id": "sephora",
+ "rg": "tw",
+ "title": "File:HK CWB 銅鑼灣 Causeway Bay 溫莎大廈 Windsor House mall Sophora shop Great George Street IKEA Store November 2020 SS2.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Shenk AJ Ming 02113",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E6%BA%AB%E8%8E%8E%E5%A4%A7%E5%BB%88_Windsor_House_mall_Sophora_shop_Great_George_Street_IKEA_Store_November_2020_SS2.jpg",
+ "boxes": [
+  [
+   1266,
+   0,
+   1443,
+   83,
+   "~",
+   0.23
+  ],
+  [
+   8,
+   635,
+   95,
+   665,
+   "HSBC",
+   0.99
+  ],
+  [
+   1196,
+   685,
+   1335,
+   746,
+   "IpOWER",
+   0.15
+  ],
+  [
+   1206,
+   743,
+   1340,
+   793,
+   "GIFTING.",
+   0.63
+  ],
+  [
+   875,
+   286,
+   1441,
+   636,
+   "SEPHORA",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

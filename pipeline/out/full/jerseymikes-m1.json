@@ -1,0 +1,62 @@
+{
+ "key": "jerseymikes-m1",
+ "id": "jerseymikes",
+ "rg": "us",
+ "title": "File:Jersey Mike's Subs, Douglas, Georgia.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mjrmtg",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Jersey_Mike%27s_Subs,_Douglas,_Georgia.jpg",
+ "boxes": [
+  [
+   605,
+   191,
+   778,
+   238,
+   "SiNCE 1956",
+   0.56
+  ],
+  [
+   595,
+   201,
+   988,
+   315,
+   "ledey Mikes",
+   0.21
+  ],
+  [
+   806,
+   273,
+   903,
+   313,
+   "suBS",
+   0.33
+  ],
+  [
+   0,
+   275,
+   223,
+   358,
+   "GARE",
+   0.99
+  ],
+  [
+   748,
+   578,
+   795,
+   601,
+   "I301 A",
+   0.34
+  ],
+  [
+   601,
+   631,
+   648,
+   651,
+   "DaILY",
+   0.48
+  ]
+ ],
+ "src": "commons"
+}

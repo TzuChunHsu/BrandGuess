@@ -1,0 +1,46 @@
+{
+ "key": "coldstone-m1",
+ "id": "coldstone",
+ "rg": "us",
+ "title": "File:Cold Stone Creamery, Ashley Park shopping mall, Newnan.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mjrmtg",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cold_Stone_Creamery,_Ashley_Park_shopping_mall,_Newnan.jpg",
+ "boxes": [
+  [
+   445,
+   215,
+   660,
+   355,
+   "CQLDS",
+   0.15
+  ],
+  [
+   558,
+   308,
+   618,
+   335,
+   "R E",
+   0.38
+  ],
+  [
+   626,
+   196,
+   880,
+   326,
+   "SIONE ",
+   0.65
+  ],
+  [
+   998,
+   771,
+   1068,
+   791,
+   "PUMDKIN",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

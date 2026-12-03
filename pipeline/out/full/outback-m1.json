@@ -1,0 +1,46 @@
+{
+ "key": "outback-m1",
+ "id": "outback",
+ "rg": "us",
+ "title": "File:Outback Steakhouse CA.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Alton",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse_CA.JPG",
+ "boxes": [
+  [
+   1468,
+   728,
+   1600,
+   828,
+   "SVA",
+   0.49
+  ],
+  [
+   916,
+   810,
+   1113,
+   853,
+   "Let Go I Wednesday",
+   0.67
+  ],
+  [
+   935,
+   851,
+   991,
+   875,
+   "with our",
+   0.18
+  ],
+  [
+   985,
+   845,
+   1095,
+   878,
+   "Mixed Grills",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

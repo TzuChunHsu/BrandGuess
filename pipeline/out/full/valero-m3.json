@@ -1,0 +1,46 @@
+{
+ "key": "valero-m3",
+ "id": "valero",
+ "rg": "us",
+ "title": "File:Valero Fort Indiantown Gap, Pennsylvania.jpg",
+ "w": 1377,
+ "h": 900,
+ "artist": "1st Lt. Lindsey Foulk",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Valero_Fort_Indiantown_Gap,_Pennsylvania.jpg",
+ "boxes": [
+  [
+   524,
+   479,
+   633,
+   516,
+   "Valero",
+   0.65
+  ],
+  [
+   451,
+   509,
+   491,
+   532,
+   "here",
+   0.37
+  ],
+  [
+   811,
+   496,
+   909,
+   530,
+   "Valero",
+   1.0
+  ],
+  [
+   892,
+   104,
+   1129,
+   299,
+   "Ubder",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "kgi-m3",
+ "id": "kgi",
+ "rg": "tw",
+ "title": "File:Zhongshan Branch, KGI Bank 20190901.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Zhongshan_Branch,_KGI_Bank_20190901.jpg",
+ "boxes": [
+  [
+   765,
+   148,
+   815,
+   181,
+   "KGI",
+   0.95
+  ],
+  [
+   802,
+   134,
+   882,
+   178,
+   "BANK",
+   1.0
+  ],
+  [
+   559,
+   140,
+   761,
+   226,
+   "凱基銀行",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

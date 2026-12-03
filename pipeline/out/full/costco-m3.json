@@ -1,0 +1,54 @@
+{
+ "key": "costco-m3",
+ "id": "costco",
+ "rg": "tw",
+ "title": "File:Costco Xinzhuang Store 20180217.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "MiNe",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Costco_Xinzhuang_Store_20180217.jpg",
+ "boxes": [
+  [
+   160,
+   708,
+   273,
+   755,
+   "好市多線",
+   0.31
+  ],
+  [
+   235,
+   761,
+   271,
+   785,
+   "到",
+   0.47
+  ],
+  [
+   130,
+   443,
+   488,
+   564,
+   "汽機車停車場",
+   0.99
+  ],
+  [
+   141,
+   498,
+   304,
+   558,
+   "PARKING",
+   0.59
+  ],
+  [
+   298,
+   520,
+   469,
+   581,
+   "ENTRANCE",
+   0.86
+  ]
+ ],
+ "src": "commons"
+}

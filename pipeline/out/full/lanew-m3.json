@@ -1,0 +1,62 @@
+{
+ "key": "lanew-m3",
+ "id": "lanew",
+ "rg": "tw",
+ "title": "File:Taipei Wenlin Store, La New International and Ford Focus BGC-2302 20250316.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Wenlin_Store,_La_New_International_and_Ford_Focus_BGC-2302_20250316.jpg",
+ "boxes": [
+  [
+   616,
+   213,
+   663,
+   263,
+   "C",
+   0.9
+  ],
+  [
+   690,
+   243,
+   743,
+   283,
+   "nen",
+   0.84
+  ],
+  [
+   783,
+   270,
+   883,
+   350,
+   "C",
+   0.92
+  ],
+  [
+   996,
+   290,
+   1120,
+   343,
+   "neu",
+   0.88
+  ],
+  [
+   831,
+   385,
+   861,
+   421,
+   "封",
+   0.31
+  ],
+  [
+   828,
+   425,
+   881,
+   451,
+   "32[",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

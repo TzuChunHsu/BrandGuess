@@ -1,0 +1,22 @@
+{
+ "key": "oldnavy-m2",
+ "id": "oldnavy",
+ "rg": "us",
+ "title": "File:Old Navy store - Hillsboro, Oregon.jpg",
+ "w": 1105,
+ "h": 742,
+ "artist": "Steve Morgan",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Old_Navy_store_-_Hillsboro,_Oregon.jpg",
+ "boxes": [
+  [
+   181,
+   255,
+   955,
+   430,
+   "OLD NAVY",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

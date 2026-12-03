@@ -1,0 +1,54 @@
+{
+ "key": "fatdaddy-m1",
+ "id": "fatdaddy",
+ "rg": "tw",
+ "title": "File:Taipei Bridge Store, Fat Daddy American Fried Chicken 20200725.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Bridge_Store,_Fat_Daddy_American_Fried_Chicken_20200725.jpg",
+ "boxes": [
+  [
+   516,
+   91,
+   1426,
+   276,
+   "胖老爹美式炸雞",
+   0.74
+  ],
+  [
+   555,
+   263,
+   1373,
+   343,
+   "訂購專線 02-2976-6677 台北橋店",
+   0.74
+  ],
+  [
+   1201,
+   501,
+   1238,
+   525,
+   "28a",
+   0.21
+  ],
+  [
+   1021,
+   820,
+   1278,
+   870,
+   "胖老爹美式炸雞",
+   0.28
+  ],
+  [
+   1055,
+   861,
+   1271,
+   895,
+   "11102 2976-6677",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

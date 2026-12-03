@@ -1,0 +1,30 @@
+{
+ "key": "cvs-m1",
+ "id": "cvs",
+ "rg": "us",
+ "title": "File:CVS at Pensacola and Woodward from Woodward Avenue, Tallahassee, Florida.jpg",
+ "w": 1600,
+ "h": 1192,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:CVS_at_Pensacola_and_Woodward_from_Woodward_Avenue,_Tallahassee,_Florida.jpg",
+ "boxes": [
+  [
+   561,
+   271,
+   1030,
+   381,
+   "VSIpharmacy",
+   0.54
+  ],
+  [
+   1101,
+   911,
+   1155,
+   935,
+   "OPEN",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "deltaco-m2",
+ "id": "deltaco",
+ "rg": "us",
+ "title": "File:A Del Taco restaurant in Las Vegas, Nevada.jpg",
+ "w": 1600,
+ "h": 1086,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Del_Taco_restaurant_in_Las_Vegas,_Nevada.jpg",
+ "boxes": [
+  [
+   71,
+   541,
+   135,
+   565,
+   "SQs",
+   0.18
+  ],
+  [
+   450,
+   390,
+   738,
+   529,
+   "Deltaco",
+   0.44
+  ]
+ ],
+ "src": "commons"
+}

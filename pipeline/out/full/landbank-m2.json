@@ -1,0 +1,22 @@
+{
+ "key": "landbank-m2",
+ "id": "landbank",
+ "rg": "tw",
+ "title": "File:Penghu Branch, Land Bank of Taiwan 01.jpg",
+ "w": 1600,
+ "h": 1205,
+ "artist": "舟集 Boattoad",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Penghu_Branch,_Land_Bank_of_Taiwan_01.jpg",
+ "boxes": [
+  [
+   820,
+   886,
+   910,
+   930,
+   "$!$",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

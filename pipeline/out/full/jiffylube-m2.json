@@ -1,0 +1,30 @@
+{
+ "key": "jiffylube-m2",
+ "id": "jiffylube",
+ "rg": "us",
+ "title": "File:2008-11-12 Jiffy Lube in Durham.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Ildar Sagdejev ( Specious )",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2008-11-12_Jiffy_Lube_in_Durham.jpg",
+ "boxes": [
+  [
+   1028,
+   365,
+   1223,
+   456,
+   "jilylube",
+   0.89
+  ],
+  [
+   1291,
+   425,
+   1345,
+   455,
+   "Cane",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "cashbox-m2",
+ "id": "cashbox",
+ "rg": "tw",
+ "title": "File:Cashbox Partyworld Taipei Zhonghua New Hall 20160701.jpg",
+ "w": 1600,
+ "h": 899,
+ "artist": "C.L. Kao (eddie5150)",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Cashbox_Partyworld_Taipei_Zhonghua_New_Hall_20160701.jpg",
+ "boxes": [
+  [
+   938,
+   375,
+   1015,
+   408,
+   "立莊",
+   1.0
+  ],
+  [
+   725,
+   408,
+   798,
+   441,
+   "起老去",
+   0.5
+  ],
+  [
+   705,
+   531,
+   795,
+   561,
+   "大雨將至",
+   0.91
+  ],
+  [
+   698,
+   595,
+   775,
+   625,
+   "你他我",
+   0.98
+  ],
+  [
+   941,
+   618,
+   1031,
+   641,
+   "MIDToW",
+   0.35
+  ],
+  [
+   695,
+   658,
+   795,
+   691,
+   "以後以後",
+   0.74
+  ],
+  [
+   271,
+   111,
+   578,
+   205,
+   "叢tP RTYWORLD",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

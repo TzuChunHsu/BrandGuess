@@ -1,0 +1,46 @@
+{
+ "key": "pandaexpress-m3",
+ "id": "pandaexpress",
+ "rg": "us",
+ "title": "File:Exterior of a modern Panda Express fast-food restaurant in Capitol Heights, Maryland 06.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Exterior_of_a_modern_Panda_Express_fast-food_restaurant_in_Capitol_Heights,_Maryland_06.jpg",
+ "boxes": [
+  [
+   611,
+   335,
+   696,
+   401,
+   "EXPA",
+   0.27
+  ],
+  [
+   514,
+   330,
+   612,
+   429,
+   "QAND",
+   0.5
+  ],
+  [
+   518,
+   436,
+   633,
+   558,
+   "0",
+   0.88
+  ],
+  [
+   615,
+   476,
+   727,
+   560,
+   "Kitcher",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

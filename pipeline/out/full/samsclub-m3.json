@@ -1,0 +1,46 @@
+{
+ "key": "samsclub-m3",
+ "id": "samsclub",
+ "rg": "us",
+ "title": "File:Sam's Club Pittsfield Township Michigan.JPG",
+ "w": 1600,
+ "h": 1198,
+ "artist": "Dwight Burdette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sam%27s_Club_Pittsfield_Township_Michigan.JPG",
+ "boxes": [
+  [
+   558,
+   481,
+   615,
+   505,
+   "5450",
+   1.0
+  ],
+  [
+   833,
+   575,
+   998,
+   660,
+   "'Sams ",
+   0.48
+  ],
+  [
+   878,
+   641,
+   965,
+   671,
+   "CLU B\"",
+   0.54
+  ],
+  [
+   960,
+   785,
+   1041,
+   815,
+   "WWelcome ",
+   0.22
+  ]
+ ],
+ "src": "commons"
+}

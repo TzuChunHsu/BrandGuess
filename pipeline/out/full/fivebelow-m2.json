@@ -1,0 +1,38 @@
+{
+ "key": "fivebelow-m2",
+ "id": "fivebelow",
+ "rg": "us",
+ "title": "File:Five Below (14830106246).jpg",
+ "w": 1600,
+ "h": 1168,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Below_(14830106246).jpg",
+ "boxes": [
+  [
+   375,
+   261,
+   1288,
+   445,
+   "five BELW",
+   0.65
+  ],
+  [
+   381,
+   785,
+   448,
+   811,
+   "6584",
+   0.16
+  ],
+  [
+   373,
+   970,
+   650,
+   1056,
+   "511k55155",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

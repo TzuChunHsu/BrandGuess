@@ -1,0 +1,62 @@
+{
+ "key": "dandan-m2",
+ "id": "dandan",
+ "rg": "tw",
+ "title": "File:Dandan Hamburg Sizihwan Store 20090831.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "MiNe from Taipei, Taiwan",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dandan_Hamburg_Sizihwan_Store_20090831.jpg",
+ "boxes": [
+  [
+   178,
+   371,
+   201,
+   408,
+   "平",
+   1.0
+  ],
+  [
+   168,
+   471,
+   195,
+   511,
+   "醬",
+   0.96
+  ],
+  [
+   528,
+   481,
+   591,
+   558,
+   "32",
+   0.99
+  ],
+  [
+   836,
+   486,
+   903,
+   536,
+   "u9",
+   0.43
+  ],
+  [
+   558,
+   638,
+   665,
+   661,
+   "1+!#15330511",
+   0.16
+  ],
+  [
+   438,
+   845,
+   478,
+   868,
+   "Dial",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

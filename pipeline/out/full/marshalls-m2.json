@@ -1,0 +1,86 @@
+{
+ "key": "marshalls-m2",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshalls (Avon, Connecticut) (51980827866).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Windham, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_(Avon,_Connecticut)_(51980827866).jpg",
+ "boxes": [
+  [
+   1273,
+   483,
+   1373,
+   530,
+   "REQUIRED",
+   0.89
+  ],
+  [
+   305,
+   535,
+   328,
+   585,
+   "0",
+   0.8
+  ],
+  [
+   431,
+   391,
+   1133,
+   676,
+   "Marshalks",
+   0.67
+  ],
+  [
+   1324,
+   181,
+   1379,
+   217,
+   "WiLL",
+   0.47
+  ],
+  [
+   1243,
+   189,
+   1339,
+   241,
+   "WOLAToRS L",
+   0.35
+  ],
+  [
+   1301,
+   203,
+   1390,
+   251,
+   "'Min 5150",
+   0.18
+  ],
+  [
+   1242,
+   365,
+   1397,
+   445,
+   "RESERVED",
+   0.92
+  ],
+  [
+   1246,
+   405,
+   1399,
+   482,
+   "PARKING ",
+   0.96
+  ],
+  [
+   1279,
+   454,
+   1365,
+   501,
+   "~PERMIT",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

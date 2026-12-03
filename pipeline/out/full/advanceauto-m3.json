@@ -1,0 +1,38 @@
+{
+ "key": "advanceauto-m3",
+ "id": "advanceauto",
+ "rg": "us",
+ "title": "File:Advance Auto Parts north Houston.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Advance_Auto_Parts_north_Houston.jpg",
+ "boxes": [
+  [
+   421,
+   365,
+   853,
+   505,
+   "[advanceAuto",
+   0.35
+  ],
+  [
+   816,
+   334,
+   1091,
+   468,
+   "Partsk",
+   0.86
+  ],
+  [
+   826,
+   683,
+   883,
+   711,
+   "FREL",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

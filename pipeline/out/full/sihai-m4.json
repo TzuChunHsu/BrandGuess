@@ -1,0 +1,62 @@
+{
+ "key": "sihai-m4",
+ "id": "sihai",
+ "rg": "tw",
+ "title": "File:YuLoong Zhongxiao Store 20170221 night.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:YuLoong_Zhongxiao_Store_20170221_night.jpg",
+ "boxes": [
+  [
+   728,
+   345,
+   798,
+   371,
+   "至小六",
+   0.44
+  ],
+  [
+   286,
+   533,
+   673,
+   623,
+   "四 海遊龍",
+   0.92
+  ],
+  [
+   925,
+   540,
+   1413,
+   626,
+   "鍋_貼 專 賣 店",
+   0.88
+  ],
+  [
+   176,
+   605,
+   255,
+   633,
+   "TuLoong",
+   0.39
+  ],
+  [
+   1285,
+   691,
+   1361,
+   725,
+   "錦程",
+   0.88
+  ],
+  [
+   741,
+   701,
+   895,
+   761,
+   "賀新禧",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}
