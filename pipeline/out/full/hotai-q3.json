@@ -1,0 +1,30 @@
+{
+ "key": "hotai-q3",
+ "id": "hotai",
+ "rg": "tw",
+ "title": "File:Taichung HSR Station, Hotai Leasing 20201212b.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taichung_HSR_Station,_Hotai_Leasing_20201212b.jpg",
+ "boxes": [
+  [
+   926,
+   33,
+   1246,
+   133,
+   "台中高鐵站",
+   0.97
+  ],
+  [
+   176,
+   86,
+   618,
+   231,
+   "和 運租車",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

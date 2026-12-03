@@ -1,0 +1,62 @@
+{
+ "key": "carplus-q2",
+ "id": "carplus",
+ "rg": "tw",
+ "title": "File:Taipei Neihu Station, Carplus Auto Leasing 20191103.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Neihu_Station,_Carplus_Auto_Leasing_20191103.jpg",
+ "boxes": [
+  [
+   473,
+   156,
+   1180,
+   323,
+   "格上租車",
+   0.99
+  ],
+  [
+   1206,
+   220,
+   1460,
+   266,
+   "交車中心(內湖站)",
+   0.88
+  ],
+  [
+   1203,
+   256,
+   1453,
+   300,
+   "(02)2658-3366",
+   0.97
+  ],
+  [
+   190,
+   280,
+   400,
+   320,
+   "CF=LU5",
+   0.22
+  ],
+  [
+   513,
+   466,
+   673,
+   516,
+   "租一送",
+   0.93
+  ],
+  [
+   155,
+   608,
+   208,
+   635,
+   "23",
+   0.33
+  ]
+ ],
+ "src": "commons"
+}

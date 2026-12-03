@@ -1,0 +1,46 @@
+{
+ "key": "comebuy-q1",
+ "id": "comebuy",
+ "rg": "tw",
+ "title": "File:COMEBUY Keelung Qidu Store and Foodpanda scooter 20200913.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:COMEBUY_Keelung_Qidu_Store_and_Foodpanda_scooter_20200913.jpg",
+ "boxes": [
+  [
+   1,
+   48,
+   91,
+   78,
+   "1124556",
+   0.17
+  ],
+  [
+   850,
+   145,
+   1235,
+   251,
+   "ComEBUY.",
+   0.59
+  ],
+  [
+   1175,
+   561,
+   1238,
+   595,
+   "代的",
+   0.99
+  ],
+  [
+   988,
+   895,
+   1065,
+   918,
+   "COMEBU",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

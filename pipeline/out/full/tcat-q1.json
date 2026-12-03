@@ -1,0 +1,22 @@
+{
+ "key": "tcat-q1",
+ "id": "tcat",
+ "rg": "tw",
+ "title": "File:President Transnet Dongmen Branch 20190216.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:President_Transnet_Dongmen_Branch_20190216.jpg",
+ "boxes": [
+  [
+   1005,
+   191,
+   1405,
+   383,
+   "宅兌便",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

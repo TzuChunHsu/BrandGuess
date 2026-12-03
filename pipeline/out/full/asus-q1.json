@@ -1,0 +1,70 @@
+{
+ "key": "asus-q1",
+ "id": "asus",
+ "rg": "tw",
+ "title": "File:Taipei Bade Store, Kun Chi Computer and black miniskirt 20260314.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Bade_Store,_Kun_Chi_Computer_and_black_miniskirt_20260314.jpg",
+ "boxes": [
+  [
+   341,
+   101,
+   1255,
+   288,
+   "斤華碩",
+   0.21
+  ],
+  [
+   1303,
+   248,
+   1480,
+   301,
+   "崑基電腦",
+   0.29
+  ],
+  [
+   723,
+   396,
+   918,
+   431,
+   "REPLBLIL 口F",
+   0.25
+  ],
+  [
+   718,
+   421,
+   851,
+   455,
+   "LRHER5",
+   0.26
+  ],
+  [
+   176,
+   360,
+   230,
+   563,
+   "%",
+   0.29
+  ],
+  [
+   1310,
+   673,
+   1420,
+   713,
+   "I6 Fl6",
+   0.36
+  ],
+  [
+   1320,
+   706,
+   1376,
+   746,
+   "妥協",
+   0.67
+  ]
+ ],
+ "src": "commons"
+}
