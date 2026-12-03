@@ -1,0 +1,3477 @@
+[
+{
+"id": "sharetea",
+"n": "歇腳亭",
+"en": "Sharetea",
+"a": [
+"歇腳亭",
+"sharetea"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "英文名叫 Sharetea"
+},
+{
+"id": "laolai",
+"n": "老賴茶棧",
+"a": [
+"老賴",
+"老賴紅茶"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名裡有一個姓氏"
+},
+{
+"id": "chaju",
+"n": "茶聚",
+"a": [
+"茶聚"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名兩個字：茶＋聚會的「聚」"
+},
+{
+"id": "chicha",
+"n": "吃茶三千",
+"en": "CHICHA San Chen",
+"a": [
+"吃茶三千",
+"chicha",
+"chicha san chen"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "台中起家的手搖飲"
+},
+{
+"id": "wanpo",
+"n": "萬波島嶼紅茶",
+"en": "Wanpo Tea Shop",
+"a": [
+"萬波",
+"萬波島嶼紅茶",
+"wanpo"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "全名裡有「島嶼紅茶」"
+},
+{
+"id": "xianhedao",
+"n": "先喝道",
+"a": [
+"先喝道"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名諧音「先喝到」"
+},
+{
+"id": "kangqinglong",
+"n": "康青龍",
+"a": [
+"康青龍",
+"康青龍人文茶飲"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名裡有一種神獸"
+},
+{
+"id": "shuixiang",
+"n": "水巷茶弄",
+"a": [
+"水巷茶弄"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 4,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名裡有「巷」也有「弄」"
+},
+{
+"id": "huada",
+"n": "樺達奶茶",
+"a": [
+"樺達",
+"樺達奶茶"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "主打奶茶"
+},
+{
+"id": "wunong",
+"n": "烏弄",
+"a": [
+"烏弄",
+"烏弄原生茶飲"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名兩個字，第一個字是烏龍茶的「烏」"
+},
+{
+"id": "yuanshi",
+"n": "圓石",
+"a": [
+"圓石",
+"圓石禪飲"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 4,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名是一顆石頭"
+},
+{
+"id": "meetfresh",
+"n": "鮮芋仙",
+"en": "Meet Fresh",
+"a": [
+"鮮芋仙",
+"meet fresh",
+"meetfresh"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "甜品",
+"cty": "台灣",
+"k": "芋圓、仙草"
+},
+{
+"id": "seattlecoffee",
+"n": "西雅圖極品咖啡",
+"a": [
+"西雅圖",
+"西雅圖咖啡",
+"西雅圖極品咖啡"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "咖啡",
+"cty": "台灣",
+"k": "店名是美國一座城市"
+},
+{
+"id": "ikari",
+"n": "怡客咖啡",
+"en": "IKARI Coffee",
+"a": [
+"怡客",
+"怡客咖啡",
+"ikari"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cafe"
+],
+"d": 3,
+"cat": "咖啡",
+"cty": "台灣",
+"k": "台灣早期的平價連鎖咖啡"
+},
+{
+"id": "wubaochun",
+"n": "吳寶春麥方店",
+"en": "Wu Pao Chun Bakery",
+"a": [
+"吳寶春",
+"吳寶春麵包",
+"吳寶春麥方店"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "麵包店",
+"cty": "台灣",
+"k": "世界麵包大賽冠軍開的店"
+},
+{
+"id": "yizhixuan",
+"n": "一之軒",
+"a": [
+"一之軒"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cafe"
+],
+"d": 3,
+"cat": "麵包店",
+"cty": "台灣",
+"k": "麵包、蛋糕、喜餅"
+},
+{
+"id": "21century",
+"n": "21世紀風味館",
+"a": [
+"21世紀",
+"二十一世紀",
+"21世紀風味館"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "烤雞",
+"cty": "台灣",
+"k": "烤雞、蛋塔"
+},
+{
+"id": "napoli",
+"n": "拿坡里",
+"a": [
+"拿坡里",
+"拿坡里披薩",
+"拿坡里披薩炸雞"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "披薩炸雞",
+"cty": "台灣",
+"k": "披薩加炸雞"
+},
+{
+"id": "fatdaddy",
+"n": "胖老爹",
+"a": [
+"胖老爹",
+"胖老爹美式炸雞"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "炸雞",
+"cty": "台灣",
+"k": "美式炸雞"
+},
+{
+"id": "haodada",
+"n": "豪大大雞排",
+"a": [
+"豪大大",
+"豪大雞排",
+"豪大大雞排"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "雞排",
+"cty": "台灣",
+"k": "超大片的雞排"
+},
+{
+"id": "sanshang",
+"n": "三商巧福",
+"a": [
+"三商巧福",
+"巧福"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "牛肉麵",
+"cty": "台灣",
+"k": "牛肉麵"
+},
+{
+"id": "liangshehan",
+"n": "梁社漢排骨",
+"a": [
+"梁社漢",
+"梁社漢排骨"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "便當",
+"cty": "台灣",
+"k": "排骨便當"
+},
+{
+"id": "sushiro",
+"n": "壽司郎",
+"en": "Sushiro",
+"a": [
+"壽司郎",
+"スシロー",
+"sushiro"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "迴轉壽司",
+"cty": "日本",
+"k": "日本的迴轉壽司"
+},
+{
+"id": "matsuya",
+"n": "松屋",
+"en": "Matsuya",
+"a": [
+"松屋",
+"matsuya"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "牛丼",
+"cty": "日本",
+"k": "日本的牛丼連鎖店"
+},
+{
+"id": "cocoichi",
+"n": "CoCo壹番屋",
+"en": "CoCo Ichibanya",
+"a": [
+"壹番屋",
+"coco壹番屋",
+"ココイチ",
+"cocoichibanya",
+"coco咖哩"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "咖哩飯",
+"cty": "日本",
+"k": "日式咖哩飯"
+},
+{
+"id": "ippudo",
+"n": "一風堂",
+"en": "Ippudo",
+"a": [
+"一風堂",
+"ippudo"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "拉麵",
+"cty": "日本",
+"k": "博多豚骨拉麵"
+},
+{
+"id": "shinyeh",
+"n": "欣葉",
+"en": "Shin Yeh",
+"a": [
+"欣葉",
+"欣葉台菜"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "台菜",
+"cty": "台灣",
+"k": "台菜餐廳"
+},
+{
+"id": "daxin",
+"n": "大心新泰式麵食",
+"a": [
+"大心",
+"大心新泰式麵食"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "泰式麵食",
+"cty": "台灣",
+"k": "瓦城集團的泰式麵食"
+},
+{
+"id": "wangsteak",
+"n": "王品牛排",
+"en": "Wang Steak",
+"a": [
+"王品",
+"王品牛排"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "牛排",
+"cty": "台灣",
+"k": "一頭牛只供應六客"
+},
+{
+"id": "tasty",
+"n": "西堤牛排",
+"en": "Tasty",
+"a": [
+"西堤",
+"西堤牛排",
+"tasty"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "牛排",
+"cty": "台灣",
+"k": "王品集團的平價牛排"
+},
+{
+"id": "tokiya",
+"n": "陶板屋",
+"en": "Tokiya",
+"a": [
+"陶板屋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "和風料理",
+"cty": "台灣",
+"k": "王品集團的和風創作料理"
+},
+{
+"id": "yakiyan",
+"n": "原燒",
+"a": [
+"原燒"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "燒肉",
+"cty": "台灣",
+"k": "王品集團的日式燒肉"
+},
+{
+"id": "zheyiguo",
+"n": "這一鍋",
+"a": [
+"這一鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "火鍋",
+"cty": "台灣",
+"k": "火鍋"
+},
+{
+"id": "chiandu",
+"n": "錢都涮涮鍋",
+"a": [
+"錢都",
+"錢都涮涮鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "涮涮鍋",
+"cty": "台灣",
+"k": "平價涮涮鍋"
+},
+{
+"id": "karuizawa",
+"n": "輕井澤鍋物",
+"a": [
+"輕井澤",
+"輕井澤鍋物"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "火鍋",
+"cty": "台灣",
+"k": "店名是日本的避暑勝地"
+},
+{
+"id": "zhujian",
+"n": "築間幸福鍋物",
+"a": [
+"築間",
+"築間幸福鍋物"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "火鍋",
+"cty": "台灣",
+"k": "火鍋"
+},
+{
+"id": "kerou",
+"n": "嗑肉石鍋",
+"a": [
+"嗑肉",
+"嗑肉石鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "石鍋",
+"cty": "台灣",
+"k": "石頭火鍋"
+},
+{
+"id": "laosichuan",
+"n": "老四川",
+"a": [
+"老四川",
+"老四川麻辣鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "麻辣鍋",
+"cty": "台灣",
+"k": "麻辣鍋"
+},
+{
+"id": "dingshi8",
+"n": "定食8",
+"a": [
+"定食8",
+"定食八"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "日式定食",
+"cty": "台灣",
+"k": "日式定食"
+},
+{
+"id": "ootoya",
+"n": "大戶屋",
+"en": "Ootoya",
+"a": [
+"大戶屋",
+"ootoya"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "日式定食",
+"cty": "日本",
+"k": "日本的定食連鎖店"
+},
+{
+"id": "anzu",
+"n": "杏子豬排",
+"a": [
+"杏子",
+"杏子豬排"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "炸豬排",
+"cty": "台灣",
+"k": "日式炸豬排"
+},
+{
+"id": "dimdimsum",
+"n": "點點心",
+"en": "Dim Dim Sum",
+"a": [
+"點點心",
+"dim dim sum"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "港式點心",
+"cty": "香港",
+"k": "港式點心"
+},
+{
+"id": "mzc",
+"n": "早安美芝城",
+"a": [
+"美芝城",
+"早安美芝城"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "早餐店",
+"cty": "台灣",
+"k": "早餐店"
+},
+{
+"id": "morningkitchen",
+"n": "晨間廚房",
+"a": [
+"晨間廚房"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "早餐店",
+"cty": "台灣",
+"k": "早餐店"
+},
+{
+"id": "jiashangbao",
+"n": "呷尚寶",
+"a": [
+"呷尚寶"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "早餐店",
+"cty": "台灣",
+"k": "店名是台語「吃最好」"
+},
+{
+"id": "mywoo",
+"n": "我家牛排",
+"a": [
+"我家牛排"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "牛排",
+"cty": "台灣",
+"k": "平價牛排"
+},
+{
+"id": "sundongbao",
+"n": "孫東寶",
+"a": [
+"孫東寶",
+"孫東寶牛排"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "牛排",
+"cty": "台灣",
+"k": "台式牛排"
+},
+{
+"id": "chishang",
+"n": "悟饕池上飯包",
+"a": [
+"悟饕",
+"池上飯包",
+"悟饕池上飯包"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "便當",
+"cty": "台灣",
+"k": "池上米做的便當"
+},
+{
+"id": "sanma",
+"n": "三媽臭臭鍋",
+"a": [
+"三媽",
+"三媽臭臭鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "臭臭鍋",
+"cty": "台灣",
+"k": "臭臭鍋"
+},
+{
+"id": "dingding",
+"n": "丁丁藥局",
+"a": [
+"丁丁",
+"丁丁藥局",
+"丁丁藥妝",
+"丁丁連鎖藥妝"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "藥局",
+"cty": "台灣",
+"k": "連鎖藥局"
+},
+{
+"id": "woodpecker",
+"n": "啄木鳥藥局",
+"a": [
+"啄木鳥",
+"啄木鳥藥局"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 4,
+"cat": "藥局",
+"cty": "台灣",
+"k": "連鎖藥局，店名是一種鳥"
+},
+{
+"id": "yueshi",
+"n": "躍獅連鎖藥局",
+"a": [
+"躍獅",
+"躍獅藥局"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 4,
+"cat": "藥局",
+"cty": "台灣",
+"k": "連鎖藥局"
+},
+{
+"id": "matsukiyo",
+"n": "松本清",
+"en": "Matsumoto Kiyoshi",
+"a": [
+"松本清",
+"マツモトキヨシ",
+"matsumoto kiyoshi",
+"matsukiyo"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "藥妝",
+"cty": "日本",
+"k": "日本的藥妝店"
+},
+{
+"id": "tomods",
+"n": "Tomod's",
+"en": "Tomod's",
+"a": [
+"tomods",
+"tomod's"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "藥妝",
+"cty": "日本",
+"k": "日本的藥妝店"
+},
+{
+"id": "sinyi",
+"n": "信義房屋",
+"en": "Sinyi Realty",
+"a": [
+"信義",
+"信義房屋",
+"sinyi"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 1,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介",
+"s": "信任帶來新幸福"
+},
+{
+"id": "yungching",
+"n": "永慶房屋",
+"en": "Yungching Realty",
+"a": [
+"永慶",
+"永慶房屋",
+"yungching"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 1,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介"
+},
+{
+"id": "hbhousing",
+"n": "住商不動產",
+"en": "HB Housing",
+"a": [
+"住商",
+"住商不動產"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介"
+},
+{
+"id": "c21",
+"n": "21世紀不動產",
+"en": "Century 21",
+"a": [
+"21世紀不動產",
+"century 21",
+"century21"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "房仲",
+"cty": "美國",
+"k": "美國來的房屋仲介"
+},
+{
+"id": "etwarm",
+"n": "東森房屋",
+"en": "ETwarm",
+"a": [
+"東森房屋",
+"東森"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介"
+},
+{
+"id": "utrust",
+"n": "有巢氏房屋",
+"a": [
+"有巢氏",
+"有巢氏房屋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介，店名是傳說中教人蓋房子的人"
+},
+{
+"id": "twhouse",
+"n": "台灣房屋",
+"en": "Taiwan Realty",
+"a": [
+"台灣房屋",
+"臺灣房屋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "房仲",
+"cty": "台灣",
+"k": "房屋仲介"
+},
+{
+"id": "renai",
+"n": "仁愛眼鏡",
+"a": [
+"仁愛眼鏡",
+"仁愛"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "眼鏡",
+"cty": "台灣",
+"k": "連鎖眼鏡行"
+},
+{
+"id": "daxueoptical",
+"n": "大學眼鏡",
+"a": [
+"大學眼鏡"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "眼鏡",
+"cty": "台灣",
+"k": "連鎖眼鏡行"
+},
+{
+"id": "gu",
+"n": "GU",
+"en": "GU",
+"a": [
+"gu",
+"ジーユー"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "服飾",
+"cty": "日本",
+"k": "UNIQLO 的姊妹品牌"
+},
+{
+"id": "net",
+"n": "NET",
+"en": "NET",
+"a": [
+"net",
+"net服飾"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "服飾",
+"cty": "台灣",
+"k": "台灣的平價服飾"
+},
+{
+"id": "zara",
+"n": "ZARA",
+"en": "Zara",
+"a": [
+"zara"
+],
+"rg": [
+"tw"
+],
+"th": [
+"world"
+],
+"d": 1,
+"cat": "服飾",
+"cty": "西班牙",
+"k": "快時尚服飾"
+},
+{
+"id": "hm",
+"n": "H&M",
+"en": "H&M",
+"a": [
+"h&m",
+"hm",
+"h and m"
+],
+"rg": [
+"tw"
+],
+"th": [
+"world"
+],
+"d": 1,
+"cat": "服飾",
+"cty": "瑞典",
+"k": "快時尚服飾"
+},
+{
+"id": "hola",
+"n": "HOLA",
+"en": "HOLA",
+"a": [
+"hola",
+"特力和樂",
+"和樂"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "居家用品",
+"cty": "台灣",
+"k": "特力集團的居家用品店"
+},
+{
+"id": "zhenyu",
+"n": "振宇五金",
+"a": [
+"振宇",
+"振宇五金"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "五金",
+"cty": "台灣",
+"k": "五金行"
+},
+{
+"id": "kuangnan",
+"n": "光南大批發",
+"a": [
+"光南",
+"光南大批發"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "生活百貨",
+"cty": "台灣",
+"k": "唱片、文具、生活用品"
+},
+{
+"id": "kingstone",
+"n": "金石堂",
+"en": "Kingstone",
+"a": [
+"金石堂",
+"kingstone"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "書店",
+"cty": "台灣",
+"k": "連鎖書店"
+},
+{
+"id": "dianjiaoshi",
+"n": "墊腳石",
+"a": [
+"墊腳石",
+"墊腳石書店"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "書店",
+"cty": "台灣",
+"k": "連鎖書店"
+},
+{
+"id": "nobel",
+"n": "諾貝爾書城",
+"a": [
+"諾貝爾",
+"諾貝爾書城"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "書店",
+"cty": "台灣",
+"k": "連鎖書店，店名是一個獎"
+},
+{
+"id": "nine9",
+"n": "九乘九文具",
+"a": [
+"九乘九",
+"九乘九文具",
+"九乘九文具專家"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "文具",
+"cty": "台灣",
+"k": "文具店"
+},
+{
+"id": "worldgym",
+"n": "World Gym",
+"en": "World Gym",
+"a": [
+"world gym",
+"worldgym"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "健身房",
+"cty": "美國",
+"k": "連鎖健身房"
+},
+{
+"id": "fitfactory",
+"n": "健身工廠",
+"en": "Fitness Factory",
+"a": [
+"健身工廠",
+"fitness factory"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "健身房",
+"cty": "台灣",
+"k": "連鎖健身房"
+},
+{
+"id": "lottery",
+"n": "台灣彩券",
+"a": [
+"台灣彩券",
+"臺灣彩券",
+"彩券行",
+"威力彩",
+"大樂透"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "彩券",
+"cty": "台灣",
+"k": "威力彩、大樂透"
+},
+{
+"id": "ashoe",
+"n": "阿瘦皮鞋",
+"a": [
+"阿瘦",
+"阿瘦皮鞋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "鞋店",
+"cty": "台灣",
+"k": "皮鞋"
+},
+{
+"id": "lanew",
+"n": "La New",
+"en": "La New",
+"a": [
+"la new",
+"lanew"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "鞋",
+"cty": "台灣",
+"k": "鞋子"
+},
+{
+"id": "abcmart",
+"n": "ABC-MART",
+"en": "ABC-MART",
+"a": [
+"abc mart",
+"abc-mart",
+"abcmart"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "鞋店",
+"cty": "日本",
+"k": "日本來的鞋店"
+},
+{
+"id": "vieshow",
+"n": "威秀影城",
+"en": "Vieshow Cinemas",
+"a": [
+"威秀",
+"威秀影城",
+"vieshow"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "電影院",
+"cty": "台灣",
+"k": "電影院"
+},
+{
+"id": "ambassador",
+"n": "國賓影城",
+"en": "Ambassador Theatres",
+"a": [
+"國賓",
+"國賓影城"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "電影院",
+"cty": "台灣",
+"k": "電影院"
+},
+{
+"id": "showtime",
+"n": "秀泰影城",
+"en": "Showtime Cinemas",
+"a": [
+"秀泰",
+"秀泰影城"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "電影院",
+"cty": "台灣",
+"k": "電影院"
+},
+{
+"id": "cashbox",
+"n": "錢櫃",
+"en": "Cashbox",
+"a": [
+"錢櫃",
+"錢櫃ktv",
+"cashbox"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "KTV",
+"cty": "台灣",
+"k": "KTV"
+},
+{
+"id": "holiday",
+"n": "好樂迪",
+"en": "Holiday KTV",
+"a": [
+"好樂迪",
+"好樂迪ktv"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "KTV",
+"cty": "台灣",
+"k": "KTV"
+},
+{
+"id": "fengkang",
+"n": "楓康超市",
+"a": [
+"楓康",
+"楓康超市"
+],
+"rg": [
+"tw"
+],
+"th": [
+"cvs"
+],
+"d": 3,
+"cat": "超市",
+"cty": "台灣",
+"k": "中部常見的超市"
+},
+{
+"id": "sunfar",
+"n": "順發3C",
+"a": [
+"順發",
+"順發3c"
+],
+"rg": [
+"tw"
+],
+"th": [
+"tech"
+],
+"d": 3,
+"cat": "3C 量販",
+"cty": "台灣",
+"k": "3C 家電量販"
+},
+{
+"id": "tatung3c",
+"n": "大同3C",
+"a": [
+"大同3c",
+"大同"
+],
+"rg": [
+"tw"
+],
+"th": [
+"tech"
+],
+"d": 2,
+"cat": "家電",
+"cty": "台灣",
+"k": "大同電鍋的那個大同"
+},
+{
+"id": "jyesheng",
+"n": "傑昇通信",
+"a": [
+"傑昇",
+"傑昇通信"
+],
+"rg": [
+"tw"
+],
+"th": [
+"tech"
+],
+"d": 3,
+"cat": "通訊行",
+"cty": "台灣",
+"k": "手機通訊行"
+},
+{
+"id": "landmark",
+"n": "地標網通",
+"a": [
+"地標",
+"地標網通"
+],
+"rg": [
+"tw"
+],
+"th": [
+"tech"
+],
+"d": 3,
+"cat": "通訊行",
+"cty": "台灣",
+"k": "手機通訊行"
+},
+{
+"id": "senao",
+"n": "神腦國際",
+"en": "Senao",
+"a": [
+"神腦",
+"神腦國際",
+"senao"
+],
+"rg": [
+"tw"
+],
+"th": [
+"tech"
+],
+"d": 3,
+"cat": "通訊行",
+"cty": "台灣",
+"k": "手機通訊行"
+},
+{
+"id": "firstbank",
+"n": "第一銀行",
+"en": "First Bank",
+"a": [
+"第一銀行",
+"一銀",
+"first bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "hncb",
+"n": "華南銀行",
+"en": "Hua Nan Bank",
+"a": [
+"華南銀行",
+"華南",
+"華銀"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "chb",
+"n": "彰化銀行",
+"en": "Chang Hwa Bank",
+"a": [
+"彰化銀行",
+"彰銀"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行，名字是一個縣"
+},
+{
+"id": "megabank",
+"n": "兆豐銀行",
+"en": "Mega Bank",
+"a": [
+"兆豐",
+"兆豐銀行",
+"兆豐國際商業銀行"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "landbank",
+"n": "土地銀行",
+"en": "Land Bank of Taiwan",
+"a": [
+"土地銀行",
+"土銀",
+"臺灣土地銀行"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "公股銀行"
+},
+{
+"id": "sinopac",
+"n": "永豐銀行",
+"en": "SinoPac",
+"a": [
+"永豐",
+"永豐銀行",
+"sinopac"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "skbank",
+"n": "新光銀行",
+"en": "Shin Kong Bank",
+"a": [
+"新光銀行"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "yuanta",
+"n": "元大銀行",
+"en": "Yuanta Bank",
+"a": [
+"元大",
+"元大銀行",
+"元大證券"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行、證券"
+},
+{
+"id": "tbb",
+"n": "台灣企銀",
+"en": "Taiwan Business Bank",
+"a": [
+"台灣企銀",
+"臺灣企銀",
+"台企銀",
+"台灣中小企業銀行"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "scsb",
+"n": "上海商銀",
+"en": "Shanghai Commercial & Savings Bank",
+"a": [
+"上海商銀",
+"上海商業儲蓄銀行",
+"上海銀行"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行，名字裡有一個中國的城市"
+},
+{
+"id": "kgi",
+"n": "凱基銀行",
+"en": "KGI Bank",
+"a": [
+"凱基",
+"凱基銀行",
+"kgi"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "tcat",
+"n": "黑貓宅急便",
+"en": "T-CAT",
+"a": [
+"黑貓",
+"宅急便",
+"黑貓宅急便",
+"統一速達",
+"t-cat"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 1,
+"cat": "宅配",
+"cty": "台灣",
+"k": "宅配，logo 是一隻貓"
+},
+{
+"id": "hct",
+"n": "新竹物流",
+"en": "HCT",
+"a": [
+"新竹物流",
+"hct"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "物流",
+"cty": "台灣",
+"k": "物流，名字是一個縣市"
+},
+{
+"id": "merida",
+"n": "美利達",
+"en": "Merida",
+"a": [
+"美利達",
+"merida"
+],
+"rg": [
+"tw"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "自行車",
+"cty": "台灣",
+"k": "台灣的自行車品牌"
+},
+{
+"id": "aldi",
+"n": "Aldi",
+"en": "Aldi",
+"a": [
+"aldi"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 2,
+"cat": "超市",
+"cty": "德國",
+"k": "德國來的平價超市"
+},
+{
+"id": "publix",
+"n": "Publix",
+"en": "Publix",
+"a": [
+"publix"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 2,
+"cat": "超市",
+"cty": "美國",
+"k": "美國東南部的超市"
+},
+{
+"id": "samsclub",
+"n": "Sam's Club",
+"en": "Sam's Club",
+"a": [
+"sam's club",
+"sams club",
+"samsclub",
+"山姆會員店"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 1,
+"cat": "會員制量販店",
+"cty": "美國",
+"k": "Walmart 旗下的會員制量販店"
+},
+{
+"id": "wawa",
+"n": "Wawa",
+"en": "Wawa",
+"a": [
+"wawa"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 2,
+"cat": "便利商店",
+"cty": "美國",
+"k": "美國東岸的便利商店，logo 是一隻鵝"
+},
+{
+"id": "sheetz",
+"n": "Sheetz",
+"en": "Sheetz",
+"a": [
+"sheetz"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 3,
+"cat": "便利商店",
+"cty": "美國",
+"k": "賓州起家的便利商店加油站"
+},
+{
+"id": "circlek",
+"n": "Circle K",
+"en": "Circle K",
+"a": [
+"circle k",
+"circlek",
+"ok便利店"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 1,
+"cat": "便利商店",
+"cty": "美國",
+"k": "紅色圓圈裡一個 K"
+},
+{
+"id": "familydollar",
+"n": "Family Dollar",
+"en": "Family Dollar",
+"a": [
+"family dollar",
+"familydollar"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 2,
+"cat": "平價商店",
+"cty": "美國",
+"k": "平價商店"
+},
+{
+"id": "fivebelow",
+"n": "Five Below",
+"en": "Five Below",
+"a": [
+"five below",
+"fivebelow"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "平價商店",
+"cty": "美國",
+"k": "東西大多 5 美元以下"
+},
+{
+"id": "heb",
+"n": "H-E-B",
+"en": "H-E-B",
+"a": [
+"heb",
+"h-e-b",
+"h e b"
+],
+"rg": [
+"us"
+],
+"th": [
+"cvs"
+],
+"d": 3,
+"cat": "超市",
+"cty": "美國",
+"k": "德州的超市"
+},
+{
+"id": "littlecaesars",
+"n": "Little Caesars",
+"en": "Little Caesars",
+"a": [
+"little caesars",
+"little caesar's",
+"littlecaesars"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "披薩",
+"cty": "美國",
+"k": "logo 是一個拿披薩的羅馬人"
+},
+{
+"id": "wingstop",
+"n": "Wingstop",
+"en": "Wingstop",
+"a": [
+"wingstop"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "雞翅",
+"cty": "美國",
+"k": "雞翅"
+},
+{
+"id": "whataburger",
+"n": "Whataburger",
+"en": "Whataburger",
+"a": [
+"whataburger"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "漢堡",
+"cty": "美國",
+"k": "德州的漢堡店，橘白條紋屋頂"
+},
+{
+"id": "culvers",
+"n": "Culver's",
+"en": "Culver's",
+"a": [
+"culver's",
+"culvers"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "漢堡",
+"cty": "美國",
+"k": "ButterBurger 和冰淇淋"
+},
+{
+"id": "carlsjr",
+"n": "Carl's Jr.",
+"en": "Carl's Jr.",
+"a": [
+"carl's jr",
+"carls jr",
+"carlsjr"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "漢堡",
+"cty": "美國",
+"k": "logo 是一顆星星"
+},
+{
+"id": "hardees",
+"n": "Hardee's",
+"en": "Hardee's",
+"a": [
+"hardee's",
+"hardees"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "漢堡",
+"cty": "美國",
+"k": "和 Carl's Jr. 用同一顆星星"
+},
+{
+"id": "wafflehouse",
+"n": "Waffle House",
+"en": "Waffle House",
+"a": [
+"waffle house",
+"wafflehouse"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "家庭餐廳",
+"cty": "美國",
+"k": "24 小時營業的鬆餅店，黃色方塊招牌"
+},
+{
+"id": "crackerbarrel",
+"n": "Cracker Barrel",
+"en": "Cracker Barrel",
+"a": [
+"cracker barrel",
+"crackerbarrel"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "家庭餐廳",
+"cty": "美國",
+"k": "鄉村風餐廳，門口有搖椅"
+},
+{
+"id": "chilis",
+"n": "Chili's",
+"en": "Chili's",
+"a": [
+"chili's",
+"chilis"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "美式餐廳",
+"cty": "美國",
+"k": "logo 是一根辣椒"
+},
+{
+"id": "outback",
+"n": "Outback Steakhouse",
+"en": "Outback Steakhouse",
+"a": [
+"outback",
+"outback steakhouse"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "牛排",
+"cty": "美國",
+"k": "澳洲風的牛排館"
+},
+{
+"id": "redlobster",
+"n": "Red Lobster",
+"en": "Red Lobster",
+"a": [
+"red lobster",
+"redlobster",
+"紅龍蝦"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "海鮮餐廳",
+"cty": "美國",
+"k": "海鮮餐廳"
+},
+{
+"id": "bww",
+"n": "Buffalo Wild Wings",
+"en": "Buffalo Wild Wings",
+"a": [
+"buffalo wild wings",
+"bww",
+"b-dubs",
+"bdubs"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "雞翅",
+"cty": "美國",
+"k": "雞翅加運動酒吧"
+},
+{
+"id": "jerseymikes",
+"n": "Jersey Mike's",
+"en": "Jersey Mike's",
+"a": [
+"jersey mike's",
+"jersey mikes"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "潛艇堡",
+"cty": "美國",
+"k": "潛艇堡"
+},
+{
+"id": "jimmyjohns",
+"n": "Jimmy John's",
+"en": "Jimmy John's",
+"a": [
+"jimmy john's",
+"jimmy johns"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "潛艇堡",
+"cty": "美國",
+"k": "潛艇堡"
+},
+{
+"id": "firehouse",
+"n": "Firehouse Subs",
+"en": "Firehouse Subs",
+"a": [
+"firehouse subs",
+"firehouse"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "潛艇堡",
+"cty": "美國",
+"k": "消防員開的潛艇堡店"
+},
+{
+"id": "elpolloloco",
+"n": "El Pollo Loco",
+"en": "El Pollo Loco",
+"a": [
+"el pollo loco",
+"elpolloloco"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "烤雞",
+"cty": "美國",
+"k": "墨西哥風烤雞"
+},
+{
+"id": "deltaco",
+"n": "Del Taco",
+"en": "Del Taco",
+"a": [
+"del taco",
+"deltaco"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "墨西哥速食",
+"cty": "美國",
+"k": "墨西哥速食"
+},
+{
+"id": "churchs",
+"n": "Church's Chicken",
+"en": "Church's Chicken",
+"a": [
+"church's",
+"churchs",
+"church's chicken"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "炸雞",
+"cty": "美國",
+"k": "炸雞"
+},
+{
+"id": "raisingcanes",
+"n": "Raising Cane's",
+"en": "Raising Cane's",
+"a": [
+"raising cane's",
+"raising canes",
+"canes"
+],
+"rg": [
+"us"
+],
+"th": [
+"food"
+],
+"d": 2,
+"cat": "炸雞柳",
+"cty": "美國",
+"k": "只賣炸雞柳"
+},
+{
+"id": "timhortons",
+"n": "Tim Hortons",
+"en": "Tim Hortons",
+"a": [
+"tim hortons",
+"timhortons",
+"tims"
+],
+"rg": [
+"us"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "咖啡",
+"cty": "加拿大",
+"k": "加拿大的國民咖啡店"
+},
+{
+"id": "baskin",
+"n": "Baskin-Robbins",
+"en": "Baskin-Robbins",
+"a": [
+"baskin robbins",
+"baskin-robbins",
+"baskinrobbins",
+"31冰淇淋"
+],
+"rg": [
+"us"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "冰淇淋",
+"cty": "美國",
+"k": "31 種口味"
+},
+{
+"id": "coldstone",
+"n": "Cold Stone Creamery",
+"en": "Cold Stone Creamery",
+"a": [
+"cold stone",
+"coldstone",
+"cold stone creamery"
+],
+"rg": [
+"us"
+],
+"th": [
+"cafe"
+],
+"d": 2,
+"cat": "冰淇淋",
+"cty": "美國",
+"k": "在冰涼石板上拌冰淇淋"
+},
+{
+"id": "autozone",
+"n": "AutoZone",
+"en": "AutoZone",
+"a": [
+"autozone",
+"auto zone"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 2,
+"cat": "汽車零件",
+"cty": "美國",
+"k": "汽車零件"
+},
+{
+"id": "oreilly",
+"n": "O'Reilly Auto Parts",
+"en": "O'Reilly Auto Parts",
+"a": [
+"o'reilly",
+"oreilly",
+"o'reilly auto parts"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 2,
+"cat": "汽車零件",
+"cty": "美國",
+"k": "汽車零件"
+},
+{
+"id": "advanceauto",
+"n": "Advance Auto Parts",
+"en": "Advance Auto Parts",
+"a": [
+"advance auto parts",
+"advance auto"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "汽車零件",
+"cty": "美國",
+"k": "汽車零件"
+},
+{
+"id": "acehardware",
+"n": "Ace Hardware",
+"en": "Ace Hardware",
+"a": [
+"ace hardware",
+"ace"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "五金",
+"cty": "美國",
+"k": "五金行"
+},
+{
+"id": "petsmart",
+"n": "PetSmart",
+"en": "PetSmart",
+"a": [
+"petsmart",
+"pet smart"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "寵物用品",
+"cty": "美國",
+"k": "寵物用品"
+},
+{
+"id": "petco",
+"n": "Petco",
+"en": "Petco",
+"a": [
+"petco"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "寵物用品",
+"cty": "美國",
+"k": "寵物用品"
+},
+{
+"id": "marshalls",
+"n": "Marshalls",
+"en": "Marshalls",
+"a": [
+"marshalls",
+"marshall's"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "折扣服飾",
+"cty": "美國",
+"k": "和 T.J. Maxx 同一家公司"
+},
+{
+"id": "ross",
+"n": "Ross",
+"en": "Ross Dress for Less",
+"a": [
+"ross",
+"ross dress for less"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "折扣服飾",
+"cty": "美國",
+"k": "全名是 Ross Dress for Less"
+},
+{
+"id": "kohls",
+"n": "Kohl's",
+"en": "Kohl's",
+"a": [
+"kohl's",
+"kohls"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "百貨",
+"cty": "美國",
+"k": "平價百貨"
+},
+{
+"id": "oldnavy",
+"n": "Old Navy",
+"en": "Old Navy",
+"a": [
+"old navy",
+"oldnavy"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "服飾",
+"cty": "美國",
+"k": "Gap 旗下的平價服飾"
+},
+{
+"id": "footlocker",
+"n": "Foot Locker",
+"en": "Foot Locker",
+"a": [
+"foot locker",
+"footlocker"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "鞋店",
+"cty": "美國",
+"k": "店員穿黑白條紋裁判服"
+},
+{
+"id": "dicks",
+"n": "Dick's Sporting Goods",
+"en": "Dick's Sporting Goods",
+"a": [
+"dick's",
+"dicks",
+"dick's sporting goods"
+],
+"rg": [
+"us"
+],
+"th": [
+"life"
+],
+"d": 2,
+"cat": "運動用品",
+"cty": "美國",
+"k": "運動用品"
+},
+{
+"id": "usbank",
+"n": "U.S. Bank",
+"en": "U.S. Bank",
+"a": [
+"us bank",
+"u.s. bank",
+"usbank"
+],
+"rg": [
+"us"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "美國",
+"k": "銀行"
+},
+{
+"id": "pnc",
+"n": "PNC Bank",
+"en": "PNC Bank",
+"a": [
+"pnc",
+"pnc bank"
+],
+"rg": [
+"us"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "美國",
+"k": "銀行"
+},
+{
+"id": "tdbank",
+"n": "TD Bank",
+"en": "TD Bank",
+"a": [
+"td bank",
+"td"
+],
+"rg": [
+"us"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "加拿大",
+"k": "綠色方塊裡寫著兩個字母"
+},
+{
+"id": "capitalone",
+"n": "Capital One",
+"en": "Capital One",
+"a": [
+"capital one",
+"capitalone"
+],
+"rg": [
+"us"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "美國",
+"k": "銀行"
+},
+{
+"id": "bp",
+"n": "BP",
+"en": "BP",
+"a": [
+"bp",
+"英國石油"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 2,
+"cat": "加油站",
+"cty": "英國",
+"k": "綠黃色的花"
+},
+{
+"id": "mobil",
+"n": "Mobil",
+"en": "Mobil",
+"a": [
+"mobil",
+"美孚"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 2,
+"cat": "加油站",
+"cty": "美國",
+"k": "logo 是一匹飛馬"
+},
+{
+"id": "sunoco",
+"n": "Sunoco",
+"en": "Sunoco",
+"a": [
+"sunoco"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "美國",
+"k": "加油站"
+},
+{
+"id": "valero",
+"n": "Valero",
+"en": "Valero",
+"a": [
+"valero"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "美國",
+"k": "加油站"
+},
+{
+"id": "citgo",
+"n": "Citgo",
+"en": "Citgo",
+"a": [
+"citgo"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "美國",
+"k": "紅色三角形 logo"
+},
+{
+"id": "speedway",
+"n": "Speedway",
+"en": "Speedway",
+"a": [
+"speedway"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "美國",
+"k": "加油站便利商店"
+},
+{
+"id": "marathon",
+"n": "Marathon",
+"en": "Marathon",
+"a": [
+"marathon"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "美國",
+"k": "加油站"
+},
+{
+"id": "phillips66",
+"n": "76",
+"en": "76",
+"a": [
+"76",
+"phillips 76",
+"union 76"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 2,
+"cat": "加油站",
+"cty": "美國",
+"k": "橘色圓球招牌"
+},
+{
+"id": "jiffylube",
+"n": "Jiffy Lube",
+"en": "Jiffy Lube",
+"a": [
+"jiffy lube",
+"jiffylube"
+],
+"rg": [
+"us"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "汽車保養",
+"cty": "美國",
+"k": "換機油"
+},
+{
+"id": "tcbank",
+"n": "台中銀行",
+"en": "Taichung Bank",
+"a": [
+"台中銀行",
+"臺中銀行",
+"台中商銀",
+"taichung bank",
+"taichung commercial bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "名字是一個城市"
+},
+{
+"id": "ktb",
+"n": "京城銀行",
+"en": "King's Town Bank",
+"a": [
+"京城銀行",
+"京城商銀",
+"king's town bank",
+"kings town bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "台南起家的銀行"
+},
+{
+"id": "entie",
+"n": "安泰銀行",
+"en": "EnTie Bank",
+"a": [
+"安泰銀行",
+"安泰商銀",
+"entie",
+"entie bank",
+"entie commercial bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "feib",
+"n": "遠東商銀",
+"en": "Far Eastern International Bank",
+"a": [
+"遠東商銀",
+"遠東銀行",
+"遠銀",
+"far eastern international bank",
+"far eastern bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "遠東集團的銀行"
+},
+{
+"id": "ubot",
+"n": "聯邦銀行",
+"en": "Union Bank of Taiwan",
+"a": [
+"聯邦銀行",
+"聯邦商銀",
+"union bank of taiwan"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "sunny",
+"n": "陽信銀行",
+"en": "Sunny Bank",
+"a": [
+"陽信銀行",
+"陽信商銀",
+"sunny bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "台灣",
+"k": "銀行"
+},
+{
+"id": "scbtw",
+"n": "渣打銀行",
+"en": "Standard Chartered",
+"a": [
+"渣打",
+"渣打銀行",
+"standard chartered"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "英國",
+"k": "英國來的銀行"
+},
+{
+"id": "hsbc",
+"n": "匯豐銀行",
+"en": "HSBC",
+"a": [
+"匯豐",
+"匯豐銀行",
+"hsbc"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 2,
+"cat": "銀行",
+"cty": "英國",
+"k": "紅白六角形 logo"
+},
+{
+"id": "dbs",
+"n": "星展銀行",
+"en": "DBS Bank",
+"a": [
+"星展",
+"星展銀行",
+"dbs",
+"dbs bank"
+],
+"rg": [
+"tw"
+],
+"th": [
+"bank"
+],
+"d": 3,
+"cat": "銀行",
+"cty": "新加坡",
+"k": "新加坡來的銀行"
+},
+{
+"id": "npc",
+"n": "全國加油站",
+"en": "National Petroleum",
+"a": [
+"全國加油站",
+"全國加油",
+"全國石油",
+"national petroleum"
+],
+"rg": [
+"tw"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "台灣",
+"k": "民營加油站"
+},
+{
+"id": "formosagas",
+"n": "福懋加油站",
+"en": "Formosa Gas Station",
+"a": [
+"福懋",
+"福懋加油站",
+"福懋油品"
+],
+"rg": [
+"tw"
+],
+"th": [
+"move"
+],
+"d": 3,
+"cat": "加油站",
+"cty": "台灣",
+"k": "台塑集團旗下的民營加油站"
+},
+{
+"id": "teamagic",
+"n": "茶之魔手",
+"en": "Tea Magic",
+"a": [
+"茶之魔手",
+"tea magic"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "台中常見的手搖飲"
+},
+{
+"id": "hechalou",
+"n": "鶴茶樓",
+"en": "Hechalou",
+"a": [
+"鶴茶樓",
+"鹤茶楼"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "店名裡有一種鳥"
+},
+{
+"id": "qingyuan",
+"n": "清原芋圓",
+"en": "Ching Yuan",
+"a": [
+"清原",
+"清原芋圓"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "主打芋圓的手搖飲"
+},
+{
+"id": "xingfutang",
+"n": "幸福堂",
+"en": "Xing Fu Tang",
+"a": [
+"幸福堂",
+"xing fu tang",
+"xingfutang"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "黑糖珍珠鮮奶"
+},
+{
+"id": "tigersugar",
+"n": "老虎堂",
+"en": "Tiger Sugar",
+"a": [
+"老虎堂",
+"tiger sugar"
+],
+"rg": [
+"tw"
+],
+"th": [
+"drink"
+],
+"d": 3,
+"cat": "手搖飲",
+"cty": "台灣",
+"k": "黑糖珍珠，logo 是一隻老虎"
+},
+{
+"id": "nichiyaku",
+"n": "日藥本舖",
+"en": "Nichiyaku",
+"a": [
+"日藥本舖",
+"日藥本鋪",
+"日藥"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "藥妝",
+"cty": "台灣",
+"k": "日系藥妝店"
+},
+{
+"id": "xiaosan",
+"n": "小三美日",
+"en": "Mister Sanmeiri",
+"a": [
+"小三美日",
+"小三"
+],
+"rg": [
+"tw"
+],
+"th": [
+"life"
+],
+"d": 3,
+"cat": "美妝",
+"cty": "台灣",
+"k": "美妝雜貨店"
+},
+{
+"id": "mala",
+"n": "馬辣",
+"en": "Mala Hot Pot",
+"a": [
+"馬辣",
+"馬辣火鍋",
+"馬辣頂級麻辣鴛鴦火鍋"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "麻辣鍋",
+"cty": "台灣",
+"k": "吃到飽麻辣鍋"
+},
+{
+"id": "shabuyou",
+"n": "涮乃葉",
+"en": "Shabu-Yo",
+"a": [
+"涮乃葉",
+"shabu-yo",
+"shabuyo",
+"しゃぶ葉"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "涮涮鍋",
+"cty": "日本",
+"k": "日本來的吃到飽涮涮鍋"
+},
+{
+"id": "hamazushi",
+"n": "はま壽司",
+"en": "Hamazushi",
+"a": [
+"はま壽司",
+"哈瑪壽司",
+"濱壽司",
+"hamazushi",
+"hama sushi"
+],
+"rg": [
+"tw"
+],
+"th": [
+"food"
+],
+"d": 3,
+"cat": "迴轉壽司",
+"cty": "日本",
+"k": "日本的迴轉壽司"
+}
+]
