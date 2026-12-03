@@ -1,0 +1,46 @@
+{
+ "key": "mochinut-us-v1",
+ "id": "mochinut",
+ "rg": "us",
+ "title": "US-262",
+ "w": 1600,
+ "h": 1600,
+ "artist": "restaurantji.com",
+ "license": "授權使用",
+ "desc": "https://www.restaurantji.com/mo/places/zona-rosa-town-center/",
+ "boxes": [
+  [
+   506,
+   1300,
+   616,
+   1346,
+   "RTCHEcTos",
+   0.24
+  ],
+  [
+   506,
+   118,
+   1141,
+   386,
+   "MOCHINUT",
+   0.79
+  ],
+  [
+   446,
+   1082,
+   608,
+   1178,
+   "HEETOS",
+   0.99
+  ],
+  [
+   368,
+   1186,
+   456,
+   1242,
+   "NEW",
+   0.63
+  ]
+ ],
+ "src": "file"
+}

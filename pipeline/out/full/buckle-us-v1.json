@@ -1,0 +1,30 @@
+{
+ "key": "buckle-us-v1",
+ "id": "buckle",
+ "rg": "us",
+ "title": "US-352",
+ "w": 1600,
+ "h": 1200,
+ "artist": "aol.com",
+ "license": "授權使用",
+ "desc": "https://www.aol.com/articles/buckle-store-moves-muncie-mall-165119000.html",
+ "boxes": [
+  [
+   311,
+   231,
+   1175,
+   501,
+   "Buckle",
+   0.9
+  ],
+  [
+   1138,
+   795,
+   1185,
+   815,
+   "7120",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

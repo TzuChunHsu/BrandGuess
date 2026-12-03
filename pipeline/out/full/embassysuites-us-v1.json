@@ -1,0 +1,46 @@
+{
+ "key": "embassysuites-us-v1",
+ "id": "embassysuites",
+ "rg": "us",
+ "title": "US-322",
+ "w": 1400,
+ "h": 935,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Hotel_Review-g57821-d110636-Reviews-Embassy_Suites_by_Hilton_Dulles_Airport-Herndon_Fairfax_County_Virginia.html",
+ "boxes": [
+  [
+   150,
+   412,
+   234,
+   476,
+   "E",
+   0.99
+  ],
+  [
+   228,
+   500,
+   621,
+   606,
+   "S UITE S",
+   0.54
+  ],
+  [
+   319,
+   605,
+   555,
+   660,
+   "by HILTON",
+   0.86
+  ],
+  [
+   236,
+   411,
+   675,
+   536,
+   "M BA $ $ Y",
+   0.53
+  ]
+ ],
+ "src": "file"
+}

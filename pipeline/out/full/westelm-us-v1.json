@@ -1,0 +1,54 @@
+{
+ "key": "westelm-us-v1",
+ "id": "westelm",
+ "rg": "us",
+ "title": "US-280",
+ "w": 1024,
+ "h": 768,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/texas/harris_county/houston/university_place/university_boulevard/2501/west-elm-713-520-0009.html",
+ "boxes": [
+  [
+   490,
+   452,
+   533,
+   480,
+   "elm",
+   1.0
+  ],
+  [
+   470,
+   493,
+   500,
+   508,
+   "2501 ",
+   0.89
+  ],
+  [
+   501,
+   207,
+   684,
+   329,
+   "elm",
+   1.0
+  ],
+  [
+   336,
+   253,
+   522,
+   373,
+   "west",
+   1.0
+  ],
+  [
+   441,
+   454,
+   496,
+   487,
+   "west",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

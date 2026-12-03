@@ -1,0 +1,22 @@
+{
+ "key": "mitsuwa-us-v1",
+ "id": "mitsuwa",
+ "rg": "us",
+ "title": "US-220",
+ "w": 900,
+ "h": 600,
+ "artist": "brunch.co.kr",
+ "license": "授權使用",
+ "desc": "https://brunch.co.kr/%40acacia1972/935",
+ "boxes": [
+  [
+   565,
+   241,
+   727,
+   302,
+   "Mitsuwe",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "qualityinn-us-v1",
+ "id": "qualityinn",
+ "rg": "us",
+ "title": "US-316",
+ "w": 1280,
+ "h": 1024,
+ "artist": "go-california.com",
+ "license": "授權使用",
+ "desc": "https://www.go-california.com/Chico/Hotels/",
+ "boxes": [
+  [
+   186,
+   529,
+   525,
+   696,
+   "Qualiiy",
+   0.54
+  ],
+  [
+   324,
+   202,
+   407,
+   259,
+   "715",
+   0.99
+  ],
+  [
+   294,
+   631,
+   443,
+   730,
+   "INN",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

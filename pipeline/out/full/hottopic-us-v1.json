@@ -1,0 +1,38 @@
+{
+ "key": "hottopic-us-v1",
+ "id": "hottopic",
+ "rg": "us",
+ "title": "US-292",
+ "w": 1032,
+ "h": 774,
+ "artist": "deviantart.com",
+ "license": "授權使用",
+ "desc": "https://www.deviantart.com/noahtrainz2005/art/I-see-Hot-topic-in-Long-Beach-California-989112481",
+ "boxes": [
+  [
+   185,
+   118,
+   920,
+   327,
+   "Hottopic",
+   0.23
+  ],
+  [
+   593,
+   548,
+   629,
+   582,
+   "31",
+   0.91
+  ],
+  [
+   264,
+   675,
+   411,
+   729,
+   "SCAREFAAR ",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

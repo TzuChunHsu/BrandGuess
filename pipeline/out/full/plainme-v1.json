@@ -1,0 +1,38 @@
+{
+ "key": "plainme-v1",
+ "id": "plainme",
+ "rg": "tw",
+ "title": "TW-361",
+ "w": 800,
+ "h": 533,
+ "artist": "blog.plain-me.com",
+ "license": "授權使用",
+ "desc": "https://blog.plain-me.com/2018/06/7605/",
+ "boxes": [
+  [
+   309,
+   33,
+   490,
+   102,
+   "Plain-me",
+   0.7
+  ],
+  [
+   461,
+   459,
+   505,
+   475,
+   "A1L063",
+   0.16
+  ],
+  [
+   337,
+   469,
+   373,
+   483,
+   "nngC",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

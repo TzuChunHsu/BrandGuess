@@ -1,0 +1,38 @@
+{
+ "key": "kaifan-v1",
+ "id": "kaifan",
+ "rg": "tw",
+ "title": "TW-231",
+ "w": 1600,
+ "h": 900,
+ "artist": "cheng-qi.com",
+ "license": "授權使用",
+ "desc": "https://www.cheng-qi.com/c004.html",
+ "boxes": [
+  [
+   0,
+   310,
+   80,
+   390,
+   "齋",
+   0.49
+  ],
+  [
+   1361,
+   841,
+   1558,
+   868,
+   "Www cheng-qi.com",
+   0.41
+  ],
+  [
+   1128,
+   101,
+   1301,
+   196,
+   "本格川昧",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

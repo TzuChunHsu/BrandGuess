@@ -1,0 +1,46 @@
+{
+ "key": "basspro-us-v1",
+ "id": "basspro",
+ "rg": "us",
+ "title": "US-160",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/tennessee/memphis/bass-pro-shops/624797/",
+ "boxes": [
+  [
+   845,
+   488,
+   1008,
+   591,
+   "Pro",
+   0.81
+  ],
+  [
+   835,
+   553,
+   1110,
+   700,
+   "Shojs",
+   0.94
+  ],
+  [
+   695,
+   838,
+   1075,
+   871,
+   "WELCOME FISHERMEN, HUNTErs, AND OTHER LiaRs",
+   0.27
+  ],
+  [
+   833,
+   401,
+   1052,
+   536,
+   "Bass",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "kuokuang-v1",
+ "id": "kuokuang",
+ "rg": "tw",
+ "title": "TW-259",
+ "w": 1478,
+ "h": 1108,
+ "artist": "jetpeter.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://jetpeter.pixnet.net/blog/posts/11406031327",
+ "boxes": [
+  [
+   911,
+   6,
+   951,
+   55,
+   "%",
+   0.96
+  ],
+  [
+   263,
+   187,
+   528,
+   412,
+   "國",
+   0.99
+  ],
+  [
+   1328,
+   820,
+   1350,
+   860,
+   "8",
+   0.44
+  ]
+ ],
+ "src": "file"
+}

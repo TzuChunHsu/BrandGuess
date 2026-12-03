@@ -1,0 +1,30 @@
+{
+ "key": "sheraton-us-v1",
+ "id": "sheraton",
+ "rg": "us",
+ "title": "US-190",
+ "w": 792,
+ "h": 584,
+ "artist": "trip.com",
+ "license": "授權使用",
+ "desc": "https://www.trip.com/hotels/farmers-branch-hotel-detail-2194087/sheraton-dallas-hotel-by-the-galleria/",
+ "boxes": [
+  [
+   498,
+   490,
+   546,
+   514,
+   "11801",
+   0.24
+  ],
+  [
+   129,
+   301,
+   440,
+   424,
+   "Sheraton",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "vons-us-v1",
+ "id": "vons",
+ "rg": "us",
+ "title": "US-226",
+ "w": 1000,
+ "h": 750,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/nevada/las-vegas/vons/1657766/",
+ "boxes": [
+  [
+   356,
+   300,
+   668,
+   425,
+   "VONS",
+   1.0
+  ],
+  [
+   963,
+   528,
+   1000,
+   576,
+   "L",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "dior-v1",
+ "id": "dior",
+ "rg": "tw",
+ "title": "TW-219",
+ "w": 1600,
+ "h": 1067,
+ "artist": "wazaiii.com",
+ "license": "授權使用",
+ "desc": "https://www.wazaiii.com/articles?id=fashion-dior-diamond-towers-jay-chou-kim-ji-won",
+ "boxes": [
+  [
+   121,
+   265,
+   425,
+   378,
+   "DIOR",
+   0.95
+  ],
+  [
+   640,
+   683,
+   766,
+   730,
+   "DIOR",
+   0.52
+  ],
+  [
+   1180,
+   686,
+   1303,
+   736,
+   "DIOR",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

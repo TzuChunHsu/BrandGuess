@@ -1,0 +1,22 @@
+{
+ "key": "purebarre-us-v1",
+ "id": "purebarre",
+ "rg": "us",
+ "title": "US-346",
+ "w": 600,
+ "h": 450,
+ "artist": "gforcesigns.com",
+ "license": "授權使用",
+ "desc": "https://gforcesigns.com/exterior-signs/",
+ "boxes": [
+  [
+   65,
+   143,
+   101,
+   187,
+   "p",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

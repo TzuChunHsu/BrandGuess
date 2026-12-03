@@ -1,0 +1,30 @@
+{
+ "key": "skechers-v1",
+ "id": "skechers",
+ "rg": "tw",
+ "title": "TW-225",
+ "w": 800,
+ "h": 589,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/5123438",
+ "boxes": [
+  [
+   395,
+   371,
+   409,
+   397,
+   "2",
+   0.32
+  ],
+  [
+   393,
+   395,
+   409,
+   423,
+   "3",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "pgo-v1",
+ "id": "pgo",
+ "rg": "tw",
+ "title": "TW-368",
+ "w": 1200,
+ "h": 800,
+ "artist": "carture.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.carture.com.tw/news/article/4700-PGO%E5%85%A8%E8%BB%8A%E7%B3%BB%E6%B3%A1%E6%B0%B4%E8%BB%8A%E7%B6%AD%E4%BF%AE%E5%84%AA%E6%83%A0%E5%B0%88%E6%A1%88%E9%96%8B%E5%A7%8B%E5%AF%A6%E6%96%BD",
+ "boxes": [
+  [
+   511,
+   326,
+   647,
+   407,
+   "10800",
+   0.66
+  ],
+  [
+   898,
+   460,
+   967,
+   513,
+   "二^'",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

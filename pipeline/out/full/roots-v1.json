@@ -1,0 +1,46 @@
+{
+ "key": "roots-v1",
+ "id": "roots",
+ "rg": "tw",
+ "title": "TW-273",
+ "w": 667,
+ "h": 1000,
+ "artist": "cool-style.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.cool-style.com.tw/wd2/archives/1077441-%E7%8D%A8%E7%AB%8B%E5%85%A9%E5%B1%A4%E6%A8%93%E5%BA%97%E5%B6%84%E6%96%B0%E9%96%8B%E5%B9%95%EF%BC%81-roots-%E6%97%97%E8%89%A6%E5%BA%97%E5%BC%B7%E5%8B%A2%E5%9B%9E%E6%AD%B8%E8%A5%BF%E9%96%80%E5%95%86",
+ "boxes": [
+  [
+   286,
+   302,
+   392,
+   334,
+   "Roots",
+   1.0
+  ],
+  [
+   184,
+   474,
+   381,
+   543,
+   "Roots",
+   1.0
+  ],
+  [
+   589,
+   567,
+   625,
+   579,
+   "+.+-1!=4",
+   0.21
+  ],
+  [
+   255,
+   603,
+   363,
+   639,
+   "Roots",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

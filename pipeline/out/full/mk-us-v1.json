@@ -1,0 +1,54 @@
+{
+ "key": "mk-us-v1",
+ "id": "mk",
+ "rg": "us",
+ "title": "US-202",
+ "w": 1600,
+ "h": 1323,
+ "artist": "cjsnyc.com",
+ "license": "授權使用",
+ "desc": "https://www.cjsnyc.com/projects/michael-kors-soho-flagship",
+ "boxes": [
+  [
+   305,
+   651,
+   371,
+   685,
+   "622",
+   0.55
+  ],
+  [
+   1241,
+   655,
+   1285,
+   681,
+   "52",
+   0.99
+  ],
+  [
+   1341,
+   651,
+   1408,
+   685,
+   "522",
+   0.85
+  ],
+  [
+   563,
+   766,
+   1046,
+   853,
+   "MicHAEL KoRSI",
+   0.53
+  ],
+  [
+   515,
+   1105,
+   635,
+   1128,
+   "MICHAEL KoRS'",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

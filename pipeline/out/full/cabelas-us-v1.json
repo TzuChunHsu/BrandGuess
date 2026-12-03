@@ -1,0 +1,22 @@
+{
+ "key": "cabelas-us-v1",
+ "id": "cabelas",
+ "rg": "us",
+ "title": "US-286",
+ "w": 804,
+ "h": 588,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/173-N-Cabela-Way-Post-Falls-ID/3917463/",
+ "boxes": [
+  [
+   399,
+   229,
+   609,
+   318,
+   "CaBelaa",
+   0.4
+  ]
+ ],
+ "src": "file"
+}

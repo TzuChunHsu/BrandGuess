@@ -1,0 +1,86 @@
+{
+ "key": "yardhouse-us-v1",
+ "id": "yardhouse",
+ "rg": "us",
+ "title": "US-250",
+ "w": 1200,
+ "h": 1030,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g32942-d473536-Reviews-Yard_House-Rancho_Mirage_Greater_Palm_Springs_California.html",
+ "boxes": [
+  [
+   791,
+   316,
+   945,
+   365,
+   "CLASSIC",
+   0.89
+  ],
+  [
+   1010,
+   357,
+   1040,
+   387,
+   "K",
+   0.87
+  ],
+  [
+   541,
+   380,
+   1062,
+   518,
+   "Yard House",
+   1.0
+  ],
+  [
+   741,
+   541,
+   942,
+   576,
+   "SELECTION OF",
+   0.95
+  ],
+  [
+   540,
+   312,
+   772,
+   376,
+   "GREAT Food",
+   0.51
+  ],
+  [
+   475,
+   493,
+   617,
+   564,
+   "WORLD'S",
+   0.98
+  ],
+  [
+   1022,
+   510,
+   1102,
+   562,
+   "BEER",
+   0.54
+  ],
+  [
+   605,
+   526,
+   747,
+   576,
+   "LARGEST",
+   0.94
+  ],
+  [
+   936,
+   530,
+   1032,
+   572,
+   "DRAFT",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

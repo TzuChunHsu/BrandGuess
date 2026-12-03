@@ -1,0 +1,22 @@
+{
+ "key": "holidayinn-us-v1",
+ "id": "holidayinn",
+ "rg": "us",
+ "title": "US-100",
+ "w": 1600,
+ "h": 1066,
+ "artist": "meetingsbooker.com",
+ "license": "授權使用",
+ "desc": "https://www.meetingsbooker.com/us/en/meeting-rooms-conference-facilities-in/holiday-inn-savannah-historic-district",
+ "boxes": [
+  [
+   501,
+   296,
+   1105,
+   440,
+   "It Hordaylnn",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

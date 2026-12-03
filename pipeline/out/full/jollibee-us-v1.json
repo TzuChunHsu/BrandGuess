@@ -1,0 +1,38 @@
+{
+ "key": "jollibee-us-v1",
+ "id": "jollibee",
+ "rg": "us",
+ "title": "US-142",
+ "w": 1280,
+ "h": 960,
+ "artist": "locations.jollibeefoods.com",
+ "license": "授權使用",
+ "desc": "https://locations.jollibeefoods.com/usa/ca/los-angeles/729-7th-street",
+ "boxes": [
+  [
+   1,
+   606,
+   41,
+   625,
+   "OJME",
+   0.39
+  ],
+  [
+   74,
+   594,
+   338,
+   626,
+   "THE FAMOUS CHICKENJOY",
+   0.89
+  ],
+  [
+   453,
+   533,
+   718,
+   622,
+   "Jollibeel",
+   0.64
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "sweetgreen-us-v1",
+ "id": "sweetgreen",
+ "rg": "us",
+ "title": "US-130",
+ "w": 700,
+ "h": 466,
+ "artist": "wsj.com",
+ "license": "授權使用",
+ "desc": "https://www.wsj.com/articles/sweetgreen-hires-former-chipotle-executives-readies-mid-america-push-e33bb956",
+ "boxes": [
+  [
+   215,
+   369,
+   241,
+   385,
+   "4320",
+   0.89
+  ],
+  [
+   273,
+   80,
+   699,
+   257,
+   "sweetgreen",
+   1.0
+  ],
+  [
+   36,
+   214,
+   201,
+   286,
+   "sweetgreen",
+   0.97
+  ],
+  [
+   466,
+   404,
+   550,
+   429,
+   "~sweetgreen",
+   0.73
+  ],
+  [
+   248,
+   427,
+   310,
+   451,
+   "\"sweetgredr",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

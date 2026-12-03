@@ -1,0 +1,30 @@
+{
+ "key": "duckdonuts-us-v1",
+ "id": "duckdonuts",
+ "rg": "us",
+ "title": "US-340",
+ "w": 1200,
+ "h": 900,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/new-york/hauppauge/duck-donuts-opens-tomorrow",
+ "boxes": [
+  [
+   504,
+   61,
+   1095,
+   355,
+   "DONuTS",
+   0.27
+  ],
+  [
+   76,
+   164,
+   437,
+   403,
+   "ducie",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

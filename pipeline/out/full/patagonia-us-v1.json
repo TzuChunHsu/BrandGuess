@@ -1,0 +1,22 @@
+{
+ "key": "patagonia-us-v1",
+ "id": "patagonia",
+ "rg": "us",
+ "title": "US-196",
+ "w": 800,
+ "h": 800,
+ "artist": "item.rakuten.co.jp",
+ "license": "授權使用",
+ "desc": "https://item.rakuten.co.jp/life-rice/soho-ttbg-taxi/",
+ "boxes": [
+  [
+   462,
+   269,
+   685,
+   389,
+   "patagonia",
+   0.94
+  ]
+ ],
+ "src": "file"
+}

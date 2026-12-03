@@ -1,0 +1,30 @@
+{
+ "key": "komeda-v1",
+ "id": "komeda",
+ "rg": "tw",
+ "title": "TW-244",
+ "w": 1600,
+ "h": 1600,
+ "artist": "komeda.com.tw",
+ "license": "授權使用",
+ "desc": "https://komeda.com.tw/store",
+ "boxes": [
+  [
+   130,
+   960,
+   870,
+   1050,
+   "IOmRpe' Coffec.",
+   0.34
+  ],
+  [
+   1030,
+   943,
+   1503,
+   1063,
+   "客美多咖啡",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

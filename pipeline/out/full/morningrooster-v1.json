@@ -1,0 +1,62 @@
+{
+ "key": "morningrooster-v1",
+ "id": "morningrooster",
+ "rg": "tw",
+ "title": "TW-312",
+ "w": 1600,
+ "h": 900,
+ "artist": "jrarashilove.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://jrarashilove.pixnet.net/blog/posts/8224459837",
+ "boxes": [
+  [
+   811,
+   83,
+   923,
+   126,
+   "MORNING",
+   0.83
+  ],
+  [
+   783,
+   231,
+   925,
+   266,
+   "MonNiwG",
+   0.26
+  ],
+  [
+   1078,
+   235,
+   1155,
+   258,
+   "CROw",
+   0.33
+  ],
+  [
+   970,
+   270,
+   1053,
+   310,
+   "/",
+   0.98
+  ],
+  [
+   1081,
+   251,
+   1218,
+   318,
+   "奚隹",
+   1.0
+  ],
+  [
+   148,
+   738,
+   258,
+   773,
+   "IdEWCPoly",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

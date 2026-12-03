@@ -1,0 +1,22 @@
+{
+ "key": "bluebottle-us-v1",
+ "id": "bluebottle",
+ "rg": "us",
+ "title": "US-148",
+ "w": 800,
+ "h": 571,
+ "artist": "linkedin.com",
+ "license": "授權使用",
+ "desc": "https://www.linkedin.com/posts/blue-bottle-coffee-co_blue-bottle-coffee-is-now-open-in-montgomery-activity-7424610244787499008-p7PV",
+ "boxes": [
+  [
+   292,
+   238,
+   562,
+   268,
+   "BLUE BOTTLE COFFEE",
+   0.81
+  ]
+ ],
+ "src": "file"
+}

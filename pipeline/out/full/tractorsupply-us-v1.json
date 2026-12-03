@@ -1,0 +1,30 @@
+{
+ "key": "tractorsupply-us-v1",
+ "id": "tractorsupply",
+ "rg": "us",
+ "title": "US-298",
+ "w": 1600,
+ "h": 1065,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/west-virginia/parkersburg/tractor-supply/352479/",
+ "boxes": [
+  [
+   375,
+   553,
+   674,
+   819,
+   "TSc]",
+   0.17
+  ],
+  [
+   606,
+   605,
+   1076,
+   828,
+   "TRACLORI",
+   0.43
+  ]
+ ],
+ "src": "file"
+}

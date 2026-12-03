@@ -1,0 +1,62 @@
+{
+ "key": "midas-us-v1",
+ "id": "midas",
+ "rg": "us",
+ "title": "US-178",
+ "w": 800,
+ "h": 889,
+ "artist": "linkedin.com",
+ "license": "授權使用",
+ "desc": "https://www.linkedin.com/posts/nick-maselli-3a9a10233_midas-tempe-broadway-activity-6941578256533917696-l4MN",
+ "boxes": [
+  [
+   472,
+   512,
+   575,
+   567,
+   "(midas",
+   0.28
+  ],
+  [
+   107,
+   667,
+   316,
+   751,
+   "Midas",
+   0.98
+  ],
+  [
+   421,
+   703,
+   463,
+   723,
+   "BRAKES",
+   1.0
+  ],
+  [
+   475,
+   703,
+   535,
+   723,
+   "SUSPENSIOH",
+   0.56
+  ],
+  [
+   543,
+   705,
+   573,
+   721,
+   "TRES",
+   0.99
+  ],
+  [
+   446,
+   334,
+   696,
+   469,
+   "MIDAS",
+   0.64
+  ]
+ ],
+ "src": "file"
+}

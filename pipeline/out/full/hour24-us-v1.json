@@ -1,0 +1,30 @@
+{
+ "key": "hour24-us-v1",
+ "id": "hour24",
+ "rg": "us",
+ "title": "US-154",
+ "w": 400,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/california/24-hour-fitness-437379992",
+ "boxes": [
+  [
+   113,
+   107,
+   169,
+   149,
+   "24",
+   0.85
+  ],
+  [
+   152,
+   107,
+   318,
+   170,
+   "fitoess",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

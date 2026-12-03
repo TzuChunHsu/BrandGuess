@@ -1,0 +1,38 @@
+{
+ "key": "yogurtland-us-v1",
+ "id": "yogurtland",
+ "rg": "us",
+ "title": "US-256",
+ "w": 486,
+ "h": 667,
+ "artist": "yogurtland.com",
+ "license": "授權使用",
+ "desc": "https://www.yogurtland.com/locations/view/1282",
+ "boxes": [
+  [
+   38,
+   82,
+   433,
+   214,
+   "Ipourbeand",
+   0.2
+  ],
+  [
+   218,
+   296,
+   250,
+   320,
+   "36",
+   0.79
+  ],
+  [
+   257,
+   549,
+   283,
+   567,
+   "S5p",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

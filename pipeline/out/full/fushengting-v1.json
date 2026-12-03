@@ -1,0 +1,30 @@
+{
+ "key": "fushengting-v1",
+ "id": "fushengting",
+ "rg": "tw",
+ "title": "TW-237",
+ "w": 1600,
+ "h": 900,
+ "artist": "eisei86.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://eisei86.pixnet.net/blog/posts/15328339931",
+ "boxes": [
+  [
+   225,
+   498,
+   295,
+   521,
+   "RORTU",
+   0.5
+  ],
+  [
+   921,
+   548,
+   975,
+   571,
+   "10220",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

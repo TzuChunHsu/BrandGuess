@@ -1,0 +1,78 @@
+{
+ "key": "gyukaku-us-v1",
+ "id": "gyukaku",
+ "rg": "us",
+ "title": "US-136",
+ "w": 550,
+ "h": 413,
+ "artist": "visitsiliconvalley.org",
+ "license": "授權使用",
+ "desc": "https://visitsiliconvalley.org/restaurants/gyu-kaku-japanese-bbq/",
+ "boxes": [
+  [
+   0,
+   72,
+   355,
+   157,
+   ") Gyu-Kaku",
+   0.97
+  ],
+  [
+   355,
+   89,
+   488,
+   140,
+   "BBQADVNISG",
+   0.3
+  ],
+  [
+   443,
+   197,
+   467,
+   213,
+   "150",
+   1.0
+  ],
+  [
+   157,
+   239,
+   189,
+   257,
+   "B73",
+   0.26
+  ],
+  [
+   65,
+   261,
+   137,
+   277,
+   "E Gyu-Kaku",
+   0.98
+  ],
+  [
+   141,
+   263,
+   211,
+   277,
+   "E Gyu-Kaku",
+   0.8
+  ],
+  [
+   257,
+   263,
+   325,
+   277,
+   "E Gyu-Kaku",
+   0.74
+  ],
+  [
+   329,
+   263,
+   397,
+   277,
+   "E Gyu Kaku",
+   0.46
+  ]
+ ],
+ "src": "file"
+}

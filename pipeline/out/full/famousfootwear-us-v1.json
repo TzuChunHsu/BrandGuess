@@ -1,0 +1,22 @@
+{
+ "key": "famousfootwear-us-v1",
+ "id": "famousfootwear",
+ "rg": "us",
+ "title": "US-172",
+ "w": 1200,
+ "h": 678,
+ "artist": "bizjournals.com",
+ "license": "授權使用",
+ "desc": "https://www.bizjournals.com/sacramento/news/2015/10/08/shoe-retailer-closing-one-of-its-sacramento-area.html",
+ "boxes": [
+  [
+   374,
+   70,
+   1060,
+   499,
+   "Faozoes",
+   0.6
+  ]
+ ],
+ "src": "file"
+}

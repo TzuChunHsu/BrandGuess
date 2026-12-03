@@ -1,0 +1,30 @@
+{
+ "key": "freddys-us-v1",
+ "id": "freddys",
+ "rg": "us",
+ "title": "US-244",
+ "w": 650,
+ "h": 433,
+ "artist": "freddys.com",
+ "license": "授權使用",
+ "desc": "https://www.freddys.com/blog/freddys-first-north-dakota-location-opens-tuesday",
+ "boxes": [
+  [
+   203,
+   201,
+   384,
+   340,
+   "Frozei",
+   0.2
+  ],
+  [
+   115,
+   218,
+   456,
+   469,
+   "Skekk",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

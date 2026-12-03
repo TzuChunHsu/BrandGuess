@@ -1,0 +1,62 @@
+{
+ "key": "thebodyshop-v1",
+ "id": "thebodyshop",
+ "rg": "tw",
+ "title": "TW-266",
+ "w": 1333,
+ "h": 659,
+ "artist": "keedan.com",
+ "license": "授權使用",
+ "desc": "https://keedan.com/track/2022/12/14/the-body-shop-workshop/",
+ "boxes": [
+  [
+   753,
+   34,
+   1164,
+   95,
+   "THE BODY SHOP",
+   0.34
+  ],
+  [
+   148,
+   237,
+   204,
+   256,
+   "P05T",
+   0.28
+  ],
+  [
+   141,
+   249,
+   215,
+   273,
+   "OFFICE",
+   0.95
+  ],
+  [
+   890,
+   445,
+   976,
+   470,
+   "MorSnop",
+   0.26
+  ],
+  [
+   884,
+   501,
+   976,
+   551,
+   "概念店`",
+   0.25
+  ],
+  [
+   519,
+   552,
+   569,
+   585,
+   "E R",
+   0.5
+  ]
+ ],
+ "src": "file"
+}

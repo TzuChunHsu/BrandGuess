@@ -1,0 +1,38 @@
+{
+ "key": "homewood-us-v1",
+ "id": "homewood",
+ "rg": "us",
+ "title": "US-358",
+ "w": 1100,
+ "h": 1100,
+ "artist": "tripadvisor.jp",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.jp/Hotel_Review-g60763-d5040757-Reviews-Homewood_Suites_by_Hilton_New_York_Midtown_Manhattan_Times_Square_South_NY-New_York_Cit.html",
+ "boxes": [
+  [
+   318,
+   288,
+   815,
+   371,
+   "HOMEWOOD",
+   0.99
+  ],
+  [
+   560,
+   351,
+   820,
+   438,
+   "SUITES",
+   1.0
+  ],
+  [
+   571,
+   430,
+   818,
+   482,
+   "BY HILTO N\"",
+   0.56
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "budget-us-v1",
+ "id": "budget",
+ "rg": "us",
+ "title": "US-184",
+ "w": 1000,
+ "h": 887,
+ "artist": "budget-car-rental-6.wheree.com",
+ "license": "授權使用",
+ "desc": "https://budget-car-rental-6.wheree.com/",
+ "boxes": [
+  [
+   306,
+   300,
+   566,
+   408,
+   "IBudget\"",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

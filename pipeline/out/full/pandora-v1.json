@@ -1,0 +1,30 @@
+{
+ "key": "pandora-v1",
+ "id": "pandora",
+ "rg": "tw",
+ "title": "TW-287",
+ "w": 800,
+ "h": 532,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/5998210",
+ "boxes": [
+  [
+   340,
+   349,
+   539,
+   430,
+   "BNDORA",
+   0.47
+  ],
+  [
+   726,
+   441,
+   771,
+   470,
+   "A-M5",
+   0.75
+  ]
+ ],
+ "src": "file"
+}

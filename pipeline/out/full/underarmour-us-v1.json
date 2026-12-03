@@ -1,0 +1,30 @@
+{
+ "key": "underarmour-us-v1",
+ "id": "underarmour",
+ "rg": "us",
+ "title": "US-118",
+ "w": 931,
+ "h": 523,
+ "artist": "foxbusiness.com",
+ "license": "授權使用",
+ "desc": "https://www.foxbusiness.com/sports/under-armour-discontinues-ucla-apparel-partnership",
+ "boxes": [
+  [
+   422,
+   277,
+   935,
+   503,
+   "ARMOUR",
+   0.99
+  ],
+  [
+   14,
+   304,
+   418,
+   479,
+   "UNDCR",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

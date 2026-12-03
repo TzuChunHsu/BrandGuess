@@ -1,0 +1,38 @@
+{
+ "key": "coach-us-v1",
+ "id": "coach",
+ "rg": "us",
+ "title": "US-112",
+ "w": 1600,
+ "h": 1067,
+ "artist": "vogue.com",
+ "license": "授權使用",
+ "desc": "https://www.vogue.com/article/tapestry-kate-spade-coach-stuart-weitzman-removes-chief-executive",
+ "boxes": [
+  [
+   343,
+   313,
+   1101,
+   576,
+   "COACH",
+   0.67
+  ],
+  [
+   571,
+   446,
+   728,
+   531,
+   "NEW",
+   0.71
+  ],
+  [
+   708,
+   478,
+   876,
+   554,
+   "YORK",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

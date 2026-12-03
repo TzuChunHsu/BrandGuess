@@ -1,0 +1,22 @@
+{
+ "key": "modpizza-us-v1",
+ "id": "modpizza",
+ "rg": "us",
+ "title": "US-238",
+ "w": 1600,
+ "h": 1067,
+ "artist": "restaurantbusinessonline.com",
+ "license": "授權使用",
+ "desc": "https://www.restaurantbusinessonline.com/restaurant/mod-pizza",
+ "boxes": [
+  [
+   -15,
+   205,
+   177,
+   409,
+   "N",
+   0.4
+  ]
+ ],
+ "src": "file"
+}

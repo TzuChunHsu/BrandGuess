@@ -1,0 +1,30 @@
+{
+ "key": "extraspace-us-v1",
+ "id": "extraspace",
+ "rg": "us",
+ "title": "US-268",
+ "w": 800,
+ "h": 600,
+ "artist": "extraspace.com",
+ "license": "授權使用",
+ "desc": "https://www.extraspace.com/storage/facilities/us/california/walnut/6862/",
+ "boxes": [
+  [
+   359,
+   90,
+   610,
+   195,
+   "Storage",
+   1.0
+  ],
+  [
+   3,
+   59,
+   389,
+   195,
+   "ExtraSpace '",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

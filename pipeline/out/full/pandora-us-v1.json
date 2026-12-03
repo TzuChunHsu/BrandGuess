@@ -1,0 +1,38 @@
+{
+ "key": "pandora-us-v1",
+ "id": "pandora",
+ "rg": "us",
+ "title": "US-214",
+ "w": 1600,
+ "h": 899,
+ "artist": "nationaljeweler.com",
+ "license": "授權使用",
+ "desc": "https://nationaljeweler.com/articles/11537-pandora-will-relocate-north-american-hq-to-nyc-from-baltimore",
+ "boxes": [
+  [
+   1020,
+   253,
+   1150,
+   333,
+   "DIAME",
+   0.69
+  ],
+  [
+   1123,
+   246,
+   1260,
+   333,
+   "bps",
+   0.36
+  ],
+  [
+   461,
+   468,
+   751,
+   541,
+   "PANDORA",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

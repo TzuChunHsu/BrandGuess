@@ -1,0 +1,30 @@
+{
+ "key": "dutchbros-us-v1",
+ "id": "dutchbros",
+ "rg": "us",
+ "title": "US-088",
+ "w": 1015,
+ "h": 571,
+ "artist": "krcrtv.com",
+ "license": "授權使用",
+ "desc": "https://krcrtv.com/news/local/dutch-bros-employee-in-chico-tests-positive-for-covid-19",
+ "boxes": [
+  [
+   497,
+   144,
+   885,
+   378,
+   "BROS",
+   1.0
+  ],
+  [
+   158,
+   233,
+   564,
+   483,
+   "DUTcHL",
+   0.51
+  ]
+ ],
+ "src": "file"
+}

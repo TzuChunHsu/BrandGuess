@@ -1,0 +1,78 @@
+{
+ "key": "captainds-us-v1",
+ "id": "captainds",
+ "rg": "us",
+ "title": "US-334",
+ "w": 1600,
+ "h": 1200,
+ "artist": "tuscaloosathread.com",
+ "license": "授權使用",
+ "desc": "https://tuscaloosathread.com/captain-ds-o-fish-ally-reopens-on-tuscaloosas-skyland-boulevard-after-devastating-fire/",
+ "boxes": [
+  [
+   608,
+   271,
+   711,
+   371,
+   "0x",
+   0.16
+  ],
+  [
+   388,
+   651,
+   411,
+   688,
+   "I",
+   0.24
+  ],
+  [
+   455,
+   696,
+   588,
+   768,
+   "OPENI ",
+   0.35
+  ],
+  [
+   316,
+   816,
+   690,
+   900,
+   "DRIVE THRU",
+   0.94
+  ],
+  [
+   206,
+   83,
+   653,
+   351,
+   "CAPTAIN",
+   0.22
+  ],
+  [
+   483,
+   361,
+   553,
+   409,
+   "969",
+   0.46
+  ],
+  [
+   407,
+   636,
+   534,
+   718,
+   "FISH_",
+   0.34
+  ],
+  [
+   516,
+   651,
+   638,
+   733,
+   "ALLY '",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

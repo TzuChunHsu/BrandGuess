@@ -1,0 +1,30 @@
+{
+ "key": "santouka-v1",
+ "id": "santouka",
+ "rg": "tw",
+ "title": "TW-306",
+ "w": 605,
+ "h": 397,
+ "artist": "funtory.tw",
+ "license": "授權使用",
+ "desc": "https://funtory.tw/santouka/",
+ "boxes": [
+  [
+   512,
+   51,
+   595,
+   69,
+   "Food Funtony",
+   0.41
+  ],
+  [
+   369,
+   171,
+   419,
+   187,
+   "(6-5",
+   0.27
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "potbelly-us-v1",
+ "id": "potbelly",
+ "rg": "us",
+ "title": "US-232",
+ "w": 1200,
+ "h": 900,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g28970-d3418069-Reviews-Potbelly_Sandwich_Shop-Washington_DC_District_of_Columbia.html",
+ "boxes": [
+  [
+   2,
+   263,
+   757,
+   358,
+   "POTBELLY SANDWICH",
+   0.72
+  ],
+  [
+   691,
+   356,
+   1177,
+   515,
+   "POIBELLV",
+   0.52
+  ],
+  [
+   770,
+   483,
+   1113,
+   536,
+   "SANDWICH SHOP",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

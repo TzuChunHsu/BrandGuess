@@ -1,0 +1,22 @@
+{
+ "key": "saime-v1",
+ "id": "saime",
+ "rg": "tw",
+ "title": "TW-353",
+ "w": 1500,
+ "h": 985,
+ "artist": "taiwan17go.com",
+ "license": "授權使用",
+ "desc": "https://taiwan17go.com/bluecheese1238/",
+ "boxes": [
+  [
+   545,
+   195,
+   914,
+   276,
+   "S 'A I M E",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

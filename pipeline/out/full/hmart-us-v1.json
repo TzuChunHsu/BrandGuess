@@ -1,0 +1,30 @@
+{
+ "key": "hmart-us-v1",
+ "id": "hmart",
+ "rg": "us",
+ "title": "US-124",
+ "w": 1600,
+ "h": 1200,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/massachusetts/burlington/h-mart-to-pay-105k-for-violating-state-wage-and-hour-laws",
+ "boxes": [
+  [
+   198,
+   291,
+   418,
+   548,
+   "4",
+   0.87
+  ],
+  [
+   376,
+   91,
+   1353,
+   561,
+   "MARL",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

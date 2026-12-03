@@ -1,0 +1,22 @@
+{
+ "key": "abercrombie-us-v1",
+ "id": "abercrombie",
+ "rg": "us",
+ "title": "US-094",
+ "w": 787,
+ "h": 624,
+ "artist": "commons.wikimedia.org",
+ "license": "授權使用",
+ "desc": "https://commons.wikimedia.org/wiki/File%3AAbercrombie_%26_Fitch_Fifth_Avenue_crop.jpg",
+ "boxes": [
+  [
+   243,
+   86,
+   524,
+   148,
+   "Abercrombie & Fitch",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

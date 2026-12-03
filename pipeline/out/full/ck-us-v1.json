@@ -1,0 +1,54 @@
+{
+ "key": "ck-us-v1",
+ "id": "ck",
+ "rg": "us",
+ "title": "US-106",
+ "w": 1600,
+ "h": 1059,
+ "artist": "vshades.com",
+ "license": "授權使用",
+ "desc": "https://www.vshades.com/fashion-news-1/calvin-klein-opens-new-global-flagship-store-in-new-yorks-soho-district",
+ "boxes": [
+  [
+   493,
+   620,
+   643,
+   660,
+   "Calvin Klein",
+   0.64
+  ],
+  [
+   1218,
+   685,
+   1345,
+   718,
+   "Calvin Klein",
+   0.76
+  ],
+  [
+   91,
+   711,
+   131,
+   738,
+   "5",
+   0.82
+  ],
+  [
+   348,
+   728,
+   418,
+   755,
+   "CalvinKI",
+   0.7
+  ],
+  [
+   915,
+   881,
+   1005,
+   905,
+   "Calvin Kloin",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

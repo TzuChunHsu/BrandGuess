@@ -1,0 +1,22 @@
+{
+ "key": "ralphlauren-v1",
+ "id": "ralphlauren",
+ "rg": "tw",
+ "title": "TW-212",
+ "w": 1500,
+ "h": 1001,
+ "artist": "rtaiwanr.com",
+ "license": "授權使用",
+ "desc": "https://www.rtaiwanr.com/taoyuan/taoyuan/gloria-outlets",
+ "boxes": [
+  [
+   1062,
+   895,
+   1457,
+   964,
+   "oundfAlWANround",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "xianziran-v1",
+ "id": "xianziran",
+ "rg": "tw",
+ "title": "TW-299",
+ "w": 560,
+ "h": 560,
+ "artist": "eatdrink.fun",
+ "license": "授權使用",
+ "desc": "https://www.eatdrink.fun/news",
+ "boxes": [
+  [
+   229,
+   158,
+   449,
+   274,
+   "鮮自然",
+   0.89
+  ],
+  [
+   168,
+   238,
+   234,
+   279,
+   "H^",
+   0.79
+  ]
+ ],
+ "src": "file"
+}
