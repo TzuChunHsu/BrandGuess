@@ -8,9 +8,26 @@ permissions:
   contents: write
 concurrency: { group: pipeline, cancel-in-progress: false }
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.shards }}
+      n: ${{ steps.s.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: s
+        run: |
+          n=$(python3 -c "import json;print(json.load(open('pipeline/request.json')).get('shards',1))")
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          echo "shards=$(python3 -c "print(list(range($n)))")" >> "$GITHUB_OUTPUT"
   run:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,12 +35,15 @@ jobs:
       - name: deps
         run: |
           pip install --quiet pillow requests numpy
-          if grep -q '"phase": *"select"' pipeline/request.json; then
+          if grep -q '"phase": *"\(select\|cand2\)"' pipeline/request.json; then
             pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
             pip install --quiet easyocr opencv-python-headless
           fi
           sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 || true
       - name: run
+        env:
+          SHARD: ${{ matrix.shard }}
+          NSHARD: ${{ needs.plan.outputs.n }}
         run: python -u pipeline/run.py
         timeout-minutes: 185
       - name: commit
@@ -32,6 +52,8 @@ jobs:
           git config user.name "photo-pipeline"
           git config user.email "actions@users.noreply.github.com"
           git add pipeline/out
-          git commit -q -m "pipeline results [skip ci]" || echo "nothing to commit"
-          git pull --rebase -q origin pipeline || true
-          git push -q origin HEAD:pipeline
+          git commit -q -m "pipeline results (shard ${{ matrix.shard }}) [skip ci]" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin pipeline && git push -q origin HEAD:pipeline && break
+            sleep $((RANDOM % 20 + 5))
+          done

@@ -1,1643 +1,4686 @@
 {
-"phase": "select",
-"maxw": 1600,
-"picks": [
-{
-"key": "711-n1",
-"id": "711",
-"rg": "tw",
-"title": "File:20260503 132454 7-ELEVEN 東橋門市.jpg"
-},
-{
-"key": "711-n2",
-"id": "711",
-"rg": "tw",
-"title": "File:Fumin Ecology Park and 7-Eleven Zhengtang Store 20150531.jpg"
-},
-{
-"key": "711-n3",
-"id": "711",
-"rg": "tw",
-"title": "File:20181107 200201 7-11宜蘭圓鴻門市.jpg"
-},
-{
-"key": "711-us-n1",
-"id": "711",
-"rg": "us",
-"title": "File:7-Eleven Store at 1810 N Cahuenga Blvd, Los Angeles 20110807 1.jpg"
-},
-{
-"key": "711-n4",
-"id": "711",
-"rg": "tw",
-"title": "File:7-ELEVEN STORE IN CHINA.jpg"
-},
-{
-"key": "711-n5",
-"id": "711",
-"rg": "tw",
-"title": "File:7-ELEVEN STORE IN CHINA (7).jpg"
-},
-{
-"key": "fami-n1",
-"id": "fami",
-"rg": "tw",
-"title": "File:FamilyMart Taikai Store 20130324.jpg"
-},
-{
-"key": "fami-n2",
-"id": "fami",
-"rg": "tw",
-"title": "File:7-Eleven Minyou Store and FamilyMart Fubei Store 20240323.jpg"
-},
-{
-"key": "fami-n3",
-"id": "fami",
-"rg": "tw",
-"title": "File:全家便利商店寶清店 20081029.jpg"
-},
-{
-"key": "hilife-n1",
-"id": "hilife",
-"rg": "tw",
-"title": "File:萊爾富雲縣雲好店 20130209.jpg"
-},
-{
-"key": "hilife-n2",
-"id": "hilife",
-"rg": "tw",
-"title": "File:Hi-Life Nantou Qingjing Store 2003-10 night.jpg"
-},
-{
-"key": "okmart-n1",
-"id": "okmart",
-"rg": "tw",
-"title": "File:OK Mart Fulin Store 20150102.jpg"
-},
-{
-"key": "px-n1",
-"id": "px",
-"rg": "tw",
-"title": "File:Hsinchu City Municipal library LongShan Branch and PX Mart 2022-06-23.jpg"
-},
-{
-"key": "px-n2",
-"id": "px",
-"rg": "tw",
-"title": "File:PX Mart Wanhua Changsha Store 20180929.jpg"
-},
-{
-"key": "px-n3",
-"id": "px",
-"rg": "tw",
-"title": "File:PX Mart Jingcheng Store.jpg"
-},
-{
-"key": "carrefour-n1",
-"id": "carrefour",
-"rg": "tw",
-"title": "File:嘉義市 家樂福嘉義店 - panoramio.jpg"
-},
-{
-"key": "carrefour-n2",
-"id": "carrefour",
-"rg": "tw",
-"title": "File:20260915 185934 Prosperity Plaza Carrefour Taiping.jpg"
-},
-{
-"key": "costco-n1",
-"id": "costco",
-"rg": "tw",
-"title": "File:Costco Taiwan North Kaohsiung Store.jpg"
-},
-{
-"key": "costco-n2",
-"id": "costco",
-"rg": "tw",
-"title": "File:Costco Chiayi Store 20130901.jpg"
-},
-{
-"key": "simple-n1",
-"id": "simple",
-"rg": "tw",
-"title": "File:Simple Mart Xizhi Ming Feng Store 20160722.jpg"
-},
-{
-"key": "simple-n2",
-"id": "simple",
-"rg": "tw",
-"title": "File:Simple Mart Nangang Dongming Store 20100426.jpg"
-},
-{
-"key": "simple-n3",
-"id": "simple",
-"rg": "tw",
-"title": "File:Simple Mart Nangang Dongming Store 20150815.jpg"
-},
-{
-"key": "simple-n4",
-"id": "simple",
-"rg": "tw",
-"title": "File:Simple Mart Wanhua Dali Store 20200725.jpg"
-},
-{
-"key": "aimai-n1",
-"id": "aimai",
-"rg": "tw",
-"title": "File:愛買中港店.JPG"
-},
-{
-"key": "aimai-n2",
-"id": "aimai",
-"rg": "tw",
-"title": "File:愛買永和店.jpg"
-},
-{
-"key": "aimai-n3",
-"id": "aimai",
-"rg": "tw",
-"title": "File:愛買南雅店.jpg"
-},
-{
-"key": "50lan-n1",
-"id": "50lan",
-"rg": "tw",
-"title": "File:50 Lan Xindong Store (53108156792).jpg"
-},
-{
-"key": "50lan-n2",
-"id": "50lan",
-"rg": "tw",
-"title": "File:50 Lan Minsheng Store and Foodpanda worker (51053502392).jpg"
-},
-{
-"key": "qingxin-n1",
-"id": "qingxin",
-"rg": "tw",
-"title": "File:Ching-Shin Fu-Chuan Bai 3rd Store 20200406.jpg"
-},
-{
-"key": "qingxin-n2",
-"id": "qingxin",
-"rg": "tw",
-"title": "File:Ching-Shin Fu-Chuan Nangang Store 20190216.jpg"
-},
-{
-"key": "qingxin-n3",
-"id": "qingxin",
-"rg": "tw",
-"title": "File:Ching-Shin Fu-Chuan Mingdeng Store 20200621.jpg"
-},
-{
-"key": "qingxin-n4",
-"id": "qingxin",
-"rg": "tw",
-"title": "File:Ching-Shin Fu-Chuan Kunming Store 20181027.jpg"
-},
-{
-"key": "kebuke-n1",
-"id": "kebuke",
-"rg": "tw",
-"title": "File:Kebuke Tea Xizhi Zhongxing Store closed 20220213.jpg"
-},
-{
-"key": "kebuke-n2",
-"id": "kebuke",
-"rg": "tw",
-"title": "File:Kebuke Tea Keelung Xiao 1st Store and Chunghwa Telecom JY-5012 20240101.jpg"
-},
-{
-"key": "kebuke-n3",
-"id": "kebuke",
-"rg": "tw",
-"title": "File:Kebuke Tea Keelung Xiao 1st Store and China Travel Service (Taiwan) Keelung Branch 20220326.jpg"
-},
-{
-"key": "coco-n1",
-"id": "coco",
-"rg": "tw",
-"title": "File:CoCo Tea Baifu Store 20200129.jpg"
-},
-{
-"key": "dayungs-n1",
-"id": "dayungs",
-"rg": "tw",
-"title": "File:大苑子 北斗店 - panoramio.jpg"
-},
-{
-"key": "dayungs-n2",
-"id": "dayungs",
-"rg": "tw",
-"title": "File:斗南 文元街 - panoramio.jpg"
-},
-{
-"key": "chunshui-n1",
-"id": "chunshui",
-"rg": "tw",
-"title": "File:Sign board of Chun Shui Tang and Chiou Shan Tang at National Taiwan Museum of Fine Arts 20240823.jpg"
-},
-{
-"key": "chunshui-n2",
-"id": "chunshui",
-"rg": "tw",
-"title": "File:Chun Shui Tang (Original Store), Taichung, Jan 2025 (2).jpg"
-},
-{
-"key": "gongcha-n1",
-"id": "gongcha",
-"rg": "tw",
-"title": "File:Gong Cha 1.jpg"
-},
-{
-"key": "gongcha-n2",
-"id": "gongcha",
-"rg": "tw",
-"title": "File:GONG CHA DingYu, 67A Hang Bong, Hoan Kiem District, Hanoi, Vietnam (02).jpg"
-},
-{
-"key": "gongcha-n3",
-"id": "gongcha",
-"rg": "tw",
-"title": "File:Gong Cha, 56 Ly Thuong Kiet Street, Hoan Kiem District, Hanoi, Vietnam (1).jpg"
-},
-{
-"key": "chatime-n1",
-"id": "chatime",
-"rg": "tw",
-"title": "File:Chatime Keelung Baifu Store 20200604.jpg"
-},
-{
-"key": "chatime-n2",
-"id": "chatime",
-"rg": "tw",
-"title": "File:Chatime Keelung Baifu Store 20190518.jpg"
-},
-{
-"key": "chatime-n3",
-"id": "chatime",
-"rg": "tw",
-"title": "File:Chatime Keelung Baifu Store closed 20251126 T1739.jpg"
-},
-{
-"key": "yifang-n1",
-"id": "yifang",
-"rg": "tw",
-"title": "File:HK 灣仔 Wan Chai 軒尼詩道 Hennessy Road food shops January 2020 SS2.jpg"
-},
-{
-"key": "yifang-n2",
-"id": "yifang",
-"rg": "tw",
-"title": "File:Yi Fang Tea.png"
-},
-{
-"key": "guiji-n1",
-"id": "guiji",
-"rg": "tw",
-"title": "File:Guiji Guanghua Syntrend Store, black miniskirt and traffic cone 20260920.jpg"
-},
-{
-"key": "tenren-n1",
-"id": "tenren",
-"rg": "tw",
-"title": "File:Ten Ren's Tea Culture Building 20101104.jpg"
-},
-{
-"key": "tenren-n2",
-"id": "tenren",
-"rg": "tw",
-"title": "File:Zhongxiao Store, Ten Ren's Tea 20080730.jpg"
-},
-{
-"key": "molam-n1",
-"id": "molam",
-"rg": "tw",
-"title": "File:Tea & Magic Hand Tainan Anzhong Store, Nov 2024.jpg"
-},
-{
-"key": "mcd-n1",
-"id": "mcd",
-"rg": "tw",
-"title": "File:McDonald's Taichung Fuxing 3rd Restaurant 20131203.jpg"
-},
-{
-"key": "mcd-n2",
-"id": "mcd",
-"rg": "tw",
-"title": "File:麥當勞台灣苗栗三義店.JPG"
-},
-{
-"key": "mcd-n3",
-"id": "mcd",
-"rg": "tw",
-"title": "File:麥當勞嘉義北港店 20130214.jpg"
-},
-{
-"key": "mcd-us-n1",
-"id": "mcd",
-"rg": "us",
-"title": "File:McDonalds Museum.jpg"
-},
-{
-"key": "mcd-us-n2",
-"id": "mcd",
-"rg": "us",
-"title": "File:McDonald's store in Lemery, Batangas.jpg"
-},
-{
-"key": "mcd-us-n3",
-"id": "mcd",
-"rg": "us",
-"title": "File:McDonald's Kirchheim 1.jpg"
-},
-{
-"key": "mcd-n4",
-"id": "mcd",
-"rg": "tw",
-"title": "File:McDonald's Kintetsu Higashi-Ikomaekimae store.jpg"
-},
-{
-"key": "kfc-n1",
-"id": "kfc",
-"rg": "tw",
-"title": "File:KFC Hsinchu Datong Restaurant and J.Piin 20210116.jpg"
-},
-{
-"key": "kfc-n2",
-"id": "kfc",
-"rg": "tw",
-"title": "File:KFC Taipei E-Mei Restaurant at night (40356511773).jpg"
-},
-{
-"key": "kfc-us-n1",
-"id": "kfc",
-"rg": "us",
-"title": "File:KFC RESTAURANT IN CHINA (5).jpg"
-},
-{
-"key": "kfc-us-n2",
-"id": "kfc",
-"rg": "us",
-"title": "File:KFC Pretoria.jpg"
-},
-{
-"key": "mos-n1",
-"id": "mos",
-"rg": "tw",
-"title": "File:Mos Burger Zhonghua Store 20240314.jpg"
-},
-{
-"key": "mos-n2",
-"id": "mos",
-"rg": "tw",
-"title": "File:Mos Burger Zhonghua Store 20231022.jpg"
-},
-{
-"key": "bk-n1",
-"id": "bk",
-"rg": "tw",
-"title": "File:Burger King Taipei Bade 20230428.jpg"
-},
-{
-"key": "bk-n2",
-"id": "bk",
-"rg": "tw",
-"title": "File:Burger King Wan Chai Store closed 201512.jpg"
-},
-{
-"key": "bk-us-n1",
-"id": "bk",
-"rg": "us",
-"title": "File:Happy World Fries We Share Friending Machine at Burger King.jpg"
-},
-{
-"key": "pizzahut-n1",
-"id": "pizzahut",
-"rg": "tw",
-"title": "File:Pizza Hut Minsheng Delivery Store 20150613.jpg"
-},
-{
-"key": "pizzahut-us-n1",
-"id": "pizzahut",
-"rg": "us",
-"title": "File:7-Eleven Pizza Hut Fairland MD 2024-06-19 08-50-01.jpg"
-},
-{
-"key": "dominos-n1",
-"id": "dominos",
-"rg": "tw",
-"title": "File:Domino's Pizza Longjian Store 20150901.jpg"
-},
-{
-"key": "subway-us-n1",
-"id": "subway",
-"rg": "us",
-"title": "File:Subway store in Lincoln City, Oregon (51288139332).jpg"
-},
-{
-"key": "dtf-n1",
-"id": "dtf",
-"rg": "tw",
-"title": "File:Din Tai Fung at Yuyang, Beijing (20200512123053).jpg"
-},
-{
-"key": "dtf-n2",
-"id": "dtf",
-"rg": "tw",
-"title": "File:Din Tai Fung Xinyi Branch 20230704.jpg"
-},
-{
-"key": "sushiexp-n1",
-"id": "sushiexp",
-"rg": "tw",
-"title": "File:Sushi Express NTU Store 20190615.jpg"
-},
-{
-"key": "sushiexp-n2",
-"id": "sushiexp",
-"rg": "tw",
-"title": "File:Shijie Store, Sushi Express 20220528.jpg"
-},
-{
-"key": "sushiexp-n3",
-"id": "sushiexp",
-"rg": "tw",
-"title": "File:Sushi Express NTU Store 20220611.jpg"
-},
-{
-"key": "ichiran-n1",
-"id": "ichiran",
-"rg": "tw",
-"title": "File:Ichiran Main Building.JPG"
-},
-{
-"key": "meiermei-n1",
-"id": "meiermei",
-"rg": "tw",
-"title": "File:第二代美而美大同店 20120619.jpg"
-},
-{
-"key": "mwd-n1",
-"id": "mwd",
-"rg": "tw",
-"title": "File:MWD Zhongli Tangcheng Store 20250713.jpg"
-},
-{
-"key": "mwd-n2",
-"id": "mwd",
-"rg": "tw",
-"title": "File:Keelung Baifu Guangji Store, My Warm Day Cafe & Brunch closed 20210629.jpg"
-},
-{
-"key": "mwd-n3",
-"id": "mwd",
-"rg": "tw",
-"title": "File:Taipei Station Store, My Warm Day Cafe & Brunch 20210207.jpg"
-},
-{
-"key": "laya-n1",
-"id": "laya",
-"rg": "tw",
-"title": "File:Neili Rear Station Store, Laya Burger 20211120.jpg"
-},
-{
-"key": "laya-n2",
-"id": "laya",
-"rg": "tw",
-"title": "File:Pingzhen Guangping Store, Laya Burger 20240406.jpg"
-},
-{
-"key": "laya-n3",
-"id": "laya",
-"rg": "tw",
-"title": "File:Xizhi Zhongxiao Store, Laya Burger 20220507.jpg"
-},
-{
-"key": "huxuzhang-n1",
-"id": "huxuzhang",
-"rg": "tw",
-"title": "File:Formosa Chang Taipei Jinzhou Store 20150901.jpg"
-},
-{
-"key": "huxuzhang-n2",
-"id": "huxuzhang",
-"rg": "tw",
-"title": "File:Formosa Chang Dazhi Beian Store 20221002.jpg"
-},
-{
-"key": "huxuzhang-n3",
-"id": "huxuzhang",
-"rg": "tw",
-"title": "File:Formosa Chang Taichung Chaofu Store 20220219.jpg"
-},
-{
-"key": "tenhoyun-n1",
-"id": "tenhoyun",
-"rg": "tw",
-"title": "File:Hoyii Taipei Station Store, Tim Ho Wan 20190811.jpg"
-},
-{
-"key": "tenhoyun-n2",
-"id": "tenhoyun",
-"rg": "tw",
-"title": "File:Hoyii Taipei Station Store, Tim Ho Wan 20141125.jpg"
-},
-{
-"key": "tenhoyun-us-n1",
-"id": "tenhoyun",
-"rg": "us",
-"title": "File:Tim Ho Wan Harris County.jpg"
-},
-{
-"key": "starbucks-n1",
-"id": "starbucks",
-"rg": "tw",
-"title": "File:Starbucks Yangmingshan Store 星巴克陽明山門市 - panoramio.jpg"
-},
-{
-"key": "starbucks-n2",
-"id": "starbucks",
-"rg": "tw",
-"title": "File:STARBUCKS COFFEE BAIHUA STORE, SHENZHEN.jpg"
-},
-{
-"key": "starbucks-n3",
-"id": "starbucks",
-"rg": "tw",
-"title": "File:STARBUCKS COFFEE TIANJIAN BUILDING STORE, SHENZHEN.jpg"
-},
-{
-"key": "starbucks-n4",
-"id": "starbucks",
-"rg": "tw",
-"title": "File:STARBUCKS COFFEE WORLD FINANCE CENTER STORE, SHENZHEN.jpg"
-},
-{
-"key": "85c-n1",
-"id": "85c",
-"rg": "tw",
-"title": "File:85C Bakery Cafe Guangfu North Road Store 20141218.jpg"
-},
-{
-"key": "85c-n2",
-"id": "85c",
-"rg": "tw",
-"title": "File:85C Bakery Cafe Taipei Anhe Store 20140806.jpg"
-},
-{
-"key": "85c-n3",
-"id": "85c",
-"rg": "tw",
-"title": "File:85C in Shanghai, China.jpg"
-},
-{
-"key": "mrbrown-n1",
-"id": "mrbrown",
-"rg": "tw",
-"title": "File:Mr. Brown Coffee 2nd Minsheng Store 20141012.jpg"
-},
-{
-"key": "misterdonut-n1",
-"id": "misterdonut",
-"rg": "tw",
-"title": "File:Opening of a Mister Donut store on Sanmin Rd., Taichung.jpg"
-},
-{
-"key": "misterdonut-n2",
-"id": "misterdonut",
-"rg": "tw",
-"title": "File:Scene on Sanmin Rd. near Yizhong street, Taichung.jpg"
-},
-{
-"key": "yannick-n1",
-"id": "yannick",
-"rg": "tw",
-"title": "File:【台中市。景點】亞尼克旗艦店 (33333642456).jpg"
-},
-{
-"key": "watsons-n1",
-"id": "watsons",
-"rg": "tw",
-"title": "File:屈臣氏崇光門市夜景 20080729.jpg"
-},
-{
-"key": "watsons-n2",
-"id": "watsons",
-"rg": "tw",
-"title": "File:Wastsons Shijie Store 20190629.jpg"
-},
-{
-"key": "cosmed-n1",
-"id": "cosmed",
-"rg": "tw",
-"title": "File:康是美雙安門市 阿里巴巴的廚房印度料理桃園店 20110829.jpg"
-},
-{
-"key": "cosmed-n2",
-"id": "cosmed",
-"rg": "tw",
-"title": "File:康是美 聖德科斯天然有機食品 後山埤門市 20080817.jpg"
-},
-{
-"key": "cosmed-n3",
-"id": "cosmed",
-"rg": "tw",
-"title": "File:康是美豐原店.JPG"
-},
-{
-"key": "cosmed-n4",
-"id": "cosmed",
-"rg": "tw",
-"title": "File:Cosmed Yongkang Store 20240707.jpg"
-},
-{
-"key": "poya-n1",
-"id": "poya",
-"rg": "tw",
-"title": "File:Poya Songshan Raohe Store and Bade Road 20240310.jpg"
-},
-{
-"key": "poya-n2",
-"id": "poya",
-"rg": "tw",
-"title": "File:Xizhi Zhongxing Store, Poya Living Mart 20210206.jpg"
-},
-{
-"key": "daiso-n1",
-"id": "daiso",
-"rg": "tw",
-"title": "File:Daiso Keelung Ren 2nd Store 20190406.jpg"
-},
-{
-"key": "daiso-n2",
-"id": "daiso",
-"rg": "tw",
-"title": "File:Daiso store.jpg"
-},
-{
-"key": "daiso-n3",
-"id": "daiso",
-"rg": "tw",
-"title": "File:Daiso Taipei Station Store 20170126.jpg"
-},
-{
-"key": "muji-n1",
-"id": "muji",
-"rg": "tw",
-"title": "File:Muji Kaohsiung Gangshan Store.jpg"
-},
-{
-"key": "uniqlo-n1",
-"id": "uniqlo",
-"rg": "tw",
-"title": "File:A UNIQLO STORE IN SHENZHEN COCO PARK.jpg"
-},
-{
-"key": "uniqlo-n2",
-"id": "uniqlo",
-"rg": "tw",
-"title": "File:A UNIQLO STORE IN IN COCO PARK, SHENZHEN.jpg"
-},
-{
-"key": "ikea-n1",
-"id": "ikea",
-"rg": "tw",
-"title": "File:IKEA Hsinchuang Store 20240101.jpg"
-},
-{
-"key": "nitori-n1",
-"id": "nitori",
-"rg": "tw",
-"title": "File:Nitori main office.JPG"
-},
-{
-"key": "testrite-n1",
-"id": "testrite",
-"rg": "tw",
-"title": "File:特力屋.jpg"
-},
-{
-"key": "testrite-n2",
-"id": "testrite",
-"rg": "tw",
-"title": "File:士林特力屋Hola - panoramio (1).jpg"
-},
-{
-"key": "greattree-n1",
-"id": "greattree",
-"rg": "tw",
-"title": "File:大樹 斗六藥局.jpg"
-},
-{
-"key": "greattree-n2",
-"id": "greattree",
-"rg": "tw",
-"title": "File:Great Tree Pharmacy Zhongli Longchang 20250206 120519.jpg"
-},
-{
-"key": "donki-n1",
-"id": "donki",
-"rg": "tw",
-"title": "File:Donki Kyobashi Osaka.jpg"
-},
-{
-"key": "sephora-us-n1",
-"id": "sephora",
-"rg": "us",
-"title": "File:A Sephora retail store at The Summit mall in Birmingham, Alabama.jpg"
-},
-{
-"key": "sephora-us-n2",
-"id": "sephora",
-"rg": "us",
-"title": "File:SephoraSouthEdmontonCommon.jpg"
-},
-{
-"key": "tsannkuen-n1",
-"id": "tsannkuen",
-"rg": "tw",
-"title": "File:TK3C Nanjing Flagship Store and Louisa Coffee 20231028.jpg"
-},
-{
-"key": "elife-n1",
-"id": "elife",
-"rg": "tw",
-"title": "File:E-life Mall Guoguang Store 20210109.jpg"
-},
-{
-"key": "elife-n2",
-"id": "elife",
-"rg": "tw",
-"title": "File:E-LIFE Mall Chongqing Store 20160723.jpg"
-},
-{
-"key": "elife-n3",
-"id": "elife",
-"rg": "tw",
-"title": "File:E-life Mall Xinsheng Store 20130908.jpg"
-},
-{
-"key": "cathay-n1",
-"id": "cathay",
-"rg": "tw",
-"title": "File:Shipai Branch, Cathay United Bank 20161210.jpg"
-},
-{
-"key": "cathay-n2",
-"id": "cathay",
-"rg": "tw",
-"title": "File:Duxing Branch, Cathay United Bank 20170819.jpg"
-},
-{
-"key": "cathay-n3",
-"id": "cathay",
-"rg": "tw",
-"title": "File:Ximen Branch, Cathay United Bank 20170624.jpg"
-},
-{
-"key": "cathay-n4",
-"id": "cathay",
-"rg": "tw",
-"title": "File:Chienchen Branch, Cathay United Bank 20191208.jpg"
-},
-{
-"key": "ctbc-n1",
-"id": "ctbc",
-"rg": "tw",
-"title": "File:Night view of Chinatrust Commercial Bank Minsheng Branch.JPG"
-},
-{
-"key": "esun-n1",
-"id": "esun",
-"rg": "tw",
-"title": "File:Penghu Branch, E.SUN Commercial Bank 03.jpg"
-},
-{
-"key": "esun-n2",
-"id": "esun",
-"rg": "tw",
-"title": "File:Penghu Branch, E.SUN Commercial Bank 01.jpg"
-},
-{
-"key": "taishin-n1",
-"id": "taishin",
-"rg": "tw",
-"title": "File:Taishin International Bank Minsheng Branch 20150603.jpg"
-},
-{
-"key": "taishin-n2",
-"id": "taishin",
-"rg": "tw",
-"title": "File:TSIB Dunnan Branch 20130324.jpg"
-},
-{
-"key": "fubon-n1",
-"id": "fubon",
-"rg": "tw",
-"title": "File:Taipei Fubon Bank headquarters 20160723.jpg"
-},
-{
-"key": "fubon-n2",
-"id": "fubon",
-"rg": "tw",
-"title": "File:Taipei 101 Branch, Taipei Fubon Bank 20160723.jpg"
-},
-{
-"key": "fubon-n3",
-"id": "fubon",
-"rg": "tw",
-"title": "File:Taipei Fubon Bank Minsheng Branch 20120119.JPG"
-},
-{
-"key": "fubon-n4",
-"id": "fubon",
-"rg": "tw",
-"title": "File:Nanmen Branch, Taipei Fubon Bank 20230415.jpg"
-},
-{
-"key": "bot-n1",
-"id": "bot",
-"rg": "tw",
-"title": "File:Tainan Taiwan Bank-of-Taiwan-Tainan-Branch-02.jpg"
-},
-{
-"key": "twm-n1",
-"id": "twm",
-"rg": "tw",
-"title": "File:Taiwan Mobile Taipei New Guanqian Store closed 20210207.jpg"
-},
-{
-"key": "twm-n2",
-"id": "twm",
-"rg": "tw",
-"title": "File:TWM Taipei Bade Store closed 20260130.jpg"
-},
-{
-"key": "twm-n3",
-"id": "twm",
-"rg": "tw",
-"title": "File:TWM Taipei Bade Store closed 20251011.jpg"
-},
-{
-"key": "fet-n1",
-"id": "fet",
-"rg": "tw",
-"title": "File:TW 台灣 Taiwan 台北 Taipei 午夜街頭 Mid-night March 2024 R12S 114.jpg"
-},
-{
-"key": "fet-n2",
-"id": "fet",
-"rg": "tw",
-"title": "File:FET Keelung Baifu Store 20220404 night.jpg"
-},
-{
-"key": "fet-n3",
-"id": "fet",
-"rg": "tw",
-"title": "File:FET Xizhi Zhongxiao Store 20220108.jpg"
-},
-{
-"key": "fet-n4",
-"id": "fet",
-"rg": "tw",
-"title": "File:FET Taipei Bade Store 20210821.jpg"
-},
-{
-"key": "tcb-n1",
-"id": "tcb",
-"rg": "tw",
-"title": "File:Taipei Taiwan Taiwan-Cooperative-Bank-01.jpg"
-},
-{
-"key": "tcb-n2",
-"id": "tcb",
-"rg": "tw",
-"title": "File:Chengnei Branch, Taiwan Cooperative Bank 20190812.jpg"
-},
-{
-"key": "tcb-n3",
-"id": "tcb",
-"rg": "tw",
-"title": "File:Nantou Branch, Taiwan Cooperative Bank 20120302.jpg"
-},
-{
-"key": "gogoro-n1",
-"id": "gogoro",
-"rg": "tw",
-"title": "File:Gogoro NTNU Heping Store April 2026.jpg"
-},
-{
-"key": "cpc-n1",
-"id": "cpc",
-"rg": "tw",
-"title": "File:台灣中油復興北路站 20080816.jpg"
-},
-{
-"key": "cpc-n2",
-"id": "cpc",
-"rg": "tw",
-"title": "File:台灣中油吉林路站 20080313.jpg"
-},
-{
-"key": "giant-n1",
-"id": "giant",
-"rg": "tw",
-"title": "File:Giant Bicycle Rental and Service in Fangliao, Pingtong Taiwan.jpg"
-},
-{
-"key": "adidas-n1",
-"id": "adidas",
-"rg": "tw",
-"title": "File:Adidas Store, Airport Residential Area.jpg"
-},
-{
-"key": "lacoste-us-n1",
-"id": "lacoste",
-"rg": "us",
-"title": "File:A Lacoste retail store in Delaware, United States.jpg"
-},
-{
-"key": "walmart-n1",
-"id": "walmart",
-"rg": "us",
-"title": "File:Walmart Store sign.jpg"
-},
-{
-"key": "target-us-n1",
-"id": "target",
-"rg": "us",
-"title": "File:Target store in Stuart, FL.jpg"
-},
-{
-"key": "target-us-n2",
-"id": "target",
-"rg": "us",
-"title": "File:Target exterior in Northern Virginia - November 2019.jpg"
-},
-{
-"key": "wholefoods-us-n1",
-"id": "wholefoods",
-"rg": "us",
-"title": "File:Whole Foods Grocery Store (13933379468).jpg"
-},
-{
-"key": "wholefoods-us-n2",
-"id": "wholefoods",
-"rg": "us",
-"title": "File:Whole Foods Market in Colonie, New York.jpg"
-},
-{
-"key": "traderjoes-us-n1",
-"id": "traderjoes",
-"rg": "us",
-"title": "File:Trader Joe's in Rockridge.jpg"
-},
-{
-"key": "traderjoes-us-n2",
-"id": "traderjoes",
-"rg": "us",
-"title": "File:Trader Joe's Grocery Store Ann Arbor Michigan.JPG"
-},
-{
-"key": "kroger-us-n1",
-"id": "kroger",
-"rg": "us",
-"title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 05.jpg"
-},
-{
-"key": "kroger-us-n2",
-"id": "kroger",
-"rg": "us",
-"title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg"
-},
-{
-"key": "safeway-us-n1",
-"id": "safeway",
-"rg": "us",
-"title": "File:Safeway store sign in Lakeview, Oregon..jpg"
-},
-{
-"key": "safeway-us-n2",
-"id": "safeway",
-"rg": "us",
-"title": "File:Safeway - Thayer Ave 01.jpg"
-},
-{
-"key": "dollartree-us-n1",
-"id": "dollartree",
-"rg": "us",
-"title": "File:Dollar Tree discount store exterior in Greenville, South Carolina 02.jpg"
-},
-{
-"key": "dollartree-us-n2",
-"id": "dollartree",
-"rg": "us",
-"title": "File:Dollar Tree Store (14809139773).jpg"
-},
-{
-"key": "dollargeneral-us-n1",
-"id": "dollargeneral",
-"rg": "us",
-"title": "File:Dollar General, Barstow.jpg"
-},
-{
-"key": "dollargeneral-us-n2",
-"id": "dollargeneral",
-"rg": "us",
-"title": "File:Dollar General Sapulpa OIK 2026-09-15 09-51-53.jpg"
-},
-{
-"key": "dollargeneral-us-n3",
-"id": "dollargeneral",
-"rg": "us",
-"title": "File:Dollar General, Hartford, New York.jpg"
-},
-{
-"key": "tacobell-us-n1",
-"id": "tacobell",
-"rg": "us",
-"title": "File:New Taco Bell Cantina in Old Town Alexandria.jpg"
-},
-{
-"key": "tacobell-us-n2",
-"id": "tacobell",
-"rg": "us",
-"title": "File:Taco Bell Store Redesign - Outside.jpg"
-},
-{
-"key": "chickfila-us-n1",
-"id": "chickfila",
-"rg": "us",
-"title": "File:Chick Fil A - Cranberry TWP, PA - panoramio.jpg"
-},
-{
-"key": "chickfila-us-n2",
-"id": "chickfila",
-"rg": "us",
-"title": "File:Restaurant Chick-Fil-A in Sugar House SLC.JPG"
-},
-{
-"key": "chickfila-us-n3",
-"id": "chickfila",
-"rg": "us",
-"title": "File:Chick-fil-A Fast Food Restaurant in West St Paul, Minnesota, 2018.jpg"
-},
-{
-"key": "popeyes-us-n1",
-"id": "popeyes",
-"rg": "us",
-"title": "File:Popeyes Louisiana Kitchen (51195358373).jpg"
-},
-{
-"key": "popeyes-us-n2",
-"id": "popeyes",
-"rg": "us",
-"title": "File:Popeyes Olomouc večer (2).jpg"
-},
-{
-"key": "papajohns-us-n1",
-"id": "papajohns",
-"rg": "us",
-"title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 01.jpg"
-},
-{
-"key": "papajohns-us-n2",
-"id": "papajohns",
-"rg": "us",
-"title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 02.jpg"
-},
-{
-"key": "shakeshack-us-n1",
-"id": "shakeshack",
-"rg": "us",
-"title": "File:Lake Success Shopping Center td (2021-06-20) 17 - Shake Shack.jpg"
-},
-{
-"key": "shakeshack-us-n2",
-"id": "shakeshack",
-"rg": "us",
-"title": "File:A Shake Shack restaurant at The Summit shopping mall in Birmingham, Alabama.jpg"
-},
-{
-"key": "arbys-us-n1",
-"id": "arbys",
-"rg": "us",
-"title": "File:An Arby's restaurant in Blairsville, Ga.jpg"
-},
-{
-"key": "sonic-us-n1",
-"id": "sonic",
-"rg": "us",
-"title": "File:Sonic Drive-In Restaurant, Central Valley, Route 66, Albuquerque, New Mexico LOC 24895082348.jpg"
-},
-{
-"key": "sonic-us-n2",
-"id": "sonic",
-"rg": "us",
-"title": "File:Sonic Drive-In, Pooler.jpg"
-},
-{
-"key": "pandaexpress-us-n1",
-"id": "pandaexpress",
-"rg": "us",
-"title": "File:Pandaexpressrestaurant.jpg"
-},
-{
-"key": "pandaexpress-us-n2",
-"id": "pandaexpress",
-"rg": "us",
-"title": "File:Panda Express restaurant Fort Worth, TX.png"
-},
-{
-"key": "pandaexpress-us-n3",
-"id": "pandaexpress",
-"rg": "us",
-"title": "File:Panda Express Chinese Kitchen (PRS).jpg"
-},
-{
-"key": "jackinthebox-us-n1",
-"id": "jackinthebox",
-"rg": "us",
-"title": "File:Cool Jack in the Box (48316243441).jpg"
-},
-{
-"key": "jackinthebox-us-n2",
-"id": "jackinthebox",
-"rg": "us",
-"title": "File:Grand Prairie May 2019 18 (Jack in the Box).jpg"
-},
-{
-"key": "jackinthebox-us-n3",
-"id": "jackinthebox",
-"rg": "us",
-"title": "File:Jack in the Box Stockton, California.jpg"
-},
-{
-"key": "dennys-us-n1",
-"id": "dennys",
-"rg": "us",
-"title": "File:Denny's restaurant in Niagara Falls, Ontario- panoramio.jpg"
-},
-{
-"key": "applebees-us-n1",
-"id": "applebees",
-"rg": "us",
-"title": "File:Applebee's, Coral Springs.jpg"
-},
-{
-"key": "applebees-us-n2",
-"id": "applebees",
-"rg": "us",
-"title": "File:Applebee's night view.jpg"
-},
-{
-"key": "olivegarden-us-n1",
-"id": "olivegarden",
-"rg": "us",
-"title": "File:An Olive Garden restaurant in California, Maryland.jpg"
-},
-{
-"key": "olivegarden-us-n2",
-"id": "olivegarden",
-"rg": "us",
-"title": "File:Olive Garden - October 2023 - Sarah Stierch 01.jpg"
-},
-{
-"key": "dunkin-us-n1",
-"id": "dunkin",
-"rg": "us",
-"title": "File:Dunkin Donuts store, closed.png"
-},
-{
-"key": "dunkin-us-n2",
-"id": "dunkin",
-"rg": "us",
-"title": "File:The Original Dunkin Donuts Store (6409285561).jpg"
-},
-{
-"key": "krispy-us-n1",
-"id": "krispy",
-"rg": "us",
-"title": "File:Krispy Kreme store (14199834443).jpg"
-},
-{
-"key": "krispy-us-n2",
-"id": "krispy",
-"rg": "us",
-"title": "File:Krispy Kreme Ponce de leon atlanta ga.jpg"
-},
-{
-"key": "panera-us-n1",
-"id": "panera",
-"rg": "us",
-"title": "File:Panera Shady Grove MD 2021-12-04 08-08-15 1.jpg"
-},
-{
-"key": "panera-us-n2",
-"id": "panera",
-"rg": "us",
-"title": "File:Panera Bread The Villages Florida.jpg"
-},
-{
-"key": "panera-us-n3",
-"id": "panera",
-"rg": "us",
-"title": "File:Panera Bread.jpg"
-},
-{
-"key": "dq-us-n1",
-"id": "dq",
-"rg": "us",
-"title": "File:Dairy Queen - Cedar Rapids, Iowa (24626554995).jpg"
-},
-{
-"key": "cvs-us-n1",
-"id": "cvs",
-"rg": "us",
-"title": "File:CVS Pharmacy Store (16478876628).jpg"
-},
-{
-"key": "cvs-us-n2",
-"id": "cvs",
-"rg": "us",
-"title": "File:CVS Pharmacy in Beech Grove.jpg"
-},
-{
-"key": "walgreens-us-n1",
-"id": "walgreens",
-"rg": "us",
-"title": "File:Walgreens in Laurens, SC.jpg"
-},
-{
-"key": "homedepot-us-n1",
-"id": "homedepot",
-"rg": "us",
-"title": "File:A Home Depot store in Blairsville, Ga.jpg"
-},
-{
-"key": "homedepot-us-n2",
-"id": "homedepot",
-"rg": "us",
-"title": "File:The Home Depot Home Improvement Store in Ontario, Oregon.jpg"
-},
-{
-"key": "lowes-us-n1",
-"id": "lowes",
-"rg": "us",
-"title": "File:Lowe's store in Antioch, California.jpg"
-},
-{
-"key": "lowes-us-n2",
-"id": "lowes",
-"rg": "us",
-"title": "File:Lowe's Home Improvement Store in Eugene, Oregon (52542394186).jpg"
-},
-{
-"key": "lowes-us-n3",
-"id": "lowes",
-"rg": "us",
-"title": "File:Lowe's Home Improvement Retail Store (44374442721).jpg"
-},
-{
-"key": "tjmaxx-us-n1",
-"id": "tjmaxx",
-"rg": "us",
-"title": "File:TJ Maxx, Chico (2026)-L1000940.jpg"
-},
-{
-"key": "tjmaxx-us-n2",
-"id": "tjmaxx",
-"rg": "us",
-"title": "File:TJ Maxx Ypsilanti.JPG"
-},
-{
-"key": "tjmaxx-us-n3",
-"id": "tjmaxx",
-"rg": "us",
-"title": "File:TJ Maxx (14347306712).jpg"
-},
-{
-"key": "barnesnoble-us-n1",
-"id": "barnesnoble",
-"rg": "us",
-"title": "File:Barnes & Noble Book Store (13943604313).jpg"
-},
-{
-"key": "barnesnoble-us-n2",
-"id": "barnesnoble",
-"rg": "us",
-"title": "File:Barnes and Noble Booksellers Retail Store (40160132573).jpg"
-},
-{
-"key": "barnesnoble-us-n3",
-"id": "barnesnoble",
-"rg": "us",
-"title": "File:Barnes & Noble (14605146677).jpg"
-},
-{
-"key": "ulta-us-n1",
-"id": "ulta",
-"rg": "us",
-"title": "File:Ulta Beauty stores - October 2023 - Sarah Stierch.jpg"
-},
-{
-"key": "ulta-us-n2",
-"id": "ulta",
-"rg": "us",
-"title": "File:Ulta Beauty Stockton, California.jpg"
-},
-{
-"key": "staples-us-n1",
-"id": "staples",
-"rg": "us",
-"title": "File:A typical Staples office supply store 05.jpg"
-},
-{
-"key": "staples-us-n2",
-"id": "staples",
-"rg": "us",
-"title": "File:A typical Staples office supply store 03.jpg"
-},
-{
-"key": "staples-us-n3",
-"id": "staples",
-"rg": "us",
-"title": "File:A typical Staples office supply store 04.jpg"
-},
-{
-"key": "bestbuy-us-n1",
-"id": "bestbuy",
-"rg": "us",
-"title": "File:Best Buy Store (13919887146).jpg"
-},
-{
-"key": "bestbuy-us-n2",
-"id": "bestbuy",
-"rg": "us",
-"title": "File:Best Buy Store, Newington, CT. 7 2014 (14404944008).jpg"
-},
-{
-"key": "gamestop-us-n1",
-"id": "gamestop",
-"rg": "us",
-"title": "File:GameStop store Ypsilanti.JPG"
-},
-{
-"key": "gamestop-us-n2",
-"id": "gamestop",
-"rg": "us",
-"title": "File:GameStop store in Glen Ellyn Illinois.jpg"
-},
-{
-"key": "chase-us-n1",
-"id": "chase",
-"rg": "us",
-"title": "File:A Chase bank location in Birmingham, Alabama.jpg"
-},
-{
-"key": "chase-us-n2",
-"id": "chase",
-"rg": "us",
-"title": "File:Chase Bank, Montrose Boulevard, Houston.jpg"
-},
-{
-"key": "citi-us-n1",
-"id": "citi",
-"rg": "us",
-"title": "File:Citibank, Koreatown (6351960009).jpg"
-},
-{
-"key": "ups-us-n1",
-"id": "ups",
-"rg": "us",
-"title": "File:UPS Store 2.jpg"
-},
-{
-"key": "ups-us-n2",
-"id": "ups",
-"rg": "us",
-"title": "File:Pahrump, Nevada - Lili's Boutique and Accessories, The UPS Store, Happy Nails and Tan.jpg"
-},
-{
-"key": "fedex-us-n1",
-"id": "fedex",
-"rg": "us",
-"title": "File:FedEx Office Store (13907036445).jpg"
-},
-{
-"key": "fedex-us-n2",
-"id": "fedex",
-"rg": "us",
-"title": "File:FedEx Office Print and Ship Center - Store in Washington DC - The Ross Center.jpg"
-},
-{
-"key": "verizon-us-n1",
-"id": "verizon",
-"rg": "us",
-"title": "File:A modern Verizon retail store in Burlington, Vermont.jpg"
-},
-{
-"key": "verizon-us-n2",
-"id": "verizon",
-"rg": "us",
-"title": "File:Verizon Wireless store, Macclenny.JPG"
-},
-{
-"key": "verizon-us-n3",
-"id": "verizon",
-"rg": "us",
-"title": "File:Verizon Wireless Store, Griffin.JPG"
-},
-{
-"key": "att-us-n1",
-"id": "att",
-"rg": "us",
-"title": "File:At&t store in new Berlin wi.jpg"
-},
-{
-"key": "att-us-n2",
-"id": "att",
-"rg": "us",
-"title": "File:An AT&T wireless retail store in Asheville, North Carolina 03.jpg"
-},
-{
-"key": "att-us-n3",
-"id": "att",
-"rg": "us",
-"title": "File:AT&T Store (14150499903).jpg"
-},
-{
-"key": "att-us-n4",
-"id": "att",
-"rg": "us",
-"title": "File:AT&T Store, Bainbridge, Georgia.jpg"
-},
-{
-"key": "tmobile-us-n1",
-"id": "tmobile",
-"rg": "us",
-"title": "File:T-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg"
-},
-{
-"key": "shell-us-n1",
-"id": "shell",
-"rg": "us",
-"title": "File:Shell 307.jpg"
-},
-{
-"key": "shell-us-n2",
-"id": "shell",
-"rg": "us",
-"title": "File:Shell Stn 287.jpg"
-},
-{
-"key": "shell-us-n3",
-"id": "shell",
-"rg": "us",
-"title": "File:Shell OTR Lane Cove December 2023 1.jpg"
-},
-{
-"key": "exxon-us-n1",
-"id": "exxon",
-"rg": "us",
-"title": "File:Common Cents convenience store and Exxon gas station in Gillette, Wyoming.jpg"
-},
-{
-"key": "exxon-us-n2",
-"id": "exxon",
-"rg": "us",
-"title": "File:Exxon, St. Marks, Florida.jpg"
-}
+"phase": "cand2",
+"shards": 10,
+"nocr": 22,
+"keep": 10,
+"budget": 160,
+"exclude": [
+"File:Panda Express 8172.jpg",
+"File:Neili Rear Station Store, Laya Burger 20211120.jpg",
+"File:Exterior of a modern Wells Fargo bank branch in Athens, Georgia 02.jpg",
+"File:50 Lan MRT Shandao Temple Store and Uber Eats scooter 20241019 night.jpg",
+"File:Barnes & Noble (14605146677).jpg",
+"File:Gong Cha, 56 Ly Thuong Kiet Street, Hoan Kiem District, Hanoi, Vietnam (1).jpg",
+"File:Verizon Wireless Store, Griffin.JPG",
+"File:FL 52 Flying J-Denny's.JPG",
+"File:康是美雙安門市 阿里巴巴的廚房印度料理桃園店 20110829.jpg",
+"File:Poya Songshan Raohe Store and Bade Road 20240310.jpg",
+"File:A Lacoste retail store in Delaware, United States.jpg",
+"File:Burger King 200501-F-VX961-1001.jpg",
+"File:An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+"File:Daiso Taipei Station Store 20170126.jpg",
+"File:Muji Kaohsiung Gangshan Store.jpg",
+"File:TJ Maxx Ypsilanti.JPG",
+"File:McDonalds Museum.jpg",
+"File:Daiso Shulin Store 20160205.jpg",
+"File:Exxon Gas Station (14746346768).jpg",
+"File:Burger King Wan Chai Store closed 201512.jpg",
+"File:7-Eleven Pizza Hut Fairland MD 2024-06-19 08-50-01.jpg",
+"File:Minsheng Branch, Taipei Fubon Bank 20210923.jpg",
+"File:Safeway grocery store in Albany, Oregon.jpg",
+"File:Best Buy.JPG",
+"File:FedEx Office (15078948870).jpg",
+"File:Daiso store.jpg",
+"File:Shell 307.jpg",
+"File:STARBUCKS COFFEE TIANJIAN BUILDING STORE, SHENZHEN.jpg",
+"File:すき家, Sukiya, 廣島, Hiroshima (6238298982).jpg",
+"File:Poya light box and I Jy Sheng Xinyi Yongkang Store 20240311.jpg",
+"File:GD 廣東 Guangdong 東莞 Dongguan 民盈 國貿城 DC Mall shop 宜得利家居 Nitori Household n Furniture Store December 2024 R12S 02.jpg",
+"File:Chatime Keelung Baifu Store 20200604.jpg",
+"File:Whole Foods Market - panoramio (1).jpg",
+"File:Exxon, St. Marks, Florida.jpg",
+"File:Duxing Branch, Cathay United Bank 20170819.jpg",
+"File:Ximen Branch, Cathay United Bank 20170624.jpg",
+"File:Chase Bank, Montrose Boulevard, Houston.jpg",
+"File:Kebuke Tea Keelung Xiao 1st Store and Chunghwa Telecom JY-5012 20240101.jpg",
+"File:Gogoro NTNU Heping Store April 2026.jpg",
+"File:Krispy Kreme store (14199834443).jpg",
+"File:Taiwan Mobile Taipei New Guanqian Store closed 20210207.jpg",
+"File:IKEA Taoyuan, Taiwan 20201002.jpg",
+"File:OK Mart Keelung Chang-an Store 20150220.jpg",
+"File:McDonald's Kirchheim 1.jpg",
+"File:HK 灣仔 Wan Chai 軒尼詩道 Hennessy Road food shops January 2020 SS2.jpg",
+"File:A typical Staples office supply store 01.jpg",
+"File:FedEx Office Print and Ship Center - Store in Washington DC - The Ross Center.jpg",
+"File:Grand Prairie May 2019 18 (Jack in the Box).jpg",
+"File:特力屋.jpg",
+"File:全家便利商店寶清店 20081029.jpg",
+"File:Simple Mart Nangang Dongming Store 20100426.jpg",
+"File:Bank of America Aspen Hill MD 2024-05-25 16-56-25.jpg",
+"File:麥當勞台灣苗栗三義店.JPG",
+"File:T-Mobile (14786276204).jpg",
+"File:HK 港島北 Island North 東區 Eastern District 炮台山 Fortress Hill 英皇道 King's Road shop 天仁茗茶 TenRen Tea January 2021 SS2 01.jpg",
+"File:KFC Sanchong Sanhe 20130615.jpg",
+"File:GameStop store Ypsilanti.JPG",
+"File:Taipei Fubon Bank Minsheng Branch 20120119.JPG",
+"File:Kebuke Tea Keelung Xiao 1st Store and China Travel Service (Taiwan) Keelung Branch 20220326.jpg",
+"File:Macu, Wootea, iPhone and brown miniskirt on NongAn Street 20251206.jpg",
+"File:SephoraSouthEdmontonCommon.jpg",
+"File:A Papa John's pizza restaurant in Asheville, North Carolina 01.jpg",
+"File:Best Buy Store (13919887146).jpg",
+"File:Walgreens in Laurens, SC.jpg",
+"File:Ching-Shin Fu-Chuan Mingdeng Store 20200621.jpg",
+"File:Chun Shui Tang (Original Store), Taichung, Jan 2025 (2).jpg",
+"File:第二代美而美大同店 20120619.jpg",
+"File:TK3C Nanjing Flagship Store and Louisa Coffee 20231028.jpg",
+"File:McDonald's Kintetsu Higashi-Ikomaekimae store.jpg",
+"File:Great Tree Pharmacy Zhongli Longchang 20250206 120519.jpg",
+"File:康是美 聖德科斯天然有機食品 後山埤門市 20080817.jpg",
+"File:Dollar Tree discount store exterior in Greenville, South Carolina 02.jpg",
+"File:Taco Bell Store Redesign - Outside.jpg",
+"File:CVS Pharmacy Store (16478876628).jpg",
+"File:Denny's restaurant in Niagara Falls, Ontario- panoramio.jpg",
+"File:Yi Fang Tea.png",
+"File:FET Taipei Bade Store 20210821.jpg",
+"File:Keelung Baifu Guangji Store, My Warm Day Cafe & Brunch closed 20210629.jpg",
+"File:GameStop store in Glen Ellyn Illinois.jpg",
+"File:An Ulta Beauty retail store in Forestville, Maryland.jpg",
+"File:T-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg",
+"File:A Shake Shack restaurant at The Summit shopping mall in Birmingham, Alabama.jpg",
+"File:Hi-Life Taipei Gangcheng Store 20140816.jpg",
+"File:Ulta Beauty stores - October 2023 - Sarah Stierch.jpg",
+"File:Panda Express restaurant Fort Worth, TX.png",
+"File:RT-MART Tainan Store.jpg",
+"File:KFC Taipei E-Mei Restaurant at night (40356511773).jpg",
+"File:丹堤寶慶店 Dante Coffee Baoqing Store - panoramio.jpg",
+"File:KFC Hsinchu Datong Restaurant and J.Piin 20210116.jpg",
+"File:Dollar General Sapulpa OIK 2026-09-15 09-51-53.jpg",
+"File:Adidas Store, Airport Residential Area.jpg",
+"File:燦坤3C石牌店 20080724.jpg",
+"File:UNIQLO ATT 4 FUN Xinyi Store 20220705.jpg",
+"File:Donki Kyobashi Osaka.jpg",
+"File:Keelung Baifu Store, Laya Burger 20231008.jpg",
+"File:Cosmed Yongkang Store 20240707.jpg",
+"File:Ching-Shin Fu-Chuan Bai 3rd Store 20200406.jpg",
+"File:Wastsons Shijie Store 20190629.jpg",
+"File:Olive Garden - October 2023 - Sarah Stierch 01.jpg",
+"File:CoCo Tea Baifu Store 20200129.jpg",
+"File:Applebee's, Coral Springs.jpg",
+"File:Xizhi Zhongxing Store, Poya Living Mart 20210206.jpg",
+"File:Chunghwa Post mailboxes in front of National Palace Museum 20070727.jpg",
+"File:OK Mart Fulin Store 20150102.jpg",
+"File:Dollar General Barre VT October 2016.jpg",
+"File:Dairy Queen, Kingsville, Ontario, 2025-06-29.jpg",
+"File:Formosa Chang Zhongxiao Xinsheng Store 20250830.jpg",
+"File:STARBUCKS COFFEE BAIHUA STORE, SHENZHEN.jpg",
+"File:萊爾富雲縣雲好店 20130209.jpg",
+"File:Target Store Georgia and Eastern - Washington, DC.jpg",
+"File:TJ Maxx (14347306712).jpg",
+"File:Din Tai Fung Xinyi Branch 20230704.jpg",
+"File:Xizhi Zhongxiao Store, Laya Burger 20220507.jpg",
+"File:Sushi Express NTU Store 20190615.jpg",
+"File:Pizza Hut Dunhua Restaurant main entrance 20250201.jpg",
+"File:A Sephora retail store at The Summit mall in Birmingham, Alabama.jpg",
+"File:Dollar General, Hartford, New York.jpg",
+"File:愛買永和店.jpg",
+"File:Shell, S S Food Store, FL47, Lake City.JPG",
+"File:UPS Store 2.jpg",
+"File:PX Mart Jingcheng Store.jpg",
+"File:屈臣氏崇光門市夜景 20080729.jpg",
+"File:臺灣銀行中興新村分行.JPG",
+"File:GameStop Retail Store - Vallejo - California (50906730711).jpg",
+"File:Taipei 101 Branch, Taipei Fubon Bank 20160723.jpg",
+"File:康是美豐原店.JPG",
+"File:麥當勞嘉義北港店 20130214.jpg",
+"File:CVS Pharmacy, Lexington MA.jpg",
+"File:Trader Joe's in Rockridge.jpg",
+"File:Sonic Drive-In Restaurant, Central Valley, Route 66, Albuquerque, New Mexico LOC 24895082348.jpg",
+"File:FedEx Office Store (13907036445).jpg",
+"File:Whole Foods Market in Colonie, New York.jpg",
+"File:Cama Café Zhuangjing Songren Store 20240720.jpg",
+"File:An AT&T wireless retail store in Asheville, North Carolina 03.jpg",
+"File:STARBUCKS COFFEE WORLD FINANCE CENTER STORE, SHENZHEN.jpg",
+"File:An Arby's restaurant in Blairsville, Ga.jpg",
+"File:Target store in Stuart, FL.jpg",
+"File:Simple Mart Xizhi Ming Feng Store 20160722.jpg",
+"File:A UNIQLO STORE IN SHENZHEN COCO PARK.jpg",
+"File:Chick-fil-A Fast Food Restaurant in West St Paul, Minnesota, 2018.jpg",
+"File:Chatime Keelung Baifu Store 20200129.jpg",
+"File:Daiso Keelung Ren 2nd Store 20190406.jpg",
+"File:Pahrump, Nevada - Lili's Boutique and Accessories, The UPS Store, Happy Nails and Tan.jpg",
+"File:台灣中油吉林路站 20080313.jpg",
+"File:Pingzhen Guangping Store, Laya Burger 20240406.jpg",
+"File:Chatime Keelung Baifu Store 20190518.jpg",
+"File:Mos Burger Zhonghua Store 20190813.jpg",
+"File:A Chase bank location in Birmingham, Alabama.jpg",
+"File:Lowe's Home Improvement Store in Eugene, Oregon (52542394186).jpg",
+"File:PX Mart Da'an Yangji Store and Foodpanda MKH-2732 20260516.jpg",
+"File:Gong Cha 1.jpg",
+"File:Dollar General, Barstow.jpg",
+"File:Chick-Fil-A Sicklerville, NJ (444282891).jpg",
+"File:The Home Depot - Store (28026779519).jpg",
+"File:Olive Garden, Hattiesburg.jpg",
+"File:E-life Mall Guoguang Store 20210109.jpg",
+"File:Lake Success Shopping Center td (2021-06-20) 17 - Shake Shack.jpg",
+"File:Walmart Store sign.jpg",
+"File:Popeyes restaurant Lower Hutt 01.jpg",
+"File:Taipei Fubon Bank headquarters 20160723.jpg",
+"File:Costco Wholesale Store (34635636926).jpg",
+"File:斗南 文元街 - panoramio.jpg",
+"File:Safeway - Thayer Ave 01.jpg",
+"File:85C Bakery Cafe Taipei Anhe Store 20140806.jpg",
+"File:TJ Maxx, Chico (2026)-L1000940.jpg",
+"File:Taiwan Mobile Taipei Bade Store 20210321.jpg",
+"File:A modern Verizon retail store in Burlington, Vermont.jpg",
+"File:Guiji Guanghua Syntrend Store, black miniskirt and traffic cone 20260920.jpg",
+"File:The UPS Store® - panoramio.jpg",
+"File:大樹 斗六藥局.jpg",
+"File:Citibank, Koreatown (6351960009).jpg",
+"File:Barnes & Noble (14370252093).jpg",
+"File:CoCo Fresh Tea & Juice in Akihabara, Tokyo.jpg",
+"File:Wendy's (Waterbury, Connecticut) (25842971747).jpg",
+"File:Dairy Queen - Cedar Rapids, Iowa (24626554995).jpg",
+"File:Pizza Hut Minsheng Delivery Store 20150613.jpg",
+"File:Pandaexpressrestaurant.jpg",
+"File:KFC Pretoria.jpg",
+"File:An Olive Garden restaurant in California, Maryland.jpg",
+"File:Applebee's (BL) 5876.jpg",
+"File:Kebuke Tea Keelung Xiao 1st Store and Chunghwa Telecom JY-5012 20231224.jpg",
+"File:MWD Zhongli Tangcheng Store 20250713.jpg",
+"File:FET Keelung Baifu Store 20220404 night.jpg",
+"File:Starbucks Yangmingshan Store 星巴克陽明山門市 - panoramio.jpg",
+"File:Starbucks Store Barton Creek Mall Austin Texas.jpg",
+"File:Dollar Tree Store (14809139773).jpg",
+"File:7-ELEVEN STORE IN CHINA.jpg",
+"File:Dunkin' Donuts in Green Island, New York.jpg",
+"File:Krispy Kreme Shady Grove MD 2021-12-04 08-11-42 1.jpg",
+"File:E-life Mall Xinsheng Store 20130908.jpg",
+"File:Mr. Brown Coffee 2nd Minsheng Store 20141012.jpg",
+"File:Popeyes Olomouc večer (2).jpg",
+"File:Sephora Store (14606936859).jpg",
+"File:Ching-Shin Fu-Chuan Nangang Store 20190216.jpg",
+"File:Shell OTR Lane Cove December 2023 1.jpg",
+"File:Formosa Chang Taichung Chaofu Store 20220219.jpg",
+"File:E-LIFE Mall Chongqing Store 20160723.jpg",
+"File:Nantou Branch, Taiwan Cooperative Bank 20120302.jpg",
+"File:Mos Burger Zhonghua Store 20231022.jpg",
+"File:HK TWD 荃灣 Tsuen Wan 德士古道 50 Texaco Road 荃華街 16 Tsuen Wah Street 荃薈 Smartland Shopping mall restaurant Saizeriya January 2022 Px3 02.jpg",
+"File:Lowe's Home Improvement Retail Store (44374442721).jpg",
+"File:Ching-Shin Fu-Chuan Kunming Store 20181027.jpg",
+"File:TJ Maxx (13932751151).jpg",
+"File:Hoyii Taipei Station Store, Tim Ho Wan 20141125.jpg",
+"File:Nitori main office.JPG",
+"File:Georgetown Square Chipotle Bethesda MD 20230-4-16 09-00-26.jpg",
+"File:HK 港島東區 Eastern District 北角道 North Point Road 八方雲集 restaurant January 2021 SS2.jpg",
+"File:全家便利商店 九份觀景店 20170223.jpg",
+"File:TW 台灣 Taiwan 台北 Taipei 大安區 Da'An 和平東路二段 Heping East Road shop Gogoro Store March 2024 R12S 01.jpg",
+"File:Keelung Qidu Store, Louisa Coffee 20251114 night.jpg",
+"File:Panera Bread.jpg",
+"File:Pizza Hut in Oklahoma City.jpg",
+"File:HK TW 荃灣 Tsuen Wan 荃錦中心 Tsuen Kam Centre mall shop Gong Cha tea store May 2020 SS2 17.jpg",
+"File:The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg",
+"File:湯城家樂福(已遷店).jpg",
+"File:Simple Mart Nangang Dongming Store 20150815.jpg",
+"File:TW 台灣 Taiwan 台北 Taipei 松山 SongShan 八德路 Bade Road Cathay United Bank 黃昏天氣 evening March 2024 R12S 21.jpg",
+"File:Sushi Express Xinpu Store 20171028.jpg",
+"File:IKEA Home Furnishings Store in Bloomington Minnesota (53764455255).jpg",
+"File:Tea & Magic Hand Tainan Anzhong Store, Nov 2024.jpg",
+"File:Ching-Shin Fu-Chuan No.1 Store.jpg",
+"File:台灣中油福林站 20080303.jpg",
+"File:A Papa John's pizza restaurant in Asheville, North Carolina 03.jpg",
+"File:Panera Bread The Villages Florida.jpg",
+"File:Macy's Retail Store at Ridgedale Mall - Minnetonka, Minnesota (32171833537).jpg",
+"File:TWM Taipei Bade Store closed 20251011.jpg",
+"File:Shell Stn 287.jpg",
+"File:PX Mart Wanhua Changsha Store 20180929.jpg",
+"File:Panera Shady Grove MD 2021-12-04 08-08-15 1.jpg",
+"File:Panda Express Chinese Kitchen (PRS).jpg",
+"File:Giant Bicycle Rental and Service in Fangliao, Pingtong Taiwan.jpg",
+"File:FET Xizhi Zhongxiao Store 20220108.jpg",
+"File:United States Postal Service in Benicia 2022-04-17 1742 2.jpg",
+"File:In-n-Out Burger Store 1 original replica.jpg",
+"File:CTBC Bank Sinyi Branch 20190713.jpg",
+"File:Lake Success Shopping Center td (2026-11-01) 03d - Shake Shack, Post Office.jpg",
+"File:7-Eleven長虹門市.jpg",
+"File:Sign board of Chun Shui Tang and Chiou Shan Tang at National Taiwan Museum of Fine Arts 20240823.jpg",
+"File:Common Cents convenience store and Exxon gas station in Gillette, Wyoming.jpg",
+"File:Barnes and Noble Booksellers Retail Store (40160132573).jpg",
+"File:Chienchen Branch, Cathay United Bank 20191208.jpg",
+"File:Jack in the Box on Capital Circle NE, Tallahassee, Florida.jpg",
+"File:AT&T Store (14150499903).jpg",
+"File:Taishin International Bank Minsheng Branch 20150603.jpg",
+"File:Nanmen Branch, Taipei Fubon Bank 20230415.jpg",
+"File:A Papa John's pizza restaurant in Asheville, North Carolina 02.jpg",
+"File:Chengnei Branch, Taiwan Cooperative Bank 20190812.jpg",
+"File:Domino's Pizza Keelung Fuxing Store 20240518.jpg",
+"File:Penghu Branch, E.SUN Commercial Bank 01.jpg",
+"File:Dunkin Donuts store, closed.png",
+"File:KFC RESTAURANT IN CHINA (5).jpg",
+"File:Ulta Beauty Stockton, California.jpg",
+"File:MUJI Nan Jing 20190813.jpg",
+"File:漢堡王忠孝店 20150804.jpg",
+"File:50 Lan Xindong Store (53108156792).jpg",
+"File:Chun Shui Tang in West Kowloon Station 2018.jpg",
+"File:GONG CHA DingYu, 67A Hang Bong, Hoan Kiem District, Hanoi, Vietnam (02).jpg",
+"File:IHOP, Skiff Street (54539005929).jpg",
+"File:Union Tpke Lakeville Rd Langdale St td (2023-05-19) 01 - Subway.jpg",
+"File:Restaurant Chick-Fil-A in Sugar House SLC.JPG",
+"File:HK TW 荃灣 Tsuen Wan 楊屋道 Yeung Uk Road 如心廣場 Nina Tower Two Mall Milksha Milk Top Plus October 2021 SS2.jpg",
+"File:85C Bakery Cafe Qidu Baifu Store 20170304.jpg",
+"File:Opening of a Mister Donut store on Sanmin Rd., Taichung.jpg",
+"File:Hi-Life Nantou Qingjing Store 2003-10 night.jpg",
+"File:TW 台北市 Taipei 松山區 SongShan District MRT 台北小巨蛋站 Taipei Arena Station shop Mister Donut March 2024 R12S.jpg",
+"File:Shilin Wenlin Store, FarEasTone Telecom 20171111.jpg",
+"File:士林特力屋Hola - panoramio (1).jpg",
+"File:Lowe's Home Improvement Store (48614532991).jpg",
+"File:台灣中油復興北路站 20080816.jpg",
+"File:Hsinchu City Municipal library LongShan Branch and PX Mart 2022-06-23.jpg",
+"File:Ichiran Main Building.JPG",
+"File:Walmart store exterior 5266815680.jpg",
+"File:Verizon store, Saratoga Shopping Center.jpg",
+"File:Taipei Taiwan Taiwan-Cooperative-Bank-01.jpg",
+"File:Dollar Tree store in Orlando, Florida.jpg",
+"File:Cosmed Huabo Store 20221014.jpg",
+"File:Shijie Store, Sushi Express 20220528.jpg",
+"File:Chatime Keelung Baifu Store closed 20251126 T1739.jpg",
+"File:New Taco Bell Cantina in Old Town Alexandria.jpg",
+"File:AT&T Store, Bainbridge, Georgia.jpg",
+"File:Scene on Sanmin Rd. near Yizhong street, Taichung.jpg",
+"File:Chungshan Branch, E.SUN Bank 20190814.jpg",
+"File:Costco Taiwan North Kaohsiung Store.jpg",
+"File:7-ELEVEN STORE IN CHINA (7).jpg",
+"File:20260915 185934 Prosperity Plaza Carrefour Taiping.jpg",
+"File:A typical Staples office supply store 04.jpg",
+"File:Simple Mart Wanhua Dali Store 20200725.jpg",
+"File:Verizon Wireless store, Macclenny.JPG",
+"File:Trader Joe's Grocery Store Ann Arbor Michigan.JPG",
+"File:Popeyes Louisiana Kitchen (51195358373).jpg",
+"File:達美樂台中北屯店.JPG",
+"File:Sonic Drive-In, Pooler.jpg",
+"File:Night view of Chinatrust Commercial Bank Minsheng Branch.JPG",
+"File:Shipai Branch, Cathay United Bank 20161210.jpg",
+"File:Best Buy Store, Newington, CT. 7 2014 (14404944008).jpg",
+"File:Zhongxiao Store, Ten Ren's Tea 20080730.jpg",
+"File:特力屋與HOLA北屯店.JPG",
+"File:Sonic Drive-In Ripon, California.jpg",
+"File:Sushi Express NTU Store 20220611.jpg",
+"File:2011-10-13 高雄市區捷安特自行車店 (8432486126).jpg",
+"File:The Home Depot Home Improvement Store in Ontario, Oregon.jpg",
+"File:Tainan Taiwan Bank-of-Taiwan-Tainan-Branch-02.jpg",
+"File:Domino's Pizza Longjian Store 20150901.jpg",
+"File:TWM Taipei Bade Store closed 20260130.jpg",
+"File:愛買南雅店.jpg",
+"File:Barnes & Noble Book Store (13943604313).jpg",
+"File:Burger King Taipei Bade 20230428.jpg",
+"File:Chick Fil A - Cranberry TWP, PA - panoramio.jpg",
+"File:20181107 200201 7-11宜蘭圓鴻門市.jpg",
+"File:Costco - Kaohsiung, Taiwan (2013).JPG",
+"File:TW 台北 Taipei 信義區 Xinyi District 松智路 Songzhi Road 誠品店 Eslite Store name sign entrance Feb-2013.JPG",
+"File:Starbucks Caoshan Store, Taipei, Taiwan 2020.jpg",
+"File:7-Eleven store (West Los Angeles) Sept. 2024.JPG",
+"File:Zhongshan 2nd Store, Mr. Brown Café 20121110.jpg",
+"File:TW 台灣 Taiwan 台北 Taipei 午夜街頭 Mid-night March 2024 R12S 114.jpg",
+"File:The exterior of a Kroger Marketplace store in Athens, Georgia 05.jpg",
+"File:Hoyii Taipei Station Store, Tim Ho Wan 20190811.jpg",
+"File:HK TW 荃灣 Tsuen Wan 楊屋道 1 Yeung Uk Road 荃新天地 CityWalk shopping mall One Watsons Store night December 2022 Px3.jpg",
+"File:E-Life Mall Keelung Qidu Store and 910-E7 20170107.jpg",
+"File:Costco Chiayi Store 20130901.jpg",
+"File:Din Tai Fung at Yuyang, Beijing (20200512123053).jpg",
+"File:Krispy Kreme Ponce de leon atlanta ga.jpg",
+"File:愛買中港店.JPG",
+"File:85C Bakery Cafe Guangfu North Road Store 20141218.jpg",
+"File:At&t store in new Berlin wi.jpg",
+"File:A UNIQLO STORE IN IN COCO PARK, SHENZHEN.jpg",
+"File:FamilyMart Taikai Store 20130324.jpg",
+"File:50 Lan Minsheng Store and Foodpanda worker (51053502392).jpg",
+"File:7-Eleven Store at 1810 N Cahuenga Blvd, Los Angeles 20110807 1.jpg",
+"File:KFC 20230422 HOF00763 RAW-Export cens.png",
+"File:Subway store in Lincoln City, Oregon (51288139332).jpg",
+"File:A Subway restaurant in a strip mall in Franklin, North Carolina, United States.jpg",
+"File:Safeway store sign in Lakeview, Oregon..jpg",
+"File:Kebuke Tea Xizhi Zhongxing Store closed 20220213.jpg",
+"File:Cool Jack in the Box (48316243441).jpg",
+"File:A Home Depot store in Blairsville, Ga.jpg",
+"File:Q Burger Datong Dalong Store 20250125.jpg",
+"File:Chevron, Wright, Florida.jpg",
+"File:Tim Ho Wan Harris County.jpg",
+"File:Mos Burger Zhonghua Store 20240314.jpg",
+"File:Jack in the Box Stockton, California.jpg",
+"File:Arby's (45249698994).jpg",
+"File:CVS Pharmacy in Beech Grove.jpg",
+"File:HK Central Pedder Street Wheelock House Citibank.JPG",
+"File:IKEA Hsinchuang Store 20240101.jpg",
+"File:McDonald's restaurant North La Brea (West Hollywood) July 2023.JPG",
+"File:Whole Foods Grocery Store (13933379468).jpg",
+"File:Lowe's store in Antioch, California.jpg",
+"File:New Taco Bell Miami (27866610076).jpg",
+"File:Walgreens Downtown Miami 2007 Before The Fire (27633038245).jpg",
+"File:McDonald's store in Lemery, Batangas.jpg",
+"File:A typical Staples office supply store 05.jpg",
+"File:Ten Ren's Tea Culture Building 20101104.jpg",
+"File:McDonald's Taichung Fuxing 3rd Restaurant 20131203.jpg",
+"File:Waiting in line outside Trader Joe's during the COVID-19 pandemic.jpg",
+"File:Panera Bread Riverbank, California.jpg",
+"File:A typical Staples office supply store 03.jpg",
+"File:Penghu Branch, E.SUN Commercial Bank 03.jpg",
+"File:嘉義市 家樂福嘉義店 - panoramio.jpg",
+"File:AT&T-Five Guys, Lecanto, Florida.jpg",
+"File:Chase Bank Cabin John Village MD 2023-04-18 07-45-58.jpg",
+"File:Truedan in Brunswick Centre, London 2022.jpg",
+"File:85C in Shanghai, China.jpg",
+"File:Simple Mart Keelung Bai 6th Store 20251011 night.jpg",
+"File:20260503 132454 7-ELEVEN 東橋門市.jpg",
+"File:Kroger Grocery Store.jpg",
+"File:Yoshinoya Guanqian Restaurant 20160505.jpg",
+"File:Formosa Chang Taipei Jinzhou Store 20150901.jpg",
+"File:Target exterior in Northern Virginia - November 2019.jpg",
+"File:Fumin Ecology Park and 7-Eleven Zhengtang Store 20150531.jpg",
+"File:Taipei Station Store, My Warm Day Cafe & Brunch 20210207.jpg",
+"File:Formosa Chang Dazhi Beian Store 20221002.jpg",
+"File:TSIB Dunnan Branch 20130324.jpg",
+"File:Applebee's night view.jpg",
+"File:The Original Dunkin Donuts Store (6409285561).jpg",
+"File:SZ 深圳 Shenzhen 鹽田區 Yantian 大梅沙 Dameisha hotel restaurant 麥當勞餐廳 McDonald's February 2025 R12S 01.jpg",
+"File:7-Eleven Minyou Store and FamilyMart Fubei Store 20240323.jpg",
+"File:【台中市。景點】亞尼克旗艦店 (33333642456).jpg",
+"File:Happy World Fries We Share Friending Machine at Burger King.jpg",
+"File:大苑子 北斗店 - panoramio.jpg"
 ],
-"hires": [
-"50lan",
-"711",
-"711-us",
-"85c",
-"applebees",
-"arbys",
-"att",
-"bafang",
-"barnesnoble",
-"bestbuy",
-"bk",
-"bk-us",
-"boa",
-"bot",
-"cama",
-"carrefour",
-"cathay",
-"chase",
-"chatime",
-"chevron",
-"chickfila",
-"chipotle",
-"chunshui",
-"citi",
-"coco",
-"cosmed",
+"brands": [
+{
+"id": "carrefour",
+"bid": "carrefour",
+"rg": "tw",
+"label": "家樂福",
+"kw": [
+"家樂福",
+"Carrefour",
+"carrefour"
+],
+"queries": [
+"家樂福",
+"Carrefour",
+"家樂福 門市",
+"Carrefour Taiwan"
+]
+},
+{
+"id": "costco",
+"bid": "costco",
+"rg": "tw",
+"label": "好市多",
+"kw": [
+"好市多",
+"Costco",
 "costco",
-"costco-us",
-"cpc",
-"ctbc",
-"cvs",
-"daiso",
-"dante",
-"dennys",
-"dollargeneral",
-"dollartree",
-"dominos",
-"dominos-us",
-"dq",
-"dunkin",
-"elife",
-"eslite",
-"esun",
-"exxon",
-"fami",
-"fedex",
-"fet",
-"fiveguys",
-"fubon",
-"gamestop",
-"giant",
-"gogoro",
-"gongcha",
-"hilife",
-"homedepot",
-"huxuzhang",
-"ihop",
-"ikea",
-"ikea-us",
-"innout",
-"jackinthebox",
-"kebuke",
-"kfc",
-"kfc-us",
-"krispy",
-"kroger",
-"laya",
-"louisa",
-"lowes",
-"macu",
-"macys",
-"mcd",
-"mcd-us",
+"cosco",
+"好事多",
+"costco好市多"
+],
+"queries": [
+"好市多",
+"Costco",
+"好市多 門市",
+"好事多",
+"Costco Taiwan"
+]
+},
+{
+"id": "xiaobei",
+"bid": "xiaobei",
+"rg": "tw",
+"label": "小北百貨",
+"kw": [
+"小北百貨",
+"Xiaobei",
+"小北"
+],
+"queries": [
+"小北百貨",
+"Xiaobei",
+"小北百貨 門市",
+"小北",
+"Xiaobei Taiwan"
+]
+},
+{
+"id": "milksha",
+"bid": "milksha",
+"rg": "tw",
+"label": "迷客夏",
+"kw": [
+"迷客夏",
+"Milksha",
 "milksha",
-"misterdonut",
-"mos",
-"mrbrown",
-"muji",
-"nitori",
-"okmart",
-"olivegarden",
-"pandaexpress",
-"panera",
-"papajohns",
-"pizzahut",
-"pizzahut-us",
-"popeyes",
-"post",
-"poya",
-"px",
-"qburger",
-"qingxin",
-"rtmart",
-"safeway",
-"saizeriya",
-"sephora-us",
-"shakeshack",
-"shell-us",
-"simple",
-"sonic",
-"staples",
-"starbucks",
-"starbucks-us",
-"subway",
-"subway-us",
-"sukiya",
-"sushiexp",
-"tacobell",
-"target",
-"tenren",
-"testrite",
-"tjmaxx",
-"tmobile",
-"traderjoes",
+"迷客夏milksha"
+],
+"queries": [
+"迷客夏",
+"Milksha",
+"迷客夏 門市",
+"迷客夏milksha",
+"Milksha Taiwan"
+]
+},
+{
+"id": "truedan",
+"bid": "truedan",
+"rg": "tw",
+"label": "珍煮丹",
+"kw": [
+"珍煮丹",
+"Truedan",
 "truedan",
-"tsannkuen",
-"twm",
-"ulta",
-"uniqlo",
-"ups",
-"usps",
-"verizon",
-"walgreens",
-"walmart",
+"珍煮丹黑糖"
+],
+"queries": [
+"珍煮丹",
+"Truedan",
+"珍煮丹 門市",
+"珍煮丹黑糖",
+"Truedan Taiwan"
+]
+},
+{
+"id": "dezheng",
+"bid": "dezheng",
+"rg": "tw",
+"label": "得正",
+"kw": [
+"得正",
+"Oolong Tea Project",
+"得正茶飲",
+"oolong tea project"
+],
+"queries": [
+"得正",
+"Oolong Tea Project",
+"得正 門市",
+"得正茶飲",
+"Oolong Tea Project Taiwan"
+]
+},
+{
+"id": "tptea",
+"bid": "tptea",
+"rg": "tw",
+"label": "茶湯會",
+"kw": [
+"茶湯會",
+"TP TEA",
+"tp tea",
+"tptea"
+],
+"queries": [
+"茶湯會",
+"TP TEA",
+"茶湯會 門市",
+"TP TEA Taiwan"
+]
+},
+{
+"id": "yifang",
+"bid": "yifang",
+"rg": "tw",
+"label": "一芳",
+"kw": [
+"一芳",
+"Yi Fang",
+"一芳台灣水果茶",
+"yifang",
+"yi fang",
+"一芳水果茶"
+],
+"queries": [
+"一芳",
+"Yi Fang",
+"一芳 門市",
+"一芳台灣水果茶",
+"Yi Fang Taiwan"
+]
+},
+{
+"id": "guiji",
+"bid": "guiji",
+"rg": "tw",
+"label": "龜記",
+"kw": [
+"龜記",
+"Guiji",
+"龜記茗品",
+"龜記茶"
+],
+"queries": [
+"龜記",
+"Guiji",
+"龜記 門市",
+"龜記茗品",
+"Guiji Taiwan"
+]
+},
+{
+"id": "wootea",
+"bid": "wootea",
+"rg": "tw",
+"label": "五桐號",
+"kw": [
+"五桐號",
+"WooTea",
+"五桐號wootea",
+"wootea",
+"woo tea"
+],
+"queries": [
+"五桐號",
+"WooTea",
+"五桐號 門市",
+"五桐號wootea",
+"WooTea Taiwan"
+]
+},
+{
+"id": "nap5",
+"bid": "nap5",
+"rg": "tw",
+"label": "再睡5分鐘",
+"kw": [
+"再睡5分鐘",
+"Nap 5 Minutes",
+"再睡五分鐘"
+],
+"queries": [
+"再睡5分鐘",
+"Nap 5 Minutes",
+"再睡5分鐘 門市",
+"再睡五分鐘",
+"Nap 5 Minutes Taiwan"
+]
+},
+{
+"id": "xianchadao",
+"bid": "xianchadao",
+"rg": "tw",
+"label": "鮮茶道",
+"kw": [
+"鮮茶道",
+"Presotea",
+"presotea"
+],
+"queries": [
+"鮮茶道",
+"Presotea",
+"鮮茶道 門市",
+"Presotea Taiwan"
+]
+},
+{
+"id": "dontyell",
+"bid": "dontyell",
+"rg": "tw",
+"label": "不要對我尖叫",
+"kw": [
+"不要對我尖叫",
+"Don't Yell At Me",
+"dont yell at me",
+"dontyellatme",
+"不要尖叫"
+],
+"queries": [
+"不要對我尖叫",
+"Don't Yell At Me",
+"不要對我尖叫 門市",
+"不要尖叫",
+"Don't Yell At Me Taiwan"
+]
+},
+{
+"id": "tkk",
+"bid": "tkk",
+"rg": "tw",
+"label": "頂呱呱",
+"kw": [
+"頂呱呱",
+"TKK Fried Chicken",
+"tkk",
+"頂呱呱炸雞"
+],
+"queries": [
+"頂呱呱",
+"TKK Fried Chicken",
+"頂呱呱 門市",
+"頂呱呱炸雞",
+"TKK Fried Chicken Taiwan"
+]
+},
+{
+"id": "pizzahut",
+"bid": "pizzahut",
+"rg": "tw",
+"label": "必勝客",
+"kw": [
+"必勝客",
+"Pizza Hut",
+"pizza hut",
+"pizzahut"
+],
+"queries": [
+"必勝客",
+"Pizza Hut",
+"必勝客 門市",
+"Pizza Hut Taiwan"
+]
+},
+{
+"id": "dtf",
+"bid": "dtf",
+"rg": "tw",
+"label": "鼎泰豐",
+"kw": [
+"鼎泰豐",
+"Din Tai Fung",
+"din tai fung",
+"dintaifung"
+],
+"queries": [
+"鼎泰豐",
+"Din Tai Fung",
+"鼎泰豐 門市",
+"Din Tai Fung Taiwan"
+]
+},
+{
+"id": "bafang",
+"bid": "bafang",
+"rg": "tw",
+"label": "八方雲集",
+"kw": [
+"八方雲集",
+"Bafang Dumpling",
+"八方",
+"八方鍋貼",
+"bafang"
+],
+"queries": [
+"八方雲集",
+"Bafang Dumpling",
+"八方雲集 門市",
+"八方",
+"Bafang Dumpling Taiwan"
+]
+},
+{
+"id": "sihai",
+"bid": "sihai",
+"rg": "tw",
+"label": "四海遊龍",
+"kw": [
+"四海遊龍",
+"Sihai Youlong",
+"四海遊龍鍋貼",
+"四海"
+],
+"queries": [
+"四海遊龍",
+"Sihai Youlong",
+"四海遊龍 門市",
+"四海遊龍鍋貼",
+"Sihai Youlong Taiwan"
+]
+},
+{
+"id": "thaitown",
+"bid": "thaitown",
+"rg": "tw",
+"label": "瓦城",
+"kw": [
+"瓦城",
+"Thai Town",
+"瓦城泰國料理",
+"thai town",
+"thaitown"
+],
+"queries": [
+"瓦城",
+"Thai Town",
+"瓦城 門市",
+"瓦城泰國料理",
+"Thai Town Taiwan"
+]
+},
+{
+"id": "saizeriya",
+"bid": "saizeriya",
+"rg": "tw",
+"label": "薩莉亞",
+"kw": [
+"薩莉亞",
+"Saizeriya",
+"saizeriya",
+"薩莉亞義式餐廳"
+],
+"queries": [
+"薩莉亞",
+"Saizeriya",
+"薩莉亞 門市",
+"薩莉亞義式餐廳",
+"Saizeriya Taiwan"
+]
+},
+{
+"id": "sukiya",
+"bid": "sukiya",
+"rg": "tw",
+"label": "すき家",
+"kw": [
+"すき家",
+"Sukiya",
+"sukiya",
+"スキヤ",
+"食其家"
+],
+"queries": [
+"すき家",
+"Sukiya",
+"すき家 門市",
+"食其家",
+"Sukiya Taiwan"
+]
+},
+{
+"id": "ichiran",
+"bid": "ichiran",
+"rg": "tw",
+"label": "一蘭拉麵",
+"kw": [
+"一蘭拉麵",
+"Ichiran",
+"一蘭",
+"ichiran",
+"一蘭拉面"
+],
+"queries": [
+"一蘭拉麵",
+"Ichiran",
+"一蘭拉麵 門市",
+"一蘭",
+"Ichiran Taiwan"
+]
+},
+{
+"id": "meiermei",
+"bid": "meiermei",
+"rg": "tw",
+"label": "美而美",
+"kw": [
+"美而美",
+"Mei Er Mei",
+"美而美早餐",
+"美而美早餐店"
+],
+"queries": [
+"美而美",
+"Mei Er Mei",
+"美而美 門市",
+"美而美早餐",
+"Mei Er Mei Taiwan"
+]
+},
+{
+"id": "hongye",
+"bid": "hongye",
+"rg": "tw",
+"label": "弘爺漢堡",
+"kw": [
+"弘爺漢堡",
+"Hong Ye Burger",
+"弘爺"
+],
+"queries": [
+"弘爺漢堡",
+"Hong Ye Burger",
+"弘爺漢堡 門市",
+"弘爺",
+"Hong Ye Burger Taiwan"
+]
+},
+{
+"id": "dandan",
+"bid": "dandan",
+"rg": "tw",
+"label": "丹丹漢堡",
+"kw": [
+"丹丹漢堡",
+"Dan Dan Burger",
+"丹丹"
+],
+"queries": [
+"丹丹漢堡",
+"Dan Dan Burger",
+"丹丹漢堡 門市",
+"丹丹",
+"Dan Dan Burger Taiwan"
+]
+},
+{
+"id": "jiguang",
+"bid": "jiguang",
+"rg": "tw",
+"label": "繼光香香雞",
+"kw": [
+"繼光香香雞",
+"Jiguang",
+"繼光"
+],
+"queries": [
+"繼光香香雞",
+"Jiguang",
+"繼光香香雞 門市",
+"繼光",
+"Jiguang Taiwan"
+]
+},
+{
+"id": "eatogether",
+"bid": "eatogether",
+"rg": "tw",
+"label": "饗食天堂",
+"kw": [
+"饗食天堂",
+"Eatogether",
+"饗食",
+"eatogether"
+],
+"queries": [
+"饗食天堂",
+"Eatogether",
+"饗食天堂 門市",
+"饗食",
+"Eatogether Taiwan"
+]
+},
+{
+"id": "haidilao",
+"bid": "haidilao",
+"rg": "tw",
+"label": "海底撈",
+"kw": [
+"海底撈",
+"Haidilao",
+"海底捞",
+"haidilao",
+"海底撈火鍋"
+],
+"queries": [
+"海底撈",
+"Haidilao",
+"海底撈 門市",
+"海底捞",
+"Haidilao Taiwan"
+]
+},
+{
+"id": "shiergo",
+"bid": "shiergo",
+"rg": "tw",
+"label": "石二鍋",
+"kw": [
+"石二鍋",
+"Shi Er Guo",
+"石2鍋",
+"石二"
+],
+"queries": [
+"石二鍋",
+"Shi Er Guo",
+"石二鍋 門市",
+"石2鍋",
+"Shi Er Guo Taiwan"
+]
+},
+{
+"id": "kurasushi",
+"bid": "kurasushi",
+"rg": "tw",
+"label": "藏壽司",
+"kw": [
+"藏壽司",
+"Kura Sushi",
+"くら寿司",
+"kura sushi",
+"kura",
+"藏寿司"
+],
+"queries": [
+"藏壽司",
+"Kura Sushi",
+"藏壽司 門市",
+"くら寿司",
+"Kura Sushi Taiwan"
+]
+},
+{
+"id": "misterdonut",
+"bid": "misterdonut",
+"rg": "tw",
+"label": "Mister Donut",
+"kw": [
+"Mister Donut",
+"mister donut",
+"misterdonut",
+"mr donut",
+"mr. donut"
+],
+"queries": [
+"Mister Donut",
+"Mister Donut 門市",
+"Mister Donut Taiwan"
+]
+},
+{
+"id": "haagen",
+"bid": "haagen",
+"rg": "tw",
+"label": "Häagen-Dazs",
+"kw": [
+"Häagen-Dazs",
+"Haagen-Dazs",
+"haagen-dazs",
+"haagendazs",
+"haagen dazs",
+"哈根達斯",
+"häagendazs"
+],
+"queries": [
+"Häagen-Dazs",
+"Haagen-Dazs",
+"Häagen-Dazs 門市",
+"哈根達斯",
+"Haagen-Dazs Taiwan"
+]
+},
+{
+"id": "yannick",
+"bid": "yannick",
+"rg": "tw",
+"label": "亞尼克",
+"kw": [
+"亞尼克",
+"Yannick",
+"亞尼克菓子工房",
+"yannick",
+"亞尼克生乳捲"
+],
+"queries": [
+"亞尼克",
+"Yannick",
+"亞尼克 門市",
+"亞尼克菓子工房",
+"Yannick Taiwan"
+]
+},
+{
+"id": "watsons",
+"bid": "watsons",
+"rg": "tw",
+"label": "屈臣氏",
+"kw": [
+"屈臣氏",
+"Watsons",
 "watsons",
+"watson"
+],
+"queries": [
+"屈臣氏",
+"Watsons",
+"屈臣氏 門市",
+"Watsons Taiwan"
+]
+},
+{
+"id": "uniqlo",
+"bid": "uniqlo",
+"rg": "tw",
+"label": "UNIQLO",
+"kw": [
+"UNIQLO",
+"Uniqlo",
+"uniqlo",
+"優衣庫",
+"u衣庫"
+],
+"queries": [
+"UNIQLO",
+"Uniqlo",
+"UNIQLO 門市",
+"優衣庫",
+"Uniqlo Taiwan"
+]
+},
+{
+"id": "testrite",
+"bid": "testrite",
+"rg": "tw",
+"label": "特力屋",
+"kw": [
+"特力屋",
+"Test Rite",
+"test rite"
+],
+"queries": [
+"特力屋",
+"Test Rite",
+"特力屋 門市",
+"Test Rite Taiwan"
+]
+},
+{
+"id": "xingyi",
+"bid": "xingyi",
+"rg": "tw",
+"label": "杏一",
+"kw": [
+"杏一",
+"Xing Yi",
+"杏一醫療用品",
+"杏一藥局"
+],
+"queries": [
+"杏一",
+"Xing Yi",
+"杏一 門市",
+"杏一醫療用品",
+"Xing Yi Taiwan"
+]
+},
+{
+"id": "formosaopt",
+"bid": "formosaopt",
+"rg": "tw",
+"label": "寶島眼鏡",
+"kw": [
+"寶島眼鏡",
+"Formosa Optical",
+"寶島",
+"formosa optical"
+],
+"queries": [
+"寶島眼鏡",
+"Formosa Optical",
+"寶島眼鏡 門市",
+"寶島",
+"Formosa Optical Taiwan"
+]
+},
+{
+"id": "donki",
+"bid": "donki",
+"rg": "tw",
+"label": "唐吉訶德",
+"kw": [
+"唐吉訶德",
+"Don Quijote",
+"驚安殿堂",
+"don quijote",
+"donki",
+"ドンキ",
+"ドン・キホーテ",
+"唐吉軻德",
+"唐吉"
+],
+"queries": [
+"唐吉訶德",
+"Don Quijote",
+"唐吉訶德 門市",
+"驚安殿堂",
+"Don Quijote Taiwan"
+]
+},
+{
+"id": "sephora",
+"bid": "sephora",
+"rg": "tw",
+"label": "Sephora",
+"kw": [
+"Sephora",
+"sephora",
+"絲芙蘭"
+],
+"queries": [
+"Sephora",
+"Sephora 門市",
+"絲芙蘭",
+"Sephora Taiwan"
+]
+},
+{
+"id": "kobayashi",
+"bid": "kobayashi",
+"rg": "tw",
+"label": "小林眼鏡",
+"kw": [
+"小林眼鏡",
+"Kobayashi Optical",
+"小林",
+"kobayashi"
+],
+"queries": [
+"小林眼鏡",
+"Kobayashi Optical",
+"小林眼鏡 門市",
+"小林",
+"Kobayashi Optical Taiwan"
+]
+},
+{
+"id": "apple",
+"bid": "apple",
+"rg": "tw",
+"label": "Apple",
+"kw": [
+"Apple",
+"apple",
+"蘋果",
+"apple store",
+"蘋果電腦"
+],
+"queries": [
+"Apple",
+"Apple 門市",
+"蘋果",
+"Apple Taiwan"
+]
+},
+{
+"id": "samsung",
+"bid": "samsung",
+"rg": "tw",
+"label": "三星",
+"kw": [
+"三星",
+"Samsung",
+"samsung"
+],
+"queries": [
+"三星",
+"Samsung",
+"三星 門市",
+"Samsung Taiwan"
+]
+},
+{
+"id": "asus",
+"bid": "asus",
+"rg": "tw",
+"label": "華碩",
+"kw": [
+"華碩",
+"ASUS",
+"asus",
+"華碩電腦"
+],
+"queries": [
+"華碩",
+"ASUS",
+"華碩 門市",
+"華碩電腦",
+"ASUS Taiwan"
+]
+},
+{
+"id": "xiaomi",
+"bid": "xiaomi",
+"rg": "tw",
+"label": "小米",
+"kw": [
+"小米",
+"Xiaomi",
+"xiaomi",
+"mi",
+"小米之家"
+],
+"queries": [
+"小米",
+"Xiaomi",
+"小米 門市",
+"小米之家",
+"Xiaomi Taiwan"
+]
+},
+{
+"id": "cht",
+"bid": "cht",
+"rg": "tw",
+"label": "中華電信",
+"kw": [
+"中華電信",
+"Chunghwa Telecom",
+"中華電",
+"cht",
+"chunghwa telecom"
+],
+"queries": [
+"中華電信",
+"Chunghwa Telecom",
+"中華電信 門市",
+"中華電",
+"Chunghwa Telecom Taiwan"
+]
+},
+{
+"id": "aptg",
+"bid": "aptg",
+"rg": "tw",
+"label": "亞太電信",
+"kw": [
+"亞太電信",
+"Asia Pacific Telecom",
+"亞太",
+"aptg",
+"gt"
+],
+"queries": [
+"亞太電信",
+"Asia Pacific Telecom",
+"亞太電信 門市",
+"亞太",
+"Asia Pacific Telecom Taiwan"
+]
+},
+{
+"id": "tcb",
+"bid": "tcb",
+"rg": "tw",
+"label": "合作金庫",
+"kw": [
+"合作金庫",
+"Taiwan Cooperative Bank",
+"合庫",
+"合作金庫銀行",
+"tcb"
+],
+"queries": [
+"合作金庫",
+"Taiwan Cooperative Bank",
+"合作金庫 門市",
+"合庫",
+"Taiwan Cooperative Bank Taiwan"
+]
+},
+{
+"id": "kymco",
+"bid": "kymco",
+"rg": "tw",
+"label": "光陽",
+"kw": [
+"光陽",
+"KYMCO",
+"光陽機車",
+"kymco"
+],
+"queries": [
+"光陽",
+"KYMCO",
+"光陽 門市",
+"光陽機車",
+"KYMCO Taiwan"
+]
+},
+{
+"id": "sym",
+"bid": "sym",
+"rg": "tw",
+"label": "三陽",
+"kw": [
+"三陽",
+"SYM",
+"三陽機車",
+"sym",
+"三陽工業"
+],
+"queries": [
+"三陽",
+"SYM",
+"三陽 門市",
+"三陽機車",
+"SYM Taiwan"
+]
+},
+{
+"id": "yamaha",
+"bid": "yamaha",
+"rg": "tw",
+"label": "YAMAHA",
+"kw": [
+"YAMAHA",
+"Yamaha",
+"yamaha",
+"山葉",
+"山葉機車",
+"雅馬哈"
+],
+"queries": [
+"YAMAHA",
+"Yamaha",
+"YAMAHA 門市",
+"山葉",
+"Yamaha Taiwan"
+]
+},
+{
+"id": "toyota",
+"bid": "toyota",
+"rg": "tw",
+"label": "Toyota",
+"kw": [
+"Toyota",
+"toyota",
+"豐田"
+],
+"queries": [
+"Toyota",
+"Toyota 門市",
+"豐田",
+"Toyota Taiwan"
+]
+},
+{
+"id": "honda",
+"bid": "honda",
+"rg": "tw",
+"label": "Honda",
+"kw": [
+"Honda",
+"honda",
+"本田"
+],
+"queries": [
+"Honda",
+"Honda 門市",
+"本田",
+"Honda Taiwan"
+]
+},
+{
+"id": "bmw",
+"bid": "bmw",
+"rg": "tw",
+"label": "BMW",
+"kw": [
+"BMW",
+"bmw",
+"寶馬",
+"別摸我"
+],
+"queries": [
+"BMW",
+"BMW 門市",
+"寶馬",
+"BMW Taiwan"
+]
+},
+{
+"id": "benz",
+"bid": "benz",
+"rg": "tw",
+"label": "Mercedes-Benz",
+"kw": [
+"Mercedes-Benz",
+"benz",
+"mercedes",
+"mercedes-benz",
+"賓士",
+"奔馳",
+"朋馳"
+],
+"queries": [
+"Mercedes-Benz",
+"Mercedes-Benz 門市",
+"賓士",
+"Mercedes-Benz Taiwan"
+]
+},
+{
+"id": "tesla",
+"bid": "tesla",
+"rg": "tw",
+"label": "Tesla",
+"kw": [
+"Tesla",
+"tesla",
+"特斯拉"
+],
+"queries": [
+"Tesla",
+"Tesla 門市",
+"特斯拉",
+"Tesla Taiwan"
+]
+},
+{
+"id": "fpcc",
+"bid": "fpcc",
+"rg": "tw",
+"label": "台塑石化",
+"kw": [
+"台塑石化",
+"Formosa Petrochemical",
+"台塑",
+"台塑加油站"
+],
+"queries": [
+"台塑石化",
+"Formosa Petrochemical",
+"台塑石化 門市",
+"台塑",
+"Formosa Petrochemical Taiwan"
+]
+},
+{
+"id": "nike",
+"bid": "nike",
+"rg": "tw",
+"label": "Nike",
+"kw": [
+"Nike",
+"nike",
+"耐吉",
+"耐克"
+],
+"queries": [
+"Nike",
+"Nike 門市",
+"耐吉",
+"Nike Taiwan"
+]
+},
+{
+"id": "adidas",
+"bid": "adidas",
+"rg": "tw",
+"label": "adidas",
+"kw": [
+"adidas",
+"Adidas",
+"愛迪達",
+"阿迪達斯"
+],
+"queries": [
+"adidas",
+"Adidas",
+"adidas 門市",
+"愛迪達",
+"Adidas Taiwan"
+]
+},
+{
+"id": "songqing",
+"bid": "songqing",
+"rg": "tw",
+"label": "松青超市",
+"kw": [
+"松青超市",
+"Songqing",
+"松青"
+],
+"queries": [
+"松青超市",
+"Songqing",
+"松青超市 門市",
+"松青",
+"Songqing Taiwan"
+]
+},
+{
+"id": "sharetea",
+"bid": "sharetea",
+"rg": "tw",
+"label": "歇腳亭",
+"kw": [
+"歇腳亭",
+"Sharetea",
+"sharetea"
+],
+"queries": [
+"歇腳亭",
+"Sharetea",
+"歇腳亭 門市",
+"Sharetea Taiwan"
+]
+},
+{
+"id": "laolai",
+"bid": "laolai",
+"rg": "tw",
+"label": "老賴茶棧",
+"kw": [
+"老賴茶棧",
+"老賴",
+"老賴紅茶"
+],
+"queries": [
+"老賴茶棧",
+"老賴茶棧 門市",
+"老賴"
+]
+},
+{
+"id": "chaju",
+"bid": "chaju",
+"rg": "tw",
+"label": "茶聚",
+"kw": [
+"茶聚"
+],
+"queries": [
+"茶聚",
+"茶聚 門市"
+]
+},
+{
+"id": "chicha",
+"bid": "chicha",
+"rg": "tw",
+"label": "吃茶三千",
+"kw": [
+"吃茶三千",
+"CHICHA San Chen",
+"chicha",
+"chicha san chen"
+],
+"queries": [
+"吃茶三千",
+"CHICHA San Chen",
+"吃茶三千 門市",
+"CHICHA San Chen Taiwan"
+]
+},
+{
+"id": "wanpo",
+"bid": "wanpo",
+"rg": "tw",
+"label": "萬波島嶼紅茶",
+"kw": [
+"萬波島嶼紅茶",
+"Wanpo Tea Shop",
+"萬波",
+"wanpo"
+],
+"queries": [
+"萬波島嶼紅茶",
+"Wanpo Tea Shop",
+"萬波島嶼紅茶 門市",
+"萬波",
+"Wanpo Tea Shop Taiwan"
+]
+},
+{
+"id": "xianhedao",
+"bid": "xianhedao",
+"rg": "tw",
+"label": "先喝道",
+"kw": [
+"先喝道"
+],
+"queries": [
+"先喝道",
+"先喝道 門市"
+]
+},
+{
+"id": "kangqinglong",
+"bid": "kangqinglong",
+"rg": "tw",
+"label": "康青龍",
+"kw": [
+"康青龍",
+"康青龍人文茶飲"
+],
+"queries": [
+"康青龍",
+"康青龍 門市",
+"康青龍人文茶飲"
+]
+},
+{
+"id": "shuixiang",
+"bid": "shuixiang",
+"rg": "tw",
+"label": "水巷茶弄",
+"kw": [
+"水巷茶弄"
+],
+"queries": [
+"水巷茶弄",
+"水巷茶弄 門市"
+]
+},
+{
+"id": "huada",
+"bid": "huada",
+"rg": "tw",
+"label": "樺達奶茶",
+"kw": [
+"樺達奶茶",
+"樺達"
+],
+"queries": [
+"樺達奶茶",
+"樺達奶茶 門市",
+"樺達"
+]
+},
+{
+"id": "wunong",
+"bid": "wunong",
+"rg": "tw",
+"label": "烏弄",
+"kw": [
+"烏弄",
+"烏弄原生茶飲"
+],
+"queries": [
+"烏弄",
+"烏弄 門市",
+"烏弄原生茶飲"
+]
+},
+{
+"id": "yuanshi",
+"bid": "yuanshi",
+"rg": "tw",
+"label": "圓石",
+"kw": [
+"圓石",
+"圓石禪飲"
+],
+"queries": [
+"圓石",
+"圓石 門市",
+"圓石禪飲"
+]
+},
+{
+"id": "meetfresh",
+"bid": "meetfresh",
+"rg": "tw",
+"label": "鮮芋仙",
+"kw": [
+"鮮芋仙",
+"Meet Fresh",
+"meet fresh",
+"meetfresh"
+],
+"queries": [
+"鮮芋仙",
+"Meet Fresh",
+"鮮芋仙 門市",
+"Meet Fresh Taiwan"
+]
+},
+{
+"id": "seattlecoffee",
+"bid": "seattlecoffee",
+"rg": "tw",
+"label": "西雅圖極品咖啡",
+"kw": [
+"西雅圖極品咖啡",
+"西雅圖",
+"西雅圖咖啡"
+],
+"queries": [
+"西雅圖極品咖啡",
+"西雅圖極品咖啡 門市",
+"西雅圖"
+]
+},
+{
+"id": "ikari",
+"bid": "ikari",
+"rg": "tw",
+"label": "怡客咖啡",
+"kw": [
+"怡客咖啡",
+"IKARI Coffee",
+"怡客",
+"ikari"
+],
+"queries": [
+"怡客咖啡",
+"IKARI Coffee",
+"怡客咖啡 門市",
+"怡客",
+"IKARI Coffee Taiwan"
+]
+},
+{
+"id": "wubaochun",
+"bid": "wubaochun",
+"rg": "tw",
+"label": "吳寶春麥方店",
+"kw": [
+"吳寶春麥方店",
+"Wu Pao Chun Bakery",
+"吳寶春",
+"吳寶春麵包"
+],
+"queries": [
+"吳寶春麥方店",
+"Wu Pao Chun Bakery",
+"吳寶春麥方店 門市",
+"吳寶春",
+"Wu Pao Chun Bakery Taiwan"
+]
+},
+{
+"id": "yizhixuan",
+"bid": "yizhixuan",
+"rg": "tw",
+"label": "一之軒",
+"kw": [
+"一之軒"
+],
+"queries": [
+"一之軒",
+"一之軒 門市"
+]
+},
+{
+"id": "21century",
+"bid": "21century",
+"rg": "tw",
+"label": "21世紀風味館",
+"kw": [
+"21世紀風味館",
+"21世紀",
+"二十一世紀"
+],
+"queries": [
+"21世紀風味館",
+"21世紀風味館 門市",
+"21世紀"
+]
+},
+{
+"id": "napoli",
+"bid": "napoli",
+"rg": "tw",
+"label": "拿坡里",
+"kw": [
+"拿坡里",
+"拿坡里披薩",
+"拿坡里披薩炸雞"
+],
+"queries": [
+"拿坡里",
+"拿坡里 門市",
+"拿坡里披薩"
+]
+},
+{
+"id": "fatdaddy",
+"bid": "fatdaddy",
+"rg": "tw",
+"label": "胖老爹",
+"kw": [
+"胖老爹",
+"胖老爹美式炸雞"
+],
+"queries": [
+"胖老爹",
+"胖老爹 門市",
+"胖老爹美式炸雞"
+]
+},
+{
+"id": "haodada",
+"bid": "haodada",
+"rg": "tw",
+"label": "豪大大雞排",
+"kw": [
+"豪大大雞排",
+"豪大大",
+"豪大雞排"
+],
+"queries": [
+"豪大大雞排",
+"豪大大雞排 門市",
+"豪大大"
+]
+},
+{
+"id": "sanshang",
+"bid": "sanshang",
+"rg": "tw",
+"label": "三商巧福",
+"kw": [
+"三商巧福",
+"巧福"
+],
+"queries": [
+"三商巧福",
+"三商巧福 門市",
+"巧福"
+]
+},
+{
+"id": "liangshehan",
+"bid": "liangshehan",
+"rg": "tw",
+"label": "梁社漢排骨",
+"kw": [
+"梁社漢排骨",
+"梁社漢"
+],
+"queries": [
+"梁社漢排骨",
+"梁社漢排骨 門市",
+"梁社漢"
+]
+},
+{
+"id": "sushiro",
+"bid": "sushiro",
+"rg": "tw",
+"label": "壽司郎",
+"kw": [
+"壽司郎",
+"Sushiro",
+"スシロー",
+"sushiro"
+],
+"queries": [
+"壽司郎",
+"Sushiro",
+"壽司郎 門市",
+"Sushiro Taiwan"
+]
+},
+{
+"id": "matsuya",
+"bid": "matsuya",
+"rg": "tw",
+"label": "松屋",
+"kw": [
+"松屋",
+"Matsuya",
+"matsuya"
+],
+"queries": [
+"松屋",
+"Matsuya",
+"松屋 門市",
+"Matsuya Taiwan"
+]
+},
+{
+"id": "cocoichi",
+"bid": "cocoichi",
+"rg": "tw",
+"label": "CoCo壹番屋",
+"kw": [
+"CoCo壹番屋",
+"CoCo Ichibanya",
+"壹番屋",
+"coco壹番屋",
+"ココイチ",
+"cocoichibanya",
+"coco咖哩"
+],
+"queries": [
+"CoCo壹番屋",
+"CoCo Ichibanya",
+"CoCo壹番屋 門市",
+"壹番屋",
+"CoCo Ichibanya Taiwan"
+]
+},
+{
+"id": "ippudo",
+"bid": "ippudo",
+"rg": "tw",
+"label": "一風堂",
+"kw": [
+"一風堂",
+"Ippudo",
+"ippudo"
+],
+"queries": [
+"一風堂",
+"Ippudo",
+"一風堂 門市",
+"Ippudo Taiwan"
+]
+},
+{
+"id": "shinyeh",
+"bid": "shinyeh",
+"rg": "tw",
+"label": "欣葉",
+"kw": [
+"欣葉",
+"Shin Yeh",
+"欣葉台菜"
+],
+"queries": [
+"欣葉",
+"Shin Yeh",
+"欣葉 門市",
+"欣葉台菜",
+"Shin Yeh Taiwan"
+]
+},
+{
+"id": "daxin",
+"bid": "daxin",
+"rg": "tw",
+"label": "大心新泰式麵食",
+"kw": [
+"大心新泰式麵食",
+"大心"
+],
+"queries": [
+"大心新泰式麵食",
+"大心新泰式麵食 門市",
+"大心"
+]
+},
+{
+"id": "wangsteak",
+"bid": "wangsteak",
+"rg": "tw",
+"label": "王品牛排",
+"kw": [
+"王品牛排",
+"Wang Steak",
+"王品"
+],
+"queries": [
+"王品牛排",
+"Wang Steak",
+"王品牛排 門市",
+"王品",
+"Wang Steak Taiwan"
+]
+},
+{
+"id": "tasty",
+"bid": "tasty",
+"rg": "tw",
+"label": "西堤牛排",
+"kw": [
+"西堤牛排",
+"Tasty",
+"西堤",
+"tasty"
+],
+"queries": [
+"西堤牛排",
+"Tasty",
+"西堤牛排 門市",
+"西堤",
+"Tasty Taiwan"
+]
+},
+{
+"id": "tokiya",
+"bid": "tokiya",
+"rg": "tw",
+"label": "陶板屋",
+"kw": [
+"陶板屋",
+"Tokiya"
+],
+"queries": [
+"陶板屋",
+"Tokiya",
+"陶板屋 門市",
+"Tokiya Taiwan"
+]
+},
+{
+"id": "yakiyan",
+"bid": "yakiyan",
+"rg": "tw",
+"label": "原燒",
+"kw": [
+"原燒"
+],
+"queries": [
+"原燒",
+"原燒 門市"
+]
+},
+{
+"id": "zheyiguo",
+"bid": "zheyiguo",
+"rg": "tw",
+"label": "這一鍋",
+"kw": [
+"這一鍋"
+],
+"queries": [
+"這一鍋",
+"這一鍋 門市"
+]
+},
+{
+"id": "chiandu",
+"bid": "chiandu",
+"rg": "tw",
+"label": "錢都涮涮鍋",
+"kw": [
+"錢都涮涮鍋",
+"錢都"
+],
+"queries": [
+"錢都涮涮鍋",
+"錢都涮涮鍋 門市",
+"錢都"
+]
+},
+{
+"id": "karuizawa",
+"bid": "karuizawa",
+"rg": "tw",
+"label": "輕井澤鍋物",
+"kw": [
+"輕井澤鍋物",
+"輕井澤"
+],
+"queries": [
+"輕井澤鍋物",
+"輕井澤鍋物 門市",
+"輕井澤"
+]
+},
+{
+"id": "zhujian",
+"bid": "zhujian",
+"rg": "tw",
+"label": "築間幸福鍋物",
+"kw": [
+"築間幸福鍋物",
+"築間"
+],
+"queries": [
+"築間幸福鍋物",
+"築間幸福鍋物 門市",
+"築間"
+]
+},
+{
+"id": "kerou",
+"bid": "kerou",
+"rg": "tw",
+"label": "嗑肉石鍋",
+"kw": [
+"嗑肉石鍋",
+"嗑肉"
+],
+"queries": [
+"嗑肉石鍋",
+"嗑肉石鍋 門市",
+"嗑肉"
+]
+},
+{
+"id": "laosichuan",
+"bid": "laosichuan",
+"rg": "tw",
+"label": "老四川",
+"kw": [
+"老四川",
+"老四川麻辣鍋"
+],
+"queries": [
+"老四川",
+"老四川 門市",
+"老四川麻辣鍋"
+]
+},
+{
+"id": "dingshi8",
+"bid": "dingshi8",
+"rg": "tw",
+"label": "定食8",
+"kw": [
+"定食8",
+"定食八"
+],
+"queries": [
+"定食8",
+"定食8 門市",
+"定食八"
+]
+},
+{
+"id": "ootoya",
+"bid": "ootoya",
+"rg": "tw",
+"label": "大戶屋",
+"kw": [
+"大戶屋",
+"Ootoya",
+"ootoya"
+],
+"queries": [
+"大戶屋",
+"Ootoya",
+"大戶屋 門市",
+"Ootoya Taiwan"
+]
+},
+{
+"id": "anzu",
+"bid": "anzu",
+"rg": "tw",
+"label": "杏子豬排",
+"kw": [
+"杏子豬排",
+"杏子"
+],
+"queries": [
+"杏子豬排",
+"杏子豬排 門市",
+"杏子"
+]
+},
+{
+"id": "dimdimsum",
+"bid": "dimdimsum",
+"rg": "tw",
+"label": "點點心",
+"kw": [
+"點點心",
+"Dim Dim Sum",
+"dim dim sum"
+],
+"queries": [
+"點點心",
+"Dim Dim Sum",
+"點點心 門市",
+"Dim Dim Sum Taiwan"
+]
+},
+{
+"id": "mzc",
+"bid": "mzc",
+"rg": "tw",
+"label": "早安美芝城",
+"kw": [
+"早安美芝城",
+"美芝城"
+],
+"queries": [
+"早安美芝城",
+"早安美芝城 門市",
+"美芝城"
+]
+},
+{
+"id": "morningkitchen",
+"bid": "morningkitchen",
+"rg": "tw",
+"label": "晨間廚房",
+"kw": [
+"晨間廚房"
+],
+"queries": [
+"晨間廚房",
+"晨間廚房 門市"
+]
+},
+{
+"id": "jiashangbao",
+"bid": "jiashangbao",
+"rg": "tw",
+"label": "呷尚寶",
+"kw": [
+"呷尚寶"
+],
+"queries": [
+"呷尚寶",
+"呷尚寶 門市"
+]
+},
+{
+"id": "mywoo",
+"bid": "mywoo",
+"rg": "tw",
+"label": "我家牛排",
+"kw": [
+"我家牛排"
+],
+"queries": [
+"我家牛排",
+"我家牛排 門市"
+]
+},
+{
+"id": "sundongbao",
+"bid": "sundongbao",
+"rg": "tw",
+"label": "孫東寶",
+"kw": [
+"孫東寶",
+"孫東寶牛排"
+],
+"queries": [
+"孫東寶",
+"孫東寶 門市",
+"孫東寶牛排"
+]
+},
+{
+"id": "chishang",
+"bid": "chishang",
+"rg": "tw",
+"label": "悟饕池上飯包",
+"kw": [
+"悟饕池上飯包",
+"悟饕",
+"池上飯包"
+],
+"queries": [
+"悟饕池上飯包",
+"悟饕池上飯包 門市",
+"悟饕"
+]
+},
+{
+"id": "sanma",
+"bid": "sanma",
+"rg": "tw",
+"label": "三媽臭臭鍋",
+"kw": [
+"三媽臭臭鍋",
+"三媽"
+],
+"queries": [
+"三媽臭臭鍋",
+"三媽臭臭鍋 門市",
+"三媽"
+]
+},
+{
+"id": "dingding",
+"bid": "dingding",
+"rg": "tw",
+"label": "丁丁藥局",
+"kw": [
+"丁丁藥局",
+"丁丁",
+"丁丁藥妝",
+"丁丁連鎖藥妝"
+],
+"queries": [
+"丁丁藥局",
+"丁丁藥局 門市",
+"丁丁"
+]
+},
+{
+"id": "woodpecker",
+"bid": "woodpecker",
+"rg": "tw",
+"label": "啄木鳥藥局",
+"kw": [
+"啄木鳥藥局",
+"啄木鳥"
+],
+"queries": [
+"啄木鳥藥局",
+"啄木鳥藥局 門市",
+"啄木鳥"
+]
+},
+{
+"id": "yueshi",
+"bid": "yueshi",
+"rg": "tw",
+"label": "躍獅連鎖藥局",
+"kw": [
+"躍獅連鎖藥局",
+"躍獅",
+"躍獅藥局"
+],
+"queries": [
+"躍獅連鎖藥局",
+"躍獅連鎖藥局 門市",
+"躍獅"
+]
+},
+{
+"id": "matsukiyo",
+"bid": "matsukiyo",
+"rg": "tw",
+"label": "松本清",
+"kw": [
+"松本清",
+"Matsumoto Kiyoshi",
+"マツモトキヨシ",
+"matsumoto kiyoshi",
+"matsukiyo"
+],
+"queries": [
+"松本清",
+"Matsumoto Kiyoshi",
+"松本清 門市",
+"Matsumoto Kiyoshi Taiwan"
+]
+},
+{
+"id": "tomods",
+"bid": "tomods",
+"rg": "tw",
+"label": "Tomod's",
+"kw": [
+"Tomod's",
+"tomods",
+"tomod's"
+],
+"queries": [
+"Tomod's",
+"Tomod's 門市",
+"Tomod's Taiwan"
+]
+},
+{
+"id": "sinyi",
+"bid": "sinyi",
+"rg": "tw",
+"label": "信義房屋",
+"kw": [
+"信義房屋",
+"Sinyi Realty",
+"信義",
+"sinyi"
+],
+"queries": [
+"信義房屋",
+"Sinyi Realty",
+"信義房屋 門市",
+"信義",
+"Sinyi Realty Taiwan"
+]
+},
+{
+"id": "yungching",
+"bid": "yungching",
+"rg": "tw",
+"label": "永慶房屋",
+"kw": [
+"永慶房屋",
+"Yungching Realty",
+"永慶",
+"yungching"
+],
+"queries": [
+"永慶房屋",
+"Yungching Realty",
+"永慶房屋 門市",
+"永慶",
+"Yungching Realty Taiwan"
+]
+},
+{
+"id": "hbhousing",
+"bid": "hbhousing",
+"rg": "tw",
+"label": "住商不動產",
+"kw": [
+"住商不動產",
+"HB Housing",
+"住商"
+],
+"queries": [
+"住商不動產",
+"HB Housing",
+"住商不動產 門市",
+"住商",
+"HB Housing Taiwan"
+]
+},
+{
+"id": "c21",
+"bid": "c21",
+"rg": "tw",
+"label": "21世紀不動產",
+"kw": [
+"21世紀不動產",
+"Century 21",
+"century 21",
+"century21"
+],
+"queries": [
+"21世紀不動產",
+"Century 21",
+"21世紀不動產 門市",
+"Century 21 Taiwan"
+]
+},
+{
+"id": "etwarm",
+"bid": "etwarm",
+"rg": "tw",
+"label": "東森房屋",
+"kw": [
+"東森房屋",
+"ETwarm",
+"東森"
+],
+"queries": [
+"東森房屋",
+"ETwarm",
+"東森房屋 門市",
+"東森",
+"ETwarm Taiwan"
+]
+},
+{
+"id": "utrust",
+"bid": "utrust",
+"rg": "tw",
+"label": "有巢氏房屋",
+"kw": [
+"有巢氏房屋",
+"有巢氏"
+],
+"queries": [
+"有巢氏房屋",
+"有巢氏房屋 門市",
+"有巢氏"
+]
+},
+{
+"id": "twhouse",
+"bid": "twhouse",
+"rg": "tw",
+"label": "台灣房屋",
+"kw": [
+"台灣房屋",
+"Taiwan Realty",
+"臺灣房屋"
+],
+"queries": [
+"台灣房屋",
+"Taiwan Realty",
+"台灣房屋 門市",
+"臺灣房屋",
+"Taiwan Realty Taiwan"
+]
+},
+{
+"id": "renai",
+"bid": "renai",
+"rg": "tw",
+"label": "仁愛眼鏡",
+"kw": [
+"仁愛眼鏡",
+"仁愛"
+],
+"queries": [
+"仁愛眼鏡",
+"仁愛眼鏡 門市",
+"仁愛"
+]
+},
+{
+"id": "daxueoptical",
+"bid": "daxueoptical",
+"rg": "tw",
+"label": "大學眼鏡",
+"kw": [
+"大學眼鏡"
+],
+"queries": [
+"大學眼鏡",
+"大學眼鏡 門市"
+]
+},
+{
+"id": "gu",
+"bid": "gu",
+"rg": "tw",
+"label": "GU",
+"kw": [
+"GU",
+"gu",
+"ジーユー"
+],
+"queries": [
+"GU",
+"GU 門市",
+"GU Taiwan"
+]
+},
+{
+"id": "net",
+"bid": "net",
+"rg": "tw",
+"label": "NET",
+"kw": [
+"NET",
+"net",
+"net服飾"
+],
+"queries": [
+"NET",
+"NET 門市",
+"net服飾",
+"NET Taiwan"
+]
+},
+{
+"id": "zara",
+"bid": "zara",
+"rg": "tw",
+"label": "ZARA",
+"kw": [
+"ZARA",
+"Zara",
+"zara"
+],
+"queries": [
+"ZARA",
+"Zara",
+"ZARA 門市",
+"Zara Taiwan"
+]
+},
+{
+"id": "hm",
+"bid": "hm",
+"rg": "tw",
+"label": "H&M",
+"kw": [
+"H&M",
+"h&m",
+"hm",
+"h and m"
+],
+"queries": [
+"H&M",
+"H&M 門市",
+"H&M Taiwan"
+]
+},
+{
+"id": "hola",
+"bid": "hola",
+"rg": "tw",
+"label": "HOLA",
+"kw": [
+"HOLA",
+"hola",
+"特力和樂",
+"和樂"
+],
+"queries": [
+"HOLA",
+"HOLA 門市",
+"特力和樂",
+"HOLA Taiwan"
+]
+},
+{
+"id": "zhenyu",
+"bid": "zhenyu",
+"rg": "tw",
+"label": "振宇五金",
+"kw": [
+"振宇五金",
+"振宇"
+],
+"queries": [
+"振宇五金",
+"振宇五金 門市",
+"振宇"
+]
+},
+{
+"id": "kuangnan",
+"bid": "kuangnan",
+"rg": "tw",
+"label": "光南大批發",
+"kw": [
+"光南大批發",
+"光南"
+],
+"queries": [
+"光南大批發",
+"光南大批發 門市",
+"光南"
+]
+},
+{
+"id": "kingstone",
+"bid": "kingstone",
+"rg": "tw",
+"label": "金石堂",
+"kw": [
+"金石堂",
+"Kingstone",
+"kingstone"
+],
+"queries": [
+"金石堂",
+"Kingstone",
+"金石堂 門市",
+"Kingstone Taiwan"
+]
+},
+{
+"id": "dianjiaoshi",
+"bid": "dianjiaoshi",
+"rg": "tw",
+"label": "墊腳石",
+"kw": [
+"墊腳石",
+"墊腳石書店"
+],
+"queries": [
+"墊腳石",
+"墊腳石 門市",
+"墊腳石書店"
+]
+},
+{
+"id": "nobel",
+"bid": "nobel",
+"rg": "tw",
+"label": "諾貝爾書城",
+"kw": [
+"諾貝爾書城",
+"諾貝爾"
+],
+"queries": [
+"諾貝爾書城",
+"諾貝爾書城 門市",
+"諾貝爾"
+]
+},
+{
+"id": "nine9",
+"bid": "nine9",
+"rg": "tw",
+"label": "九乘九文具",
+"kw": [
+"九乘九文具",
+"九乘九",
+"九乘九文具專家"
+],
+"queries": [
+"九乘九文具",
+"九乘九文具 門市",
+"九乘九"
+]
+},
+{
+"id": "worldgym",
+"bid": "worldgym",
+"rg": "tw",
+"label": "World Gym",
+"kw": [
+"World Gym",
+"world gym",
+"worldgym"
+],
+"queries": [
+"World Gym",
+"World Gym 門市",
+"World Gym Taiwan"
+]
+},
+{
+"id": "fitfactory",
+"bid": "fitfactory",
+"rg": "tw",
+"label": "健身工廠",
+"kw": [
+"健身工廠",
+"Fitness Factory",
+"fitness factory"
+],
+"queries": [
+"健身工廠",
+"Fitness Factory",
+"健身工廠 門市",
+"Fitness Factory Taiwan"
+]
+},
+{
+"id": "lottery",
+"bid": "lottery",
+"rg": "tw",
+"label": "台灣彩券",
+"kw": [
+"台灣彩券",
+"臺灣彩券",
+"彩券行",
+"威力彩",
+"大樂透"
+],
+"queries": [
+"台灣彩券",
+"台灣彩券 門市",
+"臺灣彩券"
+]
+},
+{
+"id": "ashoe",
+"bid": "ashoe",
+"rg": "tw",
+"label": "阿瘦皮鞋",
+"kw": [
+"阿瘦皮鞋",
+"阿瘦"
+],
+"queries": [
+"阿瘦皮鞋",
+"阿瘦皮鞋 門市",
+"阿瘦"
+]
+},
+{
+"id": "lanew",
+"bid": "lanew",
+"rg": "tw",
+"label": "La New",
+"kw": [
+"La New",
+"la new",
+"lanew"
+],
+"queries": [
+"La New",
+"La New 門市",
+"La New Taiwan"
+]
+},
+{
+"id": "abcmart",
+"bid": "abcmart",
+"rg": "tw",
+"label": "ABC-MART",
+"kw": [
+"ABC-MART",
+"abc mart",
+"abc-mart",
+"abcmart"
+],
+"queries": [
+"ABC-MART",
+"ABC-MART 門市",
+"ABC-MART Taiwan"
+]
+},
+{
+"id": "vieshow",
+"bid": "vieshow",
+"rg": "tw",
+"label": "威秀影城",
+"kw": [
+"威秀影城",
+"Vieshow Cinemas",
+"威秀",
+"vieshow"
+],
+"queries": [
+"威秀影城",
+"Vieshow Cinemas",
+"威秀影城 門市",
+"威秀",
+"Vieshow Cinemas Taiwan"
+]
+},
+{
+"id": "ambassador",
+"bid": "ambassador",
+"rg": "tw",
+"label": "國賓影城",
+"kw": [
+"國賓影城",
+"Ambassador Theatres",
+"國賓"
+],
+"queries": [
+"國賓影城",
+"Ambassador Theatres",
+"國賓影城 門市",
+"國賓",
+"Ambassador Theatres Taiwan"
+]
+},
+{
+"id": "showtime",
+"bid": "showtime",
+"rg": "tw",
+"label": "秀泰影城",
+"kw": [
+"秀泰影城",
+"Showtime Cinemas",
+"秀泰"
+],
+"queries": [
+"秀泰影城",
+"Showtime Cinemas",
+"秀泰影城 門市",
+"秀泰",
+"Showtime Cinemas Taiwan"
+]
+},
+{
+"id": "cashbox",
+"bid": "cashbox",
+"rg": "tw",
+"label": "錢櫃",
+"kw": [
+"錢櫃",
+"Cashbox",
+"錢櫃ktv",
+"cashbox"
+],
+"queries": [
+"錢櫃",
+"Cashbox",
+"錢櫃 門市",
+"錢櫃ktv",
+"Cashbox Taiwan"
+]
+},
+{
+"id": "holiday",
+"bid": "holiday",
+"rg": "tw",
+"label": "好樂迪",
+"kw": [
+"好樂迪",
+"Holiday KTV",
+"好樂迪ktv"
+],
+"queries": [
+"好樂迪",
+"Holiday KTV",
+"好樂迪 門市",
+"好樂迪ktv",
+"Holiday KTV Taiwan"
+]
+},
+{
+"id": "fengkang",
+"bid": "fengkang",
+"rg": "tw",
+"label": "楓康超市",
+"kw": [
+"楓康超市",
+"楓康"
+],
+"queries": [
+"楓康超市",
+"楓康超市 門市",
+"楓康"
+]
+},
+{
+"id": "sunfar",
+"bid": "sunfar",
+"rg": "tw",
+"label": "順發3C",
+"kw": [
+"順發3C",
+"順發",
+"順發3c"
+],
+"queries": [
+"順發3C",
+"順發3C 門市",
+"順發"
+]
+},
+{
+"id": "tatung3c",
+"bid": "tatung3c",
+"rg": "tw",
+"label": "大同3C",
+"kw": [
+"大同3C",
+"大同3c",
+"大同"
+],
+"queries": [
+"大同3C",
+"大同3C 門市",
+"大同3c"
+]
+},
+{
+"id": "jyesheng",
+"bid": "jyesheng",
+"rg": "tw",
+"label": "傑昇通信",
+"kw": [
+"傑昇通信",
+"傑昇"
+],
+"queries": [
+"傑昇通信",
+"傑昇通信 門市",
+"傑昇"
+]
+},
+{
+"id": "landmark",
+"bid": "landmark",
+"rg": "tw",
+"label": "地標網通",
+"kw": [
+"地標網通",
+"地標"
+],
+"queries": [
+"地標網通",
+"地標網通 門市",
+"地標"
+]
+},
+{
+"id": "senao",
+"bid": "senao",
+"rg": "tw",
+"label": "神腦國際",
+"kw": [
+"神腦國際",
+"Senao",
+"神腦",
+"senao"
+],
+"queries": [
+"神腦國際",
+"Senao",
+"神腦國際 門市",
+"神腦",
+"Senao Taiwan"
+]
+},
+{
+"id": "firstbank",
+"bid": "firstbank",
+"rg": "tw",
+"label": "第一銀行",
+"kw": [
+"第一銀行",
+"First Bank",
+"一銀",
+"first bank"
+],
+"queries": [
+"第一銀行",
+"First Bank",
+"第一銀行 門市",
+"一銀",
+"First Bank Taiwan"
+]
+},
+{
+"id": "hncb",
+"bid": "hncb",
+"rg": "tw",
+"label": "華南銀行",
+"kw": [
+"華南銀行",
+"Hua Nan Bank",
+"華南",
+"華銀"
+],
+"queries": [
+"華南銀行",
+"Hua Nan Bank",
+"華南銀行 門市",
+"華南",
+"Hua Nan Bank Taiwan"
+]
+},
+{
+"id": "chb",
+"bid": "chb",
+"rg": "tw",
+"label": "彰化銀行",
+"kw": [
+"彰化銀行",
+"Chang Hwa Bank",
+"彰銀"
+],
+"queries": [
+"彰化銀行",
+"Chang Hwa Bank",
+"彰化銀行 門市",
+"彰銀",
+"Chang Hwa Bank Taiwan"
+]
+},
+{
+"id": "megabank",
+"bid": "megabank",
+"rg": "tw",
+"label": "兆豐銀行",
+"kw": [
+"兆豐銀行",
+"Mega Bank",
+"兆豐",
+"兆豐國際商業銀行"
+],
+"queries": [
+"兆豐銀行",
+"Mega Bank",
+"兆豐銀行 門市",
+"兆豐",
+"Mega Bank Taiwan"
+]
+},
+{
+"id": "landbank",
+"bid": "landbank",
+"rg": "tw",
+"label": "土地銀行",
+"kw": [
+"土地銀行",
+"Land Bank of Taiwan",
+"土銀",
+"臺灣土地銀行"
+],
+"queries": [
+"土地銀行",
+"Land Bank of Taiwan",
+"土地銀行 門市",
+"土銀",
+"Land Bank of Taiwan Taiwan"
+]
+},
+{
+"id": "sinopac",
+"bid": "sinopac",
+"rg": "tw",
+"label": "永豐銀行",
+"kw": [
+"永豐銀行",
+"SinoPac",
+"永豐",
+"sinopac"
+],
+"queries": [
+"永豐銀行",
+"SinoPac",
+"永豐銀行 門市",
+"永豐",
+"SinoPac Taiwan"
+]
+},
+{
+"id": "skbank",
+"bid": "skbank",
+"rg": "tw",
+"label": "新光銀行",
+"kw": [
+"新光銀行",
+"Shin Kong Bank"
+],
+"queries": [
+"新光銀行",
+"Shin Kong Bank",
+"新光銀行 門市",
+"Shin Kong Bank Taiwan"
+]
+},
+{
+"id": "yuanta",
+"bid": "yuanta",
+"rg": "tw",
+"label": "元大銀行",
+"kw": [
+"元大銀行",
+"Yuanta Bank",
+"元大",
+"元大證券"
+],
+"queries": [
+"元大銀行",
+"Yuanta Bank",
+"元大銀行 門市",
+"元大",
+"Yuanta Bank Taiwan"
+]
+},
+{
+"id": "tbb",
+"bid": "tbb",
+"rg": "tw",
+"label": "台灣企銀",
+"kw": [
+"台灣企銀",
+"Taiwan Business Bank",
+"臺灣企銀",
+"台企銀",
+"台灣中小企業銀行"
+],
+"queries": [
+"台灣企銀",
+"Taiwan Business Bank",
+"台灣企銀 門市",
+"臺灣企銀",
+"Taiwan Business Bank Taiwan"
+]
+},
+{
+"id": "scsb",
+"bid": "scsb",
+"rg": "tw",
+"label": "上海商銀",
+"kw": [
+"上海商銀",
+"Shanghai Commercial & Savings Bank",
+"上海商業儲蓄銀行",
+"上海銀行"
+],
+"queries": [
+"上海商銀",
+"Shanghai Commercial & Savings Bank",
+"上海商銀 門市",
+"上海商業儲蓄銀行",
+"Shanghai Commercial & Savings Bank Taiwan"
+]
+},
+{
+"id": "kgi",
+"bid": "kgi",
+"rg": "tw",
+"label": "凱基銀行",
+"kw": [
+"凱基銀行",
+"KGI Bank",
+"凱基",
+"kgi"
+],
+"queries": [
+"凱基銀行",
+"KGI Bank",
+"凱基銀行 門市",
+"凱基",
+"KGI Bank Taiwan"
+]
+},
+{
+"id": "tcat",
+"bid": "tcat",
+"rg": "tw",
+"label": "黑貓宅急便",
+"kw": [
+"黑貓宅急便",
+"T-CAT",
+"黑貓",
+"宅急便",
+"統一速達",
+"t-cat"
+],
+"queries": [
+"黑貓宅急便",
+"T-CAT",
+"黑貓宅急便 門市",
+"黑貓",
+"T-CAT Taiwan"
+]
+},
+{
+"id": "hct",
+"bid": "hct",
+"rg": "tw",
+"label": "新竹物流",
+"kw": [
+"新竹物流",
+"HCT",
+"hct"
+],
+"queries": [
+"新竹物流",
+"HCT",
+"新竹物流 門市",
+"HCT Taiwan"
+]
+},
+{
+"id": "merida",
+"bid": "merida",
+"rg": "tw",
+"label": "美利達",
+"kw": [
+"美利達",
+"Merida",
+"merida"
+],
+"queries": [
+"美利達",
+"Merida",
+"美利達 門市",
+"Merida Taiwan"
+]
+},
+{
+"id": "walmart",
+"bid": "walmart",
+"rg": "us",
+"label": "Walmart",
+"kw": [
+"Walmart",
+"walmart",
+"沃爾瑪",
+"wal-mart",
+"wally world"
+],
+"queries": [
+"Walmart",
+"Walmart store",
+"Walmart location"
+]
+},
+{
+"id": "traderjoes",
+"bid": "traderjoes",
+"rg": "us",
+"label": "Trader Joe's",
+"kw": [
+"Trader Joe's",
+"trader joe's",
+"trader joes",
+"traderjoes",
+"喬氏超市",
+"tj"
+],
+"queries": [
+"Trader Joe's",
+"Trader Joe's store",
+"Trader Joe's location"
+]
+},
+{
+"id": "safeway",
+"bid": "safeway",
+"rg": "us",
+"label": "Safeway",
+"kw": [
+"Safeway",
+"safeway",
+"喜互惠"
+],
+"queries": [
+"Safeway",
+"Safeway store",
+"Safeway location"
+]
+},
+{
+"id": "dollargeneral",
+"bid": "dollargeneral",
+"rg": "us",
+"label": "Dollar General",
+"kw": [
+"Dollar General",
+"dollar general",
+"dollargeneral",
+"dg"
+],
+"queries": [
+"Dollar General",
+"Dollar General store",
+"Dollar General location"
+]
+},
+{
+"id": "chipotle",
+"bid": "chipotle",
+"rg": "us",
+"label": "Chipotle",
+"kw": [
+"Chipotle",
+"Chipotle Mexican Grill",
+"chipotle",
+"墨式燒烤"
+],
+"queries": [
+"Chipotle Mexican Grill",
+"Chipotle Mexican Grill store",
+"Chipotle Mexican Grill restaurant"
+]
+},
+{
+"id": "papajohns",
+"bid": "papajohns",
+"rg": "us",
+"label": "Papa John's",
+"kw": [
+"Papa John's",
+"papa john's",
+"papa johns",
+"papajohns",
+"棒約翰"
+],
+"queries": [
+"Papa John's",
+"Papa John's store",
+"Papa John's restaurant"
+]
+},
+{
+"id": "fiveguys",
+"bid": "fiveguys",
+"rg": "us",
+"label": "Five Guys",
+"kw": [
+"Five Guys",
+"five guys",
+"fiveguys",
+"5 guys"
+],
+"queries": [
+"Five Guys",
+"Five Guys store",
+"Five Guys restaurant"
+]
+},
+{
+"id": "pandaexpress",
+"bid": "pandaexpress",
+"rg": "us",
+"label": "Panda Express",
+"kw": [
+"Panda Express",
+"panda express",
+"pandaexpress",
+"熊貓快餐",
+"熊貓"
+],
+"queries": [
+"Panda Express",
+"Panda Express store",
+"Panda Express restaurant"
+]
+},
+{
+"id": "dennys",
+"bid": "dennys",
+"rg": "us",
+"label": "Denny's",
+"kw": [
+"Denny's",
+"denny's",
+"dennys",
+"丹尼斯"
+],
+"queries": [
+"Denny's",
+"Denny's store",
+"Denny's restaurant"
+]
+},
+{
+"id": "cvs",
+"bid": "cvs",
+"rg": "us",
+"label": "CVS",
+"kw": [
+"CVS",
+"CVS Pharmacy",
+"cvs",
+"cvs pharmacy",
+"cvs藥局"
+],
+"queries": [
+"CVS Pharmacy",
+"CVS Pharmacy store",
+"CVS Pharmacy location"
+]
+},
+{
+"id": "tjmaxx",
+"bid": "tjmaxx",
+"rg": "us",
+"label": "T.J. Maxx",
+"kw": [
+"T.J. Maxx",
+"TJ Maxx",
+"tj maxx",
+"t.j. maxx",
+"tjmaxx",
+"tjmax"
+],
+"queries": [
+"TJ Maxx",
+"TJ Maxx store",
+"TJ Maxx location"
+]
+},
+{
+"id": "wellsfargo",
+"bid": "wellsfargo",
+"rg": "us",
+"label": "Wells Fargo",
+"kw": [
+"Wells Fargo",
+"wells fargo",
 "wellsfargo",
-"wendys",
-"wholefoods",
-"yoshinoya"
+"富國銀行"
+],
+"queries": [
+"Wells Fargo",
+"Wells Fargo store",
+"Wells Fargo location"
+]
+},
+{
+"id": "usps",
+"bid": "usps",
+"rg": "us",
+"label": "USPS",
+"kw": [
+"USPS",
+"United States Postal Service",
+"usps",
+"us postal service",
+"united states postal service",
+"美國郵政",
+"post office"
+],
+"queries": [
+"United States Postal Service",
+"United States Postal Service store",
+"United States Postal Service location"
+]
+},
+{
+"id": "tmobile",
+"bid": "tmobile",
+"rg": "us",
+"label": "T-Mobile",
+"kw": [
+"T-Mobile",
+"t-mobile",
+"tmobile",
+"t mobile"
+],
+"queries": [
+"T-Mobile",
+"T-Mobile store",
+"T-Mobile location"
+]
+},
+{
+"id": "statefarm",
+"bid": "statefarm",
+"rg": "us",
+"label": "State Farm",
+"kw": [
+"State Farm",
+"state farm",
+"statefarm"
+],
+"queries": [
+"State Farm",
+"State Farm store",
+"State Farm location"
+]
+},
+{
+"id": "starbucks-us",
+"bid": "starbucks",
+"rg": "us",
+"label": "星巴克",
+"kw": [
+"星巴克",
+"Starbucks",
+"starbucks",
+"starbuck",
+"星巴克咖啡",
+"星爸爸"
+],
+"queries": [
+"Starbucks",
+"Starbucks store",
+"Starbucks restaurant"
+]
+},
+{
+"id": "711-us",
+"bid": "711",
+"rg": "us",
+"label": "7-ELEVEN",
+"kw": [
+"7-ELEVEN",
+"7-Eleven",
+"7-11",
+"711",
+"小七",
+"統一超商",
+"seven",
+"seveneleven",
+"7eleven",
+"seven-eleven",
+"seven eleven",
+"7 11"
+],
+"queries": [
+"7-Eleven",
+"7-Eleven store",
+"7-Eleven location"
+]
+},
+{
+"id": "costco-us",
+"bid": "costco",
+"rg": "us",
+"label": "好市多",
+"kw": [
+"好市多",
+"Costco",
+"costco",
+"cosco",
+"好事多",
+"costco好市多"
+],
+"queries": [
+"Costco",
+"Costco store",
+"Costco location"
+]
+},
+{
+"id": "daiso-us",
+"bid": "daiso",
+"rg": "us",
+"label": "大創",
+"kw": [
+"大創",
+"DAISO",
+"daiso",
+"大創百貨"
+],
+"queries": [
+"DAISO",
+"DAISO store",
+"DAISO location"
+]
+},
+{
+"id": "uniqlo-us",
+"bid": "uniqlo",
+"rg": "us",
+"label": "UNIQLO",
+"kw": [
+"UNIQLO",
+"Uniqlo",
+"uniqlo",
+"優衣庫",
+"u衣庫"
+],
+"queries": [
+"Uniqlo",
+"Uniqlo store",
+"Uniqlo location"
+]
+},
+{
+"id": "apple-us",
+"bid": "apple",
+"rg": "us",
+"label": "Apple",
+"kw": [
+"Apple",
+"apple",
+"蘋果",
+"apple store",
+"蘋果電腦"
+],
+"queries": [
+"Apple",
+"Apple store",
+"Apple location"
+]
+},
+{
+"id": "samsung-us",
+"bid": "samsung",
+"rg": "us",
+"label": "三星",
+"kw": [
+"三星",
+"Samsung",
+"samsung"
+],
+"queries": [
+"Samsung",
+"Samsung store",
+"Samsung location"
+]
+},
+{
+"id": "nike-us",
+"bid": "nike",
+"rg": "us",
+"label": "Nike",
+"kw": [
+"Nike",
+"nike",
+"耐吉",
+"耐克"
+],
+"queries": [
+"Nike",
+"Nike store",
+"Nike location"
+]
+},
+{
+"id": "adidas-us",
+"bid": "adidas",
+"rg": "us",
+"label": "adidas",
+"kw": [
+"adidas",
+"Adidas",
+"愛迪達",
+"阿迪達斯"
+],
+"queries": [
+"Adidas",
+"Adidas store",
+"Adidas location"
+]
+},
+{
+"id": "toyota-us",
+"bid": "toyota",
+"rg": "us",
+"label": "Toyota",
+"kw": [
+"Toyota",
+"toyota",
+"豐田"
+],
+"queries": [
+"Toyota",
+"Toyota store",
+"Toyota location"
+]
+},
+{
+"id": "honda-us",
+"bid": "honda",
+"rg": "us",
+"label": "Honda",
+"kw": [
+"Honda",
+"honda",
+"本田"
+],
+"queries": [
+"Honda",
+"Honda store",
+"Honda location"
+]
+},
+{
+"id": "tesla-us",
+"bid": "tesla",
+"rg": "us",
+"label": "Tesla",
+"kw": [
+"Tesla",
+"tesla",
+"特斯拉"
+],
+"queries": [
+"Tesla",
+"Tesla store",
+"Tesla location"
+]
+},
+{
+"id": "bmw-us",
+"bid": "bmw",
+"rg": "us",
+"label": "BMW",
+"kw": [
+"BMW",
+"bmw",
+"寶馬",
+"別摸我"
+],
+"queries": [
+"BMW",
+"BMW store",
+"BMW location"
+]
+},
+{
+"id": "benz-us",
+"bid": "benz",
+"rg": "us",
+"label": "Mercedes-Benz",
+"kw": [
+"Mercedes-Benz",
+"benz",
+"mercedes",
+"mercedes-benz",
+"賓士",
+"奔馳",
+"朋馳"
+],
+"queries": [
+"Mercedes-Benz",
+"Mercedes-Benz store",
+"Mercedes-Benz location"
+]
+},
+{
+"id": "aldi",
+"bid": "aldi",
+"rg": "us",
+"label": "Aldi",
+"kw": [
+"Aldi",
+"aldi"
+],
+"queries": [
+"Aldi",
+"Aldi store",
+"Aldi location"
+]
+},
+{
+"id": "publix",
+"bid": "publix",
+"rg": "us",
+"label": "Publix",
+"kw": [
+"Publix",
+"publix"
+],
+"queries": [
+"Publix",
+"Publix store",
+"Publix location"
+]
+},
+{
+"id": "samsclub",
+"bid": "samsclub",
+"rg": "us",
+"label": "Sam's Club",
+"kw": [
+"Sam's Club",
+"sam's club",
+"sams club",
+"samsclub",
+"山姆會員店"
+],
+"queries": [
+"Sam's Club",
+"Sam's Club store",
+"Sam's Club location"
+]
+},
+{
+"id": "wawa",
+"bid": "wawa",
+"rg": "us",
+"label": "Wawa",
+"kw": [
+"Wawa",
+"wawa"
+],
+"queries": [
+"Wawa",
+"Wawa store",
+"Wawa location"
+]
+},
+{
+"id": "sheetz",
+"bid": "sheetz",
+"rg": "us",
+"label": "Sheetz",
+"kw": [
+"Sheetz",
+"sheetz"
+],
+"queries": [
+"Sheetz",
+"Sheetz store",
+"Sheetz location"
+]
+},
+{
+"id": "circlek",
+"bid": "circlek",
+"rg": "us",
+"label": "Circle K",
+"kw": [
+"Circle K",
+"circle k",
+"circlek",
+"ok便利店"
+],
+"queries": [
+"Circle K",
+"Circle K store",
+"Circle K location"
+]
+},
+{
+"id": "familydollar",
+"bid": "familydollar",
+"rg": "us",
+"label": "Family Dollar",
+"kw": [
+"Family Dollar",
+"family dollar",
+"familydollar"
+],
+"queries": [
+"Family Dollar",
+"Family Dollar store",
+"Family Dollar location"
+]
+},
+{
+"id": "fivebelow",
+"bid": "fivebelow",
+"rg": "us",
+"label": "Five Below",
+"kw": [
+"Five Below",
+"five below",
+"fivebelow"
+],
+"queries": [
+"Five Below",
+"Five Below store",
+"Five Below location"
+]
+},
+{
+"id": "heb",
+"bid": "heb",
+"rg": "us",
+"label": "H-E-B",
+"kw": [
+"H-E-B",
+"heb",
+"h-e-b",
+"h e b"
+],
+"queries": [
+"H-E-B",
+"H-E-B store",
+"H-E-B location"
+]
+},
+{
+"id": "littlecaesars",
+"bid": "littlecaesars",
+"rg": "us",
+"label": "Little Caesars",
+"kw": [
+"Little Caesars",
+"little caesars",
+"little caesar's",
+"littlecaesars"
+],
+"queries": [
+"Little Caesars",
+"Little Caesars store",
+"Little Caesars restaurant"
+]
+},
+{
+"id": "wingstop",
+"bid": "wingstop",
+"rg": "us",
+"label": "Wingstop",
+"kw": [
+"Wingstop",
+"wingstop"
+],
+"queries": [
+"Wingstop",
+"Wingstop store",
+"Wingstop restaurant"
+]
+},
+{
+"id": "whataburger",
+"bid": "whataburger",
+"rg": "us",
+"label": "Whataburger",
+"kw": [
+"Whataburger",
+"whataburger"
+],
+"queries": [
+"Whataburger",
+"Whataburger store",
+"Whataburger restaurant"
+]
+},
+{
+"id": "culvers",
+"bid": "culvers",
+"rg": "us",
+"label": "Culver's",
+"kw": [
+"Culver's",
+"culver's",
+"culvers"
+],
+"queries": [
+"Culver's",
+"Culver's store",
+"Culver's restaurant"
+]
+},
+{
+"id": "carlsjr",
+"bid": "carlsjr",
+"rg": "us",
+"label": "Carl's Jr.",
+"kw": [
+"Carl's Jr.",
+"carl's jr",
+"carls jr",
+"carlsjr"
+],
+"queries": [
+"Carl's Jr.",
+"Carl's Jr. store",
+"Carl's Jr. restaurant"
+]
+},
+{
+"id": "hardees",
+"bid": "hardees",
+"rg": "us",
+"label": "Hardee's",
+"kw": [
+"Hardee's",
+"hardee's",
+"hardees"
+],
+"queries": [
+"Hardee's",
+"Hardee's store",
+"Hardee's restaurant"
+]
+},
+{
+"id": "wafflehouse",
+"bid": "wafflehouse",
+"rg": "us",
+"label": "Waffle House",
+"kw": [
+"Waffle House",
+"waffle house",
+"wafflehouse"
+],
+"queries": [
+"Waffle House",
+"Waffle House store",
+"Waffle House restaurant"
+]
+},
+{
+"id": "crackerbarrel",
+"bid": "crackerbarrel",
+"rg": "us",
+"label": "Cracker Barrel",
+"kw": [
+"Cracker Barrel",
+"cracker barrel",
+"crackerbarrel"
+],
+"queries": [
+"Cracker Barrel",
+"Cracker Barrel store",
+"Cracker Barrel restaurant"
+]
+},
+{
+"id": "chilis",
+"bid": "chilis",
+"rg": "us",
+"label": "Chili's",
+"kw": [
+"Chili's",
+"chili's",
+"chilis"
+],
+"queries": [
+"Chili's",
+"Chili's store",
+"Chili's restaurant"
+]
+},
+{
+"id": "outback",
+"bid": "outback",
+"rg": "us",
+"label": "Outback Steakhouse",
+"kw": [
+"Outback Steakhouse",
+"outback",
+"outback steakhouse"
+],
+"queries": [
+"Outback Steakhouse",
+"Outback Steakhouse store",
+"Outback Steakhouse restaurant"
+]
+},
+{
+"id": "redlobster",
+"bid": "redlobster",
+"rg": "us",
+"label": "Red Lobster",
+"kw": [
+"Red Lobster",
+"red lobster",
+"redlobster",
+"紅龍蝦"
+],
+"queries": [
+"Red Lobster",
+"Red Lobster store",
+"Red Lobster restaurant"
+]
+},
+{
+"id": "bww",
+"bid": "bww",
+"rg": "us",
+"label": "Buffalo Wild Wings",
+"kw": [
+"Buffalo Wild Wings",
+"buffalo wild wings",
+"bww",
+"b-dubs",
+"bdubs"
+],
+"queries": [
+"Buffalo Wild Wings",
+"Buffalo Wild Wings store",
+"Buffalo Wild Wings restaurant"
+]
+},
+{
+"id": "jerseymikes",
+"bid": "jerseymikes",
+"rg": "us",
+"label": "Jersey Mike's",
+"kw": [
+"Jersey Mike's",
+"jersey mike's",
+"jersey mikes"
+],
+"queries": [
+"Jersey Mike's",
+"Jersey Mike's store",
+"Jersey Mike's restaurant"
+]
+},
+{
+"id": "jimmyjohns",
+"bid": "jimmyjohns",
+"rg": "us",
+"label": "Jimmy John's",
+"kw": [
+"Jimmy John's",
+"jimmy john's",
+"jimmy johns"
+],
+"queries": [
+"Jimmy John's",
+"Jimmy John's store",
+"Jimmy John's restaurant"
+]
+},
+{
+"id": "firehouse",
+"bid": "firehouse",
+"rg": "us",
+"label": "Firehouse Subs",
+"kw": [
+"Firehouse Subs",
+"firehouse subs",
+"firehouse"
+],
+"queries": [
+"Firehouse Subs",
+"Firehouse Subs store",
+"Firehouse Subs restaurant"
+]
+},
+{
+"id": "elpolloloco",
+"bid": "elpolloloco",
+"rg": "us",
+"label": "El Pollo Loco",
+"kw": [
+"El Pollo Loco",
+"el pollo loco",
+"elpolloloco"
+],
+"queries": [
+"El Pollo Loco",
+"El Pollo Loco store",
+"El Pollo Loco restaurant"
+]
+},
+{
+"id": "deltaco",
+"bid": "deltaco",
+"rg": "us",
+"label": "Del Taco",
+"kw": [
+"Del Taco",
+"del taco",
+"deltaco"
+],
+"queries": [
+"Del Taco",
+"Del Taco store",
+"Del Taco restaurant"
+]
+},
+{
+"id": "churchs",
+"bid": "churchs",
+"rg": "us",
+"label": "Church's Chicken",
+"kw": [
+"Church's Chicken",
+"church's",
+"churchs",
+"church's chicken"
+],
+"queries": [
+"Church's Chicken",
+"Church's Chicken store",
+"Church's Chicken restaurant"
+]
+},
+{
+"id": "raisingcanes",
+"bid": "raisingcanes",
+"rg": "us",
+"label": "Raising Cane's",
+"kw": [
+"Raising Cane's",
+"raising cane's",
+"raising canes",
+"canes"
+],
+"queries": [
+"Raising Cane's",
+"Raising Cane's store",
+"Raising Cane's restaurant"
+]
+},
+{
+"id": "timhortons",
+"bid": "timhortons",
+"rg": "us",
+"label": "Tim Hortons",
+"kw": [
+"Tim Hortons",
+"tim hortons",
+"timhortons",
+"tims"
+],
+"queries": [
+"Tim Hortons",
+"Tim Hortons store",
+"Tim Hortons restaurant"
+]
+},
+{
+"id": "baskin",
+"bid": "baskin",
+"rg": "us",
+"label": "Baskin-Robbins",
+"kw": [
+"Baskin-Robbins",
+"baskin robbins",
+"baskin-robbins",
+"baskinrobbins",
+"31冰淇淋"
+],
+"queries": [
+"Baskin-Robbins",
+"Baskin-Robbins store",
+"Baskin-Robbins restaurant"
+]
+},
+{
+"id": "coldstone",
+"bid": "coldstone",
+"rg": "us",
+"label": "Cold Stone Creamery",
+"kw": [
+"Cold Stone Creamery",
+"cold stone",
+"coldstone",
+"cold stone creamery"
+],
+"queries": [
+"Cold Stone Creamery",
+"Cold Stone Creamery store",
+"Cold Stone Creamery restaurant"
+]
+},
+{
+"id": "autozone",
+"bid": "autozone",
+"rg": "us",
+"label": "AutoZone",
+"kw": [
+"AutoZone",
+"autozone",
+"auto zone"
+],
+"queries": [
+"AutoZone",
+"AutoZone store",
+"AutoZone location"
+]
+},
+{
+"id": "oreilly",
+"bid": "oreilly",
+"rg": "us",
+"label": "O'Reilly Auto Parts",
+"kw": [
+"O'Reilly Auto Parts",
+"o'reilly",
+"oreilly",
+"o'reilly auto parts"
+],
+"queries": [
+"O'Reilly Auto Parts",
+"O'Reilly Auto Parts store",
+"O'Reilly Auto Parts location"
+]
+},
+{
+"id": "advanceauto",
+"bid": "advanceauto",
+"rg": "us",
+"label": "Advance Auto Parts",
+"kw": [
+"Advance Auto Parts",
+"advance auto parts",
+"advance auto"
+],
+"queries": [
+"Advance Auto Parts",
+"Advance Auto Parts store",
+"Advance Auto Parts location"
+]
+},
+{
+"id": "acehardware",
+"bid": "acehardware",
+"rg": "us",
+"label": "Ace Hardware",
+"kw": [
+"Ace Hardware",
+"ace hardware",
+"ace"
+],
+"queries": [
+"Ace Hardware",
+"Ace Hardware store",
+"Ace Hardware location"
+]
+},
+{
+"id": "petsmart",
+"bid": "petsmart",
+"rg": "us",
+"label": "PetSmart",
+"kw": [
+"PetSmart",
+"petsmart",
+"pet smart"
+],
+"queries": [
+"PetSmart",
+"PetSmart store",
+"PetSmart location"
+]
+},
+{
+"id": "petco",
+"bid": "petco",
+"rg": "us",
+"label": "Petco",
+"kw": [
+"Petco",
+"petco"
+],
+"queries": [
+"Petco",
+"Petco store",
+"Petco location"
+]
+},
+{
+"id": "marshalls",
+"bid": "marshalls",
+"rg": "us",
+"label": "Marshalls",
+"kw": [
+"Marshalls",
+"marshalls",
+"marshall's"
+],
+"queries": [
+"Marshalls",
+"Marshalls store",
+"Marshalls location"
+]
+},
+{
+"id": "ross",
+"bid": "ross",
+"rg": "us",
+"label": "Ross",
+"kw": [
+"Ross",
+"Ross Dress for Less",
+"ross",
+"ross dress for less"
+],
+"queries": [
+"Ross Dress for Less",
+"Ross Dress for Less store",
+"Ross Dress for Less location"
+]
+},
+{
+"id": "kohls",
+"bid": "kohls",
+"rg": "us",
+"label": "Kohl's",
+"kw": [
+"Kohl's",
+"kohl's",
+"kohls"
+],
+"queries": [
+"Kohl's",
+"Kohl's store",
+"Kohl's location"
+]
+},
+{
+"id": "oldnavy",
+"bid": "oldnavy",
+"rg": "us",
+"label": "Old Navy",
+"kw": [
+"Old Navy",
+"old navy",
+"oldnavy"
+],
+"queries": [
+"Old Navy",
+"Old Navy store",
+"Old Navy location"
+]
+},
+{
+"id": "footlocker",
+"bid": "footlocker",
+"rg": "us",
+"label": "Foot Locker",
+"kw": [
+"Foot Locker",
+"foot locker",
+"footlocker"
+],
+"queries": [
+"Foot Locker",
+"Foot Locker store",
+"Foot Locker location"
+]
+},
+{
+"id": "dicks",
+"bid": "dicks",
+"rg": "us",
+"label": "Dick's Sporting Goods",
+"kw": [
+"Dick's Sporting Goods",
+"dick's",
+"dicks",
+"dick's sporting goods"
+],
+"queries": [
+"Dick's Sporting Goods",
+"Dick's Sporting Goods store",
+"Dick's Sporting Goods location"
+]
+},
+{
+"id": "usbank",
+"bid": "usbank",
+"rg": "us",
+"label": "U.S. Bank",
+"kw": [
+"U.S. Bank",
+"us bank",
+"u.s. bank",
+"usbank"
+],
+"queries": [
+"U.S. Bank",
+"U.S. Bank store",
+"U.S. Bank location"
+]
+},
+{
+"id": "pnc",
+"bid": "pnc",
+"rg": "us",
+"label": "PNC Bank",
+"kw": [
+"PNC Bank",
+"pnc",
+"pnc bank"
+],
+"queries": [
+"PNC Bank",
+"PNC Bank store",
+"PNC Bank location"
+]
+},
+{
+"id": "tdbank",
+"bid": "tdbank",
+"rg": "us",
+"label": "TD Bank",
+"kw": [
+"TD Bank",
+"td bank",
+"td"
+],
+"queries": [
+"TD Bank",
+"TD Bank store",
+"TD Bank location"
+]
+},
+{
+"id": "capitalone",
+"bid": "capitalone",
+"rg": "us",
+"label": "Capital One",
+"kw": [
+"Capital One",
+"capital one",
+"capitalone"
+],
+"queries": [
+"Capital One",
+"Capital One store",
+"Capital One location"
+]
+},
+{
+"id": "bp",
+"bid": "bp",
+"rg": "us",
+"label": "BP",
+"kw": [
+"BP",
+"bp",
+"英國石油"
+],
+"queries": [
+"BP",
+"BP store",
+"BP location"
+]
+},
+{
+"id": "mobil",
+"bid": "mobil",
+"rg": "us",
+"label": "Mobil",
+"kw": [
+"Mobil",
+"mobil",
+"美孚"
+],
+"queries": [
+"Mobil",
+"Mobil store",
+"Mobil location"
+]
+},
+{
+"id": "sunoco",
+"bid": "sunoco",
+"rg": "us",
+"label": "Sunoco",
+"kw": [
+"Sunoco",
+"sunoco"
+],
+"queries": [
+"Sunoco",
+"Sunoco store",
+"Sunoco location"
+]
+},
+{
+"id": "valero",
+"bid": "valero",
+"rg": "us",
+"label": "Valero",
+"kw": [
+"Valero",
+"valero"
+],
+"queries": [
+"Valero",
+"Valero store",
+"Valero location"
+]
+},
+{
+"id": "citgo",
+"bid": "citgo",
+"rg": "us",
+"label": "Citgo",
+"kw": [
+"Citgo",
+"citgo"
+],
+"queries": [
+"Citgo",
+"Citgo store",
+"Citgo location"
+]
+},
+{
+"id": "speedway",
+"bid": "speedway",
+"rg": "us",
+"label": "Speedway",
+"kw": [
+"Speedway",
+"speedway"
+],
+"queries": [
+"Speedway",
+"Speedway store",
+"Speedway location"
+]
+},
+{
+"id": "marathon",
+"bid": "marathon",
+"rg": "us",
+"label": "Marathon",
+"kw": [
+"Marathon",
+"marathon"
+],
+"queries": [
+"Marathon",
+"Marathon store",
+"Marathon location"
+]
+},
+{
+"id": "phillips66",
+"bid": "phillips66",
+"rg": "us",
+"label": "76",
+"kw": [
+"76",
+"phillips 76",
+"union 76"
+],
+"queries": [
+"76",
+"76 store",
+"76 location"
+]
+},
+{
+"id": "jiffylube",
+"bid": "jiffylube",
+"rg": "us",
+"label": "Jiffy Lube",
+"kw": [
+"Jiffy Lube",
+"jiffy lube",
+"jiffylube"
+],
+"queries": [
+"Jiffy Lube",
+"Jiffy Lube store",
+"Jiffy Lube location"
+]
+}
 ]
 }

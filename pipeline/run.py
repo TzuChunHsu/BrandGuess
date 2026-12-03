@@ -212,6 +212,223 @@ def candidates():
     json.dump(index, open(f"{OUT}/sheets/index.json", 'w'), indent=1)
 
 
+STORE = re.compile(r'店|門市|分店|分行|加油站|門口|外觀|招牌|街|路|store|shop|branch|outlet|restaurant|storefront|location|station|cafe|café|bank|pharmacy|market|mart|facade|façade|entrance|exterior|building', re.I)
+TWRE = re.compile(r'taiwan|taipei|kaohsiung|taichung|tainan|taoyuan|hsinchu|keelung|chiayi|changhua|yilan|hualien|taitung|pingtung|miaoli|nantou|yunlin|penghu|kinmen|新北|台北|臺北|台中|臺中|台南|臺南|高雄|桃園|新竹|基隆|嘉義|彰化|宜蘭|花蓮|台東|臺東|屏東|苗栗|南投|雲林|澎湖|金門|台灣|臺灣|區|市|縣', re.I)
+USRE = re.compile(r'united states|\busa\b|\bu\.s\.|alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia \(u|georgia$|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming|\bd\.c\.|chicago|los angeles|san francisco|seattle|boston|houston|dallas|atlanta|miami|philadelphia|manhattan|brooklyn|queens', re.I)
+BADCAT = re.compile(r'logo|products?\b|packag|vehicles?|trucks?|vans?\b|aircraft|receipts?|uniforms?|advertis|people|employees|interiors?|menus?|food\b|drinks?\b|beverages?|cups?\b|bottles?|cans?\b|cards?\b|tickets?|maps?\b|documents?|charts?|screenshots?|icons?|history|ships?|trains?|buses|mascot|events?|sponsor', re.I)
+
+
+def cand2():
+    """類別＋關鍵字搜尋 Commons，再用文字辨識排序：招牌上讀得到品牌名、字越大越前面"""
+    import numpy as np
+    os.makedirs(OUT + '/cand', exist_ok=True)
+    os.makedirs(OUT + '/sheets', exist_ok=True)
+    shard, nsh = int(os.environ.get('SHARD', '0')), int(os.environ.get('NSHARD', '1'))
+    brands = [b for i, b in enumerate(REQ['brands']) if i % nsh == shard]
+    budget = REQ.get('budget', 150) * 60
+    NOCR, KEEP = REQ.get('nocr', 22), REQ.get('keep', 10)
+    excl = set(REQ.get('exclude', []))
+    readers = {}
+
+    def reader(langs):
+        k = ','.join(langs)
+        if k not in readers:
+            import easyocr
+            readers[k] = easyocr.Reader(langs, gpu=False, verbose=False)
+        return readers[k]
+
+    def info(titles):
+        out = {}
+        for s in range(0, len(titles), 50):
+            j = api({'titles': '|'.join(titles[s:s + 50]), 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '960',
+                     'iiextmetadatafilter': 'Artist|LicenseShortName|Categories|ImageDescription'})
+            for p in j.get('query', {}).get('pages', []):
+                if p.get('imageinfo'):
+                    out[p['title']] = p['imageinfo'][0]
+            time.sleep(0.3)
+        return out
+
+    def kwmatch(text, kws):
+        t = norm(text)
+        if len(t) < 2:
+            return 0
+        best = 0
+        for k in kws:
+            if len(k) < 2:
+                continue
+            if len(k) <= 3 and not re.search(r'[\u3400-\u9fff]', k):
+                if t == k:
+                    return 1.0
+                continue
+            if k in t or (len(t) >= 3 and t in k):
+                return 1.0
+            if re.search(r'[㐀-鿿]', k):
+                ks = set(k)
+                best = max(best, len(ks & set(t)) / len(ks) if len(ks) >= 2 else 0)
+            else:
+                import difflib
+                best = max(best, difflib.SequenceMatcher(None, k, t).ratio() if abs(len(k) - len(t)) <= 3 else 0)
+        return best if best >= 0.66 else 0
+
+    rows = []
+    for bn, b in enumerate(brands):
+        if time.time() - T0 > budget:
+            print('budget', b['id']); break
+        kws = [norm(k) for k in b['kw'] if len(norm(k)) >= 2]
+        CJK = re.compile(r'[\u3400-\u9fff]')
+        longk = [k for k in kws if len(k) >= 4 or CJK.search(k)]
+        shortk = [str(k).lower() for k in b['kw'] if not CJK.search(str(k)) and len(norm(k)) < 4 and len(norm(k)) >= 2]
+
+        def has_kw(text):
+            n_ = norm(text)
+            if any(k in n_ for k in longk):
+                return True
+            lo = str(text).lower()
+            return any(re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', lo) for k in shortk)
+        rg = b['rg']
+        # 1. 類別：搜尋類別名稱，再往下找子類別（最多 3 層）
+        cats, seenc = [], set()
+        for q in (b.get('cats') or []) + b['queries'][:3]:
+            if q.startswith('Category:'):
+                hits = [q]
+            else:
+                j = api({'list': 'search', 'srnamespace': '14', 'srlimit': '12', 'srsearch': q})
+                hits = [x['title'] for x in j.get('query', {}).get('search', [])]
+            for t in hits:
+                if t in seenc or not has_kw(t) or BADCAT.search(t):
+                    continue
+                seenc.add(t); cats.append((t, 0))
+        files, fsrc = [], {}
+        qi = 0
+        while qi < len(cats) and qi < 45 and len(files) < 900:
+            c, dep = cats[qi]; qi += 1
+            cont = {}
+            for _ in range(3):
+                j = api(dict({'list': 'categorymembers', 'cmtitle': c, 'cmtype': 'file|subcat', 'cmlimit': '500'}, **cont))
+                for m in j.get('query', {}).get('categorymembers', []):
+                    t = m['title']
+                    if m.get('ns') == 14:
+                        if dep < 3 and t not in seenc and not BADCAT.search(t):
+                            seenc.add(t); cats.append((t, dep + 1))
+                    elif t not in fsrc and t not in excl:
+                        fsrc[t] = 'cat'; files.append(t)
+                cont = j.get('continue') or {}
+                if not cont:
+                    break
+            time.sleep(0.2)
+        # 2. 檔名搜尋
+        for q in b['queries']:
+            j = api({'list': 'search', 'srnamespace': '6', 'srlimit': '50', 'srsearch': q + ' filetype:bitmap'})
+            for x in j.get('query', {}).get('search', []):
+                t = x['title']
+                if t not in fsrc and t not in excl:
+                    fsrc[t] = 'search'; files.append(t)
+            time.sleep(0.3)
+        # 3. 篩選（大小、比例、授權、地區）＋排序
+        pool = []
+        if len(files) > 700:
+            files = [f for f in files if STORE.search(f)] + [f for f in files if not STORE.search(f)]
+            files = files[:700]
+        ii_all = info(files)
+        for t in files:
+            ii = ii_all.get(t)
+            if not ii or not ii.get('thumburl') or not re.search(r'jpeg|png', ii.get('mime', '')):
+                continue
+            w, h = ii.get('width', 0), ii.get('height', 0)
+            if w < 900 or h < 600 or not (0.62 <= w / max(h, 1) <= 2.2):
+                continue
+            em = ii.get('extmetadata', {})
+            catsm = strip((em.get('Categories') or {}).get('value'))
+            desc = strip((em.get('ImageDescription') or {}).get('value'))[:300]
+            if BAD.search(t) or re.search(r'logo|receipt|menu|interior|inside|product|packag', catsm, re.I):
+                continue
+            if fsrc[t] == 'search' and not has_kw(t + ' | ' + catsm + ' | ' + desc):
+                continue
+            lic = strip((em.get('LicenseShortName') or {}).get('value'))
+            if not re.search(r'CC BY|CC-BY|CC0|public domain|PD|attribution', lic, re.I) or re.search(r'\bNC\b|\bND\b|non-free|fair use', lic, re.I):
+                continue
+            place = t + ' ' + catsm + ' ' + desc
+            if rg == 'tw' and not TWRE.search(place) and not re.search(r'[一-鿿]', t):
+                continue
+            if rg == 'us' and not USRE.search(place):
+                continue
+            sc = (2 if STORE.search(t + ' ' + catsm) else 0) + (1 if fsrc[t] == 'cat' else 0) + (1 if has_kw(t) else 0)
+            pool.append({'title': t, 'thumb': ii['thumburl'], 'w': w, 'h': h,
+                         'artist': strip((em.get('Artist') or {}).get('value'))[:100], 'license': lic,
+                         'desc': ii.get('descriptionurl', ''), 'pre': sc})
+        pool.sort(key=lambda c: -c['pre'])
+        # 4. 文字辨識：品牌名讀得到、字越大越好
+        langs = ['ch_tra', 'en'] if rg == 'tw' else ['en']
+        scored = []
+        for c in pool[:NOCR]:
+            if time.time() - T0 > budget:
+                break
+            raw = get(c['thumb'], tries=2)
+            if not raw:
+                continue
+            try:
+                im = Image.open(io.BytesIO(raw)).convert('RGB')
+            except Exception:
+                continue
+            W, H = im.size
+            o = im.resize((720, round(H * 720 / W))) if W > 720 else im
+            o.save('/tmp/c2.jpg', quality=90)
+            try:
+                res = reader(langs).readtext('/tmp/c2.jpg', text_threshold=0.6, low_text=0.35)
+            except Exception as e:
+                print('ocr fail', e); res = []
+            ow, oh = o.size
+            boxes, mh = [], 0.0
+            for pts, text, conf in res:
+                if conf < 0.2:
+                    continue
+                xs, ys = [q[0] / ow for q in pts], [q[1] / oh for q in pts]
+                bx = [round(min(xs), 3), round(min(ys), 3), round(max(xs), 3), round(max(ys), 3)]
+                m = kwmatch(text, kws)
+                boxes.append(bx + [text, round(float(conf), 2), round(m, 2)])
+                if m:
+                    mh = max(mh, bx[3] - bx[1])
+            c['ocr'] = boxes
+            c['mh'] = round(mh, 3)
+            c['score'] = (10 + 100 * mh if mh else 0) + c['pre']
+            sm = im.copy(); sm.thumbnail((240, 180))
+            c['_im'] = sm
+            scored.append(c)
+            time.sleep(0.1)
+        scored.sort(key=lambda c: -c['score'])
+        keep = scored[:KEEP]
+        for i, c in enumerate(keep):
+            c['i'] = i
+        json.dump([{k: v for k, v in c.items() if k != '_im'} for c in keep], open(f"{OUT}/cand/{b['id']}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        rows.append((b, keep))
+        print(bn, b['id'], 'cats', len(seenc), 'files', len(files), 'pool', len(pool), 'ocr', len(scored), 'matched', sum(1 for c in scored if c['mh']), int(time.time() - T0), flush=True)
+    TW_, TH_, LW = 240, 180, 150
+    f1, f2 = font(22), font(26)
+    index = {}
+    n = 5
+    for s in range(0, len(rows), n):
+        chunk = rows[s:s + n]
+        sheet = Image.new('RGB', (LW + KEEP * (TW_ + 6), len(chunk) * (TH_ + 10)), '#FFFFFF')
+        d = ImageDraw.Draw(sheet)
+        for r, (b, keep) in enumerate(chunk):
+            y = r * (TH_ + 10)
+            d.text((6, y + 10), b['id'], fill='#000', font=f1)
+            d.text((6, y + 44), b.get('label', '')[:7], fill='#444', font=f1)
+            d.text((6, y + 80), f"{len(keep)} 張", fill='#888', font=f1)
+            for i, c in enumerate(keep):
+                im = c['_im']
+                x = LW + i * (TW_ + 6)
+                d.rectangle([x, y, x + TW_, y + TH_], fill='#222')
+                sheet.paste(im, (x + (TW_ - im.width) // 2, y + (TH_ - im.height) // 2))
+                lab = f"{i}" + (f" {int(c['mh'] * 100)}%" if c['mh'] else '')
+                d.rectangle([x, y, x + 20 + 15 * len(lab), y + 32], fill='#7CFF7C' if c['mh'] else '#FFD400')
+                d.text((x + 5, y + 1), lab, fill='#000', font=f2)
+        name = f"sheet_{shard}_{s // n:02d}.jpg"
+        sheet.save(f"{OUT}/sheets/{name}", quality=80)
+        index[name] = [b['id'] for b, _ in chunk]
+    json.dump(index, open(f"{OUT}/sheets/index_{shard}.json", 'w'), indent=1)
+
+
 def median_color(px, w, h, box):
     import numpy as np
     x0, y0, x1, y1 = box
@@ -343,5 +560,5 @@ def select():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    {'candidates': candidates, 'select': select}[REQ['phase']]()
+    {'candidates': candidates, 'select': select, 'cand2': cand2}[REQ['phase']]()
     print('done')
