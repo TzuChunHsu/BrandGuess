@@ -1,0 +1,127 @@
+[
+ {
+  "title": "File:Taipei Zhongshan North Store, Ro Do Do Hot Pot 20190814a.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20190814a.jpg/960px-Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20190814a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Diamo Laung Bobpuao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhongshan_North_Store,_Ro_Do_Do_Hot_Pot_20190814a.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.633,
+    0.367,
+    0.681,
+    0.417,
+    "品牌",
+    1.0,
+    0
+   ],
+   [
+    0.411,
+    0.4,
+    0.542,
+    0.454,
+    "rodo do hot Pot",
+    0.85,
+    0
+   ],
+   [
+    0.82,
+    0.271,
+    0.981,
+    0.35,
+    "訂位專線:",
+    0.96,
+    0
+   ],
+   [
+    0.816,
+    0.309,
+    1.005,
+    0.385,
+    "`02-2563-3383",
+    0.43,
+    0
+   ],
+   [
+    0.693,
+    0.337,
+    0.818,
+    0.409,
+    "肉多多集團",
+    0.49,
+    1.0
+   ]
+  ],
+  "mh": 0.072,
+  "score": 19.199999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:Taipei Zhongshan North Store, Ro Do Do Hot Pot 20191208.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20191208.jpg/960px-Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20191208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 2592,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhongshan_North_Store,_Ro_Do_Do_Hot_Pot_20191208.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Taipei Zhongshan North Store, Ro Do Do Hot Pot 20190814b.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20190814b.jpg/960px-Taipei_Zhongshan_North_Store%2C_Ro_Do_Do_Hot_Pot_20190814b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Diamo Laung Bobpuao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhongshan_North_Store,_Ro_Do_Do_Hot_Pot_20190814b.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.362,
+    0.452,
+    0.475,
+    0.51,
+    "台灣火鍋第",
+    0.88,
+    0
+   ],
+   [
+    0.485,
+    0.469,
+    0.526,
+    0.506,
+    "品牌",
+    0.63,
+    0
+   ],
+   [
+    0.153,
+    0.496,
+    0.489,
+    0.554,
+    "Codo do hot Pot",
+    0.25,
+    0
+   ],
+   [
+    0.4,
+    0.692,
+    0.524,
+    0.756,
+    "台北中山北店",
+    0.88,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ }
+]
