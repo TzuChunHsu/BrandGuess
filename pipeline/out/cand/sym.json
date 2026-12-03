@@ -1,38 +1,5 @@
 [
  {
-  "title": "File:FamilyMart CTS Store and SYM Duke 20201031.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/FamilyMart_CTS_Store_and_SYM_Duke_20201031.jpg/960px-FamilyMart_CTS_Store_and_SYM_Duke_20201031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4608,
-  "h": 2592,
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:FamilyMart_CTS_Store_and_SYM_Duke_20201031.jpg",
-  "pre": 4,
-  "ocr": [
-   [
-    0.403,
-    0.425,
-    0.542,
-    0.484,
-    "全家 FamilyMiart",
-    0.32,
-    0
-   ],
-   [
-    0.829,
-    0.491,
-    0.915,
-    0.536,
-    "忠孝挂苑",
-    0.25,
-    0
-   ]
-  ],
-  "mh": 0.0,
-  "score": 4,
-  "i": 0
- },
- {
   "title": "File:SYM Duke NKL-8785 on Xinzhong Street 20220114.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/SYM_Duke_NKL-8785_on_Xinzhong_Street_20220114.jpg/960px-SYM_Duke_NKL-8785_on_Xinzhong_Street_20220114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4032,
@@ -44,7 +11,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 1
+  "i": 0
  },
  {
   "title": "File:SYM Duke of Pizza Hut in Taipei at night 20100201.jpg",
@@ -58,7 +25,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 2
+  "i": 1
  },
  {
   "title": "File:三陽迪爵125與光陽可動式三代豪邁 特寫.jpg",
@@ -72,7 +39,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 3
+  "i": 2
  },
  {
   "title": "File:三陽迪爵125與光陽可動式三代豪邁 車頭照.jpg",
@@ -86,7 +53,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 4
+  "i": 3
  },
  {
   "title": "File:三陽迪爵125與光陽可動式三代豪邁.jpg",
@@ -100,7 +67,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 4,
-  "i": 5
+  "i": 4
  },
  {
   "title": "File:三陽風雲125、光陽可動式三代豪邁、斜板豪邁.jpg",
@@ -124,7 +91,7 @@
   ],
   "mh": 0.0,
   "score": 4,
-  "i": 6
+  "i": 5
  },
  {
   "title": "File:Everlasting CATV RBS-9216 left side and black cat at Lane 119, Yanshou Street (49820175513).jpg",
@@ -138,7 +105,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 7
+  "i": 6
  },
  {
   "title": "File:一期樣式黑色迪爵.jpg",
@@ -152,7 +119,7 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
-  "i": 8
+  "i": 7
  },
  {
   "title": "File:路邊的迪爵125.jpg",
@@ -166,6 +133,133 @@
   "ocr": [],
   "mh": 0.0,
   "score": 3,
+  "i": 8
+ },
+ {
+  "title": "File:迪爵125sr改裝車.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E8%BF%AA%E7%88%B5125sr%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg/960px-%E8%BF%AA%E7%88%B5125sr%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3618,
+  "h": 2035,
+  "artist": "B-ShoXS",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E7%88%B5125sr%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
   "i": 9
+ },
+ {
+  "title": "File:迪爵125改裝車.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%E8%BF%AA%E7%88%B5125%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg/960px-%E8%BF%AA%E7%88%B5125%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4160,
+  "h": 6240,
+  "artist": "B-ShoXS",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E7%88%B5125%E6%94%B9%E8%A3%9D%E8%BB%8A.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 10
+ },
+ {
+  "title": "File:迪爵一期黑.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%E8%BF%AA%E7%88%B5%E4%B8%80%E6%9C%9F%E9%BB%91.jpg/960px-%E8%BF%AA%E7%88%B5%E4%B8%80%E6%9C%9F%E9%BB%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2304,
+  "h": 2304,
+  "artist": "B-ShoXS",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E7%88%B5%E4%B8%80%E6%9C%9F%E9%BB%91.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 11
+ },
+ {
+  "title": "File:迪爵引擎室.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E8%BF%AA%E7%88%B5%E5%BC%95%E6%93%8E%E5%AE%A4.jpg/960px-%E8%BF%AA%E7%88%B5%E5%BC%95%E6%93%8E%E5%AE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4623,
+  "h": 3473,
+  "artist": "B-ShoXS",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E7%88%B5%E5%BC%95%E6%93%8E%E5%AE%A4.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 12
+ },
+ {
+  "title": "File:玉里華山寺 (4)寺埕.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%E7%8E%89%E9%87%8C%E8%8F%AF%E5%B1%B1%E5%AF%BA_%284%29%E5%AF%BA%E5%9F%95.jpg/960px-%E7%8E%89%E9%87%8C%E8%8F%AF%E5%B1%B1%E5%AF%BA_%284%29%E5%AF%BA%E5%9F%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "舟集 Toadboat",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E9%87%8C%E8%8F%AF%E5%B1%B1%E5%AF%BA_(4)%E5%AF%BA%E5%9F%95.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 13
+ },
+ {
+  "title": "File:SYM Wolf 125 GP2-386 left side at TRA Baifu Station 20210314.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SYM_Wolf_125_GP2-386_left_side_at_TRA_Baifu_Station_20210314.jpg/960px-SYM_Wolf_125_GP2-386_left_side_at_TRA_Baifu_Station_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2800,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SYM_Wolf_125_GP2-386_left_side_at_TRA_Baifu_Station_20210314.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.486,
+    0.552,
+    0.54,
+    0.602,
+    "5M",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 14
+ },
+ {
+  "title": "File:SYM Wolf 125 itansha of Hatsune Miku 20120819.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/SYM_Wolf_125_itansha_of_Hatsune_Miku_20120819.jpg/960px-SYM_Wolf_125_itansha_of_Hatsune_Miku_20120819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2430,
+  "h": 1620,
+  "artist": "MiNe",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:SYM_Wolf_125_itansha_of_Hatsune_Miku_20120819.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.342,
+    0.376,
+    0.422,
+    0.478,
+    "布者",
+    0.31,
+    0
+   ],
+   [
+    0.601,
+    0.499,
+    0.714,
+    0.638,
+    "VocALOlp2",
+    0.62,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 15
  }
 ]
