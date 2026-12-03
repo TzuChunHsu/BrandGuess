@@ -1,0 +1,38 @@
+{
+ "key": "bok-q2",
+ "id": "bok",
+ "rg": "tw",
+ "title": "File:Taipei Branch, Bank of Kaohsiung 20131001.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Branch,_Bank_of_Kaohsiung_20131001.jpg",
+ "boxes": [
+  [
+   878,
+   528,
+   925,
+   558,
+   "168",
+   1.0
+  ],
+  [
+   623,
+   211,
+   771,
+   278,
+   "KOHSIUNG",
+   0.66
+  ],
+  [
+   542,
+   258,
+   609,
+   296,
+   "EANK",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

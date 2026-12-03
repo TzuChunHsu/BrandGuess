@@ -1,0 +1,70 @@
+{
+ "key": "carplus-q1",
+ "id": "carplus",
+ "rg": "tw",
+ "title": "File:Taipei Shilin Station, Carplus Auto Leasing 20221106.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Shilin_Station,_Carplus_Auto_Leasing_20221106.jpg",
+ "boxes": [
+  [
+   386,
+   80,
+   1075,
+   303,
+   "格上租車",
+   1.0
+  ],
+  [
+   195,
+   255,
+   380,
+   305,
+   "CAFPLUS",
+   0.48
+  ],
+  [
+   0,
+   321,
+   71,
+   348,
+   "8315133",
+   0.99
+  ],
+  [
+   481,
+   381,
+   598,
+   408,
+   "格上 GoSmori",
+   0.51
+  ],
+  [
+   530,
+   413,
+   576,
+   460,
+   "界",
+   0.41
+  ],
+  [
+   1463,
+   593,
+   1526,
+   643,
+   "81",
+   1.0
+  ],
+  [
+   -4,
+   262,
+   54,
+   296,
+   "Edufy",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

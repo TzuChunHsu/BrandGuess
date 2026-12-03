@@ -1,0 +1,38 @@
+{
+ "key": "rouduoduo-q2",
+ "id": "rouduoduo",
+ "rg": "tw",
+ "title": "File:Taipei Zhongshan North Store, Ro Do Do Hot Pot 20190814b.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Diamo Laung Bobpuao",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhongshan_North_Store,_Ro_Do_Do_Hot_Pot_20190814b.jpg",
+ "boxes": [
+  [
+   753,
+   500,
+   843,
+   543,
+   "三品牌",
+   0.73
+  ],
+  [
+   243,
+   525,
+   785,
+   595,
+   "rodo do hot Pot",
+   0.46
+  ],
+  [
+   641,
+   740,
+   840,
+   810,
+   "台北中山北店",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

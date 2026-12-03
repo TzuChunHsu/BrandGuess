@@ -1,0 +1,38 @@
+{
+ "key": "hsintungyang-q1",
+ "id": "hsintungyang",
+ "rg": "tw",
+ "title": "File:TW 台灣 Taiwan 新北市 New Taipei 瑞芳區 Ruifang District 九份老街 Jiufen Old Street August 2019 SSG 34.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Kemgung YAMSAUM OOI",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E6%96%B0%E5%8C%97%E5%B8%82_New_Taipei_%E7%91%9E%E8%8A%B3%E5%8D%80_Ruifang_District_%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97_Jiufen_Old_Street_August_2019_SSG_34.jpg",
+ "boxes": [
+  [
+   251,
+   408,
+   566,
+   536,
+   "新柬陽",
+   0.3
+  ],
+  [
+   1266,
+   448,
+   1368,
+   507,
+   "島魚子",
+   0.31
+  ],
+  [
+   938,
+   896,
+   1077,
+   966,
+   "台灣人氣",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

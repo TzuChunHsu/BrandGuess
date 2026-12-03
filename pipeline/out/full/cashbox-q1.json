@@ -1,0 +1,22 @@
+{
+ "key": "cashbox-q1",
+ "id": "cashbox",
+ "rg": "tw",
+ "title": "File:錢櫃南京店.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Cjackh",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83%E5%8D%97%E4%BA%AC%E5%BA%97.jpg",
+ "boxes": [
+  [
+   578,
+   -6,
+   1524,
+   453,
+   "PsRTYWORID",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}
