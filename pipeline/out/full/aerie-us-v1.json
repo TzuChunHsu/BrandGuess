@@ -1,0 +1,54 @@
+{
+ "key": "aerie-us-v1",
+ "id": "aerie",
+ "rg": "us",
+ "title": "US-288",
+ "w": 1600,
+ "h": 1600,
+ "artist": "irvinecompanyretail.com",
+ "license": "授權使用",
+ "desc": "https://www.irvinecompanyretail.com/centers/irvine/irvine-spectrum-center/aerie/",
+ "boxes": [
+  [
+   188,
+   635,
+   291,
+   695,
+   "Qoe",
+   0.28
+  ],
+  [
+   1046,
+   1083,
+   1106,
+   1126,
+   "Tee",
+   0.28
+  ],
+  [
+   1048,
+   1131,
+   1105,
+   1151,
+   "weet",
+   0.87
+  ],
+  [
+   787,
+   224,
+   1249,
+   521,
+   "aeie",
+   0.23
+  ],
+  [
+   1044,
+   1148,
+   1114,
+   1186,
+   "al",
+   0.72
+  ]
+ ],
+ "src": "file"
+}

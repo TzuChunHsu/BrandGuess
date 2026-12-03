@@ -1,0 +1,102 @@
+{
+ "key": "papamurphys-us-v1",
+ "id": "papamurphys",
+ "rg": "us",
+ "title": "US-240",
+ "w": 1600,
+ "h": 889,
+ "artist": "tripadvisor.es",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.es/Restaurant_Review-g33417-d10392232-Reviews-Papa_Murphy_s_Take_n_Bake_Pizza-Falcon_El_Paso_County_Colorado.html",
+ "boxes": [
+  [
+   888,
+   566,
+   1000,
+   613,
+   "'7669",
+   0.41
+  ],
+  [
+   1100,
+   576,
+   1193,
+   626,
+   "OPEN",
+   1.0
+  ],
+  [
+   1290,
+   570,
+   1480,
+   610,
+   "TAKE N BAKE",
+   0.29
+  ],
+  [
+   1296,
+   598,
+   1458,
+   658,
+   "PJZZA",
+   0.54
+  ],
+  [
+   446,
+   663,
+   566,
+   703,
+   "frESH",
+   0.36
+  ],
+  [
+   1146,
+   676,
+   1226,
+   720,
+   "Pizza",
+   0.85
+  ],
+  [
+   446,
+   693,
+   566,
+   733,
+   "MEETS",
+   1.0
+  ],
+  [
+   1065,
+   675,
+   1151,
+   741,
+   "510",
+   1.0
+  ],
+  [
+   951,
+   761,
+   995,
+   791,
+   "5o44",
+   0.16
+  ],
+  [
+   1365,
+   798,
+   1411,
+   821,
+   "uais",
+   0.61
+  ],
+  [
+   1301,
+   838,
+   1478,
+   861,
+   "GLUTEN FREE CRUST",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

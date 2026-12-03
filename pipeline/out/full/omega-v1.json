@@ -1,0 +1,38 @@
+{
+ "key": "omega-v1",
+ "id": "omega",
+ "rg": "tw",
+ "title": "TW-208",
+ "w": 600,
+ "h": 457,
+ "artist": "life.u-car.com.tw",
+ "license": "授權使用",
+ "desc": "https://life.u-car.com.tw/watch/article/18515",
+ "boxes": [
+  [
+   310,
+   241,
+   468,
+   303,
+   "0MEGAi",
+   0.17
+  ],
+  [
+   365,
+   327,
+   391,
+   347,
+   "outt",
+   0.19
+  ],
+  [
+   183,
+   184,
+   221,
+   208,
+   "0",
+   0.92
+  ]
+ ],
+ "src": "file"
+}

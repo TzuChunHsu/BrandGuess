@@ -1,0 +1,30 @@
+{
+ "key": "ugg-us-v1",
+ "id": "ugg",
+ "rg": "us",
+ "title": "US-210",
+ "w": 800,
+ "h": 601,
+ "artist": "businessinsider.com",
+ "license": "授權使用",
+ "desc": "https://www.businessinsider.com/ugg-nyc-flagship-store-opened-during-pandemic-photos-2020-12",
+ "boxes": [
+  [
+   420,
+   72,
+   660,
+   338,
+   "6",
+   0.93
+  ],
+  [
+   12,
+   484,
+   56,
+   503,
+   "WFIWME",
+   0.2
+  ]
+ ],
+ "src": "file"
+}

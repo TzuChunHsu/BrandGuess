@@ -1,0 +1,22 @@
+{
+ "key": "penske-us-v1",
+ "id": "penske",
+ "rg": "us",
+ "title": "US-318",
+ "w": 800,
+ "h": 600,
+ "artist": "pensketruckleasing.com",
+ "license": "授權使用",
+ "desc": "https://www.pensketruckleasing.com/resources/blog/ptl-opens-goldsboro-north-carolina/",
+ "boxes": [
+  [
+   405,
+   363,
+   441,
+   379,
+   "7305",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

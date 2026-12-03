@@ -1,0 +1,22 @@
+{
+ "key": "chanel-v1",
+ "id": "chanel",
+ "rg": "tw",
+ "title": "TW-202",
+ "w": 1500,
+ "h": 1001,
+ "artist": "vogue.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.vogue.com.tw/fashion/article/chanel-a4-reopening-party",
+ "boxes": [
+  [
+   415,
+   662,
+   712,
+   737,
+   "CHANE",
+   0.8
+  ]
+ ],
+ "src": "file"
+}

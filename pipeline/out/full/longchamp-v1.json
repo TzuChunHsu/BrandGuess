@@ -1,0 +1,22 @@
+{
+ "key": "longchamp-v1",
+ "id": "longchamp",
+ "rg": "tw",
+ "title": "TW-275",
+ "w": 800,
+ "h": 600,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/6700010",
+ "boxes": [
+  [
+   177,
+   298,
+   278,
+   324,
+   "LoMGCHAM",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "nordstromrack-us-v1",
+ "id": "nordstromrack",
+ "rg": "us",
+ "title": "US-162",
+ "w": 600,
+ "h": 450,
+ "artist": "stores.nordstromrack.com",
+ "license": "授權使用",
+ "desc": "https://stores.nordstromrack.com/us/va/sterling/45575-dulles-eastern-plaza",
+ "boxes": [
+  [
+   196,
+   101,
+   367,
+   142,
+   "NORDSTROM",
+   0.98
+  ],
+  [
+   185,
+   121,
+   418,
+   219,
+   "rack",
+   1.0
+  ],
+  [
+   376,
+   290,
+   422,
+   314,
+   "stie",
+   0.84
+  ]
+ ],
+ "src": "file"
+}

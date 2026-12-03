@@ -1,0 +1,30 @@
+{
+ "key": "lafitness-us-v1",
+ "id": "lafitness",
+ "rg": "us",
+ "title": "US-156",
+ "w": 533,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/florida/la-fitness-286205182",
+ "boxes": [
+  [
+   55,
+   151,
+   162,
+   218,
+   "LA|",
+   0.33
+  ],
+  [
+   137,
+   109,
+   531,
+   219,
+   "IFITNESS",
+   0.91
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "towneplace-us-v1",
+ "id": "towneplace",
+ "rg": "us",
+ "title": "US-360",
+ "w": 1200,
+ "h": 1200,
+ "artist": "tripadvisor.ch",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.ch/Hotel_Review-g29161-d88272-Reviews-TownePlace_Suites_Orlando_Altamonte_Springs_Maitland-Altamonte_Springs_Florida.html",
+ "boxes": [
+  [
+   795,
+   551,
+   1200,
+   691,
+   "SUls",
+   0.37
+  ],
+  [
+   748,
+   683,
+   1200,
+   791,
+   "aRBlOTT",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

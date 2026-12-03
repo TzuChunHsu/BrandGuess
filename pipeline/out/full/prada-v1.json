@@ -1,0 +1,38 @@
+{
+ "key": "prada-v1",
+ "id": "prada",
+ "rg": "tw",
+ "title": "TW-221",
+ "w": 1600,
+ "h": 1161,
+ "artist": "vogue.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.vogue.com.tw/fashion/content-2144",
+ "boxes": [
+  [
+   706,
+   453,
+   985,
+   520,
+   "PiP ADA",
+   0.21
+  ],
+  [
+   114,
+   268,
+   309,
+   451,
+   "bbVD",
+   0.67
+  ],
+  [
+   70,
+   380,
+   283,
+   544,
+   "PRADA",
+   0.48
+  ]
+ ],
+ "src": "file"
+}

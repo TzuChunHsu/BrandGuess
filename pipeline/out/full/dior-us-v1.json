@@ -1,0 +1,30 @@
+{
+ "key": "dior-us-v1",
+ "id": "dior",
+ "rg": "us",
+ "title": "US-114",
+ "w": 1600,
+ "h": 1200,
+ "artist": "lvmh.com",
+ "license": "授權使用",
+ "desc": "https://www.lvmh.com/en/news-lvmh/dior-unveils-house-of-dior-new-york-french-elegance-in-the-heart-of-new-york-city",
+ "boxes": [
+  [
+   35,
+   481,
+   181,
+   625,
+   "DXR",
+   0.34
+  ],
+  [
+   1375,
+   448,
+   1491,
+   546,
+   "MT",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

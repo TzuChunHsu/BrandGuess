@@ -1,0 +1,46 @@
+{
+ "key": "hollister-us-v1",
+ "id": "hollister",
+ "rg": "us",
+ "title": "US-096",
+ "w": 1600,
+ "h": 1066,
+ "artist": "noozhawk.com",
+ "license": "授權使用",
+ "desc": "https://www.noozhawk.com/bizhawk_hollister_co-_for_teens_opens_in_downtown_santa_barbara_20210311/",
+ "boxes": [
+  [
+   506,
+   633,
+   613,
+   676,
+   "JEANS",
+   1.0
+  ],
+  [
+   508,
+   675,
+   605,
+   698,
+   "StaRting AT",
+   0.33
+  ],
+  [
+   495,
+   688,
+   598,
+   758,
+   "529",
+   1.0
+  ],
+  [
+   789,
+   166,
+   1045,
+   305,
+   "HOLLISTER ",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

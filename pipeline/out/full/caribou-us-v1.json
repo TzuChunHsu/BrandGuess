@@ -1,0 +1,46 @@
+{
+ "key": "caribou-us-v1",
+ "id": "caribou",
+ "rg": "us",
+ "title": "US-258",
+ "w": 1200,
+ "h": 1200,
+ "artist": "locations.cariboucoffee.com",
+ "license": "授權使用",
+ "desc": "https://locations.cariboucoffee.com/us/mn/burnsville/1100-east-county-road-42",
+ "boxes": [
+  [
+   601,
+   417,
+   857,
+   522,
+   "COFFEE",
+   0.8
+  ],
+  [
+   0,
+   496,
+   41,
+   551,
+   "W",
+   0.86
+  ],
+  [
+   726,
+   663,
+   776,
+   688,
+   "OPEN",
+   0.51
+  ],
+  [
+   558,
+   338,
+   889,
+   463,
+   "CARIBOU",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "chanel-us-v1",
+ "id": "chanel",
+ "rg": "us",
+ "title": "US-084",
+ "w": 1600,
+ "h": 1067,
+ "artist": "nyctourism.com",
+ "license": "授權使用",
+ "desc": "https://www.nyctourism.com/itineraries/essential-madison-avenue-luxury-shopping/",
+ "boxes": [
+  [
+   250,
+   100,
+   543,
+   210,
+   "CHANELE",
+   0.36
+  ],
+  [
+   980,
+   163,
+   1221,
+   263,
+   "CHANEL",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

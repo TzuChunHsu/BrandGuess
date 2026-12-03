@@ -1,0 +1,22 @@
+{
+ "key": "sonice-v1",
+ "id": "sonice",
+ "rg": "tw",
+ "title": "TW-349",
+ "w": 899,
+ "h": 652,
+ "artist": "so-nice.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.so-nice.com.tw/Article/Detail/56719",
+ "boxes": [
+  [
+   496,
+   234,
+   733,
+   417,
+   "C",
+   0.96
+  ]
+ ],
+ "src": "file"
+}

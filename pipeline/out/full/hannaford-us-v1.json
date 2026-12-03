@@ -1,0 +1,30 @@
+{
+ "key": "hannaford-us-v1",
+ "id": "hannaford",
+ "rg": "us",
+ "title": "US-330",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/maine/bangor/hannaford-pharmacy/2409361/",
+ "boxes": [
+  [
+   703,
+   201,
+   845,
+   318,
+   "@Drug ",
+   0.27
+  ],
+  [
+   623,
+   218,
+   751,
+   316,
+   "Toode",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

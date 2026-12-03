@@ -1,0 +1,62 @@
+{
+ "key": "meineke-us-v1",
+ "id": "meineke",
+ "rg": "us",
+ "title": "US-312",
+ "w": 1280,
+ "h": 720,
+ "artist": "groupon.com",
+ "license": "授權使用",
+ "desc": "https://www.groupon.com/deals/meineke-bolingbrook-oil-change",
+ "boxes": [
+  [
+   325,
+   130,
+   858,
+   324,
+   "meineke",
+   0.99
+  ],
+  [
+   372,
+   297,
+   793,
+   385,
+   "car care center",
+   0.75
+  ],
+  [
+   800,
+   645,
+   874,
+   680,
+   "2276",
+   0.96
+  ],
+  [
+   -27,
+   172,
+   206,
+   399,
+   "Deiele",
+   0.26
+  ],
+  [
+   62,
+   328,
+   169,
+   426,
+   "\"center",
+   0.44
+  ],
+  [
+   1014,
+   345,
+   1115,
+   394,
+   "Brakes",
+   0.52
+  ]
+ ],
+ "src": "file"
+}

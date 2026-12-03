@@ -1,0 +1,22 @@
+{
+ "key": "coffeebean-us-v1",
+ "id": "coffeebean",
+ "rg": "us",
+ "title": "US-150",
+ "w": 882,
+ "h": 588,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/5115-Wilshire-Blvd-Los-Angeles-CA/40731241/",
+ "boxes": [
+  [
+   242,
+   185,
+   606,
+   218,
+   "{ze Cofi%Bean & Tea Leaf .",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

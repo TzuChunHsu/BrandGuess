@@ -1,0 +1,22 @@
+{
+ "key": "etpet-v1",
+ "id": "etpet",
+ "rg": "tw",
+ "title": "TW-355",
+ "w": 600,
+ "h": 450,
+ "artist": "etipets.com",
+ "license": "授權使用",
+ "desc": "https://www.etipets.com/store",
+ "boxes": [
+  [
+   225,
+   273,
+   377,
+   315,
+   "東森寵物雲",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

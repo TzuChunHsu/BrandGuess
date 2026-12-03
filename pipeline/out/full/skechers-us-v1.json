@@ -1,0 +1,22 @@
+{
+ "key": "skechers-us-v1",
+ "id": "skechers",
+ "rg": "us",
+ "title": "US-120",
+ "w": 800,
+ "h": 533,
+ "artist": "businessday.co.za",
+ "license": "授權使用",
+ "desc": "https://www.businessday.co.za/bd/companies/retail-and-consumer/2025-05-05-skechers-to-go-private-for-942bn-in-record-sneaker-industry-deal/",
+ "boxes": [
+  [
+   -23,
+   44,
+   793,
+   355,
+   "SKECHERS",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

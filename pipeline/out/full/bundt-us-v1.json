@@ -1,0 +1,30 @@
+{
+ "key": "bundt-us-v1",
+ "id": "bundt",
+ "rg": "us",
+ "title": "US-264",
+ "w": 700,
+ "h": 525,
+ "artist": "heavenlydelightsbakery.com",
+ "license": "授權使用",
+ "desc": "https://heavenlydelightsbakery.com/bakery-near-me/nothing-bundt-cakes-on-centennial-center-boulevard/",
+ "boxes": [
+  [
+   383,
+   70,
+   696,
+   202,
+   "CAKES",
+   1.0
+  ],
+  [
+   20,
+   145,
+   267,
+   251,
+   "NOHNNG",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

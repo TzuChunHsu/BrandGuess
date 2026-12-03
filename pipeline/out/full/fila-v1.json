@@ -1,0 +1,22 @@
+{
+ "key": "fila-v1",
+ "id": "fila",
+ "rg": "tw",
+ "title": "TW-281",
+ "w": 795,
+ "h": 1192,
+ "artist": "goldenpin.org.tw",
+ "license": "授權使用",
+ "desc": "https://goldenpin.org.tw/goldenpin/zh-TW/winners/2213",
+ "boxes": [
+  [
+   554,
+   276,
+   772,
+   532,
+   "曰",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

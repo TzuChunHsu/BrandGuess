@@ -1,0 +1,30 @@
+{
+ "key": "cratebarrel-us-v1",
+ "id": "cratebarrel",
+ "rg": "us",
+ "title": "US-282",
+ "w": 1600,
+ "h": 1062,
+ "artist": "sfgate.com",
+ "license": "授權使用",
+ "desc": "https://www.sfgate.com/local/article/Crate-Barrel-in-San-Francisco-to-close-16951447.php",
+ "boxes": [
+  [
+   691,
+   145,
+   798,
+   211,
+   "55",
+   0.99
+  ],
+  [
+   200,
+   603,
+   1270,
+   843,
+   "Crate&Barrel",
+   0.46
+  ]
+ ],
+ "src": "file"
+}

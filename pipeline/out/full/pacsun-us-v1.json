@@ -1,0 +1,22 @@
+{
+ "key": "pacsun-us-v1",
+ "id": "pacsun",
+ "rg": "us",
+ "title": "US-294",
+ "w": 1600,
+ "h": 838,
+ "artist": "prnewswire.com",
+ "license": "授權使用",
+ "desc": "https://www.prnewswire.com/news-releases/pacsun-announces-new-pac-artist-network-series-collection-featuring-la-based-artist-brendan-monroe-302361904.html",
+ "boxes": [
+  [
+   548,
+   80,
+   1073,
+   165,
+   "P A C s U N",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "racetrac-us-v1",
+ "id": "racetrac",
+ "rg": "us",
+ "title": "US-216",
+ "w": 800,
+ "h": 420,
+ "artist": "cspdailynews.com",
+ "license": "授權使用",
+ "desc": "https://www.cspdailynews.com/technologyservices/racetrac-named-c-store-loyalty-champion",
+ "boxes": [
+  [
+   151,
+   115,
+   612,
+   303,
+   "Racerac",
+   0.43
+  ]
+ ],
+ "src": "file"
+}

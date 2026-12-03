@@ -1,0 +1,30 @@
+{
+ "key": "spectrum-us-v1",
+ "id": "spectrum",
+ "rg": "us",
+ "title": "US-174",
+ "w": 1000,
+ "h": 750,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/florida/kissimmee/spectrum/5728013/",
+ "boxes": [
+  [
+   811,
+   238,
+   929,
+   289,
+   "680",
+   1.0
+  ],
+  [
+   88,
+   292,
+   738,
+   455,
+   "Spectuml",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

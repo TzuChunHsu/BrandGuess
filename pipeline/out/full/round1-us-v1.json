@@ -1,0 +1,46 @@
+{
+ "key": "round1-us-v1",
+ "id": "round1",
+ "rg": "us",
+ "title": "US-300",
+ "w": 1080,
+ "h": 1080,
+ "artist": "round1usa.com",
+ "license": "授權使用",
+ "desc": "https://www.round1usa.com/locations/054dbf",
+ "boxes": [
+  [
+   380,
+   315,
+   591,
+   351,
+   "B 0WLING",
+   0.42
+  ],
+  [
+   607,
+   315,
+   641,
+   351,
+   "&",
+   0.9
+  ],
+  [
+   658,
+   311,
+   844,
+   352,
+   "ARCAD EE",
+   0.31
+  ],
+  [
+   349,
+   288,
+   928,
+   526,
+   "RAUND]",
+   0.45
+  ]
+ ],
+ "src": "file"
+}

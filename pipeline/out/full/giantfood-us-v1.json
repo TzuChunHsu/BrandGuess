@@ -1,0 +1,22 @@
+{
+ "key": "giantfood-us-v1",
+ "id": "giantfood",
+ "rg": "us",
+ "title": "US-222",
+ "w": 720,
+ "h": 537,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/virginia/oakton/giant-food/2091513/",
+ "boxes": [
+  [
+   149,
+   258,
+   528,
+   457,
+   "Giant",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

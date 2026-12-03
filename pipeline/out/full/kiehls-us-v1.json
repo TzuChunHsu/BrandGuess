@@ -1,0 +1,46 @@
+{
+ "key": "kiehls-us-v1",
+ "id": "kiehls",
+ "rg": "us",
+ "title": "US-192",
+ "w": 1600,
+ "h": 900,
+ "artist": "cnbc.com",
+ "license": "授權使用",
+ "desc": "https://www.cnbc.com/2015/06/26/the-unisex-skin-care-brand-thats-gaining-buzz.html",
+ "boxes": [
+  [
+   341,
+   118,
+   1046,
+   280,
+   "THLS SINCL",
+   0.22
+  ],
+  [
+   1076,
+   96,
+   1353,
+   218,
+   "1851",
+   0.84
+  ],
+  [
+   1120,
+   443,
+   1236,
+   496,
+   "KIEAES",
+   0.18
+  ],
+  [
+   343,
+   490,
+   436,
+   530,
+   "'KIEHL'S",
+   0.27
+  ]
+ ],
+ "src": "file"
+}

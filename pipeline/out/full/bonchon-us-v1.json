@@ -1,0 +1,70 @@
+{
+ "key": "bonchon-us-v1",
+ "id": "bonchon",
+ "rg": "us",
+ "title": "US-252",
+ "w": 1200,
+ "h": 1200,
+ "artist": "tripadvisor.co.uk",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.co.uk/Restaurant_Review-g33020-d14880156-Reviews-Bonchon_McKee-San_Jose_California.html",
+ "boxes": [
+  [
+   828,
+   258,
+   1013,
+   403,
+   "%e",
+   0.33
+  ],
+  [
+   407,
+   925,
+   540,
+   985,
+   "Qzen",
+   0.56
+  ],
+  [
+   697,
+   987,
+   757,
+   1022,
+   "37 1",
+   0.46
+  ],
+  [
+   171,
+   289,
+   814,
+   527,
+   "Bonchon",
+   1.0
+  ],
+  [
+   552,
+   432,
+   817,
+   519,
+   "CHICKEN",
+   0.88
+  ],
+  [
+   395,
+   475,
+   551,
+   539,
+   "FRIED",
+   1.0
+  ],
+  [
+   189,
+   497,
+   390,
+   565,
+   "KOREAN",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

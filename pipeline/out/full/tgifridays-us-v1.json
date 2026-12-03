@@ -1,0 +1,30 @@
+{
+ "key": "tgifridays-us-v1",
+ "id": "tgifridays",
+ "rg": "us",
+ "title": "US-138",
+ "w": 764,
+ "h": 401,
+ "artist": "nrn.com",
+ "license": "授權使用",
+ "desc": "https://www.nrn.com/casual-dining/tgi-fridays-closing-several-california-restaurants",
+ "boxes": [
+  [
+   220,
+   -4,
+   637,
+   196,
+   "FRIDAYS",
+   0.97
+  ],
+  [
+   82,
+   78,
+   242,
+   204,
+   "TGL",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

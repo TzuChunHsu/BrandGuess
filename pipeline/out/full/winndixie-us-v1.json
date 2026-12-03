@@ -1,0 +1,22 @@
+{
+ "key": "winndixie-us-v1",
+ "id": "winndixie",
+ "rg": "us",
+ "title": "US-228",
+ "w": 880,
+ "h": 495,
+ "artist": "wusf.org",
+ "license": "授權使用",
+ "desc": "https://www.wusf.org/economy-business/2025-10-25/winn-dixie-plans-to-scale-back-focus-florida",
+ "boxes": [
+  [
+   88,
+   114,
+   472,
+   368,
+   "WiDixie",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

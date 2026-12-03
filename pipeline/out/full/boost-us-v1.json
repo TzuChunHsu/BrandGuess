@@ -1,0 +1,22 @@
+{
+ "key": "boost-us-v1",
+ "id": "boost",
+ "rg": "us",
+ "title": "US-306",
+ "w": 533,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/pennsylvania/boost-mobile-277425619",
+ "boxes": [
+  [
+   138,
+   146,
+   504,
+   257,
+   "boostmobille",
+   0.68
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "disneystore-us-v1",
+ "id": "disneystore",
+ "rg": "us",
+ "title": "US-168",
+ "w": 1600,
+ "h": 1200,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/new-york/disney-store-274760543",
+ "boxes": [
+  [
+   566,
+   510,
+   665,
+   561,
+   "JATA",
+   0.36
+  ],
+  [
+   600,
+   640,
+   640,
+   680,
+   "@",
+   0.44
+  ],
+  [
+   791,
+   628,
+   890,
+   671,
+   "HaAJIAVA ",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

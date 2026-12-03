@@ -1,0 +1,38 @@
+{
+ "key": "cyclebar-us-v1",
+ "id": "cyclebar",
+ "rg": "us",
+ "title": "US-354",
+ "w": 1164,
+ "h": 900,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/420-Park-Ave-S-New-York-NY/32748769/",
+ "boxes": [
+  [
+   305,
+   356,
+   766,
+   443,
+   "GcYCLE B",
+   0.34
+  ],
+  [
+   349,
+   642,
+   419,
+   671,
+   "uvili",
+   0.18
+  ],
+  [
+   352,
+   665,
+   374,
+   699,
+   "=",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

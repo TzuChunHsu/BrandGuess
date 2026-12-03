@@ -1,0 +1,30 @@
+{
+ "key": "omega-us-v1",
+ "id": "omega",
+ "rg": "us",
+ "title": "US-102",
+ "w": 960,
+ "h": 640,
+ "artist": "design-fresco.co.jp",
+ "license": "授權使用",
+ "desc": "https://www.design-fresco.co.jp/works/retail/443/",
+ "boxes": [
+  [
+   392,
+   17,
+   550,
+   65,
+   "OMEGA",
+   0.61
+  ],
+  [
+   371,
+   407,
+   434,
+   444,
+   "bol5",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "bite2eat-v1",
+ "id": "bite2eat",
+ "rg": "tw",
+ "title": "TW-327",
+ "w": 604,
+ "h": 454,
+ "artist": "teavanilla.com",
+ "license": "授權使用",
+ "desc": "https://teavanilla.com/29263.html",
+ "boxes": [
+  [
+   219,
+   235,
+   287,
+   253,
+   "Bite2 Eat",
+   0.45
+  ],
+  [
+   290,
+   330,
+   316,
+   338,
+   "==#10",
+   0.24
+  ]
+ ],
+ "src": "file"
+}

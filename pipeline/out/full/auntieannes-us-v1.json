@@ -1,0 +1,22 @@
+{
+ "key": "auntieannes-us-v1",
+ "id": "auntieannes",
+ "rg": "us",
+ "title": "US-090",
+ "w": 960,
+ "h": 540,
+ "artist": "ctinsider.com",
+ "license": "授權使用",
+ "desc": "https://www.ctinsider.com/food/article/national-pretzel-day-2025-free-auntie-annes-wetzel-20294152.php",
+ "boxes": [
+  [
+   158,
+   60,
+   960,
+   193,
+   "IAutielmes",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

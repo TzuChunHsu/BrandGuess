@@ -1,0 +1,30 @@
+{
+ "key": "anntaylor-us-v1",
+ "id": "anntaylor",
+ "rg": "us",
+ "title": "US-276",
+ "w": 640,
+ "h": 480,
+ "artist": "aol.com",
+ "license": "授權使用",
+ "desc": "https://www.aol.com/three-stores-opening-grove-shrewsbury-091403668.html",
+ "boxes": [
+  [
+   131,
+   280,
+   212,
+   328,
+   "ANN",
+   1.0
+  ],
+  [
+   205,
+   296,
+   301,
+   342,
+   "IAYLOR",
+   0.69
+  ]
+ ],
+ "src": "file"
+}

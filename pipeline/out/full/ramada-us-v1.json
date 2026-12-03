@@ -1,0 +1,30 @@
+{
+ "key": "ramada-us-v1",
+ "id": "ramada",
+ "rg": "us",
+ "title": "US-324",
+ "w": 1600,
+ "h": 1067,
+ "artist": "wyndhamhotels.com",
+ "license": "授權使用",
+ "desc": "https://www.wyndhamhotels.com/ramada/rome-new-york/ramada-rome-verona/overview",
+ "boxes": [
+  [
+   620,
+   516,
+   946,
+   600,
+   "RAMADA",
+   1.0
+  ],
+  [
+   678,
+   608,
+   895,
+   641,
+   "BY WYNDHAM",
+   0.77
+  ]
+ ],
+ "src": "file"
+}

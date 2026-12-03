@@ -1,0 +1,54 @@
+{
+ "key": "pepperlunch-us-v1",
+ "id": "pepperlunch",
+ "rg": "us",
+ "title": "US-144",
+ "w": 1000,
+ "h": 751,
+ "artist": "pepper-lunch-10.wheree.com",
+ "license": "授權使用",
+ "desc": "https://pepper-lunch-10.wheree.com/",
+ "boxes": [
+  [
+   582,
+   642,
+   641,
+   671,
+   "Wrq",
+   0.2
+  ],
+  [
+   510,
+   39,
+   720,
+   164,
+   "Lunch",
+   1.0
+  ],
+  [
+   324,
+   130,
+   483,
+   223,
+   "Pepper",
+   0.84
+  ],
+  [
+   235,
+   163,
+   325,
+   228,
+   "2750",
+   0.87
+  ],
+  [
+   234,
+   189,
+   362,
+   269,
+   "ALTON",
+   0.7
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "yuzhenxin-v1",
+ "id": "yuzhenxin",
+ "rg": "tw",
+ "title": "TW-334",
+ "w": 780,
+ "h": 585,
+ "artist": "mobile01.com",
+ "license": "授權使用",
+ "desc": "https://www.mobile01.com/topicdetail.php?f=195&t=7004317",
+ "boxes": [
+  [
+   463,
+   147,
+   533,
+   163,
+   "YUJNSII",
+   0.31
+  ],
+  [
+   726,
+   292,
+   776,
+   320,
+   "Ll00",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

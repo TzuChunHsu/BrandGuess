@@ -1,0 +1,22 @@
+{
+ "key": "habit-us-v1",
+ "id": "habit",
+ "rg": "us",
+ "title": "US-246",
+ "w": 1080,
+ "h": 810,
+ "artist": "ameblo.jp",
+ "license": "授權使用",
+ "desc": "https://ameblo.jp/peachpanera/entry-12597972158.html",
+ "boxes": [
+  [
+   541,
+   430,
+   955,
+   516,
+   "BURGER GriLI",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

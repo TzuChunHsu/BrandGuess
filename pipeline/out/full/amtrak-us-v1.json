@@ -1,0 +1,30 @@
+{
+ "key": "amtrak-us-v1",
+ "id": "amtrak",
+ "rg": "us",
+ "title": "US-186",
+ "w": 640,
+ "h": 472,
+ "artist": "wanderu.com",
+ "license": "授權使用",
+ "desc": "https://www.wanderu.com/en-us/train-tickets/us-fl/fort-lauderdale/",
+ "boxes": [
+  [
+   241,
+   247,
+   351,
+   265,
+   "AMTRAK",
+   0.63
+  ],
+  [
+   103,
+   271,
+   133,
+   283,
+   "0777",
+   0.15
+  ]
+ ],
+ "src": "file"
+}

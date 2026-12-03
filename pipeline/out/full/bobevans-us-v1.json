@@ -1,0 +1,22 @@
+{
+ "key": "bobevans-us-v1",
+ "id": "bobevans",
+ "rg": "us",
+ "title": "US-234",
+ "w": 1600,
+ "h": 889,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g58856-d3361046-Reviews-Bob_Evans-Beckley_West_Virginia.html",
+ "boxes": [
+  [
+   536,
+   156,
+   1083,
+   320,
+   "BBobevans",
+   0.57
+  ]
+ ],
+ "src": "file"
+}

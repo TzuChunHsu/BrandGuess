@@ -1,0 +1,38 @@
+{
+ "key": "bestwestern-us-v1",
+ "id": "bestwestern",
+ "rg": "us",
+ "title": "US-180",
+ "w": 1023,
+ "h": 682,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Hotel_Review-g31589-d76914-Reviews-Best_Western_Windsor_Suites-Fayetteville_Arkansas.html",
+ "boxes": [
+  [
+   370,
+   149,
+   466,
+   208,
+   "BWV",
+   0.44
+  ],
+  [
+   237,
+   240,
+   587,
+   306,
+   "Best Western",
+   0.96
+  ],
+  [
+   412,
+   303,
+   435,
+   316,
+   "11422",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

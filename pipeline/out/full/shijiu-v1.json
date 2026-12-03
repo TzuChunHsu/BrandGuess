@@ -1,0 +1,22 @@
+{
+ "key": "shijiu-v1",
+ "id": "shijiu",
+ "rg": "tw",
+ "title": "TW-295",
+ "w": 600,
+ "h": 800,
+ "artist": "league-funny.com",
+ "license": "授權使用",
+ "desc": "https://www.league-funny.com/gossiping/article-248522",
+ "boxes": [
+  [
+   133,
+   301,
+   267,
+   337,
+   "抬汐茶屋",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

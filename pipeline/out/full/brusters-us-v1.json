@@ -1,0 +1,38 @@
+{
+ "key": "brusters-us-v1",
+ "id": "brusters",
+ "rg": "us",
+ "title": "US-336",
+ "w": 1080,
+ "h": 565,
+ "artist": "nextdoor.com",
+ "license": "授權使用",
+ "desc": "https://nextdoor.com/pages/brusters-ice-cream-chester-va/",
+ "boxes": [
+  [
+   272,
+   101,
+   508,
+   184,
+   "BRu $ STERS",
+   0.26
+  ],
+  [
+   586,
+   124,
+   688,
+   173,
+   "17115",
+   0.61
+  ],
+  [
+   382,
+   154,
+   498,
+   209,
+   "ricecream",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

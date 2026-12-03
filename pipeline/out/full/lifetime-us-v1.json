@@ -1,0 +1,22 @@
+{
+ "key": "lifetime-us-v1",
+ "id": "lifetime",
+ "rg": "us",
+ "title": "US-270",
+ "w": 576,
+ "h": 461,
+ "artist": "lifetime.life",
+ "license": "授權使用",
+ "desc": "https://www.lifetime.life/locations/mo/creve-coeur.html",
+ "boxes": [
+  [
+   167,
+   130,
+   443,
+   269,
+   "Liletiid",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

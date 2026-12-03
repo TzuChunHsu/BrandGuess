@@ -1,0 +1,38 @@
+{
+ "key": "kuoyuanye-v1",
+ "id": "kuoyuanye",
+ "rg": "tw",
+ "title": "TW-247",
+ "w": 640,
+ "h": 598,
+ "artist": "kissyourlife.boutir.com",
+ "license": "授權使用",
+ "desc": "https://kissyourlife.boutir.com/item/%E3%80%8A%E6%96%B0%E5%B9%B4%E5%9C%98%E3%80%8B%E5%8F%B0%E7%81%A3%F0%9F%87%B9%F0%9F%87%BC%E7%9B%B4%E9%80%81%40%E9%99%90%E6%99%82%E9%A0%90%E8%B3%BC%F0%9F%94%9B%E9%83%AD%E5%85%83%E7%9B%8A%E5%8F%B0%E5%8C%97%E5%B0%88%E9%96%80%E5%BA%97/5157711012036608",
+ "boxes": [
+  [
+   122,
+   28,
+   375,
+   142,
+   "郭示益",
+   0.4
+  ],
+  [
+   374,
+   74,
+   532,
+   100,
+   "KUO YUhIT YE",
+   0.23
+  ],
+  [
+   372,
+   100,
+   432,
+   126,
+   "18617",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

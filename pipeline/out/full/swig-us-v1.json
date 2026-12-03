@@ -1,0 +1,30 @@
+{
+ "key": "swig-us-v1",
+ "id": "swig",
+ "rg": "us",
+ "title": "US-342",
+ "w": 1600,
+ "h": 1199,
+ "artist": "buzzfeed.com",
+ "license": "授權使用",
+ "desc": "https://www.buzzfeed.com/laraparker/swig-soda-shop-utah-menu-drinks-prices",
+ "boxes": [
+  [
+   898,
+   1021,
+   1015,
+   1128,
+   "Svig",
+   0.31
+  ],
+  [
+   741,
+   204,
+   1148,
+   610,
+   "Jugz",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

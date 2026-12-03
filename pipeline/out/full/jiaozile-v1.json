@@ -1,0 +1,30 @@
+{
+ "key": "jiaozile-v1",
+ "id": "jiaozile",
+ "rg": "tw",
+ "title": "TW-314",
+ "w": 850,
+ "h": 566,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/328794",
+ "boxes": [
+  [
+   409,
+   219,
+   431,
+   233,
+   "口",
+   0.49
+  ],
+  [
+   339,
+   531,
+   391,
+   549,
+   "味ma",
+   0.6
+  ]
+ ],
+ "src": "file"
+}

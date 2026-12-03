@@ -1,0 +1,38 @@
+{
+ "key": "nagi-v1",
+ "id": "nagi",
+ "rg": "tw",
+ "title": "TW-308",
+ "w": 1080,
+ "h": 810,
+ "artist": "tw.openrice.com",
+ "license": "授權使用",
+ "desc": "https://tw.openrice.com/zh/taipei/r-ramen-nagi-zhongxiao-restaurant-daan-district-japanese-ramen-r76639",
+ "boxes": [
+  [
+   529,
+   187,
+   565,
+   205,
+   "nad]",
+   0.51
+  ],
+  [
+   960,
+   312,
+   1008,
+   342,
+   "底",
+   0.37
+  ],
+  [
+   272,
+   495,
+   328,
+   522,
+   "000",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

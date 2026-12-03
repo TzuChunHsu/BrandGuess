@@ -1,0 +1,54 @@
+{
+ "key": "whitecastle-us-v1",
+ "id": "whitecastle",
+ "rg": "us",
+ "title": "US-132",
+ "w": 1500,
+ "h": 2000,
+ "artist": "restaurantji.com",
+ "license": "授權使用",
+ "desc": "https://www.restaurantji.com/oh/columbus/white-castle-3/",
+ "boxes": [
+  [
+   496,
+   606,
+   873,
+   731,
+   "Castle",
+   0.94
+  ],
+  [
+   1303,
+   1175,
+   1431,
+   1221,
+   "Thite ",
+   0.31
+  ],
+  [
+   1306,
+   1206,
+   1425,
+   1250,
+   "Castle",
+   0.77
+  ],
+  [
+   945,
+   1357,
+   1007,
+   1382,
+   "PARKING",
+   0.68
+  ],
+  [
+   942,
+   1389,
+   1010,
+   1420,
+   "5250 FHe}",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

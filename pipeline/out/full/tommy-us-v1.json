@@ -1,0 +1,30 @@
+{
+ "key": "tommy-us-v1",
+ "id": "tommy",
+ "rg": "us",
+ "title": "US-108",
+ "w": 800,
+ "h": 600,
+ "artist": "holahouston.com",
+ "license": "授權使用",
+ "desc": "https://www.holahouston.com/que-hacer/de-compras/simon/",
+ "boxes": [
+  [
+   58,
+   200,
+   216,
+   228,
+   "To MMY =",
+   0.67
+  ],
+  [
+   228,
+   200,
+   374,
+   239,
+   "AILFIG ER",
+   0.66
+  ]
+ ],
+ "src": "file"
+}

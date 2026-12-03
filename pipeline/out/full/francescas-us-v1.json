@@ -1,0 +1,30 @@
+{
+ "key": "francescas-us-v1",
+ "id": "francescas",
+ "rg": "us",
+ "title": "US-348",
+ "w": 700,
+ "h": 700,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/delaware/francescas-364249357",
+ "boxes": [
+  [
+   89,
+   148,
+   690,
+   310,
+   "freancescds",
+   0.35
+  ],
+  [
+   361,
+   611,
+   443,
+   653,
+   "1710",
+   0.65
+  ]
+ ],
+ "src": "file"
+}
