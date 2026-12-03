@@ -1,74 +1,440 @@
 [
  {
-  "title": "File:家樂福樹林門市附近。 - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%E5%AE%B6%E6%A8%82%E7%A6%8F%E6%A8%B9%E6%9E%97%E9%96%80%E5%B8%82%E9%99%84%E8%BF%91%E3%80%82_-_panoramio.jpg/330px-%E5%AE%B6%E6%A8%82%E7%A6%8F%E6%A8%B9%E6%9E%97%E9%96%80%E5%B8%82%E9%99%84%E8%BF%91%E3%80%82_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3648,
-  "h": 2736,
-  "mime": "image/jpeg",
-  "artist": "C.L. Kao (eddie5150)",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%AE%B6%E6%A8%82%E7%A6%8F%E6%A8%B9%E6%9E%97%E9%96%80%E5%B8%82%E9%99%84%E8%BF%91%E3%80%82_-_panoramio.jpg",
-  "date": "Taken on 23 March 20",
+  "title": "File:20251219 160800 Carrefour Taiping parking lot.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/20251219_160800_Carrefour_Taiping_parking_lot.jpg/960px-20251219_160800_Carrefour_Taiping_parking_lot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20251219_160800_Carrefour_Taiping_parking_lot.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.881,
+    0.381,
+    0.997,
+    0.43,
+    "物轉型計",
+    0.59,
+    0
+   ],
+   [
+    0.789,
+    0.171,
+    1.012,
+    0.279,
+    "Carrefo1i",
+    0.25,
+    0.78
+   ]
+  ],
+  "mh": 0.108,
+  "score": 24.8,
   "i": 0
  },
  {
-  "title": "File:嘉義市 家樂福嘉義店 - panoramio.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E5%98%89%E7%BE%A9%E5%B8%82_%E5%AE%B6%E6%A8%82%E7%A6%8F%E5%98%89%E7%BE%A9%E5%BA%97_-_panoramio.jpg/330px-%E5%98%89%E7%BE%A9%E5%B8%82_%E5%AE%B6%E6%A8%82%E7%A6%8F%E5%98%89%E7%BE%A9%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:20251206 162206 Carrefour Dean Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/20251206_162206_Carrefour_Dean_Store.jpg/960px-20251206_162206_Carrefour_Dean_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 3264,
   "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Chi-Hung Lin",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82_%E5%AE%B6%E6%A8%82%E7%A6%8F%E5%98%89%E7%BE%A9%E5%BA%97_-_panoramio.jpg",
-  "date": "Taken on 15 August 2",
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20251206_162206_Carrefour_Dean_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.106,
+    0.385,
+    0.189,
+    0.433,
+    "$290.",
+    0.83,
+    0
+   ],
+   [
+    0.296,
+    0.554,
+    0.343,
+    0.583,
+    "OPEi!",
+    0.52,
+    0
+   ],
+   [
+    0.283,
+    0.216,
+    0.42,
+    0.319,
+    "Carrefour",
+    0.76,
+    1.0
+   ]
+  ],
+  "mh": 0.103,
+  "score": 24.3,
   "i": 1
  },
  {
-  "title": "File:Carrefour, Taiwan-style (4473414816).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Carrefour%2C_Taiwan-style_%284473414816%29.jpg/330px-Carrefour%2C_Taiwan-style_%284473414816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1280,
-  "h": 960,
-  "mime": "image/jpeg",
-  "artist": "Luigi Guarino from Bonn, Germany",
-  "license": "CC BY 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour,_Taiwan-style_(4473414816).jpg",
-  "date": "2010-02-27 08:53",
+  "title": "File:20251221 150838 Carrefour Xalu Enterence.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/20251221_150838_Carrefour_Xalu_Enterence.jpg/960px-20251221_150838_Carrefour_Xalu_Enterence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20251221_150838_Carrefour_Xalu_Enterence.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.672,
+    0.511,
+    0.731,
+    0.556,
+    "入口",
+    0.99,
+    0
+   ],
+   [
+    0.599,
+    0.554,
+    0.629,
+    0.58,
+    "ElT",
+    0.81,
+    0
+   ],
+   [
+    0.588,
+    0.333,
+    0.733,
+    0.421,
+    "Carrefour",
+    0.69,
+    1.0
+   ],
+   [
+    0.567,
+    0.382,
+    0.766,
+    0.482,
+    "家榮福沙鹿店",
+    0.72,
+    0.67
+   ],
+   [
+    0.68,
+    0.436,
+    0.763,
+    0.495,
+    "歡迎您",
+    0.91,
+    0
+   ]
+  ],
+  "mh": 0.1,
+  "score": 24.0,
   "i": 2
  },
  {
-  "title": "File:20260915 185934 Prosperity Plaza Carrefour Taiping.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/20260915_185934_Prosperity_Plaza_Carrefour_Taiping.jpg/330px-20260915_185934_Prosperity_Plaza_Carrefour_Taiping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4080,
-  "h": 3060,
-  "mime": "image/jpeg",
-  "artist": "Saimmx",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:20260915_185934_Prosperity_Plaza_Carrefour_Taiping.jpg",
-  "date": "2026-09-15 18:59:34",
+  "title": "File:Carrefour Hyper Markets Kaoshiung Xin nan Store - 20250719.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Carrefour_Hyper_Markets_Kaoshiung_Xin_nan_Store_-_20250719.jpg/960px-Carrefour_Hyper_Markets_Kaoshiung_Xin_nan_Store_-_20250719.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Lumery",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Kaoshiung_Xin_nan_Store_-_20250719.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.244,
+    0.563,
+    0.36,
+    0.624,
+    "家柴福",
+    0.53,
+    0.67
+   ],
+   [
+    0.232,
+    0.613,
+    0.361,
+    0.693,
+    "斷楠店",
+    0.61,
+    0
+   ],
+   [
+    0.596,
+    0.367,
+    0.739,
+    0.455,
+    "Cartefour",
+    0.79,
+    0.89
+   ],
+   [
+    0.235,
+    0.521,
+    0.372,
+    0.589,
+    "Carrefour",
+    0.99,
+    1.0
+   ],
+   [
+    0.422,
+    0.546,
+    0.551,
+    0.624,
+    "迪卡儂",
+    0.72,
+    0
+   ]
+  ],
+  "mh": 0.088,
+  "score": 22.800000000000004,
   "i": 3
  },
  {
-  "title": "File:20260828 172416 Prosperity Plaza Carrefour Danxin.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20260828_172416_Prosperity_Plaza_Carrefour_Danxin.jpg/330px-20260828_172416_Prosperity_Plaza_Carrefour_Danxin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4080,
-  "h": 3060,
-  "mime": "image/jpeg",
-  "artist": "Saimmx",
-  "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:20260828_172416_Prosperity_Plaza_Carrefour_Danxin.jpg",
-  "date": "2026-08-28 17:24:16",
+  "title": "File:Carrefour Hyper Markets Kaohsiung Nantzu Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carrefour_Hyper_Markets_Kaohsiung_Nantzu_Store.jpg/960px-Carrefour_Hyper_Markets_Kaohsiung_Nantzu_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1836,
+  "artist": "Lumery",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Kaohsiung_Nantzu_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.49,
+    0.459,
+    0.636,
+    0.533,
+    "Carrefour",
+    0.97,
+    1.0
+   ]
+  ],
+  "mh": 0.074,
+  "score": 21.400000000000002,
   "i": 4
  },
  {
-  "title": "File:20260823 171233 Prosperity Plaza Carrefour Tucheng.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/20260823_171233_Prosperity_Plaza_Carrefour_Tucheng.jpg/330px-20260823_171233_Prosperity_Plaza_Carrefour_Tucheng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Carrefour Neihu Store 20200323.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Carrefour_Neihu_Store_20200323.jpg/960px-Carrefour_Neihu_Store_20200323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Neihu_Store_20200323.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.649,
+    0.706,
+    0.718,
+    0.798,
+    "Pa",
+    0.84,
+    0
+   ],
+   [
+    0.598,
+    0.089,
+    0.681,
+    0.161,
+    "Curefour",
+    0.47,
+    0.82
+   ],
+   [
+    0.371,
+    0.234,
+    0.497,
+    0.306,
+    "Carfcfour",
+    0.42,
+    0.78
+   ],
+   [
+    0.639,
+    0.425,
+    0.697,
+    0.475,
+    "王",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.072,
+  "score": 21.200000000000003,
+  "i": 5
+ },
+ {
+  "title": "File:Carrefour Hyper Markets Kaoshiung Cheng Gong Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Carrefour_Hyper_Markets_Kaoshiung_Cheng_Gong_Store.jpg/960px-Carrefour_Hyper_Markets_Kaoshiung_Cheng_Gong_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Lumery",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Kaoshiung_Cheng_Gong_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.157,
+    0.546,
+    0.226,
+    0.569,
+    "二 Jofull",
+    0.21,
+    0
+   ],
+   [
+    0.367,
+    0.563,
+    0.55,
+    0.622,
+    "Carrefour",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.900000000000006,
+  "i": 6
+ },
+ {
+  "title": "File:Carrefour Hyper Markets Pingtung Xinping Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Carrefour_Hyper_Markets_Pingtung_Xinping_Store.jpg/960px-Carrefour_Hyper_Markets_Pingtung_Xinping_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Lumery",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Pingtung_Xinping_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.299,
+    0.241,
+    0.439,
+    0.296,
+    "Carrefour",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.055,
+  "score": 19.5,
+  "i": 7
+ },
+ {
+  "title": "File:20251219 160754 Carrefour Taiping Enterence.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20251219_160754_Carrefour_Taiping_Enterence.jpg/960px-20251219_160754_Carrefour_Taiping_Enterence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 4080,
   "h": 3060,
-  "mime": "image/jpeg",
   "artist": "Saimmx",
   "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:20260823_171233_Prosperity_Plaza_Carrefour_Tucheng.jpg",
-  "date": "2026-08-23 17:12:34",
-  "i": 5
+  "desc": "https://commons.wikimedia.org/wiki/File:20251219_160754_Carrefour_Taiping_Enterence.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.433,
+    0.293,
+    0.611,
+    0.344,
+    "Carsefo1f",
+    0.29,
+    0.67
+   ],
+   [
+    0.662,
+    0.398,
+    0.765,
+    0.428,
+    "凸=",
+    0.3,
+    0
+   ],
+   [
+    0.781,
+    0.385,
+    0.878,
+    0.43,
+    "德周遊戲",
+    0.79,
+    0
+   ],
+   [
+    0.462,
+    0.517,
+    0.538,
+    0.543,
+    "芙好生活",
+    0.44,
+    0
+   ],
+   [
+    0.7,
+    0.593,
+    0.733,
+    0.607,
+    "==:-1.",
+    0.28,
+    0
+   ],
+   [
+    0.482,
+    0.713,
+    0.529,
+    0.743,
+    "砸",
+    0.64,
+    0
+   ]
+  ],
+  "mh": 0.051,
+  "score": 19.099999999999998,
+  "i": 8
+ },
+ {
+  "title": "File:Carrefour Hyper Markets Kaoshiung Guang Hua Store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Carrefour_Hyper_Markets_Kaoshiung_Guang_Hua_Store.jpg/960px-Carrefour_Hyper_Markets_Kaoshiung_Guang_Hua_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Lumery",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Carrefour_Hyper_Markets_Kaoshiung_Guang_Hua_Store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.533,
+    0.363,
+    0.706,
+    0.411,
+    "Carrefour",
+    0.53,
+    1.0
+   ],
+   [
+    0.893,
+    0.391,
+    0.957,
+    0.428,
+    "[家樂福",
+    0.28,
+    1.0
+   ],
+   [
+    0.239,
+    0.567,
+    0.314,
+    0.581,
+    "0",
+    0.37,
+    0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 9
  }
 ]

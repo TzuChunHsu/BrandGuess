@@ -1,74 +1,411 @@
 [
  {
-  "title": "File:Papa John's scooters.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Papa_John%27s_scooters.jpg/330px-Papa_John%27s_scooters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2048,
-  "h": 1536,
-  "mime": "image/jpeg",
-  "artist": "Jordy Schaap",
-  "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_scooters.jpg",
-  "date": "2017-11-21",
+  "title": "File:Papa John's, Thomasville.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Papa_John%27s%2C_Thomasville.jpg/960px-Papa_John%27s%2C_Thomasville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s,_Thomasville.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.392,
+    0.204,
+    0.683,
+    0.321,
+    "PAPA JOHNS",
+    0.51,
+    1.0
+   ],
+   [
+    0.958,
+    0.517,
+    0.992,
+    0.567,
+    "R",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.117,
+  "score": 25.700000000000003,
   "i": 0
  },
  {
-  "title": "File:Newcastle-under-Lyme, convenience store and pizza outlet - geograph.org.uk - 5205298.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Newcastle-under-Lyme%2C_convenience_store_and_pizza_outlet_-_geograph.org.uk_-_5205298.jpg/330px-Newcastle-under-Lyme%2C_convenience_store_and_pizza_outlet_-_geograph.org.uk_-_5205298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3264,
-  "h": 2448,
-  "mime": "image/jpeg",
-  "artist": "Jonathan Hutchins",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Newcastle-under-Lyme,_convenience_store_and_pizza_outlet_-_geograph.org.uk_-_5205298.jpg",
-  "date": "2016-11-20",
+  "title": "File:Bitcoin Pizza Day Papa John’s Atlantic Ave Jacksonville FL.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bitcoin_Pizza_Day_Papa_John%E2%80%99s_Atlantic_Ave_Jacksonville_FL.jpg/960px-Bitcoin_Pizza_Day_Papa_John%E2%80%99s_Atlantic_Ave_Jacksonville_FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1870,
+  "h": 2338,
+  "artist": "Sanjev Rajaram",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bitcoin_Pizza_Day_Papa_John%E2%80%99s_Atlantic_Ave_Jacksonville_FL.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.924,
+    0.003,
+    1.0,
+    0.07,
+    "RC",
+    0.27,
+    0
+   ],
+   [
+    0.292,
+    0.156,
+    0.731,
+    0.246,
+    "Papa John's ",
+    0.7,
+    1.0
+   ],
+   [
+    0.188,
+    0.234,
+    0.838,
+    0.278,
+    "Makers of the famous Bitcoin Pizzas",
+    0.77,
+    0
+   ],
+   [
+    0.443,
+    0.294,
+    0.738,
+    0.37,
+    "22, 2010",
+    1.0,
+    0
+   ],
+   [
+    0.383,
+    0.718,
+    0.625,
+    0.747,
+    "Jacksonville Florida",
+    1.0,
+    0
+   ],
+   [
+    0.303,
+    0.738,
+    0.722,
+    0.769,
+    "Home of the First Bitcoin Purchase",
+    0.97,
+    0
+   ],
+   [
+    0.253,
+    0.772,
+    0.769,
+    0.807,
+    "Donated by the Jacksonville Bitcoin meetup",
+    0.85,
+    0
+   ],
+   [
+    0.224,
+    0.804,
+    0.799,
+    0.846,
+    "WWW facebook com/JacksonvilleBitcoin/",
+    0.6,
+    0
+   ],
+   [
+    0.278,
+    0.291,
+    0.455,
+    0.378,
+    "May",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.09,
+  "score": 23.0,
   "i": 1
  },
  {
-  "title": "File:Airline Shopping Center, Metairie, Louisiana, June 2021 - 13.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Airline_Shopping_Center%2C_Metairie%2C_Louisiana%2C_June_2021_-_13.jpg/330px-Airline_Shopping_Center%2C_Metairie%2C_Louisiana%2C_June_2021_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5184,
-  "h": 3504,
-  "mime": "image/jpeg",
-  "artist": "Infrogmation of New Orleans",
+  "title": "File:Papa John's San José de la Estrella, La Florida, Santiago 20250813.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Papa_John%27s_San_Jos%C3%A9_de_la_Estrella%2C_La_Florida%2C_Santiago_20250813.jpg/960px-Papa_John%27s_San_Jos%C3%A9_de_la_Estrella%2C_La_Florida%2C_Santiago_20250813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3503,
+  "h": 2335,
+  "artist": "Carlos Figueroa Rojas",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Airline_Shopping_Center,_Metairie,_Louisiana,_June_2021_-_13.jpg",
-  "date": "2021-06-08 11:42:36",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_San_Jos%C3%A9_de_la_Estrella,_La_Florida,_Santiago_20250813.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.385,
+    0.133,
+    0.589,
+    0.246,
+    "Quob",
+    0.28,
+    0
+   ],
+   [
+    0.276,
+    0.385,
+    0.514,
+    0.438,
+    "NEJORSINGRIDIDIES NEJORPIZA",
+    0.39,
+    0
+   ],
+   [
+    0.668,
+    0.352,
+    0.822,
+    0.431,
+    "papajohns cl",
+    0.37,
+    1.0
+   ]
+  ],
+  "mh": 0.079,
+  "score": 21.900000000000002,
   "i": 2
  },
  {
-  "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/A_Papa_John%27s_pizza_restaurant_in_Asheville%2C_North_Carolina_01.jpg/330px-A_Papa_John%27s_pizza_restaurant_in_Asheville%2C_North_Carolina_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:A_Papa_John%27s_pizza_restaurant_in_Asheville,_North_Carolina_01.jpg",
-  "date": "2025-05-06 13:02:22",
+  "title": "File:PXL 20230526 220756223 cheese pizza in a pizza box from Papa Johns on a park bench at Ritter Park with jalapeños.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/PXL_20230526_220756223_cheese_pizza_in_a_pizza_box_from_Papa_Johns_on_a_park_bench_at_Ritter_Park_with_jalape%C3%B1os.jpg/960px-PXL_20230526_220756223_cheese_pizza_in_a_pizza_box_from_Papa_Johns_on_a_park_bench_at_Ritter_Park_with_jalape%C3%B1os.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "WalkingRadiance",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PXL_20230526_220756223_cheese_pizza_in_a_pizza_box_from_Papa_Johns_on_a_park_bench_at_Ritter_Park_with_jalape%C3%B1os.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 3
  },
  {
-  "title": "File:A Papa John's pizza restaurant in Asheville, North Carolina 02.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/A_Papa_John%27s_pizza_restaurant_in_Asheville%2C_North_Carolina_02.jpg/330px-A_Papa_John%27s_pizza_restaurant_in_Asheville%2C_North_Carolina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5712,
-  "h": 4284,
-  "mime": "image/jpeg",
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:A_Papa_John%27s_pizza_restaurant_in_Asheville,_North_Carolina_02.jpg",
-  "date": "2025-05-06 13:02:24",
+  "title": "File:Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg/960px-Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Infrogmation",
+  "license": "CC BY 2.5",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chalmette19Feb06SiltyPapaJohnsTracyNails.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.528,
+    0.176,
+    0.583,
+    0.218,
+    "PutA",
+    0.23,
+    0
+   ],
+   [
+    0.529,
+    0.2,
+    0.657,
+    0.339,
+    "MD",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:Papa John's Pizza in the Philippines 03.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Papa_John%27s_Pizza_in_the_Philippines_03.jpg/330px-Papa_John%27s_Pizza_in_the_Philippines_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 5184,
-  "h": 3888,
-  "mime": "image/jpeg",
-  "artist": "LubGua987",
+  "title": "File:Papa John's and Great Clips at Bradfordville Center, Bradfordville, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Papa_John%27s_and_Great_Clips_at_Bradfordville_Center%2C_Bradfordville%2C_Florida.jpg/960px-Papa_John%27s_and_Great_Clips_at_Bradfordville_Center%2C_Bradfordville%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2739,
+  "h": 2163,
+  "artist": "The Bushranger",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_Pizza_in_the_Philippines_03.jpg",
-  "date": "2022-03-18 19:19:14",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_and_Great_Clips_at_Bradfordville_Center,_Bradfordville,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.538,
+    0.202,
+    0.793,
+    0.28,
+    "Great Clips",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:Papa John's on North Monroe Street, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Papa_John%27s_on_North_Monroe_Street%2C_Tallahassee%2C_Florida.jpg/960px-Papa_John%27s_on_North_Monroe_Street%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_on_North_Monroe_Street,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.165,
+    0.31,
+    0.218,
+    0.361,
+    "BUY",
+    0.95,
+    0
+   ],
+   [
+    0.278,
+    0.389,
+    0.331,
+    0.446,
+    "KADE",
+    0.41,
+    0
+   ],
+   [
+    0.226,
+    0.391,
+    0.335,
+    0.496,
+    "SHo4",
+    0.24,
+    0
+   ],
+   [
+    0.164,
+    0.402,
+    0.261,
+    0.48,
+    "Tallahassee '",
+    0.46,
+    0
+   ],
+   [
+    0.049,
+    0.6,
+    0.114,
+    0.691,
+    "0",
+    0.66,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:Papa John's on West Tennessee Street, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Papa_John%27s_on_West_Tennessee_Street%2C_Tallahassee%2C_Florida.jpg/960px-Papa_John%27s_on_West_Tennessee_Street%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_on_West_Tennessee_Street,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.604,
+    0.365,
+    0.693,
+    0.402,
+    "850-800",
+    0.93,
+    0
+   ],
+   [
+    0.638,
+    0.45,
+    0.765,
+    0.476,
+    "JRFLEGAL.com",
+    0.75,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:Papa John's Pizza (15931284631).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Papa_John%27s_Pizza_%2815931284631%29.jpg/960px-Papa_John%27s_Pizza_%2815931284631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4272,
+  "h": 2848,
+  "artist": "Phillip Pessar from Miami, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s_Pizza_(15931284631).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.565,
+    0.402,
+    0.618,
+    0.44,
+    "PILZA",
+    0.72,
+    0
+   ],
+   [
+    0.496,
+    0.448,
+    0.585,
+    0.535,
+    "CHLC",
+    0.22,
+    0
+   ],
+   [
+    0.111,
+    -0.014,
+    0.235,
+    0.081,
+    "SOonER.",
+    0.65,
+    0
+   ],
+   [
+    0.518,
+    0.213,
+    0.587,
+    0.279,
+    "I",
+    0.61,
+    0
+   ],
+   [
+    0.553,
+    0.429,
+    0.686,
+    0.581,
+    "TD",
+    0.2,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:Papa John's, Apalachee Pkwy, Tallahassee.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Papa_John%27s%2C_Apalachee_Pkwy%2C_Tallahassee.JPG/960px-Papa_John%27s%2C_Apalachee_Pkwy%2C_Tallahassee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Papa_John%27s,_Apalachee_Pkwy,_Tallahassee.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 9
  }
 ]

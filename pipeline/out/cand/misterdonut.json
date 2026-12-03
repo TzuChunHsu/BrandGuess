@@ -1,74 +1,322 @@
 [
  {
-  "title": "File:Mister Donut Shuanglian Store 20161106.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mister_Donut_Shuanglian_Store_20161106.jpg/330px-Mister_Donut_Shuanglian_Store_20161106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4896,
-  "h": 3264,
-  "mime": "image/jpeg",
-  "artist": "玄史生",
+  "title": "File:JP 沖繩 Okinawa 那霸市 Naha City mall shop Mister Donut February 2026 N13P 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8%E5%B8%82_Naha_City_mall_shop_Mister_Donut_February_2026_N13P_01.jpg/960px-JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8%E5%B8%82_Naha_City_mall_shop_Mister_Donut_February_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "NORTLAUKAU 26088 JP",
   "license": "CC0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_Shuanglian_Store_20161106.jpg",
-  "date": "2016-11-06 14:16:25",
+  "desc": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8%E5%B8%82_Naha_City_mall_shop_Mister_Donut_February_2026_N13P_01.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.154,
+    0.07,
+    0.982,
+    0.261,
+    "Misterpon",
+    0.47,
+    0.8
+   ],
+   [
+    0.029,
+    0.928,
+    0.251,
+    0.965,
+    "REDMI MOIE 13 PRo",
+    0.33,
+    0
+   ],
+   [
+    0.779,
+    0.928,
+    0.971,
+    0.965,
+    "2026.02.05|8:12",
+    0.66,
+    0
+   ]
+  ],
+  "mh": 0.191,
+  "score": 33.1,
   "i": 0
  },
  {
-  "title": "File:In the Mister Donut store on Sanmin Rd. in Taichung upon its Opening.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/In_the_Mister_Donut_store_on_Sanmin_Rd._in_Taichung_upon_its_Opening.jpg/330px-In_the_Mister_Donut_store_on_Sanmin_Rd._in_Taichung_upon_its_Opening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2848,
-  "h": 2136,
-  "mime": "image/jpeg",
-  "artist": "H.T. Yu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:In_the_Mister_Donut_store_on_Sanmin_Rd._in_Taichung_upon_its_Opening.jpg",
-  "date": "2007-04-28 14:32:06",
+  "title": "File:Mister Donut store at Kaohsiung.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mister_Donut_store_at_Kaohsiung.jpg/960px-Mister_Donut_store_at_Kaohsiung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4096,
+  "h": 2304,
+  "artist": "Suyash Dwivedi",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_store_at_Kaohsiung.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.262,
+    0.212,
+    0.738,
+    0.373,
+    "Mister Donut",
+    0.77,
+    1.0
+   ],
+   [
+    -0.01,
+    0.227,
+    0.158,
+    0.387,
+    "rDolut",
+    0.42,
+    0.77
+   ]
+  ],
+  "mh": 0.161,
+  "score": 30.1,
   "i": 1
  },
  {
-  "title": "File:Opening of a Mister Donut store on Sanmin Rd., Taichung.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Opening_of_a_Mister_Donut_store_on_Sanmin_Rd.%2C_Taichung.jpg/330px-Opening_of_a_Mister_Donut_store_on_Sanmin_Rd.%2C_Taichung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2016,
-  "h": 3024,
-  "mime": "image/jpeg",
-  "artist": "H.T. Yu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Opening_of_a_Mister_Donut_store_on_Sanmin_Rd.,_Taichung.jpg",
-  "date": "2007-04-28 16:46:21",
+  "title": "File:Mister Donut New Minquan West Store 20161106.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mister_Donut_New_Minquan_West_Store_20161106.jpg/960px-Mister_Donut_New_Minquan_West_Store_20161106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4113,
+  "h": 3085,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_New_Minquan_West_Store_20161106.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.189,
+    0.127,
+    0.395,
+    0.273,
+    "Mister",
+    0.92,
+    1.0
+   ],
+   [
+    0.445,
+    0.721,
+    0.528,
+    0.79,
+    "Frehh",
+    0.76,
+    0
+   ],
+   [
+    0.513,
+    0.733,
+    0.65,
+    0.818,
+    "DONUTS",
+    0.86,
+    0.77
+   ]
+  ],
+  "mh": 0.146,
+  "score": 28.6,
   "i": 2
  },
  {
-  "title": "File:Queue at the Mister Donut on Sanmin Rd., Taichung 03.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Queue_at_the_Mister_Donut_on_Sanmin_Rd.%2C_Taichung_03.jpg/330px-Queue_at_the_Mister_Donut_on_Sanmin_Rd.%2C_Taichung_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2136,
-  "h": 2848,
-  "mime": "image/jpeg",
-  "artist": "H.T. Yu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Queue_at_the_Mister_Donut_on_Sanmin_Rd.,_Taichung_03.jpg",
-  "date": "2007-04-28 14:22:55",
+  "title": "File:Mister Donut Sendaichuodori Shop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mister_Donut_Sendaichuodori_Shop.jpg/960px-Mister_Donut_Sendaichuodori_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1200,
+  "h": 1600,
+  "artist": "Kuha455405",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_Sendaichuodori_Shop.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.353,
+    0.564,
+    0.593,
+    0.596,
+    "Mister Donmt",
+    0.24,
+    0.91
+   ],
+   [
+    0.601,
+    0.709,
+    0.662,
+    0.724,
+    "11",
+    0.28,
+    0
+   ],
+   [
+    0.609,
+    0.225,
+    0.737,
+    0.259,
+    "iSt2[",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.032,
+  "score": 17.200000000000003,
   "i": 3
  },
  {
-  "title": "File:Queue at the Mister Donut on Sanmin Rd., Taichung 01.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Queue_at_the_Mister_Donut_on_Sanmin_Rd.%2C_Taichung_01.jpg/330px-Queue_at_the_Mister_Donut_on_Sanmin_Rd.%2C_Taichung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 3024,
-  "h": 2016,
-  "mime": "image/jpeg",
-  "artist": "H.T. Yu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Queue_at_the_Mister_Donut_on_Sanmin_Rd.,_Taichung_01.jpg",
-  "date": "2007-04-28 14:27:25",
+  "title": "File:Kingstone Minsheng Store and Mister Donut Minsheng East Road Shop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg/960px-Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
   "i": 4
  },
  {
-  "title": "File:Scene on Sanmin Rd. near Yizhong street, Taichung.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Scene_on_Sanmin_Rd._near_Yizhong_street%2C_Taichung.jpg/330px-Scene_on_Sanmin_Rd._near_Yizhong_street%2C_Taichung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 2136,
-  "h": 2848,
-  "mime": "image/jpeg",
-  "artist": "H.T. Yu",
-  "license": "CC BY-SA 2.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Scene_on_Sanmin_Rd._near_Yizhong_street,_Taichung.jpg",
-  "date": "2007-04-28 14:20:54",
+  "title": "File:Mister Donut Fubei Store 20160728.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mister_Donut_Fubei_Store_20160728.jpg/960px-Mister_Donut_Fubei_Store_20160728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4482,
+  "h": 2969,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_Fubei_Store_20160728.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.292,
+    0.428,
+    0.361,
+    0.482,
+    "輿北密",
+    0.58,
+    0
+   ],
+   [
+    0.283,
+    0.482,
+    0.35,
+    0.537,
+    "400",
+    0.98,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
   "i": 5
+ },
+ {
+  "title": "File:Mister Donut Shuanglian Store 20161106.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mister_Donut_Shuanglian_Store_20161106.jpg/960px-Mister_Donut_Shuanglian_Store_20161106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_Shuanglian_Store_20161106.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.233,
+    0.525,
+    0.411,
+    0.579,
+    "DONUT &COFFEE",
+    0.84,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 6
+ },
+ {
+  "title": "File:Mister Donut Unimo Chiharadai Shop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mister_Donut_Unimo_Chiharadai_Shop.jpg/960px-Mister_Donut_Unimo_Chiharadai_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "財団エックス",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mister_Donut_Unimo_Chiharadai_Shop.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.501,
+    0.517,
+    0.526,
+    0.557,
+    "卜",
+    0.56,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 7
+ },
+ {
+  "title": "File:JP 日本 Japan 沖繩 OKINAWA 那霸 Naha city walk shop Mister Donut Store 1557pm January 2025 R12S.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_city_walk_shop_Mister_Donut_Store_1557pm_January_2025_R12S.jpg/960px-JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_city_walk_shop_Mister_Donut_Store_1557pm_January_2025_R12S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Naha Mama Pavilionz",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_city_walk_shop_Mister_Donut_Store_1557pm_January_2025_R12S.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.012,
+    0.728,
+    0.051,
+    0.757,
+    "步道",
+    0.73,
+    0
+   ],
+   [
+    0.779,
+    0.935,
+    0.971,
+    0.965,
+    "20 25.01=1415:57",
+    0.2,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 8
+ },
+ {
+  "title": "File:ミスタードーナツ閉店のお知らせ（イズミヤ枚方店）.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E3%82%A4%E3%82%BA%E3%83%9F%E3%83%A4%E6%9E%9A%E6%96%B9%E5%BA%97%EF%BC%89.jpg/960px-%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E3%82%A4%E3%82%BA%E3%83%9F%E3%83%A4%E6%9E%9A%E6%96%B9%E5%BA%97%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "jz5",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E3%82%A4%E3%82%BA%E3%83%9F%E3%83%A4%E6%9E%9A%E6%96%B9%E5%BA%97%EF%BC%89.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.303,
+    0.218,
+    0.776,
+    0.28,
+    "三7夕-卜-+少",
+    0.3,
+    0
+   ],
+   [
+    0.328,
+    0.269,
+    0.749,
+    0.335,
+    "閉店0方知5廿",
+    0.21,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 9
  }
 ]
