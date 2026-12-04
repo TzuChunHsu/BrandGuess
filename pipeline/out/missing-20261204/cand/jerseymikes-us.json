@@ -1,0 +1,138 @@
+[
+ {
+  "title": "File:Jersey Mike's Subs.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jersey_Mike%27s_Subs.jpg/960px-Jersey_Mike%27s_Subs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "JBTHEMILKER",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jersey_Mike%27s_Subs.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.639,
+    0.622,
+    0.7,
+    0.667,
+    "@orm",
+    0.38,
+    0
+   ],
+   [
+    0.246,
+    0.635,
+    0.318,
+    0.709,
+    "(8",
+    0.25,
+    0
+   ],
+   [
+    0.468,
+    0.195,
+    0.533,
+    0.251,
+    "SuBs",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 0
+ },
+ {
+  "title": "File:Jersey Mike's Subs and dental clinic at SouthWood, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jersey_Mike%27s_Subs_and_dental_clinic_at_SouthWood%2C_Tallahassee%2C_Florida.jpg/960px-Jersey_Mike%27s_Subs_and_dental_clinic_at_SouthWood%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2064,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jersey_Mike%27s_Subs_and_dental_clinic_at_SouthWood,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.59,
+    0.56,
+    0.646,
+    0.591,
+    "I",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Jersey Mike's Subs and Little Paris at The Veranda's, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Jersey_Mike%27s_Subs_and_Little_Paris_at_The_Veranda%27s%2C_Tallahassee%2C_Florida.jpg/960px-Jersey_Mike%27s_Subs_and_Little_Paris_at_The_Veranda%27s%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jersey_Mike%27s_Subs_and_Little_Paris_at_The_Veranda%27s,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Cydcor provided lunch for everyone in the office from Jersey Mike’s...(26073282531).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cydcor_provided_lunch_for_everyone_in_the_office_from_Jersey_Mike%E2%80%99s...%2826073282531%29.jpg/960px-Cydcor_provided_lunch_for_everyone_in_the_office_from_Jersey_Mike%E2%80%99s...%2826073282531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1080,
+  "h": 1349,
+  "artist": "Cydcor from Agoura Hills, CA, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cydcor_provided_lunch_for_everyone_in_the_office_from_Jersey_Mike%E2%80%99s...(26073282531).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.171,
+    0.542,
+    0.193,
+    0.577,
+    "{",
+    0.21,
+    0
+   ],
+   [
+    0.253,
+    0.616,
+    0.299,
+    0.681,
+    "4",
+    0.47,
+    0
+   ],
+   [
+    0.543,
+    0.709,
+    0.705,
+    0.799,
+    "AQ",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Bathroom corridor, Jersey Mike's.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bathroom_corridor%2C_Jersey_Mike%27s.jpg/960px-Bathroom_corridor%2C_Jersey_Mike%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bathroom_corridor,_Jersey_Mike%27s.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

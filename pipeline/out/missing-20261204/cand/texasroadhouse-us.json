@@ -1,0 +1,102 @@
+[
+ {
+  "title": "File:Texas Roadhouse, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Texas_Roadhouse%2C_Tallahassee%2C_Florida.jpg/960px-Texas_Roadhouse%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3019,
+  "h": 1605,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.367,
+    0.238,
+    0.499,
+    0.34,
+    "TEXAS",
+    0.67,
+    1.0
+   ]
+  ],
+  "mh": 0.102,
+  "score": 24.200000000000003,
+  "i": 0
+ },
+ {
+  "title": "File:Texas Roadhouse, Green Brook, NJ.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Texas_Roadhouse%2C_Green_Brook%2C_NJ.png/960px-Texas_Roadhouse%2C_Green_Brook%2C_NJ.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8160,
+  "h": 6120,
+  "artist": "Ebbedlila",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Green_Brook,_NJ.png",
+  "pre": 4,
+  "ocr": [
+   [
+    0.381,
+    0.365,
+    0.49,
+    0.439,
+    "TEXAS'",
+    0.31,
+    1.0
+   ]
+  ],
+  "mh": 0.074,
+  "score": 21.400000000000002,
+  "i": 1
+ },
+ {
+  "title": "File:Texas Roadhouse at Pier Park North, Panama City Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Texas_Roadhouse_at_Pier_Park_North%2C_Panama_City_Beach.jpg/960px-Texas_Roadhouse_at_Pier_Park_North%2C_Panama_City_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse_at_Pier_Park_North,_Panama_City_Beach.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.429,
+    0.58,
+    0.476,
+    0.602,
+    "TEXAS",
+    0.86,
+    1.0
+   ]
+  ],
+  "mh": 0.022,
+  "score": 16.200000000000003,
+  "i": 2
+ },
+ {
+  "title": "File:Texas Roadhouse Restaurant Building.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Texas_Roadhouse_Restaurant_Building.jpg/960px-Texas_Roadhouse_Restaurant_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3360,
+  "h": 2240,
+  "artist": "Rick Obst",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse_Restaurant_Building.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Texas Road House in State College PA jeh.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Texas_Road_House_in_State_College_PA_jeh.jpg/960px-Texas_Road_House_in_State_College_PA_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3827,
+  "h": 2152,
+  "artist": "Jim.henderson",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Texas_Road_House_in_State_College_PA_jeh.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
