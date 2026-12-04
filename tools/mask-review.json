@@ -24902,5 +24902,1789 @@
     0
    ]
   }
+ },
+ "acehardware-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "acehardware-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "adidas-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.529,
+   0.242,
+   0.753,
+   0.343
+  ]
+ },
+ "adidas-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto"
+   },
+   "focus": [
+    0.166,
+    0.785,
+    0.246,
+    0.833
+   ]
+  }
+ },
+ "adidas-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.235,
+    0.276,
+    0.421,
+    0.398
+   ]
+  }
+ },
+ "albertsons-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.359,
+   0.398,
+   0.729,
+   0.52
+  ]
+ },
+ "albertsons-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "amc-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "focus": [
+    0.264,
+    0.147,
+    0.781,
+    0.38
+   ],
+   "only": [
+    0,
+    1
+   ]
+  }
+ },
+ "amc-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "apple-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  }
+ },
+ "apple-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  }
+ },
+ "apple-w2": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  }
+ },
+ "ashoe-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto"
+   },
+   "focus": [
+    0.848,
+    0.18,
+    0.976,
+    0.236
+   ]
+  }
+ },
+ "ashoe-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.487,
+    0.39,
+    0.699,
+    0.523
+   ]
+  }
+ },
+ "auntieannes-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.347,
+   0.25,
+   0.703,
+   0.334
+  ]
+ },
+ "baskin-us-w1": {
+  "o": {
+   "rect": 1
+  },
+  "add": [
+   [
+    0.29,
+    0.25,
+    0.49,
+    0.37
+   ],
+   [
+    0.58,
+    0.26,
+    0.79,
+    0.38
+   ]
+  ],
+  "focus": [
+   0.0,
+   0.1,
+   1.0,
+   0.8
+  ]
+ },
+ "baskin-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "bathbody-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "bathbody-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "bjs-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "blackwood-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "c21-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "c21-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "capitalone-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.077,
+    0.194,
+    0.677,
+    0.497
+   ]
+  }
+ },
+ "capitalone-us-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.492,
+    0.405,
+    0.688,
+    0.498
+   ]
+  }
+ },
+ "chishang-w1": {
+  "o": {
+   "rect": 1
+  },
+  "focus": [
+   0.301,
+   0.15,
+   0.688,
+   0.294
+  ],
+  "only": [
+   0
+  ]
+ },
+ "churchs-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "cocoichi-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "cocoichi-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "coke-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.28,
+     0.41,
+     0.47,
+     0.55
+    ],
+    [
+     0.0,
+     0.45,
+     0.1,
+     0.64
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "coke-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.57,
+     0.19,
+     0.83,
+     0.4
+    ],
+    [
+     0.59,
+     0.37,
+     0.83,
+     0.46
+    ],
+    [
+     0.25,
+     0.49,
+     0.39,
+     0.66
+    ]
+   ],
+   "focus": [
+    0.15,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ "costco-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "cpk-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "dapu-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.426,
+    0.479,
+    0.542,
+    0.537
+   ]
+  }
+ },
+ "dennys-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "dennys-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "dicks-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.32,
+     0.34,
+     0.65,
+     0.54
+    ],
+    [
+     0.32,
+     0.54,
+     0.65,
+     0.65
+    ],
+    [
+     0.05,
+     0.73,
+     0.19,
+     0.84
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.2,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "dicks-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "dsw-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "dsw-us-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.334,
+    0.406,
+    0.594,
+    0.472
+   ]
+  }
+ },
+ "elpolloloco-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "elpolloloco-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "etwarm-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.45,
+     0.51,
+     0.8,
+     0.69
+    ],
+    [
+     0.78,
+     0.51,
+     0.93,
+     0.68
+    ],
+    [
+     0.05,
+     0.81,
+     0.13,
+     1.0
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.1,
+    1.0,
+    0.85
+   ]
+  }
+ },
+ "familydollar-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "familydollar-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "fengkang-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.09,
+     0.22,
+     0.34,
+     0.42
+    ],
+    [
+     0.44,
+     0.02,
+     0.72,
+     0.18
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "firehouse-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "firehouse-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "fiveguys-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "fiveguys-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "footlocker-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "footlocker-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "formosaopt-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "formosaopt-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "gap-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.388,
+   0.151,
+   0.509,
+   0.289
+  ]
+ },
+ "gap-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "geico-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "geico-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "giordano-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "guiji-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.56,
+     0.21,
+     0.84,
+     0.36
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "gyukaku-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "haagen-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.511,
+    0.363,
+    0.639,
+    0.407
+   ]
+  }
+ },
+ "harborfreight-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "harborfreight-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hct-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.247,
+   0.583,
+   0.369,
+   0.658
+  ]
+ },
+ "hct-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "heb-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "heb-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hertz-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hm-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hm-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hobbylobby-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hobbylobby-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "hola-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "holidayinn-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.485,
+   0.369,
+   0.602,
+   0.476
+  ]
+ },
+ "holidayinn-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "homegoods-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "homegoods-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "ikari-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.12,
+     0.46,
+     0.49,
+     0.59
+    ],
+    [
+     0.44,
+     0.55,
+     0.59,
+     0.65
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.25,
+    1.0,
+    0.85
+   ]
+  }
+ },
+ "ippudo-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "jiuntofu-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "kurasushi-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "lafitness-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "lafitness-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "lego-us-w1": {
+  "o": {
+   "rect": 1
+  },
+  "add": [
+   [
+    0.3,
+    0.17,
+    0.45,
+    0.33
+   ]
+  ],
+  "focus": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ]
+ },
+ "lidl-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "lidl-us-w2": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.519,
+   0.263,
+   0.604,
+   0.331
+  ]
+ },
+ "longhorn-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "longhorn-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "marshalls-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "marshalls-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "mk-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "mk-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "mms-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.114,
+   0.194,
+   0.143,
+   0.331
+  ]
+ },
+ "mms-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "mobil-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "mobil-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "napoli-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "net-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "netflix-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "nike-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "nike-us-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    {
+     "poly": [
+      [
+       0.28,
+       0.18
+      ],
+      [
+       0.5,
+       0.02
+      ],
+      [
+       0.53,
+       0.11
+      ],
+      [
+       0.3,
+       0.28
+      ]
+     ],
+     "fill": "inpaint"
+    },
+    {
+     "poly": [
+      [
+       0.6,
+       0.03
+      ],
+      [
+       0.98,
+       0.1
+      ],
+      [
+       0.98,
+       0.22
+      ],
+      [
+       0.6,
+       0.14
+      ]
+     ],
+     "fill": "inpaint"
+    }
+   ],
+   "focus": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "nintendo-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "officedepot-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "officedepot-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "pandora-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "parker-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto"
+   },
+   "focus": [
+    0.169,
+    0.235,
+    0.205,
+    0.268
+   ]
+  }
+ },
+ "partyworldstar-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.38,
+     0.25,
+     0.68,
+     0.48
+    ]
+   ],
+   "focus": [
+    0.25,
+    0.1,
+    1.0,
+    0.8
+   ]
+  }
+ },
+ "pchome-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.76,
+   0.427,
+   0.963,
+   0.502
+  ]
+ },
+ "peets-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "petsmart-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "petsmart-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "planetfitness-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.397,
+    0.329,
+    0.706,
+    0.507
+   ]
+  }
+ },
+ "planetfitness-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "pnc-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.75,
+    0.558,
+    0.916,
+    0.626
+   ]
+  }
+ },
+ "pnc-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "prada-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "prada-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "publix-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "raisingcanes-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "ralphlauren-us-w1": {
+  "o": {
+   "rect": 1
+  },
+  "add": [
+   [
+    0.57,
+    0.36,
+    0.97,
+    0.5
+   ]
+  ],
+  "focus": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ]
+ },
+ "redlobster-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "redlobster-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "regal-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "regal-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "rei-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "renai-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "renai-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "ross-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "ross-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "seattlecoffee-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sharetea-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.28,
+     0.52,
+     0.67,
+     0.61
+    ],
+    [
+     0.25,
+     0.68,
+     0.69,
+     0.87
+    ]
+   ],
+   "focus": [
+    0.05,
+    0.0,
+    0.85,
+    1.0
+   ]
+  }
+ },
+ "showtime-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "skechers-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "songqing-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.312,
+    0.194,
+    0.507,
+    0.289
+   ]
+  }
+ },
+ "spectrum-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sprouts-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sprouts-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "starbucks-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.588,
+   0.32,
+   0.869,
+   0.416
+  ]
+ },
+ "statefarm-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.16,
+     0.16,
+     0.49,
+     0.28
+    ],
+    [
+     0.15,
+     0.53,
+     0.5,
+     0.62
+    ],
+    [
+     0.51,
+     0.55,
+     0.63,
+     0.62
+    ],
+    [
+     0.23,
+     0.65,
+     0.47,
+     0.74
+    ],
+    [
+     0.5,
+     0.26,
+     0.6,
+     0.38
+    ]
+   ],
+   "focus": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "statefarm-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "steaknshake-us-w1": {
+  "o": {
+   "v2": 1,
+   "rect": "auto",
+   "uni": 2
+  },
+  "focus": [
+   0.408,
+   0.439,
+   0.682,
+   0.53
+  ]
+ },
+ "steaknshake-us-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.447,
+    0.466,
+    0.636,
+    0.528
+   ]
+  }
+ },
+ "studioa-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sushiro-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.205,
+    0.142,
+    0.344,
+    0.222
+   ]
+  }
+ },
+ "sushiro-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sweetgreen-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "sweetgreen-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tcb-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tcb-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tdbank-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "teamagic-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.389,
+    0.359,
+    0.634,
+    0.455
+   ]
+  }
+ },
+ "tenhoyun-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.43,
+     0.22,
+     0.59,
+     0.31
+    ],
+    [
+     0.45,
+     0.36,
+     0.59,
+     0.46
+    ],
+    [
+     0.29,
+     0.25,
+     0.38,
+     0.48
+    ],
+    [
+     0.68,
+     0.36,
+     0.9,
+     0.44
+    ]
+   ],
+   "focus": [
+    0.15,
+    0.1,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ "tesla-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "testrite-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "testrite-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "texasroadhouse-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "texasroadhouse-us-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "rect": 1
+   },
+   "add": [
+    [
+     0.16,
+     0.4,
+     0.44,
+     0.53
+    ]
+   ],
+   "focus": [
+    0.05,
+    0.25,
+    0.7,
+    0.8
+   ]
+  }
+ },
+ "thenorthface-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "timhortons-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "timhortons-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tjmaxx-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tjmaxx-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "tptea-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto"
+   },
+   "focus": [
+    0.814,
+    0.208,
+    0.866,
+    0.253
+   ]
+  }
+ },
+ "uhaul-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto"
+   },
+   "focus": [
+    0.815,
+    0.539,
+    0.909,
+    0.581
+   ]
+  }
+ },
+ "underarmour-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "uniqlo-us-w1": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.757,
+    0.261,
+    0.834,
+    0.326
+   ]
+  }
+ },
+ "uniqlo-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "uniqlo-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "wegmans-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "wegmans-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "wingstop-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "wingstop-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "wunong-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "xfinity-us-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "xfinity-us-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "xiaobei-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "xiaobei-w2": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "yamaha-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "yamaha-w2": {
+  "skip": true,
+  "_was": {
+   "o": {
+    "v2": 1,
+    "rect": "auto",
+    "uni": 2
+   },
+   "focus": [
+    0.222,
+    0.161,
+    0.458,
+    0.301
+   ]
+  }
+ },
+ "yannick-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "yizhixuan-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
+ },
+ "zhajidashi-w1": {
+  "skip": true,
+  "_was": {
+   "skip": true
+  }
  }
 }
