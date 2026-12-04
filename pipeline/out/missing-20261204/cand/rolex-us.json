@@ -1,0 +1,175 @@
+[
+ {
+  "title": "File:Rolex Store Dadeland Mall July 2023.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rolex_Store_Dadeland_Mall_July_2023.jpg/960px-Rolex_Store_Dadeland_Mall_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3214,
+  "h": 2410,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rolex_Store_Dadeland_Mall_July_2023.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.342,
+    0.204,
+    0.504,
+    0.297,
+    "ROLEX",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.093,
+  "score": 22.3,
+  "i": 0
+ },
+ {
+  "title": "File:MidOhio-6199 (7171193217).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/MidOhio-6199_%287171193217%29.jpg/960px-MidOhio-6199_%287171193217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3006,
+  "h": 2005,
+  "artist": "Pat Bell",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MidOhio-6199_(7171193217).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.285,
+    0.475,
+    0.429,
+    0.567,
+    "ROML",
+    0.39,
+    0.67
+   ],
+   [
+    0.324,
+    0.606,
+    0.362,
+    0.635,
+    "Petui",
+    0.25,
+    0
+   ],
+   [
+    0.465,
+    0.615,
+    0.512,
+    0.644,
+    "Liqas",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.092,
+  "score": 22.199999999999996,
+  "i": 1
+ },
+ {
+  "title": "File:2011 Rolex 24 Hours of Daytona start.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2011_Rolex_24_Hours_of_Daytona_start.png/960px-2011_Rolex_24_Hours_of_Daytona_start.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 970,
+  "h": 644,
+  "artist": "Level 5 Motorsports",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2011_Rolex_24_Hours_of_Daytona_start.png",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Rolex 24 hours of Daytona (16396324676).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rolex_24_hours_of_Daytona_%2816396324676%29.jpg/960px-Rolex_24_hours_of_Daytona_%2816396324676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "Jeremy Stoutamyer",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rolex_24_hours_of_Daytona_(16396324676).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.535,
+    0.773,
+    0.557,
+    0.819,
+    "8",
+    1.0,
+    0
+   ],
+   [
+    0.414,
+    0.854,
+    0.579,
+    0.894,
+    "VISITLORIDACOM",
+    0.54,
+    0
+   ],
+   [
+    0.367,
+    0.9,
+    0.406,
+    0.954,
+    "90",
+    1.0,
+    0
+   ],
+   [
+    0.722,
+    0.946,
+    0.867,
+    0.996,
+    "powerediest",
+    0.39,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:MidOhio-6247 (7356381568).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/MidOhio-6247_%287356381568%29.jpg/960px-MidOhio-6247_%287356381568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3264,
+  "artist": "Pat Bell",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MidOhio-6247_(7356381568).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.717,
+    0.692,
+    0.758,
+    0.767,
+    "2",
+    0.52,
+    0
+   ],
+   [
+    0.227,
+    0.585,
+    0.375,
+    0.827,
+    "4",
+    0.94,
+    0
+   ],
+   [
+    0.562,
+    0.706,
+    0.632,
+    0.786,
+    "00",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

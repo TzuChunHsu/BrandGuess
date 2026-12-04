@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Tea & Magic Hand Tainan Anzhong Store, Nov 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Tea_%26_Magic_Hand_Tainan_Anzhong_Store%2C_Nov_2024.jpg/960px-Tea_%26_Magic_Hand_Tainan_Anzhong_Store%2C_Nov_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Mint2005",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tea_%26_Magic_Hand_Tainan_Anzhong_Store,_Nov_2024.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.121,
+    0.377,
+    0.179,
+    0.452,
+    "TEA",
+    0.53,
+    1.0
+   ],
+   [
+    0.657,
+    0.356,
+    0.821,
+    0.448,
+    "TEA",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.092,
+  "score": 22.200000000000003,
+  "i": 0
+ }
+]

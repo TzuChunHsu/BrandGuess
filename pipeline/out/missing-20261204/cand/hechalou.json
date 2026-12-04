@@ -1,0 +1,26 @@
+[
+ {
+  "title": "File:鶴茶樓.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%E9%B6%B4%E8%8C%B6%E6%A8%93.jpg/960px-%E9%B6%B4%E8%8C%B6%E6%A8%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Cbliu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E9%B6%B4%E8%8C%B6%E6%A8%93.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.378,
+    0.31,
+    0.567,
+    0.36,
+    "鶴 茶樓",
+    0.68,
+    1.0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 18.0,
+  "i": 0
+ }
+]
