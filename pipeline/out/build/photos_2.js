@@ -1,0 +1,12 @@
+// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸
+// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處
+export const PHOTOS = [
+  {"b": "coke", "rg": "tw", "u": "img/tw/coke-w1.jpg", "q": "img/tw/coke-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "玄史生", "l": "CC0", "d": "https://commons.wikimedia.org/wiki/File:Swire_Coca-Cola_Taiwan_KEA-9913_left_side_at_Carrefour_San_Min_Store_20230626.jpg"},
+  {"b": "albertsons", "rg": "us", "u": "img/us/albertsons-us-w1.jpg", "q": "img/us/albertsons-us-w1-q.jpg", "w": 987, "h": 740, "m": [], "fx": 0.5, "fy": 0.5, "a": "Tony Webster from Laramie, Wyoming, United States", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Albertsons_Grocery_Store_in_Idaho_Falls_(52445974198).jpg"},
+  {"b": "auntieannes", "rg": "us", "u": "img/us/auntieannes-us-w1.jpg", "q": "img/us/auntieannes-us-w1-q.jpg", "w": 949, "h": 712, "m": [], "fx": 0.5, "fy": 0.5, "a": "Phillip Pessar from Miami, USA", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Auntie_Anne%27s_Bayside_Downtown_Miami_(28036959642).jpg"},
+  {"b": "gap", "rg": "us", "u": "img/us/gap-us-w1.jpg", "q": "img/us/gap-us-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Michael Rivera", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Gap_Factory_Store,_Tanger_Outlets_Savannah.jpg"},
+  {"b": "lego", "rg": "us", "u": "img/us/lego-us-w1.jpg", "q": "img/us/lego-us-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "wood26", "l": "CC BY-SA 3.0", "d": "https://commons.wikimedia.org/wiki/File:Lego_Shop_-_panoramio.jpg"},
+  {"b": "planetfitness", "rg": "us", "u": "img/us/planetfitness-us-w1.jpg", "q": "img/us/planetfitness-us-w1-q.jpg", "w": 824, "h": 618, "m": [], "fx": 0.5, "fy": 0.5, "a": "ajay_suresh", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Planet_Fitness_(50836368738).jpg"},
+  {"b": "statefarm", "rg": "us", "u": "img/us/statefarm-us-w1.jpg", "q": "img/us/statefarm-us-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Paul Sableman", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:State_Farm_(13479954984).jpg"},
+  {"b": "texasroadhouse", "rg": "us", "u": "img/us/texasroadhouse-us-w2.jpg", "q": "img/us/texasroadhouse-us-w2-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Rick Obst", "l": "CC BY 4.0", "d": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse_Restaurant_Building.jpg"}
+];
