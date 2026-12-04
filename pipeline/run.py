@@ -16,6 +16,13 @@ UA = {'User-Agent': 'BrandGuessGame/1.0 (https://github.com/TzuChunHsu/BrandGues
 API = 'https://commons.wikimedia.org/w/api.php'
 OUT = 'pipeline/out'
 REQ = json.load(open('pipeline/request.json', encoding='utf-8'))
+# Optional isolated candidate output so new search batches do not overwrite previous reviews.
+if REQ.get('phase') in ('candidates', 'cand2') and REQ.get('output_batch'):
+    batch = REQ['output_batch']
+    if not re.fullmatch(r'[A-Za-z0-9_-]+', batch):
+        raise ValueError('Invalid output_batch')
+    OUT = os.path.join(OUT, batch)
+
 
 
 def font(size):
