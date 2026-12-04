@@ -1,0 +1,11 @@
+// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸
+// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處
+export const PHOTOS = [
+  {"b": "apple", "rg": "tw", "u": "img/tw/apple-w1.jpg", "q": "img/tw/apple-w1-q.jpg", "w": 1100, "h": 734, "m": [], "fx": 0.5, "fy": 0.5, "a": "MiNe", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Apple_Store_Taipei_Xinyi_A13_01.jpg"},
+  {"b": "hct", "rg": "tw", "u": "img/tw/hct-w1.jpg", "q": "img/tw/hct-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Solomon203", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Yuanjie_Store_and_HCT_Logistics_041-W8_20230818.jpg"},
+  {"b": "sharetea", "rg": "tw", "u": "img/tw/sharetea-w1.jpg", "q": "img/tw/sharetea-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Tianmu peter", "l": "CC BY 3.0", "d": "https://commons.wikimedia.org/wiki/File:%E6%AD%87%E8%85%B3%E4%BA%AD%E5%BF%A0%E5%AD%9D%E6%98%8E%E6%9B%9C%E5%BA%97%E6%8B%9B%E7%89%8C_20080813.jpg"},
+  {"b": "sushiro", "rg": "tw", "u": "img/tw/sushiro-w1.jpg", "q": "img/tw/sushiro-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Solomon203", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Taipei_Zhonghua_Road_Store,_Sushiro_Taiwan_main_entrance_closed_20250720.jpg"},
+  {"b": "capitalone", "rg": "us", "u": "img/us/capitalone-us-w2.jpg", "q": "img/us/capitalone-us-w2-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "en:user:freakofnurture", "l": "Public domain", "d": "https://commons.wikimedia.org/wiki/File:CapitalOne_exterior.jpg"},
+  {"b": "dsw", "rg": "us", "u": "img/us/dsw-us-w2.jpg", "q": "img/us/dsw-us-w2-q.jpg", "w": 693, "h": 520, "m": [], "fx": 0.5, "fy": 0.5, "a": "G. Edward Johnson", "l": "CC BY 4.0", "d": "https://commons.wikimedia.org/wiki/File:DSW_at_Georgetown_Square_Bethesda_MD_2025-01-01_15-53-34.jpg"},
+  {"b": "nike", "rg": "us", "u": "img/us/nike-us-w2.jpg", "q": "img/us/nike-us-w2-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Wonderlane from Seattle, USA", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_Nike_Employee_Store,_red_swoosh,_Beaverton,_Oregon,_USA_(7247115976).jpg"}
+];
