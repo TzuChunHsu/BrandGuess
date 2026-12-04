@@ -1,0 +1,46 @@
+{
+ "key": "sukiya-x1",
+ "id": "sukiya",
+ "rg": "tw",
+ "title": "TW-052",
+ "w": 1200,
+ "h": 1200,
+ "artist": "fooday.app",
+ "license": "授權使用",
+ "desc": "https://fooday.app/zh-TW/reviews/UzPH2VFSNrPT6nY82BCwUw",
+ "boxes": [
+  [
+   182,
+   360,
+   340,
+   455,
+   "牛井",
+   0.8
+  ],
+  [
+   712,
+   355,
+   877,
+   445,
+   "咖哩",
+   1.0
+  ],
+  [
+   692,
+   672,
+   770,
+   705,
+   "S 1lo-",
+   0.22
+  ],
+  [
+   637,
+   698,
+   767,
+   731,
+   "dtnCha",
+   0.43
+  ]
+ ],
+ "src": "file"
+}

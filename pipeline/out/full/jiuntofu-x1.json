@@ -1,0 +1,22 @@
+{
+ "key": "jiuntofu-x1",
+ "id": "jiuntofu",
+ "rg": "tw",
+ "title": "TW-159",
+ "w": 1200,
+ "h": 900,
+ "artist": "dubu-house-taipei-dunnan-branch.menufyy.com",
+ "license": "授權使用",
+ "desc": "https://dubu-house-taipei-dunnan-branch.menufyy.com/",
+ "boxes": [
+  [
+   713,
+   181,
+   746,
+   198,
+   "立口",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "shinhuhui-x1",
+ "id": "shinhuhui",
+ "rg": "tw",
+ "title": "TW-145",
+ "w": 1567,
+ "h": 1045,
+ "artist": "surewell.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.surewell.com.tw/ec99/rwd1451/news.asp?newsno=122",
+ "boxes": [
+  [
+   876,
+   236,
+   1506,
+   298,
+   "Surewell FreshSupermarket",
+   0.81
+  ],
+  [
+   675,
+   355,
+   837,
+   427,
+   "壯圍店",
+   1.0
+  ],
+  [
+   510,
+   380,
+   651,
+   452,
+   "6|27",
+   0.92
+  ],
+  [
+   496,
+   443,
+   692,
+   496,
+   "L+10:00",
+   0.39
+  ]
+ ],
+ "src": "file"
+}

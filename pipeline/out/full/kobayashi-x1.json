@@ -1,0 +1,30 @@
+{
+ "key": "kobayashi-x1",
+ "id": "kobayashi",
+ "rg": "tw",
+ "title": "TW-058",
+ "w": 750,
+ "h": 605,
+ "artist": "h22547890.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://h22547890.pixnet.net/blog/posts/4043862331",
+ "boxes": [
+  [
+   253,
+   123,
+   501,
+   185,
+   "小林眼鏡",
+   0.97
+  ],
+  [
+   448,
+   412,
+   492,
+   420,
+   "1",
+   0.5
+  ]
+ ],
+ "src": "file"
+}

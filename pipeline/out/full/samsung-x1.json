@@ -1,0 +1,46 @@
+{
+ "key": "samsung-x1",
+ "id": "samsung",
+ "rg": "tw",
+ "title": "TW-003",
+ "w": 1600,
+ "h": 1200,
+ "artist": "commons.wikimedia.org",
+ "license": "授權使用",
+ "desc": "https://commons.wikimedia.org/wiki/File%3ATaipei_Ximen_Service_Center%2C_Samsung_Electronics_Taiwan_20210314.jpg",
+ "boxes": [
+  [
+   1103,
+   223,
+   1520,
+   376,
+   "SAMSUN6",
+   0.58
+  ],
+  [
+   1348,
+   448,
+   1421,
+   475,
+   "禺兀口",
+   0.49
+  ],
+  [
+   1470,
+   806,
+   1520,
+   850,
+   "0",
+   0.21
+  ],
+  [
+   1498,
+   875,
+   1545,
+   908,
+   "Cie",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

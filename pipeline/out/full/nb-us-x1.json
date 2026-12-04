@@ -1,0 +1,46 @@
+{
+ "key": "nb-us-x1",
+ "id": "nb",
+ "rg": "us",
+ "title": "US-053",
+ "w": 1200,
+ "h": 900,
+ "artist": "boston-chuzuma.hatenablog.com",
+ "license": "授權使用",
+ "desc": "https://boston-chuzuma.hatenablog.com/entry/sneaker-store",
+ "boxes": [
+  [
+   453,
+   503,
+   526,
+   551,
+   "440",
+   0.47
+  ],
+  [
+   336,
+   551,
+   363,
+   576,
+   "Mk",
+   0.42
+  ],
+  [
+   349,
+   -27,
+   768,
+   333,
+   "333",
+   0.74
+  ],
+  [
+   658,
+   205,
+   1053,
+   439,
+   "neik",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "marshalls-us-x1",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "US-035",
+ "w": 524,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/california/marshalls-424512017",
+ "boxes": [
+  [
+   44,
+   42,
+   492,
+   204,
+   "Marshalls",
+   0.45
+  ]
+ ],
+ "src": "file"
+}

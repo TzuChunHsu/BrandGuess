@@ -1,0 +1,30 @@
+{
+ "key": "nine9-x1",
+ "id": "nine9",
+ "rg": "tw",
+ "title": "TW-109",
+ "w": 600,
+ "h": 430,
+ "artist": "9x9stationery.com.tw",
+ "license": "授權使用",
+ "desc": "https://9x9stationery.com.tw/shops/ea5ced25-ee15-4579-a218-ee59245bc511",
+ "boxes": [
+  [
+   0,
+   29,
+   11,
+   61,
+   "0",
+   0.22
+  ],
+  [
+   225,
+   109,
+   289,
+   185,
+   "3",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "curves-x1",
+ "id": "curves",
+ "rg": "tw",
+ "title": "TW-076",
+ "w": 1000,
+ "h": 666,
+ "artist": "sjd-aed.com",
+ "license": "授權使用",
+ "desc": "https://www.sjd-aed.com/bc/18/1301/",
+ "boxes": [
+  [
+   417,
+   312,
+   484,
+   362,
+   "Cmo",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

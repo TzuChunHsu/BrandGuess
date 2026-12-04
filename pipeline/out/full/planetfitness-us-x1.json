@@ -1,0 +1,38 @@
+{
+ "key": "planetfitness-us-x1",
+ "id": "planetfitness",
+ "rg": "us",
+ "title": "US-023",
+ "w": 1024,
+ "h": 768,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/california/santa_clara_county/san_jose/west_valley/saratoga_avenue/1328/planet_fitness.html",
+ "boxes": [
+  [
+   435,
+   411,
+   503,
+   465,
+   "pf",
+   1.0
+  ],
+  [
+   506,
+   365,
+   780,
+   507,
+   "Planet",
+   0.46
+  ],
+  [
+   546,
+   436,
+   836,
+   585,
+   "fitnese",
+   0.68
+  ]
+ ],
+ "src": "file"
+}

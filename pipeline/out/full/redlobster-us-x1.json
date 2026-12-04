@@ -1,0 +1,38 @@
+{
+ "key": "redlobster-us-x1",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "US-041",
+ "w": 1311,
+ "h": 983,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g31310-d495624-Reviews-Red_Lobster-Phoenix_Arizona.html",
+ "boxes": [
+  [
+   450,
+   131,
+   662,
+   230,
+   "RED",
+   1.0
+  ],
+  [
+   554,
+   210,
+   935,
+   277,
+   "FRESH FisheLIVE LOBSTER",
+   0.54
+  ],
+  [
+   646,
+   128,
+   1041,
+   270,
+   "LOBSTER",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

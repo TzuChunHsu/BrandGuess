@@ -1,0 +1,46 @@
+{
+ "key": "wingstop-us-x1",
+ "id": "wingstop",
+ "rg": "us",
+ "title": "US-059",
+ "w": 1600,
+ "h": 1067,
+ "artist": "sfgate.com",
+ "license": "授權使用",
+ "desc": "https://www.sfgate.com/food/article/Video-Angry-Northern-California-Wingstop-16038289.php",
+ "boxes": [
+  [
+   195,
+   531,
+   241,
+   555,
+   "35105",
+   0.18
+  ],
+  [
+   288,
+   771,
+   325,
+   795,
+   "Eup",
+   0.28
+  ],
+  [
+   348,
+   264,
+   866,
+   500,
+   "AWING STOP",
+   0.42
+  ],
+  [
+   1300,
+   503,
+   1556,
+   688,
+   "WNcspo;",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "kanpai-x1",
+ "id": "kanpai",
+ "rg": "tw",
+ "title": "TW-131",
+ "w": 1333,
+ "h": 2000,
+ "artist": "vogue.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.vogue.com.tw/article/%E4%B9%BE%E6%9D%AF%E7%87%92%E8%82%89%E5%B1%85%E9%85%92%E5%B1%8B-%E6%96%B0%E8%8F%9C%E5%96%AE-2026",
+ "boxes": [
+  [
+   0,
+   819,
+   115,
+   856,
+   "RESTAURANT",
+   0.94
+  ],
+  [
+   -4,
+   769,
+   122,
+   834,
+   "居酒屋",
+   0.95
+  ]
+ ],
+ "src": "file"
+}

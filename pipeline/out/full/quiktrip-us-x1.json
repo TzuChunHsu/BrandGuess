@@ -1,0 +1,30 @@
+{
+ "key": "quiktrip-us-x1",
+ "id": "quiktrip",
+ "rg": "us",
+ "title": "US-065",
+ "w": 1200,
+ "h": 900,
+ "artist": "travel.alot.com",
+ "license": "授權使用",
+ "desc": "https://travel.alot.com/travel-tips/the-most-popular-gas-station-in-these-southern-states--23372",
+ "boxes": [
+  [
+   947,
+   365,
+   1062,
+   462,
+   "QT",
+   0.87
+  ],
+  [
+   1047,
+   285,
+   1175,
+   357,
+   "2821",
+   0.63
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "benz-x1",
+ "id": "benz",
+ "rg": "tw",
+ "title": "TW-016",
+ "w": 1572,
+ "h": 1046,
+ "artist": "lijin.com.tw",
+ "license": "授權使用",
+ "desc": "https://lijin.com.tw/Projects/Detail/A78F255E-DF5E-482F-BB88-F56C14F24CE6",
+ "boxes": [
+  [
+   804,
+   617,
+   1180,
+   679,
+   "Miercedes Benz",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "atunas-x1",
+ "id": "atunas",
+ "rg": "tw",
+ "title": "TW-184",
+ "w": 768,
+ "h": 576,
+ "artist": "atanews.net",
+ "license": "授權使用",
+ "desc": "https://www.atanews.net/?news=63133",
+ "boxes": [
+  [
+   259,
+   199,
+   285,
+   217,
+   "釧",
+   0.59
+  ],
+  [
+   565,
+   103,
+   643,
+   137,
+   "Eimping",
+   0.3
+  ],
+  [
+   369,
+   177,
+   393,
+   192,
+   "Tr",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

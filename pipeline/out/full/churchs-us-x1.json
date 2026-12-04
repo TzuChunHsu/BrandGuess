@@ -1,0 +1,62 @@
+{
+ "key": "churchs-us-x1",
+ "id": "churchs",
+ "rg": "us",
+ "title": "US-071",
+ "w": 1600,
+ "h": 1066,
+ "artist": "discover.texasrealfood.com",
+ "license": "授權使用",
+ "desc": "https://discover.texasrealfood.com/best-of-texas/a-tour-of-texas-best-fried-chicken-joints-where-to-find-the-crispiest-most-flavorful-classics",
+ "boxes": [
+  [
+   858,
+   423,
+   925,
+   453,
+   "Simce",
+   0.29
+  ],
+  [
+   423,
+   566,
+   513,
+   646,
+   "10",
+   0.99
+  ],
+  [
+   1268,
+   595,
+   1348,
+   658,
+   "515",
+   0.94
+  ],
+  [
+   403,
+   640,
+   520,
+   730,
+   "510",
+   0.54
+  ],
+  [
+   1273,
+   643,
+   1360,
+   726,
+   "@",
+   0.66
+  ],
+  [
+   759,
+   247,
+   1065,
+   431,
+   "(burdhs",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

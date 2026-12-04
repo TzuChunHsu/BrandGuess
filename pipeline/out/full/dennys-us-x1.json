@@ -1,0 +1,22 @@
+{
+ "key": "dennys-us-x1",
+ "id": "dennys",
+ "rg": "us",
+ "title": "US-029",
+ "w": 1600,
+ "h": 889,
+ "artist": "tripadvisor.com.br",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com.br/Restaurant_Review-g58759-d413350-Reviews-or45-Denny_s-Spokane_Washington.html",
+ "boxes": [
+  [
+   608,
+   405,
+   781,
+   471,
+   "Dennys",
+   0.97
+  ]
+ ],
+ "src": "file"
+}

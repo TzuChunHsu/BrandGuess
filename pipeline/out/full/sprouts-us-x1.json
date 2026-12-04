@@ -1,0 +1,22 @@
+{
+ "key": "sprouts-us-x1",
+ "id": "sprouts",
+ "rg": "us",
+ "title": "US-077",
+ "w": 1078,
+ "h": 647,
+ "artist": "supermarketnews.com",
+ "license": "授權使用",
+ "desc": "https://www.supermarketnews.com/beverages/sprouts-to-spotlight-emerging-functional-beverage-brands",
+ "boxes": [
+  [
+   312,
+   189,
+   654,
+   326,
+   "SPROUIZ",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

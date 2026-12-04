@@ -1,0 +1,22 @@
+{
+ "key": "costco-us-x1",
+ "id": "costco",
+ "rg": "us",
+ "title": "US-005",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/washington/clarkston/costco/597658/",
+ "boxes": [
+  [
+   673,
+   646,
+   1010,
+   700,
+   "EWHOLESALE",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

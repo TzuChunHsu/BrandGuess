@@ -1,0 +1,46 @@
+{
+ "key": "zhujian-x1",
+ "id": "zhujian",
+ "rg": "tw",
+ "title": "TW-125",
+ "w": 1600,
+ "h": 1200,
+ "artist": "barbrahong.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://barbrahong.pixnet.net/blog/posts/13364079418",
+ "boxes": [
+  [
+   366,
+   330,
+   656,
+   616,
+   "問",
+   0.97
+  ],
+  [
+   411,
+   671,
+   451,
+   810,
+   ":",
+   0.34
+  ],
+  [
+   408,
+   858,
+   441,
+   918,
+   "感",
+   0.73
+  ],
+  [
+   1170,
+   1123,
+   1600,
+   1200,
+   "Borbro洪 芭芭",
+   0.45
+  ]
+ ],
+ "src": "file"
+}

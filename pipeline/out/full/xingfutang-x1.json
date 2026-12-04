@@ -1,0 +1,22 @@
+{
+ "key": "xingfutang-x1",
+ "id": "xingfutang",
+ "rg": "tw",
+ "title": "TW-091",
+ "w": 640,
+ "h": 480,
+ "artist": "tabelog.com",
+ "license": "授權使用",
+ "desc": "https://tabelog.com/taiwan/A5403/A540305/54004773/",
+ "boxes": [
+  [
+   202,
+   144,
+   389,
+   237,
+   "幸福堂",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

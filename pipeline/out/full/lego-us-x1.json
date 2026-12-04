@@ -1,0 +1,22 @@
+{
+ "key": "lego-us-x1",
+ "id": "lego",
+ "rg": "us",
+ "title": "US-011",
+ "w": 1080,
+ "h": 809,
+ "artist": "ameblo.jp",
+ "license": "授權使用",
+ "desc": "https://ameblo.jp/disney251/entry-12824535966.html",
+ "boxes": [
+  [
+   554,
+   515,
+   653,
+   587,
+   "Iceco",
+   0.16
+  ]
+ ],
+ "src": "file"
+}

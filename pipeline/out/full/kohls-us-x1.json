@@ -1,0 +1,38 @@
+{
+ "key": "kohls-us-x1",
+ "id": "kohls",
+ "rg": "us",
+ "title": "US-047",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/nevada/sparks/kohls/158715/",
+ "boxes": [
+  [
+   0,
+   525,
+   28,
+   565,
+   "5",
+   0.48
+  ],
+  [
+   -6,
+   461,
+   69,
+   506,
+   "SERVED",
+   0.49
+  ],
+  [
+   -6,
+   480,
+   66,
+   524,
+   "Rking",
+   0.4
+  ]
+ ],
+ "src": "file"
+}

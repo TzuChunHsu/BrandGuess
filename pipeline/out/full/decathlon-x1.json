@@ -1,0 +1,70 @@
+{
+ "key": "decathlon-x1",
+ "id": "decathlon",
+ "rg": "tw",
+ "title": "TW-064",
+ "w": 1600,
+ "h": 1200,
+ "artist": "commons.wikimedia.org",
+ "license": "授權使用",
+ "desc": "https://commons.wikimedia.org/wiki/File%3ADecathlon_in_Taipei.jpg",
+ "boxes": [
+  [
+   833,
+   790,
+   1396,
+   956,
+   "DECATHLON",
+   0.78
+  ],
+  [
+   1261,
+   1135,
+   1338,
+   1158,
+   "LDRK5",
+   0.36
+  ],
+  [
+   596,
+   -88,
+   1391,
+   397,
+   "DECTHLoN",
+   0.47
+  ],
+  [
+   627,
+   142,
+   1373,
+   610,
+   "迪卡儂",
+   0.18
+  ],
+  [
+   965,
+   501,
+   1380,
+   674,
+   "我的運動",
+   0.23
+  ],
+  [
+   651,
+   606,
+   931,
+   733,
+   "運動的我",
+   0.53
+  ],
+  [
+   435,
+   856,
+   646,
+   959,
+   "CTNLSN",
+   0.15
+  ]
+ ],
+ "src": "file"
+}

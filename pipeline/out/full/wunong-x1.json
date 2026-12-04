@@ -1,0 +1,38 @@
+{
+ "key": "wunong-x1",
+ "id": "wunong",
+ "rg": "tw",
+ "title": "TW-097",
+ "w": 506,
+ "h": 512,
+ "artist": "footinder.app",
+ "license": "授權使用",
+ "desc": "https://footinder.app/places/642851624452c3908107339e",
+ "boxes": [
+  [
+   40,
+   60,
+   98,
+   84,
+   "OEIGINa",
+   0.22
+  ],
+  [
+   98,
+   34,
+   337,
+   96,
+   "UNOCHA",
+   0.63
+  ],
+  [
+   167,
+   265,
+   227,
+   281,
+   "UNOCHA",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

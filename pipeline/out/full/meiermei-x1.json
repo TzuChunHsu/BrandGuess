@@ -1,0 +1,22 @@
+{
+ "key": "meiermei-x1",
+ "id": "meiermei",
+ "rg": "tw",
+ "title": "TW-046",
+ "w": 512,
+ "h": 468,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80/47046/",
+ "boxes": [
+  [
+   348,
+   98,
+   478,
+   133,
+   "1!:0800-088079",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

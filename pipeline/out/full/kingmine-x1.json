@@ -1,0 +1,30 @@
+{
+ "key": "kingmine-x1",
+ "id": "kingmine",
+ "rg": "tw",
+ "title": "TW-166",
+ "w": 1140,
+ "h": 855,
+ "artist": "businesstoday.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.businesstoday.com.tw/article/category/80408/post/201908280023/",
+ "boxes": [
+  [
+   460,
+   220,
+   553,
+   320,
+   "金",
+   0.94
+  ],
+  [
+   138,
+   -6,
+   257,
+   121,
+   "獎坤",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "puma-us-x1",
+ "id": "puma",
+ "rg": "us",
+ "title": "US-017",
+ "w": 1280,
+ "h": 960,
+ "artist": "archetexture.com",
+ "license": "授權使用",
+ "desc": "https://archetexture.com/projects/609-storefront/",
+ "boxes": [
+  [
+   530,
+   337,
+   688,
+   404,
+   "puma",
+   0.7
+  ]
+ ],
+ "src": "file"
+}
