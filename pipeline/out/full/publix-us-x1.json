@@ -1,0 +1,38 @@
+{
+ "key": "publix-us-x1",
+ "id": "publix",
+ "rg": "us",
+ "title": "US-050",
+ "w": 1000,
+ "h": 750,
+ "artist": "publix-super-market-at-pine-lake-plaza.wheree.com",
+ "license": "授權使用",
+ "desc": "https://publix-super-market-at-pine-lake-plaza.wheree.com/",
+ "boxes": [
+  [
+   271,
+   392,
+   294,
+   407,
+   "El",
+   0.2
+  ],
+  [
+   316,
+   88,
+   649,
+   261,
+   "Pulix",
+   0.22
+  ],
+  [
+   332,
+   198,
+   470,
+   261,
+   "Foope ",
+   0.28
+  ]
+ ],
+ "src": "file"
+}

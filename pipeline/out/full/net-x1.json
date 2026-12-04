@@ -1,0 +1,30 @@
+{
+ "key": "net-x1",
+ "id": "net",
+ "rg": "tw",
+ "title": "TW-049",
+ "w": 1280,
+ "h": 1279,
+ "artist": "4travel.jp",
+ "license": "授權使用",
+ "desc": "https://4travel.jp/os_shisetsu/10426123",
+ "boxes": [
+  [
+   121,
+   1025,
+   156,
+   1046,
+   "NET",
+   0.91
+  ],
+  [
+   625,
+   274,
+   998,
+   575,
+   "NE",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

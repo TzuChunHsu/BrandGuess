@@ -1,0 +1,54 @@
+{
+ "key": "amo-x1",
+ "id": "amo",
+ "rg": "tw",
+ "title": "TW-188",
+ "w": 1200,
+ "h": 1200,
+ "artist": "tripadvisor.jp",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.jp/Restaurant_Review-g13811269-d6182581-Reviews-Amo_Bakery-Da_an_Taipei.html",
+ "boxes": [
+  [
+   101,
+   87,
+   1130,
+   438,
+   "阿默蛋糕",
+   1.0
+  ],
+  [
+   0,
+   326,
+   121,
+   431,
+   "n0",
+   0.9
+  ],
+  [
+   1137,
+   750,
+   1200,
+   782,
+   "1 8 4",
+   0.69
+  ],
+  [
+   901,
+   896,
+   975,
+   930,
+   "吳宇舒",
+   0.96
+  ],
+  [
+   666,
+   917,
+   754,
+   971,
+   "Amo",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

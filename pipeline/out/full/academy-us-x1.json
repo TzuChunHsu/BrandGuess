@@ -1,0 +1,62 @@
+{
+ "key": "academy-us-x1",
+ "id": "academy",
+ "rg": "us",
+ "title": "US-080",
+ "w": 1600,
+ "h": 943,
+ "artist": "chron.com",
+ "license": "授權使用",
+ "desc": "https://www.chron.com/business/bizfeed/article/Academy-Sports-Outdoors-to-become-official-13081533.php",
+ "boxes": [
+  [
+   398,
+   120,
+   1231,
+   361,
+   "Academy",
+   0.99
+  ],
+  [
+   621,
+   595,
+   758,
+   618,
+   "GVARANIEED",
+   0.51
+  ],
+  [
+   605,
+   598,
+   951,
+   708,
+   "BEXABRICES",
+   0.87
+  ],
+  [
+   940,
+   603,
+   1013,
+   656,
+   "IN",
+   0.98
+  ],
+  [
+   870,
+   650,
+   953,
+   693,
+   "E",
+   0.28
+  ],
+  [
+   825,
+   678,
+   865,
+   705,
+   "9734",
+   0.81
+  ]
+ ],
+ "src": "file"
+}

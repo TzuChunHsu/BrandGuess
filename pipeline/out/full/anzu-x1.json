@@ -1,0 +1,30 @@
+{
+ "key": "anzu-x1",
+ "id": "anzu",
+ "rg": "tw",
+ "title": "TW-128",
+ "w": 1600,
+ "h": 1200,
+ "artist": "kittyfan.art",
+ "license": "授權使用",
+ "desc": "https://kittyfan.art/posts/36515957/",
+ "boxes": [
+  [
+   823,
+   370,
+   913,
+   456,
+   "九",
+   0.29
+  ],
+  [
+   642,
+   250,
+   776,
+   482,
+   "$",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

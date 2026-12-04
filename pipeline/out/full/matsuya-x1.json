@@ -1,0 +1,30 @@
+{
+ "key": "matsuya-x1",
+ "id": "matsuya",
+ "rg": "tw",
+ "title": "TW-134",
+ "w": 1600,
+ "h": 1200,
+ "artist": "ameblo.jp",
+ "license": "授權使用",
+ "desc": "https://ameblo.jp/cam-mikko/entry-12782383426.html",
+ "boxes": [
+  [
+   237,
+   211,
+   727,
+   601,
+   "松屋",
+   0.16
+  ],
+  [
+   65,
+   898,
+   177,
+   976,
+   "松屋",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

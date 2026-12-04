@@ -1,0 +1,22 @@
+{
+ "key": "chishang-x1",
+ "id": "chishang",
+ "rg": "tw",
+ "title": "TW-073",
+ "w": 1479,
+ "h": 1109,
+ "artist": "chickpt.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.chickpt.com.tw/company/wK20aKkBD1v9",
+ "boxes": [
+  [
+   440,
+   332,
+   483,
+   391,
+   "饕",
+   0.53
+  ]
+ ],
+ "src": "file"
+}

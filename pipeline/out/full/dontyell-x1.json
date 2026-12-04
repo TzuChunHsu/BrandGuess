@@ -1,0 +1,30 @@
+{
+ "key": "dontyell-x1",
+ "id": "dontyell",
+ "rg": "tw",
+ "title": "TW-087",
+ "w": 1024,
+ "h": 768,
+ "artist": "blog.footinder.app",
+ "license": "授權使用",
+ "desc": "https://blog.footinder.app/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80-2/%E5%8F%B0%E5%8C%97%E5%B8%82-%E5%8D%97%E6%B8%AF%E5%8D%80-%E4%B8%8D%E8%A6%81%E5%B0%8D%E6%88%91%E5%B0%96%E5%8F%AB%EF%BC%8C%E5%8F%B0%E5%8C%97%E5%8D%97%E6%B8%AF%E5%BA%97-%E5%8D%97%E6%B8%AF%E5%BF%85/",
+ "boxes": [
+  [
+   181,
+   147,
+   462,
+   181,
+   "DONT YELL AT ME.",
+   0.75
+  ],
+  [
+   965,
+   417,
+   988,
+   436,
+   "48",
+   0.72
+  ]
+ ],
+ "src": "file"
+}

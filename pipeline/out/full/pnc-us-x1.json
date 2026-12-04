@@ -1,0 +1,30 @@
+{
+ "key": "pnc-us-x1",
+ "id": "pnc",
+ "rg": "us",
+ "title": "US-056",
+ "w": 1024,
+ "h": 768,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/pennsylvania/philadelphia_county/philadelphia/north_philadelphia/north_broad_street/3244/pnc_bank.html",
+ "boxes": [
+  [
+   204,
+   0,
+   796,
+   132,
+   "PNC BANK",
+   0.95
+  ],
+  [
+   686,
+   490,
+   768,
+   516,
+   "PNC BAN",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

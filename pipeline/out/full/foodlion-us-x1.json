@@ -1,0 +1,46 @@
+{
+ "key": "foodlion-us-x1",
+ "id": "foodlion",
+ "rg": "us",
+ "title": "US-074",
+ "w": 1600,
+ "h": 894,
+ "artist": "globenewswire.com",
+ "license": "授權使用",
+ "desc": "https://www.globenewswire.com/news-release/2026/02/10/3235448/0/en/Food-Lion-Opens-New-Grocery-Store-in-Greensboro-N-C-on-Feb-11.html",
+ "boxes": [
+  [
+   578,
+   320,
+   778,
+   413,
+   "Foud",
+   0.42
+  ],
+  [
+   863,
+   326,
+   1040,
+   420,
+   "Lion",
+   0.21
+  ],
+  [
+   511,
+   588,
+   558,
+   618,
+   "899e:",
+   0.3
+  ],
+  [
+   511,
+   565,
+   559,
+   596,
+   "2",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "mala-x1",
+ "id": "mala",
+ "rg": "tw",
+ "title": "TW-162",
+ "w": 1600,
+ "h": 1200,
+ "artist": "achingfoodie.tw",
+ "license": "授權使用",
+ "desc": "https://achingfoodie.tw/orinmala/",
+ "boxes": [
+  [
+   678,
+   468,
+   1101,
+   538,
+   "Mala Hot Pot",
+   0.95
+  ],
+  [
+   673,
+   520,
+   1310,
+   610,
+   "頂級麻辣鴛鴦火鍋",
+   0.96
+  ],
+  [
+   1380,
+   553,
+   1503,
+   600,
+   "漢口店",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

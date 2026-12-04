@@ -1,0 +1,62 @@
+{
+ "key": "bmw-us-x1",
+ "id": "bmw",
+ "rg": "us",
+ "title": "US-008",
+ "w": 1224,
+ "h": 649,
+ "artist": "wwglass.com",
+ "license": "授權使用",
+ "desc": "https://www.wwglass.com/project/bmw-manhattan-dealership/",
+ "boxes": [
+  [
+   210,
+   126,
+   263,
+   184,
+   "'of",
+   0.5
+  ],
+  [
+   859,
+   104,
+   920,
+   168,
+   "0f",
+   0.38
+  ],
+  [
+   729,
+   75,
+   877,
+   170,
+   "BMWc",
+   0.71
+  ],
+  [
+   253,
+   83,
+   508,
+   184,
+   "'Manhattan",
+   0.98
+  ],
+  [
+   900,
+   96,
+   1139,
+   209,
+   "MManhaitan",
+   0.28
+  ],
+  [
+   113,
+   124,
+   226,
+   203,
+   "BMWC",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

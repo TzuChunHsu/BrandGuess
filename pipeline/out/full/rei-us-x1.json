@@ -1,0 +1,46 @@
+{
+ "key": "rei-us-x1",
+ "id": "rei",
+ "rg": "us",
+ "title": "US-032",
+ "w": 640,
+ "h": 640,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/washington/rei-12576633",
+ "boxes": [
+  [
+   67,
+   115,
+   143,
+   153,
+   "Lei",
+   0.47
+  ],
+  [
+   445,
+   400,
+   618,
+   440,
+   "RECREATIONAL",
+   0.7
+  ],
+  [
+   447,
+   420,
+   631,
+   459,
+   "EQUIPMENTN ANG.",
+   0.36
+  ],
+  [
+   380,
+   408,
+   434,
+   445,
+   "Rei",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

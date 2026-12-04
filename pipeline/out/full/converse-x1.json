@@ -1,0 +1,30 @@
+{
+ "key": "converse-x1",
+ "id": "converse",
+ "rg": "tw",
+ "title": "TW-067",
+ "w": 1324,
+ "h": 992,
+ "artist": "ichic.tw",
+ "license": "授權使用",
+ "desc": "https://www.ichic.tw/post/%E7%BA%8C-%E8%A5%BF%E9%96%80%E5%95%86%E5%9C%88-converse-%E8%A5%BF%E9%96%80%E6%A6%82%E5%BF%B5%E5%BA%97",
+ "boxes": [
+  [
+   1002,
+   616,
+   1140,
+   644,
+   "ONVERSE",
+   0.63
+  ],
+  [
+   63,
+   57,
+   798,
+   325,
+   "C0NVHRS[",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

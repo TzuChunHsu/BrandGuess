@@ -1,0 +1,46 @@
+{
+ "key": "sushiro-x1",
+ "id": "sushiro",
+ "rg": "tw",
+ "title": "TW-061",
+ "w": 640,
+ "h": 480,
+ "artist": "tw.openrice.com",
+ "license": "授權使用",
+ "desc": "https://tw.openrice.com/en/taipei/r-sushiro-taipei-zhonghua-restaurant-zhongzheng-district-japanese-tea-r486744",
+ "boxes": [
+  [
+   190,
+   50,
+   212,
+   58,
+   "_",
+   0.32
+  ],
+  [
+   337,
+   92,
+   592,
+   178,
+   "入y口-",
+   0.27
+  ],
+  [
+   148,
+   146,
+   200,
+   174,
+   "壽司",
+   0.27
+  ],
+  [
+   114,
+   284,
+   158,
+   308,
+   "y口",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

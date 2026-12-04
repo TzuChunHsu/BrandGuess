@@ -1,0 +1,46 @@
+{
+ "key": "uhaul-us-x1",
+ "id": "uhaul",
+ "rg": "us",
+ "title": "US-038",
+ "w": 1051,
+ "h": 675,
+ "artist": "mantecabulletin.com",
+ "license": "授權使用",
+ "desc": "https://www.mantecabulletin.com/news/local-news/storage-new-use-kmart/",
+ "boxes": [
+  [
+   424,
+   249,
+   462,
+   278,
+   "Now",
+   1.0
+  ],
+  [
+   428,
+   266,
+   476,
+   309,
+   "Open",
+   0.52
+  ],
+  [
+   420,
+   343,
+   459,
+   370,
+   "SELF",
+   0.76
+  ],
+  [
+   463,
+   251,
+   631,
+   356,
+   "WHAuL",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

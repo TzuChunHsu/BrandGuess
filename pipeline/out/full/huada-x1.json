@@ -1,0 +1,30 @@
+{
+ "key": "huada-x1",
+ "id": "huada",
+ "rg": "tw",
+ "title": "TW-094",
+ "w": 640,
+ "h": 399,
+ "artist": "fullon-hotels.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.fullon-hotels.com.tw/kh/tw/travel-detail/milktea2/",
+ "boxes": [
+  [
+   422,
+   54,
+   446,
+   80,
+   "繩",
+   0.99
+  ],
+  [
+   394,
+   62,
+   426,
+   94,
+   "*解",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

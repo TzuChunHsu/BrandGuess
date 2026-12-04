@@ -1,0 +1,30 @@
+{
+ "key": "traderjoes-us-x1",
+ "id": "traderjoes",
+ "rg": "us",
+ "title": "US-014",
+ "w": 1600,
+ "h": 762,
+ "artist": "icsc.com",
+ "license": "授權使用",
+ "desc": "https://www.icsc.com/news-and-views/icsc-exchange/brian-finnegan-steps-into-additional-leadership-roles-at-both-brixmor-and-the-icsc-foundation",
+ "boxes": [
+  [
+   586,
+   235,
+   831,
+   318,
+   "TRADER",
+   0.94
+  ],
+  [
+   626,
+   290,
+   795,
+   365,
+   "JOES",
+   0.41
+  ]
+ ],
+ "src": "file"
+}

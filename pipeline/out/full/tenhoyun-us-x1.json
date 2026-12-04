@@ -1,0 +1,38 @@
+{
+ "key": "tenhoyun-us-x1",
+ "id": "tenhoyun",
+ "rg": "us",
+ "title": "US-068",
+ "w": 1024,
+ "h": 1024,
+ "artist": "kayoroom557.hatenablog.com",
+ "license": "授權使用",
+ "desc": "https://kayoroom557.hatenablog.com/entry/2020/11/22/071805",
+ "boxes": [
+  [
+   522,
+   439,
+   684,
+   569,
+   "Ho",
+   0.96
+  ],
+  [
+   664,
+   296,
+   971,
+   521,
+   "Wan",
+   0.99
+  ],
+  [
+   925,
+   977,
+   993,
+   1022,
+   "DIM",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

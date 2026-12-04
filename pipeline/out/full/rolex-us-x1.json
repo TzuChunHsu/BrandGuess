@@ -1,0 +1,46 @@
+{
+ "key": "rolex-us-x1",
+ "id": "rolex",
+ "rg": "us",
+ "title": "US-002",
+ "w": 1400,
+ "h": 928,
+ "artist": "hodinkee.com",
+ "license": "授權使用",
+ "desc": "https://www.hodinkee.com/articles/photo-report-inside-the-new-rolex-boutique-on-fifth-avenue-i",
+ "boxes": [
+  [
+   947,
+   472,
+   1000,
+   513,
+   "N",
+   1.0
+  ],
+  [
+   717,
+   554,
+   755,
+   592,
+   "D",
+   0.94
+  ],
+  [
+   268,
+   714,
+   306,
+   749,
+   "6",
+   0.91
+  ],
+  [
+   262,
+   259,
+   1149,
+   735,
+   "ROLEX",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

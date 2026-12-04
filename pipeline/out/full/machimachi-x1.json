@@ -1,0 +1,30 @@
+{
+ "key": "machimachi-x1",
+ "id": "machimachi",
+ "rg": "tw",
+ "title": "TW-106",
+ "w": 1200,
+ "h": 800,
+ "artist": "motto.tw",
+ "license": "授權使用",
+ "desc": "https://motto.tw/spot-taipei-city/gourmet/machimachi-ximen.html",
+ "boxes": [
+  [
+   607,
+   65,
+   642,
+   112,
+   "古",
+   0.7
+  ],
+  [
+   978,
+   286,
+   1088,
+   331,
+   "162-2",
+   0.96
+  ]
+ ],
+ "src": "file"
+}

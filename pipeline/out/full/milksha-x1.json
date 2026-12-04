@@ -1,0 +1,30 @@
+{
+ "key": "milksha-x1",
+ "id": "milksha",
+ "rg": "tw",
+ "title": "TW-043",
+ "w": 659,
+ "h": 440,
+ "artist": "518.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.518.com.tw/company-LDW46D.html",
+ "boxes": [
+  [
+   63,
+   39,
+   214,
+   150,
+   "-",
+   0.7
+  ],
+  [
+   191,
+   121,
+   326,
+   206,
+   "Milksho",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

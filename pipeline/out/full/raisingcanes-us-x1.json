@@ -1,0 +1,22 @@
+{
+ "key": "raisingcanes-us-x1",
+ "id": "raisingcanes",
+ "rg": "us",
+ "title": "US-044",
+ "w": 1080,
+ "h": 718,
+ "artist": "markets.financialcontent.com",
+ "license": "授權使用",
+ "desc": "https://markets.financialcontent.com/stocks/article/abnewswire-2025-7-25-the-boulder-group-arranges-sale-of-net-leased-raising-canes-property-at-a-record-cap-rate-in-illinois",
+ "boxes": [
+  [
+   471,
+   209,
+   579,
+   279,
+   "Canes",
+   0.57
+  ]
+ ],
+ "src": "file"
+}

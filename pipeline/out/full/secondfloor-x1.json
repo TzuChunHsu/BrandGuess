@@ -1,0 +1,22 @@
+{
+ "key": "secondfloor-x1",
+ "id": "secondfloor",
+ "rg": "tw",
+ "title": "TW-112",
+ "w": 587,
+ "h": 587,
+ "artist": "elle.com",
+ "license": "授權使用",
+ "desc": "https://www.elle.com/tw/life/foodie/g40609478/second-floor-cafe-tainan/",
+ "boxes": [
+  [
+   186,
+   230,
+   412,
+   254,
+   "SECONI FLOOL CAFL",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

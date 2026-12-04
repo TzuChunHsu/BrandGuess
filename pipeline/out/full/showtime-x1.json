@@ -1,0 +1,38 @@
+{
+ "key": "showtime-x1",
+ "id": "showtime",
+ "rg": "tw",
+ "title": "TW-156",
+ "w": 960,
+ "h": 585,
+ "artist": "tw.news.yahoo.com",
+ "license": "授權使用",
+ "desc": "https://tw.news.yahoo.com/%E7%B6%93%E7%87%9F13%E5%B9%B4%E5%AE%A3%E5%91%8A%E8%AC%9D%E5%B9%95-%E6%9D%BF%E6%A9%8B%E7%A7%80%E6%B3%B0%E5%BD%B1%E5%9F%8E%E6%9C%88%E5%BA%95%E7%86%84%E7%87%88-8-31%E6%9C%80%E5%BE%8C%E6%94%BE%E6%98%A0%E6%97%A5-222855528.html",
+ "boxes": [
+  [
+   537,
+   143,
+   625,
+   181,
+   "A S",
+   0.47
+  ],
+  [
+   277,
+   95,
+   543,
+   173,
+   "C IN E M",
+   0.54
+  ],
+  [
+   254,
+   115,
+   644,
+   255,
+   "秀泰影城",
+   0.96
+  ]
+ ],
+ "src": "file"
+}

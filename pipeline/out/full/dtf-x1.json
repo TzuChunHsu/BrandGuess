@@ -1,0 +1,22 @@
+{
+ "key": "dtf-x1",
+ "id": "dtf",
+ "rg": "tw",
+ "title": "TW-028",
+ "w": 1279,
+ "h": 1008,
+ "artist": "udn.com",
+ "license": "授權使用",
+ "desc": "https://udn.com/news/story/120912/9242404",
+ "boxes": [
+  [
+   642,
+   586,
+   692,
+   596,
+   "1",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

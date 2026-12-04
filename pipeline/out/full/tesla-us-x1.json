@@ -1,0 +1,30 @@
+{
+ "key": "tesla-us-x1",
+ "id": "tesla",
+ "rg": "us",
+ "title": "US-020",
+ "w": 1200,
+ "h": 676,
+ "artist": "bizjournals.com",
+ "license": "授權使用",
+ "desc": "https://www.bizjournals.com/losangeles/news/2016/09/27/tesla-s-santa-monica-store-sold-for-15-6-million.html",
+ "boxes": [
+  [
+   173,
+   368,
+   223,
+   393,
+   "TesLi",
+   0.5
+  ],
+  [
+   842,
+   540,
+   905,
+   570,
+   "1227",
+   1.0
+  ]
+ ],
+ "src": "file"
+}
