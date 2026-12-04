@@ -1,0 +1,62 @@
+{
+ "key": "decathlon-x2",
+ "id": "decathlon",
+ "rg": "tw",
+ "title": "File:Decathlon in Taipei.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "MiNe",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Decathlon_in_Taipei.jpg",
+ "boxes": [
+  [
+   833,
+   790,
+   1396,
+   955,
+   "DECTHLON",
+   0.66
+  ],
+  [
+   1261,
+   1135,
+   1341,
+   1158,
+   "LDRk5",
+   0.47
+  ],
+  [
+   596,
+   -90,
+   1391,
+   397,
+   "DECTHLo",
+   0.79
+  ],
+  [
+   627,
+   142,
+   1373,
+   612,
+   "迪卡儂",
+   0.17
+  ],
+  [
+   965,
+   501,
+   1380,
+   674,
+   "我的運動",
+   0.22
+  ],
+  [
+   651,
+   606,
+   931,
+   733,
+   "運動的我",
+   0.65
+  ]
+ ],
+ "src": "commons"
+}
