@@ -1,0 +1,176 @@
+[
+ {
+  "title": "File:Harbor Freight Tools Austin (4855559225).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Harbor_Freight_Tools_Austin_%284855559225%29.jpg/960px-Harbor_Freight_Tools_Austin_%284855559225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Jeff Keyzer from Seattle, WA, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_Austin_(4855559225).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.25,
+    0.186,
+    0.871,
+    0.299,
+    "HARBOR FREIGHT",
+    0.5,
+    1.0
+   ],
+   [
+    0.412,
+    0.277,
+    0.701,
+    0.388,
+    "Toos",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.113,
+  "score": 25.299999999999997,
+  "i": 0
+ },
+ {
+  "title": "File:Harbor Freight Tools Corporate Headquarters Building.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Harbor_Freight_Tools_Corporate_Headquarters_Building.jpg/960px-Harbor_Freight_Tools_Corporate_Headquarters_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3659,
+  "h": 2058,
+  "artist": "David Stargell",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_Corporate_Headquarters_Building.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.749,
+    0.198,
+    0.883,
+    0.303,
+    "26677",
+    0.82,
+    0
+   ],
+   [
+    0.352,
+    0.287,
+    0.477,
+    0.387,
+    "FREICHT",
+    0.9,
+    0
+   ],
+   [
+    0.252,
+    0.309,
+    0.364,
+    0.407,
+    "HARBOR ",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.098,
+  "score": 23.799999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:Harbor Freight Tools (Vernon, Connecticut) (37403728920).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Harbor_Freight_Tools_%28Vernon%2C_Connecticut%29_%2837403728920%29.jpg/960px-Harbor_Freight_Tools_%28Vernon%2C_Connecticut%29_%2837403728920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_(Vernon,_Connecticut)_(37403728920).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.269,
+    0.357,
+    0.696,
+    0.437,
+    "HARBOR creleLT",
+    0.24,
+    0.69
+   ],
+   [
+    0.399,
+    0.42,
+    0.593,
+    0.498,
+    "TOOLS",
+    0.9,
+    0
+   ]
+  ],
+  "mh": 0.08,
+  "score": 22.0,
+  "i": 2
+ },
+ {
+  "title": "File:Harbor Freight Tools Store - Marquette - Michigan (52958162469).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Harbor_Freight_Tools_Store_-_Marquette_-_Michigan_%2852958162469%29.jpg/960px-Harbor_Freight_Tools_Store_-_Marquette_-_Michigan_%2852958162469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6703,
+  "h": 4740,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_Store_-_Marquette_-_Michigan_(52958162469).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.047,
+    0.64,
+    0.133,
+    0.695,
+    "7 %",
+    0.3,
+    0
+   ],
+   [
+    0.288,
+    0.635,
+    0.46,
+    0.705,
+    "HarBoR FREICHT",
+    0.25,
+    0.92
+   ]
+  ],
+  "mh": 0.07,
+  "score": 20.999999999999993,
+  "i": 3
+ },
+ {
+  "title": "File:Harbor Freight Tools (New London, Connecticut) (41976852464).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Harbor_Freight_Tools_%28New_London%2C_Connecticut%29_%2841976852464%29.jpg/960px-Harbor_Freight_Tools_%28New_London%2C_Connecticut%29_%2841976852464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_(New_London,_Connecticut)_(41976852464).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.112,
+    0.524,
+    0.246,
+    0.594,
+    "REDTAG",
+    1.0,
+    0
+   ],
+   [
+    0.151,
+    0.583,
+    0.207,
+    0.609,
+    "SALE",
+    0.99,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

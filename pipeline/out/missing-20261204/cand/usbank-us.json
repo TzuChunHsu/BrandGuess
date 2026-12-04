@@ -1,0 +1,120 @@
+[
+ {
+  "title": "File:Milwaukee July 2022 061 (U.S. Bank Center).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Milwaukee_July_2022_061_%28U.S._Bank_Center%29.jpg/960px-Milwaukee_July_2022_061_%28U.S._Bank_Center%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 6000,
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2022_061_(U.S._Bank_Center).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.558,
+    0.052,
+    0.611,
+    0.081,
+    "us",
+    0.35,
+    0
+   ],
+   [
+    0.59,
+    0.051,
+    0.705,
+    0.097,
+    "bank '",
+    0.23,
+    1.0
+   ],
+   [
+    0.296,
+    0.068,
+    0.412,
+    0.13,
+    "usbank",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.062,
+  "score": 20.2,
+  "i": 0
+ },
+ {
+  "title": "File:Milwaukee August 2022 049 (U.S. Bank Center).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Milwaukee_August_2022_049_%28U.S._Bank_Center%29.jpg/960px-Milwaukee_August_2022_049_%28U.S._Bank_Center%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 6000,
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Milwaukee_August_2022_049_(U.S._Bank_Center).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.432,
+    0.08,
+    0.553,
+    0.127,
+    "Usbank",
+    0.75,
+    1.0
+   ]
+  ],
+  "mh": 0.047,
+  "score": 18.7,
+  "i": 1
+ },
+ {
+  "title": "File:Milwaukee Boat Line tour July 2022 35 (U.S. Bank Center).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Milwaukee_Boat_Line_tour_July_2022_35_%28U.S._Bank_Center%29.jpg/960px-Milwaukee_Boat_Line_tour_July_2022_35_%28U.S._Bank_Center%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 6000,
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Milwaukee_Boat_Line_tour_July_2022_35_(U.S._Bank_Center).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.449,
+    0.158,
+    0.588,
+    0.182,
+    "usbank",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.024,
+  "score": 16.4,
+  "i": 2
+ },
+ {
+  "title": "File:Looking up in the lobby of U.S. Bank Centre.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Looking_up_in_the_lobby_of_U.S._Bank_Centre.jpg/960px-Looking_up_in_the_lobby_of_U.S._Bank_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "PinchyCC",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Looking_up_in_the_lobby_of_U.S._Bank_Centre.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Milwaukee (WIS) Downtown, US Bank Center - vue de nuit (4744677930).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milwaukee_%28WIS%29_Downtown%2C_US_Bank_Center_-_vue_de_nuit_%284744677930%29.jpg/960px-Milwaukee_%28WIS%29_Downtown%2C_US_Bank_Center_-_vue_de_nuit_%284744677930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2912,
+  "h": 4368,
+  "artist": "(vincent desjardins) from Paris, France",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Milwaukee_(WIS)_Downtown,_US_Bank_Center_-_vue_de_nuit_(4744677930).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

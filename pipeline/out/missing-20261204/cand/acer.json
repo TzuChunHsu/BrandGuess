@@ -1,0 +1,100 @@
+[
+ {
+  "title": "File:Acer Building in Oriental Science Park right-front.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Acer_Building_in_Oriental_Science_Park_right-front.jpg/960px-Acer_Building_in_Oriental_Science_Park_right-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1440,
+  "h": 1920,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Acer_Building_in_Oriental_Science_Park_right-front.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:Acer Building in Oriental Science Park 20160305.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Acer_Building_in_Oriental_Science_Park_20160305.jpg/960px-Acer_Building_in_Oriental_Science_Park_20160305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3456,
+  "h": 4608,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Acer_Building_in_Oriental_Science_Park_20160305.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:Acer Predator booth and iPhone (53362376717).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Acer_Predator_booth_and_iPhone_%2853362376717%29.jpg/960px-Acer_Predator_booth_and_iPhone_%2853362376717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4928,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Acer_Predator_booth_and_iPhone_(53362376717).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.325,
+    0.153,
+    0.557,
+    0.233,
+    "GAMEPASS",
+    0.76,
+    0
+   ],
+   [
+    0.665,
+    0.509,
+    0.732,
+    0.539,
+    "Predator",
+    0.55,
+    0
+   ],
+   [
+    0.388,
+    0.732,
+    0.41,
+    0.803,
+    "$",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:Kingstone Minsheng Store and Mister Donut Minsheng East Road Shop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg/960px-Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kingstone_Minsheng_Store_and_Mister_Donut_Minsheng_East_Road_Shop.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ },
+ {
+  "title": "File:司法院陳大法官春生.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E5%8F%B8%E6%B3%95%E9%99%A2%E9%99%B3%E5%A4%A7%E6%B3%95%E5%AE%98%E6%98%A5%E7%94%9F.jpg/960px-%E5%8F%B8%E6%B3%95%E9%99%A2%E9%99%B3%E5%A4%A7%E6%B3%95%E5%AE%98%E6%98%A5%E7%94%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "S099",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E5%8F%B8%E6%B3%95%E9%99%A2%E9%99%B3%E5%A4%A7%E6%B3%95%E5%AE%98%E6%98%A5%E7%94%9F.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

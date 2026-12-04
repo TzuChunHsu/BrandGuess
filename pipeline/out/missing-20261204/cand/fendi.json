@@ -1,0 +1,49 @@
+[
+ {
+  "title": "File:Christmas device of FENDI Breeze Xin Yi 20171208.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Christmas_device_of_FENDI_Breeze_Xin_Yi_20171208.jpg/960px-Christmas_device_of_FENDI_Breeze_Xin_Yi_20171208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3240,
+  "h": 2160,
+  "artist": "MiNe from Taipei, Taiwan",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Christmas_device_of_FENDI_Breeze_Xin_Yi_20171208.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.107,
+    0.0,
+    0.188,
+    0.077,
+    "0",
+    0.95,
+    0
+   ],
+   [
+    0.481,
+    0.177,
+    0.683,
+    0.348,
+    "FEND",
+    0.71,
+    1.0
+   ]
+  ],
+  "mh": 0.171,
+  "score": 30.099999999999998,
+  "i": 0
+ },
+ {
+  "title": "File:Yoanna sun Fendi 24.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Yoanna_sun_Fendi_24.jpg/960px-Yoanna_sun_Fendi_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2730,
+  "h": 3412,
+  "artist": "JASON STUDIO",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Yoanna_sun_Fendi_24.jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 1
+ }
+]

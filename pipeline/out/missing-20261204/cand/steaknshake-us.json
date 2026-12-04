@@ -1,0 +1,148 @@
+[
+ {
+  "title": "File:Steak n Shake Restaurant (52930561989).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Steak_n_Shake_Restaurant_%2852930561989%29.jpg/960px-Steak_n_Shake_Restaurant_%2852930561989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 9299,
+  "h": 6336,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Steak_n_Shake_Restaurant_(52930561989).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.411,
+    0.443,
+    0.682,
+    0.533,
+    "SeakiShake",
+    0.85,
+    0.86
+   ]
+  ],
+  "mh": 0.09,
+  "score": 23.0,
+  "i": 0
+ },
+ {
+  "title": "File:Steak 'n Shake Mug, Southport Antique Mall, November 2023 - Sarah Stierch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Steak_%27n_Shake_Mug%2C_Southport_Antique_Mall%2C_November_2023_-_Sarah_Stierch.jpg/960px-Steak_%27n_Shake_Mug%2C_Southport_Antique_Mall%2C_November_2023_-_Sarah_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Missvain",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Steak_%27n_Shake_Mug,_Southport_Antique_Mall,_November_2023_-_Sarah_Stierch.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.438,
+    0.478,
+    0.539,
+    0.533,
+    "Steak",
+    0.89,
+    1.0
+   ],
+   [
+    0.442,
+    0.537,
+    0.542,
+    0.585,
+    "Shake",
+    0.79,
+    1.0
+   ],
+   [
+    0.433,
+    0.595,
+    0.519,
+    0.655,
+    "YUSI BE",
+    0.55,
+    0
+   ]
+  ],
+  "mh": 0.055,
+  "score": 19.500000000000007,
+  "i": 1
+ },
+ {
+  "title": "File:Route 66 Steak n Shake Entrance.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Route_66_Steak_n_Shake_Entrance.jpg/960px-Route_66_Steak_n_Shake_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2700,
+  "h": 1800,
+  "artist": "Larry D. Moore",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Route_66_Steak_n_Shake_Entrance.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.736,
+    -0.046,
+    0.878,
+    0.15,
+    "Aovt '",
+    0.26,
+    0
+   ],
+   [
+    0.829,
+    0.052,
+    1.0,
+    0.277,
+    "'Wuspecteo",
+    0.29,
+    0
+   ],
+   [
+    0.779,
+    0.188,
+    1.04,
+    0.481,
+    "TAHOHA",
+    0.66,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Steak 'n Shake, Portage, Indiana, 2021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Steak_%27n_Shake%2C_Portage%2C_Indiana%2C_2021.jpg/960px-Steak_%27n_Shake%2C_Portage%2C_Indiana%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3351,
+  "h": 2162,
+  "artist": "Chris Light",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Steak_%27n_Shake,_Portage,_Indiana,_2021.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Stacey Widger at a Steak 'n Shake restaurant in Illinois during the 2008 NGA Heart of America Natural Classic (2597320094).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Stacey_Widger_at_a_Steak_%27n_Shake_restaurant_in_Illinois_during_the_2008_NGA_Heart_of_America_Natural_Classic_%282597320094%29.jpg/960px-Stacey_Widger_at_a_Steak_%27n_Shake_restaurant_in_Illinois_during_the_2008_NGA_Heart_of_America_Natural_Classic_%282597320094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1932,
+  "h": 2576,
+  "artist": "petechons",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stacey_Widger_at_a_Steak_%27n_Shake_restaurant_in_Illinois_during_the_2008_NGA_Heart_of_America_Natural_Classic_(2597320094).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    -0.015,
+    0.896,
+    0.077,
+    1.01,
+    "1",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
