@@ -1,0 +1,185 @@
+[
+ {
+  "title": "File:USPS Postal Police - USPIS (53832947171).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/USPS_Postal_Police_-_USPIS_%2853832947171%29.jpg/960px-USPS_Postal_Police_-_USPIS_%2853832947171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7884,
+  "h": 5256,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:USPS_Postal_Police_-_USPIS_(53832947171).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.376,
+    0.419,
+    0.725,
+    0.554,
+    "PPOSTAL POLICE=",
+    0.37,
+    0
+   ],
+   [
+    0.464,
+    0.708,
+    0.475,
+    0.762,
+    "8",
+    0.52,
+    0
+   ],
+   [
+    0.467,
+    0.605,
+    0.547,
+    0.69,
+    "NITED",
+    0.86,
+    1.0
+   ],
+   [
+    0.582,
+    0.784,
+    0.627,
+    0.86,
+    "9",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.085,
+  "score": 22.499999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:Old USPS Collection Box.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Old_USPS_Collection_Box.jpg/960px-Old_USPS_Collection_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "User:Fluffy89502",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Old_USPS_Collection_Box.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.44,
+    0.191,
+    0.504,
+    0.257,
+    "US",
+    0.43,
+    0.67
+   ],
+   [
+    0.415,
+    0.254,
+    0.51,
+    0.32,
+    "VcJ",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 20.6,
+  "i": 1
+ },
+ {
+  "title": "File:USPS 2016 ProMaster (23154270474).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/USPS_2016_ProMaster_%2823154270474%29.jpg/960px-USPS_2016_ProMaster_%2823154270474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5052,
+  "h": 3369,
+  "artist": "Atomic Taco from Seattle, WA, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:USPS_2016_ProMaster_(23154270474).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.379,
+    0.323,
+    0.454,
+    0.356,
+    "6420045",
+    1.0,
+    0
+   ],
+   [
+    0.489,
+    0.696,
+    0.621,
+    0.735,
+    "wwwuspScom",
+    0.73,
+    1.0
+   ]
+  ],
+  "mh": 0.039,
+  "score": 17.900000000000006,
+  "i": 2
+ },
+ {
+  "title": "File:USPS box on Ramsgate in Westchester, Los Angeles.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/USPS_box_on_Ramsgate_in_Westchester%2C_Los_Angeles.jpg/960px-USPS_box_on_Ramsgate_in_Westchester%2C_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "OsageGuy",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:USPS_box_on_Ramsgate_in_Westchester,_Los_Angeles.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.332,
+    0.716,
+    0.397,
+    0.738,
+    "POSTAL",
+    0.75,
+    1.0
+   ],
+   [
+    0.39,
+    0.724,
+    0.464,
+    0.746,
+    "SERVICE",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.022,
+  "score": 16.200000000000003,
+  "i": 3
+ },
+ {
+  "title": "File:Usps promaster 08 27 48 679000.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Usps_promaster_08_27_48_679000.jpeg/960px-Usps_promaster_08_27_48_679000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Grandmaster Huon",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Usps_promaster_08_27_48_679000.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.297,
+    0.21,
+    0.385,
+    0.24,
+    "6426955",
+    0.48,
+    0
+   ],
+   [
+    0.436,
+    0.448,
+    0.576,
+    0.47,
+    "wwwuSpS.com",
+    0.57,
+    1.0
+   ]
+  ],
+  "mh": 0.022,
+  "score": 16.199999999999996,
+  "i": 4
+ }
+]

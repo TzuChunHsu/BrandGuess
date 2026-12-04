@@ -1,0 +1,184 @@
+[
+ {
+  "title": "File:TJ Maxx (15225566801).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/TJ_Maxx_%2815225566801%29.jpg/960px-TJ_Maxx_%2815225566801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(15225566801).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.344,
+    0.015,
+    0.895,
+    0.305,
+    "wmaxx",
+    0.22,
+    0.73
+   ],
+   [
+    0.05,
+    0.283,
+    0.183,
+    0.381,
+    "#mox",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.29,
+  "score": 43.0,
+  "i": 0
+ },
+ {
+  "title": "File:TJ Maxx (13932751151).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TJ_Maxx_%2813932751151%29.jpg/960px-TJ_Maxx_%2813932751151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2531,
+  "h": 1890,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(13932751151).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.212,
+    0.66,
+    0.282,
+    0.693,
+    "ths isit",
+    0.82,
+    0
+   ],
+   [
+    0.333,
+    0.729,
+    0.378,
+    0.777,
+    "7",
+    0.38,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:TJ Maxx (14347306712).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/TJ_Maxx_%2814347306712%29.jpg/960px-TJ_Maxx_%2814347306712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(14347306712).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.425,
+    0.576,
+    0.464,
+    0.625,
+    "TJ",
+    1.0,
+    0
+   ],
+   [
+    0.348,
+    0.269,
+    0.795,
+    0.569,
+    "teK",
+    0.22,
+    0
+   ],
+   [
+    0.541,
+    0.513,
+    0.648,
+    0.589,
+    "OPEN",
+    1.0,
+    0
+   ],
+   [
+    0.463,
+    0.534,
+    0.55,
+    0.603,
+    "INOW",
+    0.72,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:T.J. Maxx Manteca, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/T.J._Maxx_Manteca%2C_California.jpg/960px-T.J._Maxx_Manteca%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2222,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_Manteca,_California.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:T.J. Maxx Modesto, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/T.J._Maxx_Modesto%2C_California.jpg/960px-T.J._Maxx_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:T.J._Maxx_Modesto,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.543,
+    0.68,
+    0.579,
+    0.702,
+    "opon",
+    0.97,
+    0
+   ],
+   [
+    0.379,
+    0.757,
+    0.432,
+    0.783,
+    "Hmax",
+    0.27,
+    0
+   ],
+   [
+    0.307,
+    0.176,
+    0.829,
+    0.474,
+    "tMox",
+    0.62,
+    0
+   ],
+   [
+    0.463,
+    0.665,
+    0.508,
+    0.698,
+    "shop",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

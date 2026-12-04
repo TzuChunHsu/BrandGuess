@@ -1,0 +1,78 @@
+[
+ {
+  "title": "File:Designer Shoe Warehouse, Apalachee Parkway, Tallahassee.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Designer_Shoe_Warehouse%2C_Apalachee_Parkway%2C_Tallahassee.JPG/960px-Designer_Shoe_Warehouse%2C_Apalachee_Parkway%2C_Tallahassee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Designer_Shoe_Warehouse,_Apalachee_Parkway,_Tallahassee.JPG",
+  "pre": 2,
+  "ocr": [
+   [
+    0.564,
+    0.315,
+    0.653,
+    0.37,
+    "DSW",
+    0.98,
+    1.0
+   ]
+  ],
+  "mh": 0.055,
+  "score": 17.5,
+  "i": 0
+ },
+ {
+  "title": "File:DSW at Georgetown Square Bethesda MD 2025-01-01 15-53-34.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/DSW_at_Georgetown_Square_Bethesda_MD_2025-01-01_15-53-34.jpg/960px-DSW_at_Georgetown_Square_Bethesda_MD_2025-01-01_15-53-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6997,
+  "h": 3936,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DSW_at_Georgetown_Square_Bethesda_MD_2025-01-01_15-53-34.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.336,
+    0.405,
+    0.594,
+    0.469,
+    "DSW DESKGNER SHOE WAREHOUSE",
+    0.57,
+    0.96
+   ]
+  ],
+  "mh": 0.064,
+  "score": 17.399999999999995,
+  "i": 1
+ },
+ {
+  "title": "File:Georgetown Square DSW Bethesda MD 2023-04-16 09-03-26.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Georgetown_Square_DSW_Bethesda_MD_2023-04-16_09-03-26.jpg/960px-Georgetown_Square_DSW_Bethesda_MD_2023-04-16_09-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7336,
+  "h": 4127,
+  "artist": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Georgetown_Square_DSW_Bethesda_MD_2023-04-16_09-03-26.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:DSW Shoe Warehouse (51788960480).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/DSW_Shoe_Warehouse_%2851788960480%29.jpg/960px-DSW_Shoe_Warehouse_%2851788960480%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4652,
+  "h": 2617,
+  "artist": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DSW_Shoe_Warehouse_(51788960480).jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 3
+ }
+]
