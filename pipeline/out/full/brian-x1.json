@@ -1,0 +1,30 @@
+{
+ "key": "brian-x1",
+ "id": "brian",
+ "rg": "tw",
+ "title": "TW-174",
+ "w": 1284,
+ "h": 963,
+ "artist": "hk.trip.com",
+ "license": "授權使用",
+ "desc": "https://hk.trip.com/moments/detail/tainan-757-125883816/",
+ "boxes": [
+  [
+   137,
+   811,
+   240,
+   843,
+   "DRuk",
+   0.18
+  ],
+  [
+   70,
+   843,
+   248,
+   897,
+   "100種旅行方式",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

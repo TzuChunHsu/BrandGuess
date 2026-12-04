@@ -1,0 +1,22 @@
+{
+ "key": "zheyiguo-x1",
+ "id": "zheyiguo",
+ "rg": "tw",
+ "title": "TW-127",
+ "w": 1200,
+ "h": 1200,
+ "artist": "fooday.app",
+ "license": "授權使用",
+ "desc": "https://fooday.app/en/reviews/nr9s4XkAX6qSj48GfYWEjR",
+ "boxes": [
+  [
+   332,
+   662,
+   520,
+   920,
+   "}{",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

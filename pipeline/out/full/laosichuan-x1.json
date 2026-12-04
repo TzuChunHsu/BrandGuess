@@ -1,0 +1,46 @@
+{
+ "key": "laosichuan-x1",
+ "id": "laosichuan",
+ "rg": "tw",
+ "title": "TW-161",
+ "w": 600,
+ "h": 600,
+ "artist": "oldsichuan.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.oldsichuan.com.tw/official/location/all",
+ "boxes": [
+  [
+   447,
+   15,
+   471,
+   33,
+   "36",
+   0.78
+  ],
+  [
+   403,
+   35,
+   425,
+   53,
+   "63",
+   0.92
+  ],
+  [
+   415,
+   19,
+   453,
+   48,
+   "149",
+   0.39
+  ],
+  [
+   358,
+   36,
+   410,
+   74,
+   "租 oe",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

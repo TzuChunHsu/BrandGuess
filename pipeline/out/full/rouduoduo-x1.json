@@ -1,0 +1,22 @@
+{
+ "key": "rouduoduo-x1",
+ "id": "rouduoduo",
+ "rg": "tw",
+ "title": "TW-180",
+ "w": 1000,
+ "h": 667,
+ "artist": "awei45.tw",
+ "license": "授權使用",
+ "desc": "https://awei45.tw/rododohotpot1/",
+ "boxes": [
+  [
+   420,
+   404,
+   450,
+   433,
+   "肉",
+   0.84
+  ]
+ ],
+ "src": "file"
+}

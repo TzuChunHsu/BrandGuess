@@ -1,0 +1,22 @@
+{
+ "key": "wegmans-us-x1",
+ "id": "wegmans",
+ "rg": "us",
+ "title": "US-079",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/virginia/woodbridge/wegmans/578211/",
+ "boxes": [
+  [
+   493,
+   440,
+   1081,
+   675,
+   "Wegmans",
+   0.94
+  ]
+ ],
+ "src": "file"
+}

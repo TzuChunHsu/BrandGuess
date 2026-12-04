@@ -1,0 +1,38 @@
+{
+ "key": "tjmaxx-us-x1",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "US-037",
+ "w": 1200,
+ "h": 800,
+ "artist": "lawyersandsettlements.com",
+ "license": "授權使用",
+ "desc": "https://www.lawyersandsettlements.com/legal-news/california_labor_law/tj-maxx-violates-california-labor-laws-again-23927.html",
+ "boxes": [
+  [
+   208,
+   121,
+   1046,
+   423,
+   "tmox",
+   0.22
+  ],
+  [
+   335,
+   507,
+   400,
+   540,
+   "Mo",
+   0.57
+  ],
+  [
+   778,
+   523,
+   833,
+   546,
+   "MOx",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

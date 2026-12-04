@@ -1,0 +1,22 @@
+{
+ "key": "capitalone-us-x1",
+ "id": "capitalone",
+ "rg": "us",
+ "title": "US-055",
+ "w": 1600,
+ "h": 887,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/3532-Columbia-Pike-Arlington-VA/19558084/",
+ "boxes": [
+  [
+   461,
+   318,
+   645,
+   348,
+   "CapitalOneBank",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

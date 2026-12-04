@@ -1,0 +1,30 @@
+{
+ "key": "bjs-us-x1",
+ "id": "bjs",
+ "rg": "us",
+ "title": "US-067",
+ "w": 1600,
+ "h": 1067,
+ "artist": "parade.com",
+ "license": "授權使用",
+ "desc": "https://parade.com/food/bjs-wholesale-grocery-finds-snacks-pantry-lunch-2026",
+ "boxes": [
+  [
+   560,
+   276,
+   1056,
+   626,
+   "BJs",
+   1.0
+  ],
+  [
+   416,
+   618,
+   1208,
+   743,
+   "WHOLESALE CLUB",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

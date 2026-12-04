@@ -1,0 +1,22 @@
+{
+ "key": "verythai-x1",
+ "id": "verythai",
+ "rg": "tw",
+ "title": "TW-119",
+ "w": 600,
+ "h": 450,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/poi/view/10181",
+ "boxes": [
+  [
+   335,
+   431,
+   597,
+   450,
+   "http: lf661otw pixnet net album",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

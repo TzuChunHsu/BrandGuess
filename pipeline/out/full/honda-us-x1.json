@@ -1,0 +1,22 @@
+{
+ "key": "honda-us-x1",
+ "id": "honda",
+ "rg": "us",
+ "title": "US-007",
+ "w": 1600,
+ "h": 1065,
+ "artist": "cars.com",
+ "license": "授權使用",
+ "desc": "https://www.cars.com/dealers/98608/ed-morse-honda/",
+ "boxes": [
+  [
+   913,
+   525,
+   1458,
+   693,
+   "HONDA",
+   0.93
+  ]
+ ],
+ "src": "file"
+}

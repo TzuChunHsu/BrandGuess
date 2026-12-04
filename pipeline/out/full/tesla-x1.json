@@ -1,0 +1,54 @@
+{
+ "key": "tesla-x1",
+ "id": "tesla",
+ "rg": "tw",
+ "title": "TW-027",
+ "w": 840,
+ "h": 561,
+ "artist": "carstuff.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.carstuff.com.tw/car-news/item/23437-tesla.html",
+ "boxes": [
+  [
+   202,
+   300,
+   255,
+   318,
+   "DELIVERY",
+   0.58
+  ],
+  [
+   217,
+   331,
+   255,
+   345,
+   "SUPER",
+   0.83
+  ],
+  [
+   203,
+   343,
+   255,
+   357,
+   "CHARGER",
+   0.77
+  ],
+  [
+   144,
+   180,
+   264,
+   234,
+   "T=5L斤",
+   0.16
+  ],
+  [
+   625,
+   252,
+   742,
+   313,
+   "TE5Ln",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

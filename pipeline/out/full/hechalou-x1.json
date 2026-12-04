@@ -1,0 +1,22 @@
+{
+ "key": "hechalou-x1",
+ "id": "hechalou",
+ "rg": "tw",
+ "title": "TW-105",
+ "w": 1024,
+ "h": 1024,
+ "artist": "yl0419.pixnet.net",
+ "license": "授權使用",
+ "desc": "https://yl0419.pixnet.net/blog/posts/17325306553",
+ "boxes": [
+  [
+   299,
+   242,
+   486,
+   355,
+   "鶴 茶 樓",
+   0.5
+  ]
+ ],
+ "src": "file"
+}

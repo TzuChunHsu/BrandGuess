@@ -1,0 +1,46 @@
+{
+ "key": "familydollar-us-x1",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "US-031",
+ "w": 784,
+ "h": 588,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/20-East-Ave-Lewiston-ME/11976630/",
+ "boxes": [
+  [
+   323,
+   93,
+   585,
+   179,
+   "FAMYY",
+   0.42
+  ],
+  [
+   328,
+   164,
+   596,
+   260,
+   "DIA",
+   0.24
+  ],
+  [
+   175,
+   395,
+   221,
+   433,
+   "[a",
+   0.18
+  ],
+  [
+   526,
+   392,
+   558,
+   406,
+   "PRICES",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "tasty-x1",
+ "id": "tasty",
+ "rg": "tw",
+ "title": "TW-054",
+ "w": 1024,
+ "h": 680,
+ "artist": "vagabond-man.blogspot.com",
+ "license": "授權使用",
+ "desc": "https://vagabond-man.blogspot.com/2012/12/tasty.html",
+ "boxes": [
+  [
+   48,
+   170,
+   673,
+   480,
+   "1A$1y",
+   0.39
+  ],
+  [
+   563,
+   546,
+   866,
+   576,
+   "TASTy西堤 中港店/滾子遊",
+   0.61
+  ],
+  [
+   651,
+   211,
+   1035,
+   377,
+   "西堤牛扑",
+   0.25
+  ]
+ ],
+ "src": "file"
+}

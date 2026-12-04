@@ -1,0 +1,46 @@
+{
+ "key": "haagen-x1",
+ "id": "haagen",
+ "rg": "tw",
+ "title": "TW-033",
+ "w": 1280,
+ "h": 853,
+ "artist": "n.yam.com",
+ "license": "授權使用",
+ "desc": "https://n.yam.com/Article/20260128186562",
+ "boxes": [
+  [
+   80,
+   24,
+   774,
+   201,
+   "Hiagen Dozs",
+   0.43
+  ],
+  [
+   4,
+   268,
+   126,
+   318,
+   "CAKE",
+   0.98
+  ],
+  [
+   780,
+   324,
+   972,
+   374,
+   "The Part/",
+   0.43
+  ],
+  [
+   774,
+   366,
+   974,
+   417,
+   "of Parties",
+   0.46
+  ]
+ ],
+ "src": "file"
+}

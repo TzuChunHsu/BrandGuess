@@ -1,0 +1,62 @@
+{
+ "key": "jerseymikes-us-x1",
+ "id": "jerseymikes",
+ "rg": "us",
+ "title": "US-043",
+ "w": 1200,
+ "h": 897,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/virginia/burke/new-jerseys-mikes-subs-open-burke-august",
+ "boxes": [
+  [
+   535,
+   346,
+   655,
+   421,
+   "&",
+   0.17
+  ],
+  [
+   672,
+   525,
+   763,
+   562,
+   "[5250-G",
+   0.66
+  ],
+  [
+   550,
+   595,
+   627,
+   625,
+   "Open",
+   0.3
+  ],
+  [
+   316,
+   132,
+   541,
+   261,
+   "JeweyL",
+   0.2
+  ],
+  [
+   510,
+   163,
+   701,
+   272,
+   "Mtkes",
+   0.37
+  ],
+  [
+   668,
+   197,
+   821,
+   286,
+   "Subs",
+   0.82
+  ]
+ ],
+ "src": "file"
+}

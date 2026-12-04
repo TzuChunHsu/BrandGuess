@@ -1,0 +1,38 @@
+{
+ "key": "xiaomi-x1",
+ "id": "xiaomi",
+ "rg": "tw",
+ "title": "TW-005",
+ "w": 1000,
+ "h": 667,
+ "artist": "funfunhan.com",
+ "license": "授權使用",
+ "desc": "https://funfunhan.com/2477753",
+ "boxes": [
+  [
+   282,
+   300,
+   475,
+   350,
+   "OCO F5Series",
+   0.79
+  ],
+  [
+   512,
+   354,
+   689,
+   381,
+   "oktail Pizza Cl",
+   0.26
+  ],
+  [
+   305,
+   337,
+   486,
+   437,
+   "能覺醒",
+   0.44
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "lambo-x1",
+ "id": "lambo",
+ "rg": "tw",
+ "title": "TW-060",
+ "w": 640,
+ "h": 427,
+ "artist": "auto.ltn.com.tw",
+ "license": "授權使用",
+ "desc": "https://auto.ltn.com.tw/news/626",
+ "boxes": [
+  [
+   389,
+   65,
+   479,
+   119,
+   "TAlPEl",
+   0.83
+  ],
+  [
+   261,
+   85,
+   402,
+   146,
+   "LAMBORCHlNl",
+   0.51
+  ]
+ ],
+ "src": "file"
+}

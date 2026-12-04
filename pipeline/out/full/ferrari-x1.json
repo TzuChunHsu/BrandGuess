@@ -1,0 +1,38 @@
+{
+ "key": "ferrari-x1",
+ "id": "ferrari",
+ "rg": "tw",
+ "title": "TW-021",
+ "w": 640,
+ "h": 427,
+ "artist": "mobile01.com",
+ "license": "授權使用",
+ "desc": "https://www.mobile01.com/topicdetail.php?f=337&t=986216",
+ "boxes": [
+  [
+   505,
+   243,
+   539,
+   261,
+   "2o0",
+   0.22
+  ],
+  [
+   583,
+   413,
+   637,
+   427,
+   "#978172",
+   0.3
+  ],
+  [
+   237,
+   10,
+   477,
+   127,
+   "Ferrari",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

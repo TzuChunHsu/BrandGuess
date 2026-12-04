@@ -1,0 +1,70 @@
+{
+ "key": "regal-us-x1",
+ "id": "regal",
+ "rg": "us",
+ "title": "US-061",
+ "w": 1024,
+ "h": 618,
+ "artist": "feverup.com",
+ "license": "授權使用",
+ "desc": "https://feverup.com/movies/en/united-states/movie-theaters/regal-union-square",
+ "boxes": [
+  [
+   417,
+   88,
+   826,
+   184,
+   "GInEMAS 14",
+   0.48
+  ],
+  [
+   304,
+   171,
+   461,
+   240,
+   "Jurx ple",
+   0.46
+  ],
+  [
+   449,
+   146,
+   662,
+   222,
+   "Cruelty",
+   0.66
+  ],
+  [
+   147,
+   224,
+   198,
+   253,
+   "ISz",
+   0.21
+  ],
+  [
+   194,
+   200,
+   317,
+   252,
+   "Runoway",
+   0.52
+  ],
+  [
+   252,
+   124,
+   417,
+   209,
+   "REGAL|",
+   0.51
+  ],
+  [
+   661,
+   150,
+   797,
+   226,
+   "Aliems",
+   0.3
+  ]
+ ],
+ "src": "file"
+}

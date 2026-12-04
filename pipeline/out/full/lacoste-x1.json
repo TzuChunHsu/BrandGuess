@@ -1,0 +1,38 @@
+{
+ "key": "lacoste-x1",
+ "id": "lacoste",
+ "rg": "tw",
+ "title": "TW-048",
+ "w": 1200,
+ "h": 1600,
+ "artist": "arches3645087.blogspot.com",
+ "license": "授權使用",
+ "desc": "https://arches3645087.blogspot.com/2012/08/2012.html",
+ "boxes": [
+  [
+   777,
+   346,
+   1010,
+   517,
+   "L吒",
+   0.28
+  ],
+  [
+   121,
+   763,
+   213,
+   838,
+   "12",
+   0.97
+  ],
+  [
+   793,
+   311,
+   989,
+   389,
+   "LACOSTE",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

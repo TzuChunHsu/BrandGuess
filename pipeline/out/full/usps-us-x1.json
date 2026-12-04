@@ -1,0 +1,30 @@
+{
+ "key": "usps-us-x1",
+ "id": "usps",
+ "rg": "us",
+ "title": "US-019",
+ "w": 1600,
+ "h": 1066,
+ "artist": "houstonchronicle.com",
+ "license": "授權使用",
+ "desc": "https://www.houstonchronicle.com/news/houston-texas/trending/article/usps-post-office-delays-houston-18629787.php",
+ "boxes": [
+  [
+   968,
+   505,
+   1283,
+   550,
+   "United States",
+   1.0
+  ],
+  [
+   668,
+   528,
+   1308,
+   635,
+   "PostOffice",
+   0.92
+  ]
+ ],
+ "src": "file"
+}
