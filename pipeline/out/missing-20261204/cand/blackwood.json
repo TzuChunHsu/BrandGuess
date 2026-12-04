@@ -1,0 +1,134 @@
+[
+ {
+  "title": "File:Taipei Station Store, HWC Roasters 20211002.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Taipei_Station_Store%2C_HWC_Roasters_20211002.jpg/960px-Taipei_Station_Store%2C_HWC_Roasters_20211002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Station_Store,_HWC_Roasters_20211002.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.422,
+    0.104,
+    0.626,
+    0.209,
+    "Breeze",
+    1.0,
+    0
+   ],
+   [
+    0.314,
+    0.311,
+    0.433,
+    0.363,
+    "黑沃咖啡",
+    1.0,
+    1.0
+   ],
+   [
+    0.461,
+    0.293,
+    0.668,
+    0.404,
+    "HWC8",
+    0.49,
+    0
+   ]
+  ],
+  "mh": 0.052,
+  "score": 17.2,
+  "i": 0
+ },
+ {
+  "title": "File:Taoyuan Zhonghua Store, HWC Roasters 20211120.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Taoyuan_Zhonghua_Store%2C_HWC_Roasters_20211120.jpg/960px-Taoyuan_Zhonghua_Store%2C_HWC_Roasters_20211120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taoyuan_Zhonghua_Store,_HWC_Roasters_20211120.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.118,
+    0.231,
+    0.321,
+    0.343,
+    "HWC",
+    0.99,
+    0
+   ],
+   [
+    0.135,
+    0.694,
+    0.165,
+    0.731,
+    "啡",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Taipei City Hall Store, HWC Roasters 20230115.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Taipei_City_Hall_Store%2C_HWC_Roasters_20230115.jpg/960px-Taipei_City_Hall_Store%2C_HWC_Roasters_20230115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2800,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_City_Hall_Store,_HWC_Roasters_20230115.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.924,
+    0.283,
+    0.968,
+    0.313,
+    "HlC",
+    0.31,
+    0
+   ],
+   [
+    0.804,
+    0.584,
+    0.864,
+    0.617,
+    "101111",
+    0.42,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:Taipei City Hall Store, HWC Roasters 20220423.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Taipei_City_Hall_Store%2C_HWC_Roasters_20220423.jpg/960px-Taipei_City_Hall_Store%2C_HWC_Roasters_20220423.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4352,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taipei_City_Hall_Store,_HWC_Roasters_20220423.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.696,
+    0.746,
+    0.738,
+    0.783,
+    "HIC",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "title": "File:Gt Clips, Postal Pros, Pet Pros, Xfinity 1877.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gt_Clips%2C_Postal_Pros%2C_Pet_Pros%2C_Xfinity_1877.jpg/960px-Gt_Clips%2C_Postal_Pros%2C_Pet_Pros%2C_Xfinity_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Chris Light",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gt_Clips,_Postal_Pros,_Pet_Pros,_Xfinity_1877.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.358,
+    0.333,
+    0.457,
+    0.396,
+    "ParPros",
+    0.21,
+    0
+   ],
+   [
+    0.667,
+    0.187,
+    0.815,
+    0.305,
+    "xfinity",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.118,
+  "score": 25.799999999999997,
+  "i": 0
+ },
+ {
+  "title": "File:Xfinity 1879.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Xfinity_1879.jpg/960px-Xfinity_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4430,
+  "h": 3050,
+  "artist": "Chris Light",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Xfinity_1879.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.439,
+    0.375,
+    0.606,
+    0.476,
+    "xfinity",
+    0.98,
+    1.0
+   ],
+   [
+    0.738,
+    0.45,
+    0.782,
+    0.478,
+    "5614",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.101,
+  "score": 24.099999999999998,
+  "i": 1
+ },
+ {
+  "title": "File:Southeast at under-construction Main Street station, Jul 18.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Southeast_at_under-construction_Main_Street_station%2C_Jul_18.jpg/960px-Southeast_at_under-construction_Main_Street_station%2C_Jul_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "An Errant Knight",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Southeast_at_under-construction_Main_Street_station,_Jul_18.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.396,
+    0.428,
+    0.44,
+    0.465,
+    "xtini",
+    0.8,
+    0.67
+   ]
+  ],
+  "mh": 0.037,
+  "score": 16.700000000000003,
+  "i": 2
+ },
+ {
+  "title": "File:Xfinity worker in cherry picker in Campbell.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Xfinity_worker_in_cherry_picker_in_Campbell.jpg/960px-Xfinity_worker_in_cherry_picker_in_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Grendelkhan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Xfinity_worker_in_cherry_picker_in_Campbell.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.074,
+    0.457,
+    0.265,
+    0.476,
+    "The Ccdars Studlo",
+    0.76,
+    0
+   ],
+   [
+    0.076,
+    0.476,
+    0.268,
+    0.493,
+    "Apartment Homes",
+    0.93,
+    0
+   ],
+   [
+    0.074,
+    0.491,
+    0.215,
+    0.507,
+    "408-559-0287",
+    1.0,
+    0
+   ],
+   [
+    0.196,
+    0.505,
+    0.265,
+    0.52,
+    "elcorng",
+    0.32,
+    0
+   ],
+   [
+    0.806,
+    0.825,
+    0.872,
+    0.833,
+    "xtinity com",
+    0.25,
+    0.71
+   ]
+  ],
+  "mh": 0.008,
+  "score": 14.8,
+  "i": 3
+ },
+ {
+  "title": "File:Xfinity Building - Chicago, IL (54944122957).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Xfinity_Building_-_Chicago%2C_IL_%2854944122957%29.jpg/960px-Xfinity_Building_-_Chicago%2C_IL_%2854944122957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Keith C from Chicago, IL, United States",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Xfinity_Building_-_Chicago,_IL_(54944122957).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

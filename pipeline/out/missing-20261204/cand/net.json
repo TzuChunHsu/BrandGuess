@@ -1,0 +1,119 @@
+[
+ {
+  "title": "File:NET Bade 2nd Store 20190813.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NET_Bade_2nd_Store_20190813.jpg/960px-NET_Bade_2nd_Store_20190813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "DuinaI woungheu",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:NET_Bade_2nd_Store_20190813.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.221,
+    0.017,
+    0.504,
+    0.183,
+    "NET",
+    1.0,
+    1.0
+   ],
+   [
+    0.375,
+    0.593,
+    0.442,
+    0.641,
+    "NET",
+    1.0,
+    1.0
+   ],
+   [
+    0.761,
+    0.811,
+    0.856,
+    0.867,
+    "7688",
+    0.8,
+    0
+   ],
+   [
+    0.765,
+    0.854,
+    0.879,
+    0.924,
+    "71088",
+    0.2,
+    0
+   ]
+  ],
+  "mh": 0.166,
+  "score": 29.599999999999998,
+  "i": 0
+ },
+ {
+  "title": "File:Kwangjuyo 01 (24322149014).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kwangjuyo_01_%2824322149014%29.jpg/960px-Kwangjuyo_01_%2824322149014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4746,
+  "h": 2586,
+  "artist": "Republic of Korea from Seoul, Republic of Korea",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kwangjuyo_01_(24322149014).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 1
+ },
+ {
+  "title": "File:Kwangjuyo 03 (24859425701).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kwangjuyo_03_%2824859425701%29.jpg/960px-Kwangjuyo_03_%2824859425701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3320,
+  "artist": "Republic of Korea from Seoul, Republic of Korea",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kwangjuyo_03_(24859425701).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 2
+ },
+ {
+  "title": "File:Kwangjuyo 02 (24657249220).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kwangjuyo_02_%2824657249220%29.jpg/960px-Kwangjuyo_02_%2824657249220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4976,
+  "h": 2784,
+  "artist": "Republic of Korea from Seoul, Republic of Korea",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kwangjuyo_02_(24657249220).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 3
+ },
+ {
+  "title": "File:Korea Special Olympics Opening 68 (8444437466).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Korea_Special_Olympics_Opening_68_%288444437466%29.jpg/960px-Korea_Special_Olympics_Opening_68_%288444437466%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3328,
+  "h": 1968,
+  "artist": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Korea_Special_Olympics_Opening_68_(8444437466).jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.01,
+    0.927,
+    0.11,
+    0.965,
+    "KOREA.net",
+    0.63,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 4
+ }
+]

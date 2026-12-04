@@ -1,0 +1,176 @@
+[
+ {
+  "title": "File:LOreal Interactive Kiosk (10576862043).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/LOreal_Interactive_Kiosk_%2810576862043%29.jpg/960px-LOreal_Interactive_Kiosk_%2810576862043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1140,
+  "artist": "Metropolitan Transportation Authority of the State of New York",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LOreal_Interactive_Kiosk_(10576862043).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    -0.003,
+    0.475,
+    0.058,
+    0.513,
+    "Capture",
+    0.92,
+    0
+   ],
+   [
+    0.67,
+    0.571,
+    0.8,
+    0.667,
+    "LOREAL",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.096,
+  "score": 23.60000000000001,
+  "i": 0
+ },
+ {
+  "title": "File:LOreal Interactive Kiosk (10576623916).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/LOreal_Interactive_Kiosk_%2810576623916%29.jpg/960px-LOreal_Interactive_Kiosk_%2810576623916%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1240,
+  "artist": "Metropolitan Transportation Authority of the State of New York",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LOreal_Interactive_Kiosk_(10576623916).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.415,
+    0.633,
+    0.524,
+    0.716,
+    "OREAL",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.083,
+  "score": 22.299999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:LOreal Interactive Kiosk (10576863063).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/LOreal_Interactive_Kiosk_%2810576863063%29.jpg/960px-LOreal_Interactive_Kiosk_%2810576863063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1134,
+  "artist": "Metropolitan Transportation Authority of the State of New York",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LOreal_Interactive_Kiosk_(10576863063).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.0,
+    0.436,
+    0.036,
+    0.486,
+    "Jp:",
+    0.96,
+    0
+   ],
+   [
+    0.0,
+    0.461,
+    0.065,
+    0.521,
+    "Out:",
+    0.93,
+    0
+   ],
+   [
+    0.565,
+    0.611,
+    0.649,
+    0.689,
+    "OREAL",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.078,
+  "score": 21.799999999999997,
+  "i": 2
+ },
+ {
+  "title": "File:LOreal Interactive Kiosk (10576862483).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/LOreal_Interactive_Kiosk_%2810576862483%29.jpg/960px-LOreal_Interactive_Kiosk_%2810576862483%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1206,
+  "artist": "Metropolitan Transportation Authority of the State of New York",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LOreal_Interactive_Kiosk_(10576862483).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.169,
+    0.244,
+    0.281,
+    0.298,
+    "'Step Up:",
+    0.43,
+    0
+   ],
+   [
+    0.172,
+    0.275,
+    0.3,
+    0.337,
+    "Stand @ut:",
+    0.56,
+    0
+   ],
+   [
+    0.854,
+    0.496,
+    0.959,
+    0.565,
+    "DREAL",
+    0.8,
+    0.73
+   ],
+   [
+    0.871,
+    0.545,
+    0.922,
+    0.579,
+    "Pari?",
+    0.7,
+    0
+   ]
+  ],
+  "mh": 0.069,
+  "score": 20.899999999999995,
+  "i": 3
+ },
+ {
+  "title": "File:LOreal Interactive Kiosk (10576623166).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/LOreal_Interactive_Kiosk_%2810576623166%29.jpg/960px-LOreal_Interactive_Kiosk_%2810576623166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1680,
+  "h": 1118,
+  "artist": "Metropolitan Transportation Authority of the State of New York",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LOreal_Interactive_Kiosk_(10576623166).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.311,
+    0.562,
+    0.383,
+    0.62,
+    "LOREAL",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.058,
+  "score": 19.799999999999994,
+  "i": 4
+ }
+]

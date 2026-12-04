@@ -1,0 +1,156 @@
+[
+ {
+  "title": "File:Honda Taiwan Motor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Honda_Taiwan_Motor.jpg/960px-Honda_Taiwan_Motor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 660,
+  "artist": "Jesse PY Lin",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Honda_Taiwan_Motor.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.158,
+    0.198,
+    0.215,
+    0.233,
+    "HoNDA",
+    0.27,
+    1.0
+   ],
+   [
+    0.504,
+    0.332,
+    0.6,
+    0.392,
+    "HONDA",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.06,
+  "score": 19.0,
+  "i": 0
+ },
+ {
+  "title": "File:7-Eleven Duxin Store and Honda City 20170919 T1758.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/7-Eleven_Duxin_Store_and_Honda_City_20170919_T1758.jpg/960px-7-Eleven_Duxin_Store_and_Honda_City_20170919_T1758.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Duxin_Store_and_Honda_City_20170919_T1758.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:FamilyMart CTV Store and Honda CR-V BFP-8251 20240101.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/FamilyMart_CTV_Store_and_Honda_CR-V_BFP-8251_20240101.jpg/960px-FamilyMart_CTV_Store_and_Honda_CR-V_BFP-8251_20240101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3375,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FamilyMart_CTV_Store_and_Honda_CR-V_BFP-8251_20240101.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.339,
+    0.207,
+    0.619,
+    0.336,
+    "全家 FamilyMart",
+    0.9,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:EASY SHOP Taipei Digital Store, Honda Odyssey BKU-7011 and Toyota Sienna AGE-3918.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/EASY_SHOP_Taipei_Digital_Store%2C_Honda_Odyssey_BKU-7011_and_Toyota_Sienna_AGE-3918.jpg/960px-EASY_SHOP_Taipei_Digital_Store%2C_Honda_Odyssey_BKU-7011_and_Toyota_Sienna_AGE-3918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5336,
+  "h": 4002,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EASY_SHOP_Taipei_Digital_Store,_Honda_Odyssey_BKU-7011_and_Toyota_Sienna_AGE-3918.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.565,
+    0.409,
+    0.626,
+    0.431,
+    "Matiomal",
+    0.63,
+    0
+   ],
+   [
+    0.582,
+    0.431,
+    0.629,
+    0.454,
+    "Ereast",
+    0.89,
+    0
+   ],
+   [
+    0.576,
+    0.454,
+    0.629,
+    0.476,
+    "Lanter",
+    0.69,
+    0
+   ],
+   [
+    0.554,
+    0.472,
+    0.629,
+    0.498,
+    "Aiareness",
+    0.61,
+    0
+   ],
+   [
+    0.931,
+    0.526,
+    0.964,
+    0.589,
+    "東",
+    1.0,
+    0
+   ],
+   [
+    0.492,
+    0.663,
+    0.569,
+    0.715,
+    "$1#0",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:Honda CR-V 1181-PM and Kymco Cherry 810-NBE at OK Mart Qidu Fu 5th Store 20260312.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Honda_CR-V_1181-PM_and_Kymco_Cherry_810-NBE_at_OK_Mart_Qidu_Fu_5th_Store_20260312.jpg/960px-Honda_CR-V_1181-PM_and_Kymco_Cherry_810-NBE_at_OK_Mart_Qidu_Fu_5th_Store_20260312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3360,
+  "h": 1890,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_1181-PM_and_Kymco_Cherry_810-NBE_at_OK_Mart_Qidu_Fu_5th_Store_20260312.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

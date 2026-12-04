@@ -1,0 +1,119 @@
+[
+ {
+  "title": "File:Gucci Aventura Mall.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gucci_Aventura_Mall.jpg/960px-Gucci_Aventura_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gucci_Aventura_Mall.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.265,
+    0.554,
+    0.368,
+    0.591,
+    "CU C CI",
+    0.24,
+    0.8
+   ],
+   [
+    0.529,
+    0.258,
+    0.712,
+    0.391,
+    "lcuccil",
+    0.31,
+    0.67
+   ]
+  ],
+  "mh": 0.133,
+  "score": 26.3,
+  "i": 0
+ },
+ {
+  "title": "File:Camp - Notes on Fashion at the Met - Gucci and Louis Vuitton (73828).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg/960px-Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2869,
+  "h": 4587,
+  "artist": "Rhododendrites",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_(73828).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:Stores within a store Gucci Louis Vuitton At Bloomingdales Tysons Washington DC metro area.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Stores_within_a_store_Gucci_Louis_Vuitton_At_Bloomingdales_Tysons_Washington_DC_metro_area.jpg/960px-Stores_within_a_store_Gucci_Louis_Vuitton_At_Bloomingdales_Tysons_Washington_DC_metro_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1800,
+  "h": 1800,
+  "artist": "Keizers",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stores_within_a_store_Gucci_Louis_Vuitton_At_Bloomingdales_Tysons_Washington_DC_metro_area.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.279,
+    0.095,
+    0.397,
+    0.147,
+    "Guecu",
+    0.27,
+    0
+   ],
+   [
+    0.707,
+    0.523,
+    0.807,
+    0.582,
+    "S VUITTON",
+    0.34,
+    0
+   ],
+   [
+    0.663,
+    0.542,
+    0.726,
+    0.586,
+    "IoUIs L",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:Gucci Miami Design District, January 2023.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gucci_Miami_Design_District%2C_January_2023.jpg/960px-Gucci_Miami_Design_District%2C_January_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gucci_Miami_Design_District,_January_2023.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:Gucci Mane performing at the Williamsburg Waterfront 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Gucci_Mane_performing_at_the_Williamsburg_Waterfront_2.jpg/960px-Gucci_Mane_performing_at_the_Williamsburg_Waterfront_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 680,
+  "artist": "Jason Persse from Brooklyn, USA",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gucci_Mane_performing_at_the_Williamsburg_Waterfront_2.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

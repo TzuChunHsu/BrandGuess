@@ -1,0 +1,157 @@
+[
+ {
+  "title": "File:California Pizza Kitchen, St Johns Town Center, Jacksonville.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/California_Pizza_Kitchen%2C_St_Johns_Town_Center%2C_Jacksonville.jpg/960px-California_Pizza_Kitchen%2C_St_Johns_Town_Center%2C_Jacksonville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:California_Pizza_Kitchen,_St_Johns_Town_Center,_Jacksonville.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.442,
+    0.152,
+    0.729,
+    0.283,
+    "california",
+    0.58,
+    1.0
+   ],
+   [
+    0.39,
+    0.252,
+    0.435,
+    0.294,
+    "CpK",
+    0.65,
+    0
+   ],
+   [
+    0.55,
+    0.229,
+    0.721,
+    0.304,
+    "KITCHEN",
+    0.49,
+    1.0
+   ]
+  ],
+  "mh": 0.131,
+  "score": 27.099999999999998,
+  "i": 0
+ },
+ {
+  "title": "File:CPK HK.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/CPK_HK.JPG/960px-CPK_HK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+  "license": "CC BY-SA 2.5",
+  "desc": "https://commons.wikimedia.org/wiki/File:CPK_HK.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.34,
+    0.094,
+    0.688,
+    0.215,
+    "NIA PIZZA",
+    0.53,
+    1.0
+   ],
+   [
+    0.16,
+    0.101,
+    0.374,
+    0.261,
+    "(LFORI",
+    0.68,
+    0
+   ],
+   [
+    0.685,
+    0.102,
+    0.889,
+    0.257,
+    "KITCHEv",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.121,
+  "score": 25.1,
+  "i": 1
+ },
+ {
+  "title": "File:California Pizza Kitchen (52671941080).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/California_Pizza_Kitchen_%2852671941080%29.jpg/960px-California_Pizza_Kitchen_%2852671941080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Jonathan Konrath from Oakland, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:California_Pizza_Kitchen_(52671941080).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.468,
+    0.187,
+    0.775,
+    0.32,
+    "gelifornia",
+    0.9,
+    0
+   ],
+   [
+    0.478,
+    0.274,
+    0.769,
+    0.352,
+    "PIZZA KITCHEn",
+    0.57,
+    1.0
+   ]
+  ],
+  "mh": 0.078,
+  "score": 21.799999999999997,
+  "i": 2
+ },
+ {
+  "title": "File:California Pizza Kitchen GSP.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/California_Pizza_Kitchen_GSP.jpg/960px-California_Pizza_Kitchen_GSP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3264,
+  "artist": "TMBLover",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:California_Pizza_Kitchen_GSP.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.278,
+    0.419,
+    0.692,
+    0.469,
+    "california PIZZA KITCHEN",
+    0.6,
+    1.0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 19.0,
+  "i": 3
+ },
+ {
+  "title": "File:California Pizza Kitchen (51013477372).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/California_Pizza_Kitchen_%2851013477372%29.jpg/960px-California_Pizza_Kitchen_%2851013477372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2251,
+  "h": 3022,
+  "artist": "Tracie Hall from Orange County, us",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:California_Pizza_Kitchen_(51013477372).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

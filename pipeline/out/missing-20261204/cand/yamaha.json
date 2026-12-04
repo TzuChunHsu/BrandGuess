@@ -1,0 +1,165 @@
+[
+ {
+  "title": "File:Chi Ji Motorcycles 20160827.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chi_Ji_Motorcycles_20160827.jpg/960px-Chi_Ji_Motorcycles_20160827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2160,
+  "h": 1215,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chi_Ji_Motorcycles_20160827.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.249,
+    0.096,
+    0.486,
+    0.267,
+    "YAMAHA",
+    0.97,
+    1.0
+   ],
+   [
+    0.69,
+    0.119,
+    0.856,
+    0.193,
+    "機車排氣檢驗站",
+    0.78,
+    0
+   ],
+   [
+    0.678,
+    0.244,
+    0.858,
+    0.304,
+    "馳機 02-24521945",
+    0.84,
+    0
+   ],
+   [
+    0.897,
+    0.281,
+    0.931,
+    0.341,
+    "山",
+    1.0,
+    0
+   ],
+   [
+    0.897,
+    0.4,
+    0.931,
+    0.469,
+    "葉",
+    1.0,
+    0
+   ],
+   [
+    0.9,
+    0.528,
+    0.936,
+    0.598,
+    "機",
+    0.96,
+    0
+   ]
+  ],
+  "mh": 0.171,
+  "score": 30.1,
+  "i": 0
+ },
+ {
+  "title": "File:Chi Ji Motorcycles 20220310.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chi_Ji_Motorcycles_20220310.jpg/960px-Chi_Ji_Motorcycles_20220310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2560,
+  "h": 1440,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chi_Ji_Motorcycles_20220310.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.219,
+    0.158,
+    0.462,
+    0.309,
+    "YAMAHA",
+    0.7,
+    1.0
+   ],
+   [
+    0.25,
+    0.422,
+    0.34,
+    0.499,
+    ":99,800",
+    0.31,
+    0
+   ]
+  ],
+  "mh": 0.151,
+  "score": 28.1,
+  "i": 1
+ },
+ {
+  "title": "File:Eslite Xinyi Store, Yamaha Music & Life 20231224.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20231224.jpg/960px-Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20231224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5200,
+  "h": 3900,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Eslite_Xinyi_Store,_Yamaha_Music_%26_Life_20231224.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.683,
+    0.298,
+    0.85,
+    0.387,
+    ")YAMAHA",
+    0.46,
+    1.0
+   ],
+   [
+    0.007,
+    0.111,
+    0.228,
+    0.304,
+    "全館5振",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.089,
+  "score": 22.900000000000002,
+  "i": 2
+ },
+ {
+  "title": "File:Eslite Xinyi Store, Yamaha Music & Life 20220806.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20220806.jpg/960px-Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20220806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4352,
+  "h": 3264,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Eslite_Xinyi_Store,_Yamaha_Music_%26_Life_20220806.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Eslite Xinyi Store, Yamaha Music & Life 20231112.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20231112.jpg/960px-Eslite_Xinyi_Store%2C_Yamaha_Music_%26_Life_20231112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4800,
+  "h": 3600,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Eslite_Xinyi_Store,_Yamaha_Music_%26_Life_20231112.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
