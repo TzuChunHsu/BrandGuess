@@ -1,0 +1,22 @@
+{
+ "key": "anytime-x1",
+ "id": "anytime",
+ "rg": "tw",
+ "title": "TW-075",
+ "w": 700,
+ "h": 394,
+ "artist": "round-taiwan.com",
+ "license": "授權使用",
+ "desc": "https://round-taiwan.com/anytimefitness",
+ "boxes": [
+  [
+   181,
+   227,
+   203,
+   243,
+   "1",
+   0.26
+  ]
+ ],
+ "src": "file"
+}

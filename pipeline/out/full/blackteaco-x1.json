@@ -1,0 +1,30 @@
+{
+ "key": "blackteaco-x1",
+ "id": "blackteaco",
+ "rg": "tw",
+ "title": "TW-177",
+ "w": 512,
+ "h": 425,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80/169349/",
+ "boxes": [
+  [
+   248,
+   74,
+   421,
+   131,
+   "紅茶洋行",
+   0.73
+  ],
+  [
+   272,
+   115,
+   401,
+   147,
+   "大大杯紅茶小賣所",
+   0.94
+  ]
+ ],
+ "src": "file"
+}

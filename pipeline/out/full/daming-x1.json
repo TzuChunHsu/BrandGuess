@@ -1,0 +1,22 @@
+{
+ "key": "daming-x1",
+ "id": "daming",
+ "rg": "tw",
+ "title": "TW-090",
+ "w": 800,
+ "h": 497,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/6497517",
+ "boxes": [
+  [
+   421,
+   197,
+   437,
+   221,
+   "3",
+   0.9
+  ]
+ ],
+ "src": "file"
+}

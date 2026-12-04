@@ -1,0 +1,22 @@
+{
+ "key": "chiandu-x1",
+ "id": "chiandu",
+ "rg": "tw",
+ "title": "TW-123",
+ "w": 512,
+ "h": 384,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89/79193/",
+ "boxes": [
+  [
+   223,
+   69,
+   265,
+   113,
+   "都",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

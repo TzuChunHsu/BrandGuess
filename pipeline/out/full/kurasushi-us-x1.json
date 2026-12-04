@@ -1,0 +1,30 @@
+{
+ "key": "kurasushi-us-x1",
+ "id": "kurasushi",
+ "rg": "us",
+ "title": "US-052",
+ "w": 533,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/texas/kura-revolving-sushi-bar-655643462",
+ "boxes": [
+  [
+   328,
+   196,
+   428,
+   248,
+   "Syst",
+   0.37
+  ],
+  [
+   211,
+   169,
+   356,
+   252,
+   "Kybas",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

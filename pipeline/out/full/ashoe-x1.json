@@ -1,0 +1,30 @@
+{
+ "key": "ashoe-x1",
+ "id": "ashoe",
+ "rg": "tw",
+ "title": "TW-069",
+ "w": 1478,
+ "h": 1108,
+ "artist": "events.aso.com.tw",
+ "license": "授權使用",
+ "desc": "https://events.aso.com.tw/asotw/1032",
+ "boxes": [
+  [
+   300,
+   537,
+   346,
+   568,
+   "折",
+   1.0
+  ],
+  [
+   1328,
+   571,
+   1368,
+   595,
+   "折",
+   0.9
+  ]
+ ],
+ "src": "file"
+}

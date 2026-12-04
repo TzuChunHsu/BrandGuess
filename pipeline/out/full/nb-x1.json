@@ -1,0 +1,30 @@
+{
+ "key": "nb-x1",
+ "id": "nb",
+ "rg": "tw",
+ "title": "TW-063",
+ "w": 1500,
+ "h": 1000,
+ "artist": "keedan.com",
+ "license": "授權使用",
+ "desc": "https://keedan.com/track/2024/10/11/reachs-graffiti-art-shines-at-nb-1906-taipei-eslite/",
+ "boxes": [
+  [
+   632,
+   604,
+   679,
+   629,
+   "R:",
+   0.3
+  ],
+  [
+   501,
+   226,
+   596,
+   288,
+   "3",
+   0.66
+  ]
+ ],
+ "src": "file"
+}

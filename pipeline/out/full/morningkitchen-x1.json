@@ -1,0 +1,38 @@
+{
+ "key": "morningkitchen-x1",
+ "id": "morningkitchen",
+ "rg": "tw",
+ "title": "TW-114",
+ "w": 945,
+ "h": 827,
+ "artist": "buzzdaily.tw",
+ "license": "授權使用",
+ "desc": "https://buzzdaily.tw/store/qdh2025073107",
+ "boxes": [
+  [
+   433,
+   167,
+   807,
+   283,
+   "晨間廚房",
+   0.49
+  ],
+  [
+   437,
+   268,
+   809,
+   328,
+   "L/NoRHIHC",
+   0.39
+  ],
+  [
+   231,
+   463,
+   394,
+   503,
+   "美好晨間*更貼近悠的生活",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

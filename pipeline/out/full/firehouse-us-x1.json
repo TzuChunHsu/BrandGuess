@@ -1,0 +1,62 @@
+{
+ "key": "firehouse-us-x1",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "US-070",
+ "w": 1024,
+ "h": 768,
+ "artist": "businessyab.com",
+ "license": "授權使用",
+ "desc": "https://businessyab.com/explore/united_states/california/los_angeles_county/los_angeles/west_slauson_avenue/5035/firehouse-subs-wateridge-center-at-ladera-heights-323-815-9300.html",
+ "boxes": [
+  [
+   124,
+   438,
+   146,
+   464,
+   "3",
+   0.81
+  ],
+  [
+   766,
+   466,
+   801,
+   485,
+   "ONLY",
+   0.96
+  ],
+  [
+   535,
+   488,
+   601,
+   520,
+   "OPEN)",
+   0.75
+  ],
+  [
+   760,
+   498,
+   809,
+   513,
+   "QE 5250",
+   0.27
+  ],
+  [
+   542,
+   542,
+   583,
+   557,
+   "SoBack",
+   0.26
+  ],
+  [
+   539,
+   554,
+   582,
+   563,
+   "And Relt",
+   0.38
+  ]
+ ],
+ "src": "file"
+}

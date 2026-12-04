@@ -1,0 +1,38 @@
+{
+ "key": "timhortons-us-x1",
+ "id": "timhortons",
+ "rg": "us",
+ "title": "US-028",
+ "w": 533,
+ "h": 400,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/new-york/tim-hortons-371827263",
+ "boxes": [
+  [
+   84,
+   83,
+   171,
+   157,
+   "Tme",
+   0.15
+  ],
+  [
+   135,
+   100,
+   245,
+   183,
+   "Hedow",
+   0.2
+  ],
+  [
+   83,
+   136,
+   178,
+   197,
+   "DRIVE",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

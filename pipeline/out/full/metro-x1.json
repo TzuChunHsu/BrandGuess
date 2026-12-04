@@ -1,0 +1,30 @@
+{
+ "key": "metro-x1",
+ "id": "metro",
+ "rg": "tw",
+ "title": "TW-008",
+ "w": 960,
+ "h": 642,
+ "artist": "travel.rakuten.co.jp",
+ "license": "授權使用",
+ "desc": "https://travel.rakuten.co.jp/HOTEL/139650/139650.html",
+ "boxes": [
+  [
+   357,
+   117,
+   481,
+   174,
+   "中山站",
+   0.99
+  ],
+  [
+   474,
+   127,
+   584,
+   160,
+   "ZHOMGSHAN",
+   0.64
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "haidilao-us-x1",
+ "id": "haidilao",
+ "rg": "us",
+ "title": "US-010",
+ "w": 480,
+ "h": 640,
+ "artist": "dealmoon.com",
+ "license": "授權使用",
+ "desc": "https://www.dealmoon.com/post/2113014",
+ "boxes": [
+  [
+   312,
+   249,
+   439,
+   339,
+   "Pel",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

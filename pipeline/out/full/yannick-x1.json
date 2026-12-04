@@ -1,0 +1,38 @@
+{
+ "key": "yannick-x1",
+ "id": "yannick",
+ "rg": "tw",
+ "title": "TW-136",
+ "w": 600,
+ "h": 400,
+ "artist": "yannick.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.yannick.com.tw/yannick/storedetail?id=4d0dbc2a-d81b-4fe4-a49f-92c05887d2dd",
+ "boxes": [
+  [
+   186,
+   0,
+   493,
+   91,
+   "亞尼克",
+   0.82
+  ],
+  [
+   71,
+   113,
+   167,
+   133,
+   "Since 2o00",
+   0.38
+  ],
+  [
+   373,
+   267,
+   411,
+   281,
+   "iami",
+   0.52
+  ]
+ ],
+ "src": "file"
+}

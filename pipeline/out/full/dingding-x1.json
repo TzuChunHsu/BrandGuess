@@ -1,0 +1,30 @@
+{
+ "key": "dingding-x1",
+ "id": "dingding",
+ "rg": "tw",
+ "title": "TW-144",
+ "w": 800,
+ "h": 533,
+ "artist": "ec.ltn.com.tw",
+ "license": "授權使用",
+ "desc": "https://ec.ltn.com.tw/article/paper/1580975",
+ "boxes": [
+  [
+   628,
+   256,
+   658,
+   286,
+   "嬸",
+   0.2
+  ],
+  [
+   298,
+   185,
+   403,
+   248,
+   "嬰用品",
+   0.89
+  ]
+ ],
+ "src": "file"
+}

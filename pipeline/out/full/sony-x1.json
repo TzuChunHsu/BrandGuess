@@ -1,0 +1,22 @@
+{
+ "key": "sony-x1",
+ "id": "sony",
+ "rg": "tw",
+ "title": "TW-002",
+ "w": 635,
+ "h": 446,
+ "artist": "store.sony.com.tw",
+ "license": "授權使用",
+ "desc": "https://store.sony.com.tw/channelStore/storeCont/397",
+ "boxes": [
+  [
+   392,
+   64,
+   538,
+   96,
+   "mobile store",
+   0.86
+  ]
+ ],
+ "src": "file"
+}

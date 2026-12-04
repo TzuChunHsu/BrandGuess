@@ -1,0 +1,38 @@
+{
+ "key": "xiaomengniu-x1",
+ "id": "xiaomengniu",
+ "rg": "tw",
+ "title": "TW-196",
+ "w": 600,
+ "h": 450,
+ "artist": "mobile01.com",
+ "license": "授權使用",
+ "desc": "https://www.mobile01.com/topicdetail.php?f=190&t=1920462",
+ "boxes": [
+  [
+   0,
+   302,
+   90,
+   330,
+   ";'",
+   0.29
+  ],
+  [
+   89,
+   309,
+   117,
+   323,
+   "11`.",
+   0.19
+  ],
+  [
+   533,
+   435,
+   589,
+   449,
+   "#142879",
+   0.68
+  ]
+ ],
+ "src": "file"
+}

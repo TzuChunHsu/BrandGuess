@@ -1,0 +1,22 @@
+{
+ "key": "michaels-us-x1",
+ "id": "michaels",
+ "rg": "us",
+ "title": "US-034",
+ "w": 1600,
+ "h": 1046,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/15150-15700-Shawnee-Mission-Pky-Shawnee-KS/24129217/",
+ "boxes": [
+  [
+   920,
+   340,
+   1276,
+   466,
+   "Michaels",
+   0.75
+  ]
+ ],
+ "src": "file"
+}

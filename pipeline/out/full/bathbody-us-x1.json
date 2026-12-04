@@ -1,0 +1,54 @@
+{
+ "key": "bathbody-us-x1",
+ "id": "bathbody",
+ "rg": "us",
+ "title": "US-064",
+ "w": 564,
+ "h": 719,
+ "artist": "surfcityusa.com",
+ "license": "授權使用",
+ "desc": "https://www.surfcityusa.com/listing/bath-%26-body-works/564/",
+ "boxes": [
+  [
+   0,
+   413,
+   89,
+   457,
+   "L8579",
+   0.6
+  ],
+  [
+   178,
+   504,
+   242,
+   534,
+   "NEW",
+   0.98
+  ],
+  [
+   219,
+   533,
+   249,
+   551,
+   "Pi",
+   0.19
+  ],
+  [
+   206,
+   550,
+   256,
+   578,
+   "Ibhti",
+   0.18
+  ],
+  [
+   182,
+   162,
+   423,
+   285,
+   "Wolks",
+   0.32
+  ]
+ ],
+ "src": "file"
+}

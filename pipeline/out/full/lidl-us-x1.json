@@ -1,0 +1,54 @@
+{
+ "key": "lidl-us-x1",
+ "id": "lidl",
+ "rg": "us",
+ "title": "US-076",
+ "w": 960,
+ "h": 720,
+ "artist": "wral.com",
+ "license": "授權使用",
+ "desc": "https://www.wral.com/story/great-lidl-weekend-deals-smoked-bacon-boneless-pork-loin-meatballs/20556339/",
+ "boxes": [
+  [
+   404,
+   202,
+   495,
+   252,
+   "DL",
+   0.99
+  ],
+  [
+   819,
+   447,
+   877,
+   463,
+   "Ilievable",
+   0.69
+  ],
+  [
+   818,
+   460,
+   882,
+   490,
+   "ality:",
+   0.8
+  ],
+  [
+   823,
+   489,
+   883,
+   507,
+   "lievable",
+   0.9
+  ],
+  [
+   828,
+   506,
+   888,
+   532,
+   "ces:",
+   0.7
+  ]
+ ],
+ "src": "file"
+}

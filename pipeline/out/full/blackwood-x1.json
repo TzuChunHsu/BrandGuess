@@ -1,0 +1,22 @@
+{
+ "key": "blackwood-x1",
+ "id": "blackwood",
+ "rg": "tw",
+ "title": "TW-082",
+ "w": 512,
+ "h": 420,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80/96444/",
+ "boxes": [
+  [
+   96,
+   82,
+   330,
+   138,
+   "HWC黑沃咖啡",
+   0.22
+  ]
+ ],
+ "src": "file"
+}

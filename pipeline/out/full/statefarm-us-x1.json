@@ -1,0 +1,46 @@
+{
+ "key": "statefarm-us-x1",
+ "id": "statefarm",
+ "rg": "us",
+ "title": "US-022",
+ "w": 960,
+ "h": 918,
+ "artist": "app.careerplug.com",
+ "license": "授權使用",
+ "desc": "https://app.careerplug.com/accounts/513137",
+ "boxes": [
+  [
+   339,
+   95,
+   703,
+   183,
+   "Slalelah",
+   0.41
+  ],
+  [
+   497,
+   631,
+   557,
+   643,
+   "Tarniny Deano",
+   0.24
+  ],
+  [
+   257,
+   711,
+   397,
+   727,
+   "Auto * Home - Lile . Bank ",
+   0.19
+  ],
+  [
+   583,
+   711,
+   681,
+   727,
+   "Health : Business ",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

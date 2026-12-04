@@ -1,0 +1,46 @@
+{
+ "key": "gap-us-x1",
+ "id": "gap",
+ "rg": "us",
+ "title": "US-040",
+ "w": 1000,
+ "h": 665,
+ "artist": "businessoffashion.com",
+ "license": "授權使用",
+ "desc": "https://www.businessoffashion.com/news/retail/gap-is-latest-to-join-15-percent-pledge-to-boost-black-americans-expands/",
+ "boxes": [
+  [
+   236,
+   14,
+   406,
+   69,
+   "Broadway ",
+   0.85
+  ],
+  [
+   451,
+   153,
+   596,
+   271,
+   "GAP",
+   0.23
+  ],
+  [
+   213,
+   484,
+   240,
+   505,
+   "Gap",
+   0.65
+  ],
+  [
+   116,
+   27,
+   175,
+   73,
+   "Ave ",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

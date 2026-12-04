@@ -1,0 +1,22 @@
+{
+ "key": "ippudo-x1",
+ "id": "ippudo",
+ "rg": "tw",
+ "title": "TW-108",
+ "w": 933,
+ "h": 700,
+ "artist": "businesstoday.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.businesstoday.com.tw/article/category/80392/post/201809120066/",
+ "boxes": [
+  [
+   51,
+   267,
+   119,
+   283,
+   "IFPUDo",
+   0.47
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "intel-us-x1",
+ "id": "intel",
+ "rg": "us",
+ "title": "US-004",
+ "w": 1024,
+ "h": 682,
+ "artist": "bizjournals.com",
+ "license": "授權使用",
+ "desc": "https://www.bizjournals.com/sanjose/news/2018/06/06/intel-layoffs-silicon-valley-san-jose-santa-clara.html",
+ "boxes": [
+  [
+   830,
+   265,
+   877,
+   284,
+   "eNeR",
+   0.29
+  ],
+  [
+   259,
+   293,
+   408,
+   391,
+   "(intel)",
+   0.56
+  ],
+  [
+   160,
+   462,
+   424,
+   518,
+   "2200 Mission College Blvd;",
+   0.35
+  ]
+ ],
+ "src": "file"
+}

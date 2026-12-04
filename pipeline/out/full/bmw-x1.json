@@ -1,0 +1,22 @@
+{
+ "key": "bmw-x1",
+ "id": "bmw",
+ "rg": "tw",
+ "title": "TW-015",
+ "w": 1600,
+ "h": 1067,
+ "artist": "gq.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.gq.com.tw/article/bmwretailnext",
+ "boxes": [
+  [
+   1118,
+   658,
+   1278,
+   728,
+   "台北 汎德",
+   0.67
+  ]
+ ],
+ "src": "file"
+}

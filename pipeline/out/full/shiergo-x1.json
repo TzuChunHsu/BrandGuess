@@ -1,0 +1,22 @@
+{
+ "key": "shiergo-x1",
+ "id": "shiergo",
+ "rg": "tw",
+ "title": "TW-037",
+ "w": 584,
+ "h": 403,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/6745776",
+ "boxes": [
+  [
+   208,
+   146,
+   342,
+   202,
+   "石二鍋",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

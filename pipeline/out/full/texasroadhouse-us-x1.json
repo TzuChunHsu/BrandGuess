@@ -1,0 +1,38 @@
+{
+ "key": "texasroadhouse-us-x1",
+ "id": "texasroadhouse",
+ "rg": "us",
+ "title": "US-046",
+ "w": 600,
+ "h": 400,
+ "artist": "tripadvisor.fr",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.fr/Restaurant_Review-g55868-d476524-Reviews-Texas_Roadhouse-Friendswood_Texas.html",
+ "boxes": [
+  [
+   221,
+   181,
+   355,
+   225,
+   "TXAS",
+   0.47
+  ],
+  [
+   243,
+   273,
+   337,
+   315,
+   "3037",
+   0.87
+  ],
+  [
+   423,
+   343,
+   453,
+   355,
+   "FCURE",
+   0.24
+  ]
+ ],
+ "src": "file"
+}

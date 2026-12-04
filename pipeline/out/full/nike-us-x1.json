@@ -1,0 +1,22 @@
+{
+ "key": "nike-us-x1",
+ "id": "nike",
+ "rg": "us",
+ "title": "US-016",
+ "w": 1000,
+ "h": 1400,
+ "artist": "pinterest.com",
+ "license": "授權使用",
+ "desc": "https://www.pinterest.com/pin/693132198915898631/",
+ "boxes": [
+  [
+   37,
+   1237,
+   203,
+   1338,
+   "Fe",
+   0.27
+  ]
+ ],
+ "src": "file"
+}
