@@ -78,6 +78,7 @@ export const BRANDS = [
   {"id": "qichaxiaopu", "n": "喫茶小舖", "a": ["喫茶小舖"], "rg": ["tw"], "th": ["drink"], "d": 4, "cat": "手搖飲", "cty": "台灣"},
   {"id": "fafa", "n": "發發牧場", "a": ["發發牧場", "發發"], "rg": ["tw"], "th": ["drink"], "d": 4, "cat": "手搖飲", "cty": "台灣"},
   {"id": "daydaytea", "n": "黛黛茶", "en": "DAYDAYTEA", "a": ["黛黛茶", "daydaytea", "黛黛"], "rg": ["tw"], "th": ["drink"], "d": 4, "cat": "手搖飲", "cty": "台灣"},
+  {"id": "yimuri", "n": "一沐日", "a": ["一沐日"], "rg": ["tw"], "th": ["drink"], "d": 4, "cat": "手搖飲", "cty": "台灣", "k": "招牌是粉粿的手搖飲"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・速食・餐廳 ─────────
   {"id": "mcd", "n": "麥當勞", "en": "McDonald's", "a": ["mcdonalds", "mcdonald", "mcd", "麥當當", "麥當勞叔叔", "m記", "麥記", "麥當老"], "rg": ["tw", "us"], "th": ["food"], "d": 1, "cat": "速食", "cty": "美國", "c": [["#DA291C", 3], ["#FFC72C", 3]], "pal": 1, "s": "I'm lovin' it", "e": "🌾🔔👴", "ex": "麥（🌾）當（噹噹 🔔）勞（老 lǎo 👴）", "eu": "🤡🍟", "exu": "Ronald McDonald（🤡）", "k": "大麥克、薯條", "f": "台灣第一家麥當勞 1984 年開在台北民生東路。"},
@@ -196,6 +197,7 @@ export const BRANDS = [
   {"id": "santouka", "n": "山頭火", "en": "Santouka", "a": ["山頭火", "santouka"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "拉麵", "cty": "日本"},
   {"id": "grazie", "n": "古拉爵", "en": "Grazie", "a": ["古拉爵", "grazie"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "義式餐廳", "cty": "台灣"},
   {"id": "bite2eat", "n": "薄多義", "en": "Bite 2 Eat", "a": ["薄多義", "bite 2 eat"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "義式餐廳", "cty": "台灣"},
+  {"id": "chamonix", "n": "夏慕尼", "en": "Chamonix", "a": ["夏慕尼", "夏慕尼鐵板燒", "夏慕尼新香榭鐵板燒"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "鐵板燒", "cty": "台灣", "k": "王品集團的新香榭鐵板燒"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・咖啡・甜點 ─────────
   {"id": "starbucks", "n": "星巴克", "en": "Starbucks", "a": ["starbucks", "starbuck", "星巴克咖啡", "星爸爸"], "rg": ["tw", "us"], "th": ["cafe"], "d": 1, "cat": "咖啡", "cty": "美國", "c": [["#00704A", 4], ["#FFFFFF", 2]], "e": "⭐🚌⚖️", "ex": "星（⭐）巴（巴士 🚌）克（公克 ⚖️）", "eu": "⭐🦌", "exu": "Star（⭐）＋bucks（公鹿 🦌）", "k": "星冰樂、雙尾美人魚", "f": "名字來自小說《白鯨記》裡的大副 Starbuck。"},
@@ -329,6 +331,9 @@ export const BRANDS = [
   {"id": "deentang", "n": "得恩堂眼鏡", "a": ["得恩堂眼鏡", "得恩堂"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "眼鏡", "cty": "台灣"},
   {"id": "etpet", "n": "東森寵物雲", "a": ["東森寵物雲", "東森寵物"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "寵物用品", "cty": "台灣"},
   {"id": "xiaolinhair", "n": "小林髮廊", "a": ["小林髮廊"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "髮廊", "cty": "台灣"},
+  {"id": "atunas", "n": "歐都納", "en": "Atunas", "a": ["歐都納", "atunas"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "登山用品", "cty": "台灣", "k": "台灣的登山戶外服飾"},
+  {"id": "cthouse", "n": "中信房屋", "a": ["中信房屋"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "房仲", "cty": "台灣", "k": "房仲品牌"},
+  {"id": "sapporodrug", "n": "札幌藥妝", "en": "Sapporo Drug Store", "a": ["札幌藥妝", "sapporo drug", "サッポロドラッグ"], "rg": ["tw"], "th": ["life"], "d": 4, "cat": "藥妝", "cty": "日本", "k": "北海道來的藥妝店"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・3C・App ─────────
   {"id": "apple", "n": "Apple", "en": "Apple", "a": ["apple", "蘋果", "apple store", "蘋果電腦"], "rg": ["tw", "us"], "th": ["tech"], "d": 1, "cat": "3C", "cty": "美國", "c": [["#A2AAAD", 3], ["#FFFFFF", 2]], "s": "Think Different", "e": "🍎", "ex": "蘋果（🍎）"},
@@ -405,6 +410,7 @@ export const BRANDS = [
   {"id": "bok", "n": "高雄銀行", "en": "Bank of Kaohsiung", "a": ["高雄銀行", "高銀", "bank of kaohsiung"], "rg": ["tw"], "th": ["bank"], "d": 5, "cat": "銀行", "cty": "台灣", "e": "⬆️🐻🪙🚶", "ex": "高（⬆️）雄（熊 xióng 🐻）銀（🪙）行（🚶）", "k": "南部港都的市營銀行起家"},
   {"id": "chb", "n": "彰化銀行", "en": "Chang Hwa Bank", "a": ["彰化銀行", "彰銀"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "銀行", "cty": "台灣", "k": "銀行，名字是一個縣"},
   {"id": "hct", "n": "新竹物流", "en": "HCT", "a": ["新竹物流", "hct"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "物流", "cty": "台灣", "k": "物流，名字是一個縣市"},
+  {"id": "obank", "n": "王道銀行", "en": "O-Bank", "a": ["王道銀行", "o-bank", "王道"], "rg": ["tw"], "th": ["bank"], "d": 5, "cat": "銀行", "cty": "台灣"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・交通・加油 ─────────
   {"id": "gogoro", "n": "Gogoro", "en": "Gogoro", "a": ["gogoro", "狗狗肉"], "rg": ["tw"], "th": ["move"], "d": 1, "cat": "電動機車", "cty": "台灣", "e": "🟢🟢🔋", "ex": "Go（綠燈 🟢）Go（🟢）＋換電池（🔋）", "k": "換電站 GoStation"},
@@ -439,6 +445,7 @@ export const BRANDS = [
   {"id": "pgo", "n": "PGO", "a": ["pgo", "摩特動力"], "rg": ["tw"], "th": ["move"], "d": 4, "cat": "機車", "cty": "台灣"},
   {"id": "aeonmotor", "n": "宏佳騰", "en": "Aeon Motor", "a": ["宏佳騰", "aeon motor"], "rg": ["tw"], "th": ["move"], "d": 4, "cat": "機車", "cty": "台灣"},
   {"id": "carlife", "n": "車麗屋", "a": ["車麗屋"], "rg": ["tw"], "th": ["move"], "d": 4, "cat": "汽車百貨", "cty": "台灣"},
+  {"id": "shanlong", "n": "山隆加油站", "en": "Shan Long", "a": ["山隆加油站", "shan long", "山隆"], "rg": ["tw"], "th": ["move"], "d": 5, "cat": "加油站", "cty": "台灣"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・國際名牌 ─────────
   {"id": "nike", "n": "Nike", "en": "Nike", "a": ["nike", "耐吉", "耐克"], "rg": ["tw", "us"], "th": ["world"], "d": 1, "cat": "運動品牌", "cty": "美國", "s": "Just Do It.", "e": "🏛️👼🏆", "ex": "Nike 是希臘神話（🏛️）的勝利（🏆）女神（👼）", "f": "名字來自希臘神話的勝利女神。"},
@@ -568,6 +575,9 @@ export const BRANDS = [
   {"id": "cumberland", "n": "Cumberland Farms", "a": ["cumberland farms"], "rg": ["us"], "th": ["cvs"], "d": 5, "cat": "加油站超商", "cty": "美國"},
   {"id": "royalfarms", "n": "Royal Farms", "a": ["royal farms"], "rg": ["us"], "th": ["cvs"], "d": 5, "cat": "加油站超商", "cty": "美國"},
   {"id": "ampm", "n": "ampm", "a": ["ampm", "am pm"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "加油站超商", "cty": "美國"},
+  {"id": "quiktrip", "n": "QuikTrip", "a": ["quiktrip"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "加油站超商", "cty": "美國"},
+  {"id": "foodlion", "n": "Food Lion", "a": ["food lion"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "超市", "cty": "美國"},
+  {"id": "stopandshop", "n": "Stop & Shop", "a": ["stop & shop", "stop and shop"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "超市", "cty": "美國"},
 
   // ───────── 美國限定・速食・餐廳 ─────────
   {"id": "wendys", "n": "Wendy's", "en": "Wendy's", "a": ["wendy's", "wendys", "溫蒂", "溫蒂漢堡"], "rg": ["us"], "th": ["food"], "d": 1, "cat": "速食", "cty": "美國", "c": [["#E2203D", 4], ["#FFFFFF", 2]], "e": "🌬️👧", "ex": "Wendy 念起來像 windy（🌬️）", "k": "方形肉餅、Frosty 冰淇淋", "f": "店名來自創辦人的女兒 Wendy。"},
