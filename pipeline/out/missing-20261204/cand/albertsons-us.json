@@ -1,0 +1,122 @@
+[
+ {
+  "title": "File:2015-03-31 02 50 06 Albertson's supermarket at night on Idaho Street (former U.S. Route 40) in Elko, Nevada.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2015-03-31_02_50_06_Albertson%27s_supermarket_at_night_on_Idaho_Street_%28former_U.S._Route_40%29_in_Elko%2C_Nevada.JPG/960px-2015-03-31_02_50_06_Albertson%27s_supermarket_at_night_on_Idaho_Street_%28former_U.S._Route_40%29_in_Elko%2C_Nevada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2015-03-31_02_50_06_Albertson%27s_supermarket_at_night_on_Idaho_Street_(former_U.S._Route_40)_in_Elko,_Nevada.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.375,
+    0.337,
+    0.762,
+    0.476,
+    "Albertsons",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.139,
+  "score": 27.899999999999995,
+  "i": 0
+ },
+ {
+  "title": "File:Albertsons Grocery Store in Idaho Falls (52445974198).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Albertsons_Grocery_Store_in_Idaho_Falls_%2852445974198%29.jpg/960px-Albertsons_Grocery_Store_in_Idaho_Falls_%2852445974198%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7952,
+  "h": 5304,
+  "artist": "Tony Webster from Laramie, Wyoming, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Albertsons_Grocery_Store_in_Idaho_Falls_(52445974198).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.358,
+    0.396,
+    0.732,
+    0.527,
+    "Albertsons",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.131,
+  "score": 27.1,
+  "i": 1
+ },
+ {
+  "title": "File:Albertsons 4.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Albertsons_4.JPG/960px-Albertsons_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2560,
+  "h": 1920,
+  "artist": "Caldorwards4 at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Albertsons_4.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.376,
+    0.32,
+    0.792,
+    0.437,
+    "Albertsons &",
+    0.51,
+    1.0
+   ]
+  ],
+  "mh": 0.117,
+  "score": 25.7,
+  "i": 2
+ },
+ {
+  "title": "File:Albertsons in New Orleans.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Albertsons_in_New_Orleans.jpg/960px-Albertsons_in_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "artist": "Bart Everson",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Albertsons_in_New_Orleans.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.442,
+    0.308,
+    0.75,
+    0.408,
+    "Afpertsons",
+    0.5,
+    0.8
+   ]
+  ],
+  "mh": 0.1,
+  "score": 24.0,
+  "i": 3
+ },
+ {
+  "title": "File:Albertson's Grocery Store in Eugene, Oregon (52207951163).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Albertson%27s_Grocery_Store_in_Eugene%2C_Oregon_%2852207951163%29.jpg/960px-Albertson%27s_Grocery_Store_in_Eugene%2C_Oregon_%2852207951163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4592,
+  "h": 2584,
+  "artist": "Rick Obst",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Albertson%27s_Grocery_Store_in_Eugene,_Oregon_(52207951163).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.557,
+    0.326,
+    0.678,
+    0.4,
+    "Albertsons;",
+    0.33,
+    1.0
+   ]
+  ],
+  "mh": 0.074,
+  "score": 21.400000000000002,
+  "i": 4
+ }
+]

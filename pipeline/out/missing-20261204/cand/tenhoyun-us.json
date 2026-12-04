@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Tim Ho Wan Harris County.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tim_Ho_Wan_Harris_County.jpg/960px-Tim_Ho_Wan_Harris_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Ho_Wan_Harris_County.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.447,
+    0.246,
+    0.585,
+    0.342,
+    "TiFoWan",
+    0.32,
+    0.8
+   ],
+   [
+    0.294,
+    0.268,
+    0.386,
+    0.371,
+    "Embian",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.096,
+  "score": 22.6,
+  "i": 0
+ }
+]

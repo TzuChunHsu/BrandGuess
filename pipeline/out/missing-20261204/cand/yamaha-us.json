@@ -1,0 +1,167 @@
+[
+ {
+  "title": "File:Yamaha piano (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Yamaha_piano_%28Unsplash%29.jpg/960px-Yamaha_piano_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Jaclyn Clark jaclynclark",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Yamaha_piano_(Unsplash).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.0,
+    0.127,
+    0.046,
+    0.269,
+    ")",
+    0.45,
+    0
+   ],
+   [
+    0.533,
+    0.31,
+    0.739,
+    0.448,
+    "Yahaha",
+    0.9,
+    0.67
+   ]
+  ],
+  "mh": 0.138,
+  "score": 26.8,
+  "i": 0
+ },
+ {
+  "title": "File:Route 66 Mohave Co., Cool Springs (24094224833).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Route_66_Mohave_Co.%2C_Cool_Springs_%2824094224833%29.jpg/960px-Route_66_Mohave_Co.%2C_Cool_Springs_%2824094224833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Mobilus In Mobili",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Route_66_Mohave_Co.,_Cool_Springs_(24094224833).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.506,
+    0.467,
+    0.633,
+    0.529,
+    "Mobil:",
+    0.66,
+    0
+   ],
+   [
+    0.161,
+    0.286,
+    0.21,
+    0.335,
+    "Itastv c",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:Valdosta Outback Riders 2025 Toy Ride 16.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Valdosta_Outback_Riders_2025_Toy_Ride_16.jpg/960px-Valdosta_Outback_Riders_2025_Toy_Ride_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valdosta_Outback_Riders_2025_Toy_Ride_16.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.261,
+    0.31,
+    0.379,
+    0.375,
+    "RETREAT",
+    1.0,
+    0
+   ],
+   [
+    0.154,
+    0.326,
+    0.27,
+    0.389,
+    "BACKYARD",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:Valdosta Outback Riders 2025 Toy Ride 26.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Valdosta_Outback_Riders_2025_Toy_Ride_26.jpg/960px-Valdosta_Outback_Riders_2025_Toy_Ride_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valdosta_Outback_Riders_2025_Toy_Ride_26.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.419,
+    0.273,
+    0.535,
+    0.338,
+    "RETREAT",
+    1.0,
+    0
+   ],
+   [
+    0.314,
+    0.287,
+    0.429,
+    0.35,
+    "~BACKYARD E",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:Valdosta Outback Riders 2025 Toy Ride 36.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Valdosta_Outback_Riders_2025_Toy_Ride_36.jpg/960px-Valdosta_Outback_Riders_2025_Toy_Ride_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Valdosta_Outback_Riders_2025_Toy_Ride_36.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.269,
+    0.221,
+    0.385,
+    0.285,
+    "RETREAT",
+    1.0,
+    0
+   ],
+   [
+    0.161,
+    0.237,
+    0.279,
+    0.3,
+    "BACKYARD [",
+    0.56,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

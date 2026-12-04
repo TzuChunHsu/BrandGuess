@@ -1,0 +1,131 @@
+[
+ {
+  "title": "File:Hewlett Packard (HP) Enterprise Office Building - Omaha, Nebraska (29991644447).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hewlett_Packard_%28HP%29_Enterprise_Office_Building_-_Omaha%2C_Nebraska_%2829991644447%29.jpg/960px-Hewlett_Packard_%28HP%29_Enterprise_Office_Building_-_Omaha%2C_Nebraska_%2829991644447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2729,
+  "h": 1824,
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hewlett_Packard_(HP)_Enterprise_Office_Building_-_Omaha,_Nebraska_(29991644447).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.699,
+    0.668,
+    0.906,
+    0.732,
+    "Hewlett Packard",
+    0.84,
+    0
+   ],
+   [
+    0.7,
+    0.718,
+    0.828,
+    0.768,
+    "Enterprise",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 19.000000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:One Enterprise Center (street view), Jacksonville.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/One_Enterprise_Center_%28street_view%29%2C_Jacksonville.JPG/960px-One_Enterprise_Center_%28street_view%29%2C_Jacksonville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:One_Enterprise_Center_(street_view),_Jacksonville.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.679,
+    0.328,
+    0.762,
+    0.357,
+    "EverBank",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:One Enterprise Center, Jacksonville.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/One_Enterprise_Center%2C_Jacksonville.JPG/960px-One_Enterprise_Center%2C_Jacksonville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:One_Enterprise_Center,_Jacksonville.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.812,
+    0.504,
+    0.909,
+    0.551,
+    "EverBank ",
+    0.68,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Buildings in Jax.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Buildings_in_Jax.JPG/960px-Buildings_in_Jax.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Mathew105601",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Buildings_in_Jax.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.774,
+    0.563,
+    0.829,
+    0.589,
+    "Bank",
+    0.94,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:WachoviaBankTowerJacksonville-2010-07-a.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/WachoviaBankTowerJacksonville-2010-07-a.JPG/960px-WachoviaBankTowerJacksonville-2010-07-a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1838,
+  "h": 2757,
+  "artist": "LoneStarMike",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:WachoviaBankTowerJacksonville-2010-07-a.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.808,
+    0.561,
+    0.901,
+    0.693,
+    "0",
+    0.57,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

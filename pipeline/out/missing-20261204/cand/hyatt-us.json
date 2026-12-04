@@ -1,0 +1,101 @@
+[
+ {
+  "title": "File:2017 Hyatt Regency Boston Harbor and Massport Ventilation Building 7 from Boston Harbor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2017_Hyatt_Regency_Boston_Harbor_and_Massport_Ventilation_Building_7_from_Boston_Harbor.jpg/960px-2017_Hyatt_Regency_Boston_Harbor_and_Massport_Ventilation_Building_7_from_Boston_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3784,
+  "h": 3456,
+  "artist": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2017_Hyatt_Regency_Boston_Harbor_and_Massport_Ventilation_Building_7_from_Boston_Harbor.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.264,
+    0.231,
+    0.311,
+    0.271,
+    "HVATT",
+    0.45,
+    0.8
+   ],
+   [
+    0.268,
+    0.263,
+    0.31,
+    0.287,
+    "0",
+    0.71,
+    0
+   ]
+  ],
+  "mh": 0.04,
+  "score": 18.0,
+  "i": 0
+ },
+ {
+  "title": "File:Altlanta Hyatt Regency in Coastal States facade GA1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Altlanta_Hyatt_Regency_in_Coastal_States_facade_GA1.jpg/960px-Altlanta_Hyatt_Regency_in_Coastal_States_facade_GA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3495,
+  "h": 5145,
+  "artist": "Acroterion",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Altlanta_Hyatt_Regency_in_Coastal_States_facade_GA1.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Hyatt Regency Aurora-Denver Conference Center, parking garage entrance-exit.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Hyatt_Regency_Aurora-Denver_Conference_Center%2C_parking_garage_entrance-exit.jpg/960px-Hyatt_Regency_Aurora-Denver_Conference_Center%2C_parking_garage_entrance-exit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 1836,
+  "artist": "Xnatedawgx",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Aurora-Denver_Conference_Center,_parking_garage_entrance-exit.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.484,
+    0.641,
+    0.54,
+    0.68,
+    "'7",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Hyatt at the Bellevue entrance.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hyatt_at_the_Bellevue_entrance.jpg/960px-Hyatt_at_the_Bellevue_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3031,
+  "h": 2049,
+  "artist": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hyatt_at_the_Bellevue_entrance.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Atrium, Genesee Building (Hyatt Hotel), Main Street and Huron Street, Buffalo, NY.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Atrium%2C_Genesee_Building_%28Hyatt_Hotel%29%2C_Main_Street_and_Huron_Street%2C_Buffalo%2C_NY.jpg/960px-Atrium%2C_Genesee_Building_%28Hyatt_Hotel%29%2C_Main_Street_and_Huron_Street%2C_Buffalo%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3862,
+  "h": 2896,
+  "artist": "w_lemay",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Atrium,_Genesee_Building_(Hyatt_Hotel),_Main_Street_and_Huron_Street,_Buffalo,_NY.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

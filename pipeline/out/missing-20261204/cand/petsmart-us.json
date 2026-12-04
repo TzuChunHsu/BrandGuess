@@ -1,0 +1,158 @@
+[
+ {
+  "title": "File:PetSmart Miracle Marketplace, November 2022.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/PetSmart_Miracle_Marketplace%2C_November_2022.jpg/960px-PetSmart_Miracle_Marketplace%2C_November_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart_Miracle_Marketplace,_November_2022.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.74,
+    0.474,
+    0.889,
+    0.531,
+    "PetsHotel",
+    1.0,
+    0
+   ],
+   [
+    0.304,
+    0.694,
+    0.357,
+    0.72,
+    "Pctketel",
+    0.25,
+    0
+   ],
+   [
+    0.332,
+    0.228,
+    0.641,
+    0.442,
+    "SMART",
+    0.76,
+    1.0
+   ]
+  ],
+  "mh": 0.214,
+  "score": 35.4,
+  "i": 0
+ },
+ {
+  "title": "File:Pet Smart, Valdosta far.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pet_Smart%2C_Valdosta_far.JPG/960px-Pet_Smart%2C_Valdosta_far.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4320,
+  "h": 3240,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pet_Smart,_Valdosta_far.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.344,
+    0.313,
+    0.724,
+    0.435,
+    "PEUSMART",
+    0.25,
+    0.88
+   ]
+  ],
+  "mh": 0.122,
+  "score": 26.2,
+  "i": 1
+ },
+ {
+  "title": "File:PetSmart, Griffin.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/PetSmart%2C_Griffin.JPG/960px-PetSmart%2C_Griffin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Griffin.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.339,
+    0.328,
+    0.689,
+    0.448,
+    "PESMART",
+    0.27,
+    0.93
+   ],
+   [
+    0.626,
+    0.483,
+    0.69,
+    0.509,
+    "PetShaRT",
+    0.23,
+    0.88
+   ],
+   [
+    0.639,
+    0.526,
+    0.675,
+    0.541,
+    "Orele",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.12,
+  "score": 26.0,
+  "i": 2
+ },
+ {
+  "title": "File:PetSmart, McDonough, Georgia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/PetSmart%2C_McDonough%2C_Georgia.jpg/960px-PetSmart%2C_McDonough%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_McDonough,_Georgia.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.249,
+    0.183,
+    0.782,
+    0.286,
+    "PEZSMART",
+    0.58,
+    0.88
+   ]
+  ],
+  "mh": 0.103,
+  "score": 24.299999999999997,
+  "i": 3
+ },
+ {
+  "title": "File:PetSmart, Lecanto, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PetSmart%2C_Lecanto%2C_Florida.jpg/960px-PetSmart%2C_Lecanto%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2908,
+  "h": 2205,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PetSmart,_Lecanto,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.435,
+    0.319,
+    0.625,
+    0.41,
+    "SMART",
+    0.95,
+    1.0
+   ]
+  ],
+  "mh": 0.091,
+  "score": 23.099999999999998,
+  "i": 4
+ }
+]

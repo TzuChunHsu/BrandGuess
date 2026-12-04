@@ -1,0 +1,174 @@
+[
+ {
+  "title": "File:Green Wood ACG Store 20241019.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Green_Wood_ACG_Store_20241019.jpg/960px-Green_Wood_ACG_Store_20241019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Green_Wood_ACG_Store_20241019.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.204,
+    0.451,
+    0.235,
+    0.468,
+    "79",
+    0.65,
+    0
+   ],
+   [
+    0.146,
+    0.549,
+    0.235,
+    0.57,
+    "誠品物流",
+    0.86,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 0
+ },
+ {
+  "title": "File:自転車広告 (4361024385).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E8%87%AA%E8%BB%A2%E8%BB%8A%E5%BA%83%E5%91%8A_%284361024385%29.jpg/960px-%E8%87%AA%E8%BB%A2%E8%BB%8A%E5%BA%83%E5%91%8A_%284361024385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "挪威 企鵝",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E8%BB%A2%E8%BB%8A%E5%BA%83%E5%91%8A_(4361024385).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.854,
+    0.22,
+    0.901,
+    0.236,
+    "0800",
+    0.23,
+    0
+   ],
+   [
+    0.907,
+    0.224,
+    0.943,
+    0.239,
+    "828",
+    0.83,
+    0
+   ],
+   [
+    0.844,
+    0.427,
+    0.917,
+    0.456,
+    "自行",
+    0.74,
+    0
+   ],
+   [
+    0.69,
+    0.514,
+    0.792,
+    0.552,
+    "想上",
+    0.99,
+    0
+   ],
+   [
+    0.631,
+    0.535,
+    0.871,
+    0.591,
+    "網路城市太學;",
+    0.59,
+    0
+   ],
+   [
+    0.669,
+    0.571,
+    0.976,
+    0.63,
+    "只宥融市空大學",
+    0.6,
+    0
+   ],
+   [
+    0.775,
+    0.375,
+    0.975,
+    0.447,
+    "/!=/=!==",
+    0.22,
+    0
+   ],
+   [
+    0.589,
+    0.922,
+    0.672,
+    0.961,
+    "布",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Taking a Break 小憩 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Taking_a_Break_%E5%B0%8F%E6%86%A9_-_panoramio.jpg/960px-Taking_a_Break_%E5%B0%8F%E6%86%A9_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taking_a_Break_%E5%B0%8F%E6%86%A9_-_panoramio.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:2008 Taiwan Excellence Awards Merida Ninety Six Series.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2008_Taiwan_Excellence_Awards_Merida_Ninety_Six_Series.jpg/960px-2008_Taiwan_Excellence_Awards_Merida_Ninety_Six_Series.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3208,
+  "h": 2406,
+  "artist": "Rico Shen",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2008_Taiwan_Excellence_Awards_Merida_Ninety_Six_Series.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.061,
+    0.452,
+    0.103,
+    0.496,
+    "23.",
+    0.59,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 1,
+  "i": 3
+ },
+ {
+  "title": "File:Multivan Merida Road Team in Taiwan 2007.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Multivan_Merida_Road_Team_in_Taiwan_2007.JPG/960px-Multivan_Merida_Road_Team_in_Taiwan_2007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "selbst fotografiert",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Multivan_Merida_Road_Team_in_Taiwan_2007.JPG",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 4
+ }
+]
