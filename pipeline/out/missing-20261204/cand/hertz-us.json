@@ -1,0 +1,155 @@
+[
+ {
+  "title": "File:Hertz corporation airport counter Portland International Jetport PWM AutoRentals.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hertz_corporation_airport_counter_Portland_International_Jetport_PWM_AutoRentals.jpg/960px-Hertz_corporation_airport_counter_Portland_International_Jetport_PWM_AutoRentals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "AutoRentals",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hertz_corporation_airport_counter_Portland_International_Jetport_PWM_AutoRentals.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.729,
+    0.357,
+    0.765,
+    0.383,
+    "Hertz ",
+    0.48,
+    1.0
+   ],
+   [
+    0.19,
+    0.394,
+    0.346,
+    0.431,
+    "DALLAR",
+    0.51,
+    0
+   ],
+   [
+    0.426,
+    0.38,
+    0.568,
+    0.461,
+    "Hertz",
+    1.0,
+    1.0
+   ],
+   [
+    0.106,
+    0.463,
+    0.158,
+    0.507,
+    "WM",
+    0.27,
+    0
+   ],
+   [
+    0.01,
+    0.561,
+    0.051,
+    0.583,
+    "Ask Me",
+    1.0,
+    0
+   ],
+   [
+    0.0,
+    0.765,
+    0.018,
+    0.806,
+    "M",
+    0.27,
+    0
+   ],
+   [
+    0.0,
+    0.809,
+    0.046,
+    0.88,
+    "Vek",
+    0.29,
+    0
+   ],
+   [
+    0.665,
+    0.16,
+    0.749,
+    0.229,
+    "Idollar; |",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.081,
+  "score": 22.1,
+  "i": 0
+ },
+ {
+  "title": "File:Hertz - Silver Spring, Maryland.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hertz_-_Silver_Spring%2C_Maryland.jpg/960px-Hertz_-_Silver_Spring%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hertz_-_Silver_Spring,_Maryland.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Vets Blvd, Metairie, Louisiana January 2025 - Smoothie King Hertz Urgent Care.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Vets_Blvd%2C_Metairie%2C_Louisiana_January_2025_-_Smoothie_King_Hertz_Urgent_Care.jpg/960px-Vets_Blvd%2C_Metairie%2C_Louisiana_January_2025_-_Smoothie_King_Hertz_Urgent_Care.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3888,
+  "artist": "Infrogmation",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vets_Blvd,_Metairie,_Louisiana_January_2025_-_Smoothie_King_Hertz_Urgent_Care.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.224,
+    0.313,
+    0.268,
+    0.339,
+    "4545",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:1exterior at night 4x5.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/1exterior_at_night_4x5.jpg/960px-1exterior_at_night_4x5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1500,
+  "h": 1155,
+  "artist": "Carsonl87",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:1exterior_at_night_4x5.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:19671008 34 South Shore Line, South Bend, IN (14106978622).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/19671008_34_South_Shore_Line%2C_South_Bend%2C_IN_%2814106978622%29.jpg/960px-19671008_34_South_Shore_Line%2C_South_Bend%2C_IN_%2814106978622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1800,
+  "h": 1150,
+  "artist": "David Wilson from Oak Park, Illinois, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:19671008_34_South_Shore_Line,_South_Bend,_IN_(14106978622).jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "title": "File:Tesla store at Tchoupitoulas & Washington, Irish Channel, New Orleans 4 April 2025 - 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tesla_store_at_Tchoupitoulas_%26_Washington%2C_Irish_Channel%2C_New_Orleans_4_April_2025_-_03.jpg/960px-Tesla_store_at_Tchoupitoulas_%26_Washington%2C_Irish_Channel%2C_New_Orleans_4_April_2025_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3888,
+  "artist": "Infrogmation",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tesla_store_at_Tchoupitoulas_%26_Washington,_Irish_Channel,_New_Orleans_4_April_2025_-_03.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.24,
+    0.043,
+    0.262,
+    0.083,
+    "Sp",
+    0.58,
+    0
+   ],
+   [
+    0.242,
+    0.104,
+    0.286,
+    0.189,
+    "2",
+    0.48,
+    0
+   ],
+   [
+    0.412,
+    0.241,
+    0.731,
+    0.33,
+    "T =5LA",
+    0.31,
+    0.67
+   ]
+  ],
+  "mh": 0.089,
+  "score": 22.900000000000002,
+  "i": 0
+ },
+ {
+  "title": "File:Tesla Motors Store Newport Beach 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Tesla_Motors_Store_Newport_Beach_2.jpg/960px-Tesla_Motors_Store_Newport_Beach_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "pacecharging",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tesla_Motors_Store_Newport_Beach_2.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Tesla Motors Store Newport Beach 3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tesla_Motors_Store_Newport_Beach_3.jpg/960px-Tesla_Motors_Store_Newport_Beach_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "pacecharging",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tesla_Motors_Store_Newport_Beach_3.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Tesla Motors Store Newport Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tesla_Motors_Store_Newport_Beach.jpg/960px-Tesla_Motors_Store_Newport_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "pacecharging",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tesla_Motors_Store_Newport_Beach.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Tesla shop at Dadeland Mall 2022.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tesla_shop_at_Dadeland_Mall_2022.jpg/960px-Tesla_shop_at_Dadeland_Mall_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3918,
+  "h": 2938,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tesla_shop_at_Dadeland_Mall_2022.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.04,
+    0.057,
+    0.908,
+    0.246,
+    "T  F L =",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

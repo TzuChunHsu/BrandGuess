@@ -1,0 +1,139 @@
+[
+ {
+  "title": "File:Plug-suit Rei (8930381597).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Plug-suit_Rei_%288930381597%29.jpg/960px-Plug-suit_Rei_%288930381597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2400,
+  "h": 3600,
+  "artist": "greyloch from Washington, DC, area, U.S.A.",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Plug-suit_Rei_(8930381597).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.875,
+    0.971,
+    0.994,
+    0.998,
+    "greyloch",
+    0.87,
+    0
+   ],
+   [
+    0.36,
+    0.434,
+    0.536,
+    0.502,
+    "TEST",
+    0.65,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 0
+ },
+ {
+  "title": "File:Mountain View REI.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mountain_View_REI.jpg/960px-Mountain_View_REI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1320,
+  "h": 886,
+  "artist": "Coolcaesar at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mountain_View_REI.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.133,
+    0.24,
+    0.194,
+    0.29,
+    "Lei",
+    0.6,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:REI at Streets of Tanasbourne night - Hillsboro, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/REI_at_Streets_of_Tanasbourne_night_-_Hillsboro%2C_Oregon.JPG/960px-REI_at_Streets_of_Tanasbourne_night_-_Hillsboro%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3563,
+  "h": 2374,
+  "artist": "M.O. Stevens",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:REI_at_Streets_of_Tanasbourne_night_-_Hillsboro,_Oregon.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.342,
+    0.229,
+    0.457,
+    0.358,
+    "~CAMP",
+    0.42,
+    0
+   ],
+   [
+    0.572,
+    0.3,
+    0.669,
+    0.421,
+    "Mal",
+    0.36,
+    0
+   ],
+   [
+    0.342,
+    0.592,
+    0.462,
+    0.696,
+    "CYCLE",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:REI Co-Op at Market Square, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/REI_Co-Op_at_Market_Square%2C_Tallahassee%2C_Florida.jpg/960px-REI_Co-Op_at_Market_Square%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:REI_Co-Op_at_Market_Square,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.45,
+    0.47,
+    0.492,
+    0.519,
+    "025",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:REI flagship store on Seattle's Capitol Hill, circa 1980 (40756203690).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/REI_flagship_store_on_Seattle%27s_Capitol_Hill%2C_circa_1980_%2840756203690%29.jpg/960px-REI_flagship_store_on_Seattle%27s_Capitol_Hill%2C_circa_1980_%2840756203690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3777,
+  "h": 2550,
+  "artist": "Seattle Municipal Archives from Seattle, WA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:REI_flagship_store_on_Seattle%27s_Capitol_Hill,_circa_1980_(40756203690).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "title": "File:Marshalls Home Goods (5424904446).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Marshalls_Home_Goods_%285424904446%29.jpg/960px-Marshalls_Home_Goods_%285424904446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Social Woodlands from USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Home_Goods_(5424904446).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.072,
+    0.031,
+    0.768,
+    0.378,
+    "Marshalls",
+    0.59,
+    1.0
+   ],
+   [
+    0.757,
+    0.213,
+    1.0,
+    0.38,
+    "HomeG",
+    0.67,
+    0
+   ]
+  ],
+  "mh": 0.347,
+  "score": 48.699999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:Marshalls store Dearborn Michigan.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Marshalls_store_Dearborn_Michigan.JPG/960px-Marshalls_store_Dearborn_Michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4670,
+  "h": 2451,
+  "artist": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_store_Dearborn_Michigan.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.303,
+    0.259,
+    0.665,
+    0.532,
+    "Marshalls",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.273,
+  "score": 41.3,
+  "i": 1
+ },
+ {
+  "title": "File:Marshalls Trexlertown.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Marshalls_Trexlertown.JPG/960px-Marshalls_Trexlertown.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "CyberXRef",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_Trexlertown.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.35,
+    0.285,
+    0.771,
+    0.452,
+    "Mlurshalls",
+    0.36,
+    0.84
+   ],
+   [
+    0.64,
+    0.65,
+    0.671,
+    0.676,
+    "GEL",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.167,
+  "score": 30.700000000000003,
+  "i": 2
+ },
+ {
+  "title": "File:Marshalls, Erie PA (54955130027).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marshalls%2C_Erie_PA_%2854955130027%29.jpg/960px-Marshalls%2C_Erie_PA_%2854955130027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Glenn Samonte - Own Work",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Erie_PA_(54955130027).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.357,
+    0.22,
+    0.693,
+    0.339,
+    "Marshalls",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.119,
+  "score": 25.900000000000002,
+  "i": 3
+ },
+ {
+  "title": "File:Marshalls in Trexlertown.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Marshalls_in_Trexlertown.JPG/960px-Marshalls_in_Trexlertown.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "CyberXRef",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_in_Trexlertown.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.45,
+    0.426,
+    0.678,
+    0.515,
+    "Murshualk",
+    0.27,
+    0.67
+   ]
+  ],
+  "mh": 0.089,
+  "score": 22.900000000000002,
+  "i": 4
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "title": "File:H&M (28008221688).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/H%26M_%2828008221688%29.jpg/960px-H%26M_%2828008221688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3264,
+  "artist": "Billie Grace Ward from New York, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H%26M_(28008221688).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 0
+ },
+ {
+  "title": "File:H&M at Streets of Tanasbourne - Hillsboro, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/H%26M_at_Streets_of_Tanasbourne_-_Hillsboro%2C_Oregon.JPG/960px-H%26M_at_Streets_of_Tanasbourne_-_Hillsboro%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2656,
+  "h": 2078,
+  "artist": "M.O. Stevens",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H%26M_at_Streets_of_Tanasbourne_-_Hillsboro,_Oregon.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:H&M - Silver Spring, Maryland 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/H%26M_-_Silver_Spring%2C_Maryland_01.jpg/960px-H%26M_-_Silver_Spring%2C_Maryland_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4331,
+  "h": 2955,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H%26M_-_Silver_Spring,_Maryland_01.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:H&M closing before Hurricane Lane (30718124868).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/H%26M_closing_before_Hurricane_Lane_%2830718124868%29.jpg/960px-H%26M_closing_before_Hurricane_Lane_%2830718124868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Daniel Ramirez from Honolulu, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H%26M_closing_before_Hurricane_Lane_(30718124868).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.206,
+    0.467,
+    0.244,
+    0.481,
+    "CAA",
+    0.61,
+    0
+   ],
+   [
+    0.24,
+    0.491,
+    0.293,
+    0.65,
+    "0",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:H&M closing before Hurricane Lane (30718125108).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/H%26M_closing_before_Hurricane_Lane_%2830718125108%29.jpg/960px-H%26M_closing_before_Hurricane_Lane_%2830718125108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Daniel Ramirez from Honolulu, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H%26M_closing_before_Hurricane_Lane_(30718125108).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.372,
+    0.121,
+    0.672,
+    0.279,
+    "JM",
+    0.94,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
