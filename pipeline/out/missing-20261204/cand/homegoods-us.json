@@ -1,0 +1,122 @@
+[
+ {
+  "title": "File:Bay Terrace Shopping Center td (2022-02-16) 17 - HomeGoods.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bay_Terrace_Shopping_Center_td_%282022-02-16%29_17_-_HomeGoods.jpg/960px-Bay_Terrace_Shopping_Center_td_%282022-02-16%29_17_-_HomeGoods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bay_Terrace_Shopping_Center_td_(2022-02-16)_17_-_HomeGoods.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.432,
+    0.192,
+    0.743,
+    0.585,
+    "EoneGoods",
+    0.61,
+    0.78
+   ]
+  ],
+  "mh": 0.393,
+  "score": 53.3,
+  "i": 0
+ },
+ {
+  "title": "File:HomeGoods (Vernon, Connecticut) (36990921773).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/HomeGoods_%28Vernon%2C_Connecticut%29_%2836990921773%29.jpg/960px-HomeGoods_%28Vernon%2C_Connecticut%29_%2836990921773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "JJBers from Willimantic, Connecticut, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HomeGoods_(Vernon,_Connecticut)_(36990921773).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.191,
+    0.316,
+    0.84,
+    0.579,
+    "HomeGoods",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.263,
+  "score": 40.3,
+  "i": 1
+ },
+ {
+  "title": "File:College Point Center td (2021-10-07) 18 - HomeGoods.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/College_Point_Center_td_%282021-10-07%29_18_-_HomeGoods.jpg/960px-College_Point_Center_td_%282021-10-07%29_18_-_HomeGoods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:College_Point_Center_td_(2021-10-07)_18_-_HomeGoods.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.373,
+    0.374,
+    0.615,
+    0.614,
+    "ToneGoods",
+    0.47,
+    0.78
+   ]
+  ],
+  "mh": 0.24,
+  "score": 38.0,
+  "i": 2
+ },
+ {
+  "title": "File:HomeGoods store Ypsilanti.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/HomeGoods_store_Ypsilanti.JPG/960px-HomeGoods_store_Ypsilanti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2963,
+  "h": 2406,
+  "artist": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HomeGoods_store_Ypsilanti.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.433,
+    0.246,
+    1.0,
+    0.484,
+    "HomeGoods",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.238,
+  "score": 37.8,
+  "i": 3
+ },
+ {
+  "title": "File:HomeGoods - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/HomeGoods_-_panoramio.jpg/960px-HomeGoods_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Corey Coyle",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HomeGoods_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.453,
+    0.409,
+    0.792,
+    0.581,
+    "HomeGoods",
+    0.3,
+    1.0
+   ]
+  ],
+  "mh": 0.172,
+  "score": 31.2,
+  "i": 4
+ }
+]

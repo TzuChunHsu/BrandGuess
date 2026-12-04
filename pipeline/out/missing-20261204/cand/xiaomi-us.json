@@ -1,0 +1,82 @@
+[
+ {
+  "title": "File:Consulate General, Frankfurt am Main (LRM 20220213 172250).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Consulate_General%2C_Frankfurt_am_Main_%28LRM_20220213_172250%29.jpg/960px-Consulate_General%2C_Frankfurt_am_Main_%28LRM_20220213_172250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4003,
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Consulate_General,_Frankfurt_am_Main_(LRM_20220213_172250).jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 0
+ },
+ {
+  "title": "File:VW Atlas (LRM 20210914 100653).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/VW_Atlas_%28LRM_20210914_100653%29.jpg/960px-VW_Atlas_%28LRM_20210914_100653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4230,
+  "h": 2820,
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:VW_Atlas_(LRM_20210914_100653).jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Remiremont - fort du Parmont - 2022-06-21 - 055.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Remiremont_-_fort_du_Parmont_-_2022-06-21_-_055.jpg/960px-Remiremont_-_fort_du_Parmont_-_2022-06-21_-_055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "Mathieu Kappler",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Remiremont_-_fort_du_Parmont_-_2022-06-21_-_055.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:Santa Bárbara - 016.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Santa_B%C3%A1rbara_-_016.jpg/960px-Santa_B%C3%A1rbara_-_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3307,
+  "h": 2480,
+  "artist": "Américo Toledano",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Santa_B%C3%A1rbara_-_016.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.319,
+    0.317,
+    0.506,
+    0.417,
+    "Ho)",
+    0.2,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ },
+ {
+  "title": "File:Santa Bárbara - 013.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Santa_B%C3%A1rbara_-_013.jpg/960px-Santa_B%C3%A1rbara_-_013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 3000,
+  "artist": "Américo Toledano",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Santa_B%C3%A1rbara_-_013.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

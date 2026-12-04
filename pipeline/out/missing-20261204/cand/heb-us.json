@@ -1,0 +1,219 @@
+[
+ {
+  "title": "File:Corsicana September 2017 24 (H-E-B).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Corsicana_September_2017_24_%28H-E-B%29.jpg/960px-Corsicana_September_2017_24_%28H-E-B%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Corsicana_September_2017_24_(H-E-B).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.453,
+    0.479,
+    0.578,
+    0.538,
+    "MEB",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 0
+ },
+ {
+  "title": "File:H-E-B.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/H-E-B.jpg/960px-H-E-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2799,
+  "h": 1866,
+  "artist": "AMAPO",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:H-E-B.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:CentralMarketHouston.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/CentralMarketHouston.JPG/960px-CentralMarketHouston.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "WhisperToMe",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:CentralMarketHouston.JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:Eastex Shopping Center.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Eastex_Shopping_Center.JPG/960px-Eastex_Shopping_Center.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1704,
+  "h": 2272,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Eastex_Shopping_Center.JPG",
+  "pre": 3,
+  "ocr": [
+   [
+    0.399,
+    0.143,
+    0.747,
+    0.186,
+    "Eastex Shopping Center",
+    1.0,
+    0
+   ],
+   [
+    0.397,
+    0.202,
+    0.508,
+    0.252,
+    "Ml:",
+    0.24,
+    0
+   ],
+   [
+    0.496,
+    0.19,
+    0.753,
+    0.256,
+    "ITIENDA",
+    0.46,
+    0
+   ],
+   [
+    0.396,
+    0.259,
+    0.501,
+    0.28,
+    "Carniceria",
+    1.0,
+    0
+   ],
+   [
+    0.521,
+    0.255,
+    0.624,
+    0.276,
+    "Panaderia",
+    1.0,
+    0
+   ],
+   [
+    0.646,
+    0.251,
+    0.749,
+    0.272,
+    "Tortilleria",
+    1.0,
+    0
+   ],
+   [
+    0.507,
+    0.284,
+    0.549,
+    0.303,
+    "ina",
+    1.0,
+    0
+   ],
+   [
+    0.569,
+    0.279,
+    0.678,
+    0.304,
+    "Abarrotes",
+    1.0,
+    0
+   ],
+   [
+    0.503,
+    0.342,
+    0.656,
+    0.373,
+    "@TLEMAX",
+    0.39,
+    0
+   ],
+   [
+    0.508,
+    0.366,
+    0.638,
+    0.382,
+    "'Title LOANS",
+    0.22,
+    0
+   ],
+   [
+    0.447,
+    0.598,
+    0.494,
+    0.623,
+    "LE",
+    0.36,
+    0
+   ],
+   [
+    0.511,
+    0.594,
+    0.717,
+    0.623,
+    "SING INFO",
+    0.75,
+    0
+   ],
+   [
+    0.535,
+    0.614,
+    0.718,
+    0.634,
+    "266-6220",
+    1.0,
+    0
+   ],
+   [
+    0.935,
+    0.685,
+    1.0,
+    0.712,
+    "IILEM",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:HEB MacGregor Market.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HEB_MacGregor_Market.jpg/960px-HEB_MacGregor_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4096,
+  "h": 3072,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:HEB_MacGregor_Market.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.409,
+    0.39,
+    0.563,
+    0.505,
+    "HEiB",
+    0.33,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

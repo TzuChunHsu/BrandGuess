@@ -1,0 +1,138 @@
+[
+ {
+  "title": "File:Entrance of the Nike Employee Store, red swoosh, Beaverton, Oregon, USA (7247115976).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Entrance_of_the_Nike_Employee_Store%2C_red_swoosh%2C_Beaverton%2C_Oregon%2C_USA_%287247115976%29.jpg/960px-Entrance_of_the_Nike_Employee_Store%2C_red_swoosh%2C_Beaverton%2C_Oregon%2C_USA_%287247115976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4256,
+  "h": 2832,
+  "artist": "Wonderlane from Seattle, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_Nike_Employee_Store,_red_swoosh,_Beaverton,_Oregon,_USA_(7247115976).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.618,
+    0.061,
+    0.732,
+    0.163,
+    "MIKE",
+    0.33,
+    0.75
+   ],
+   [
+    0.861,
+    0.136,
+    0.968,
+    0.231,
+    "ISTORE",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.102,
+  "score": 24.200000000000003,
+  "i": 0
+ },
+ {
+  "title": "File:Nike Factory Store in Woodburn, Oregon (2012).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Nike_Factory_Store_in_Woodburn%2C_Oregon_%282012%29.jpg/960px-Nike_Factory_Store_in_Woodburn%2C_Oregon_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1558,
+  "h": 1053,
+  "artist": "Rick Obst from Eugene, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nike_Factory_Store_in_Woodburn,_Oregon_(2012).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.004,
+    0.487,
+    0.293,
+    0.577,
+    "NikeFactoryStore",
+    0.91,
+    1.0
+   ],
+   [
+    0.907,
+    0.565,
+    0.968,
+    0.639,
+    "Sip",
+    1.0,
+    0
+   ],
+   [
+    0.886,
+    0.624,
+    0.985,
+    0.663,
+    "Wne G Blstro]",
+    0.8,
+    0
+   ]
+  ],
+  "mh": 0.09,
+  "score": 22.999999999999996,
+  "i": 1
+ },
+ {
+  "title": "File:Nike By Brickell Store Brickell City Centre, front window.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nike_By_Brickell_Store_Brickell_City_Centre%2C_front_window.jpg/960px-Nike_By_Brickell_Store_Brickell_City_Centre%2C_front_window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nike_By_Brickell_Store_Brickell_City_Centre,_front_window.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Nike store in downtown Portland (2018).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Nike_store_in_downtown_Portland_%282018%29.jpg/960px-Nike_store_in_downtown_Portland_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4802,
+  "h": 3136,
+  "artist": "Steve Morgan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nike_store_in_downtown_Portland_(2018).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Nike Store Lincoln Road Mall South Beach (32950901990).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nike_Store_Lincoln_Road_Mall_South_Beach_%2832950901990%29.jpg/960px-Nike_Store_Lincoln_Road_Mall_South_Beach_%2832950901990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nike_Store_Lincoln_Road_Mall_South_Beach_(32950901990).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.757,
+    0.52,
+    0.796,
+    0.55,
+    "1035",
+    0.92,
+    0
+   ],
+   [
+    0.51,
+    0.75,
+    0.568,
+    0.787,
+    "Hecom",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

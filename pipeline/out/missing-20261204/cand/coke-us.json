@@ -1,0 +1,111 @@
+[
+ {
+  "title": "File:Coca-Cola World, Las Vegas (926696540).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Coca-Cola_World%2C_Las_Vegas_%28926696540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 960,
+  "h": 1280,
+  "artist": "Rob Young from United Kingdom",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coca-Cola_World,_Las_Vegas_(926696540).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.34,
+    0.384,
+    0.628,
+    0.478,
+    "co Gola",
+    0.3,
+    0.71
+   ],
+   [
+    0.172,
+    0.71,
+    0.258,
+    0.744,
+    "GcGc ;",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.094,
+  "score": 23.4,
+  "i": 0
+ },
+ {
+  "title": "File:Coca-Cola Store - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Coca-Cola_Store_-_panoramio.jpg/960px-Coca-Cola_Store_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 4000,
+  "artist": "Hänsel und Gretel",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Store_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.257,
+    0.399,
+    0.29,
+    0.416,
+    "@",
+    0.32,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Everything Coca Cola Store; Las Vegas, Nevada.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Everything_Coca_Cola_Store%3B_Las_Vegas%2C_Nevada.jpg/960px-Everything_Coca_Cola_Store%3B_Las_Vegas%2C_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3240,
+  "h": 4320,
+  "artist": "TheDoctorWho",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Everything_Coca_Cola_Store;_Las_Vegas,_Nevada.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.879,
+    0.732,
+    1.0,
+    0.8,
+    "Ma",
+    0.64,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Coca-Cola Bottling Co building, Forest City, North Carolina.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Coca-Cola_Bottling_Co_building%2C_Forest_City%2C_North_Carolina.jpg/960px-Coca-Cola_Bottling_Co_building%2C_Forest_City%2C_North_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "Gerry Dincher",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Bottling_Co_building,_Forest_City,_North_Carolina.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Coca-Cola Bottling Plant, Palatka, Florida.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Coca-Cola_Bottling_Plant%2C_Palatka%2C_Florida.JPG/960px-Coca-Cola_Bottling_Plant%2C_Palatka%2C_Florida.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5152,
+  "h": 3864,
+  "artist": "DanTD",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Bottling_Plant,_Palatka,_Florida.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
