@@ -1,0 +1,20 @@
+// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸
+// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處
+export const PHOTOS = [
+  {"b": "atunas", "rg": "tw", "u": "img/tw/atunas-x1.jpg", "q": "img/tw/atunas-x1-q.jpg", "w": 768, "h": 576, "m": [], "fx": 0.5, "fy": 0.5, "a": "atanews.net", "l": "授權使用", "d": "https://www.atanews.net/?news=63133"},
+  {"b": "chb", "rg": "tw", "u": "img/tw/chb-x1.jpg", "q": "img/tw/chb-x1-q.jpg", "w": 911, "h": 683, "m": [], "fx": 0.5, "fy": 0.5, "a": "wantrich.chinatimes.com", "l": "授權使用", "d": "https://wantrich.chinatimes.com/news/20240326900536-420101"},
+  {"b": "curves", "rg": "tw", "u": "img/tw/curves-x1.jpg", "q": "img/tw/curves-x1-q.jpg", "w": 888, "h": 666, "m": [], "fx": 0.5, "fy": 0.5, "a": "sjd-aed.com", "l": "授權使用", "d": "https://www.sjd-aed.com/bc/18/1301/"},
+  {"b": "gu", "rg": "tw", "u": "img/tw/gu-x1.jpg", "q": "img/tw/gu-x1-q.jpg", "w": 560, "h": 420, "m": [], "fx": 0.5, "fy": 0.5, "a": "keedan.com", "l": "授權使用", "d": "https://keedan.com/track/2025/12/16/gu-ximen-staff-winter-styling-exclusive/"},
+  {"b": "huada", "rg": "tw", "u": "img/tw/huada-x1.jpg", "q": "img/tw/huada-x1-q.jpg", "w": 532, "h": 399, "m": [], "fx": 0.5, "fy": 0.5, "a": "fullon-hotels.com.tw", "l": "授權使用", "d": "https://www.fullon-hotels.com.tw/kh/tw/travel-detail/milktea2/"},
+  {"b": "kerou", "rg": "tw", "u": "img/tw/kerou-x1.jpg", "q": "img/tw/kerou-x1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "mandynotes.tw", "l": "授權使用", "d": "https://mandynotes.tw/chew-meats/"},
+  {"b": "liangshehan", "rg": "tw", "u": "img/tw/liangshehan-x1.jpg", "q": "img/tw/liangshehan-x1-q.jpg", "w": 600, "h": 450, "m": [], "fx": 0.5, "fy": 0.5, "a": "blog.udn.com", "l": "授權使用", "d": "https://blog.udn.com/G_103735550523048987/184457440"},
+  {"b": "momentum", "rg": "tw", "u": "img/tw/momentum-x1.jpg", "q": "img/tw/momentum-x1-q.jpg", "w": 560, "h": 420, "m": [], "fx": 0.5, "fy": 0.5, "a": "may1215.tw", "l": "授權使用", "d": "https://may1215.tw/11406219830-2/"},
+  {"b": "obank", "rg": "tw", "u": "img/tw/obank-x1.jpg", "q": "img/tw/obank-x1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "udn.com", "l": "授權使用", "d": "https://udn.com/news/story/7239/8966988"},
+  {"b": "sanma", "rg": "tw", "u": "img/tw/sanma-x1.jpg", "q": "img/tw/sanma-x1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "money.udn.com", "l": "授權使用", "d": "https://money.udn.com/money/story/5612/9378717"},
+  {"b": "testrite", "rg": "tw", "u": "img/tw/testrite-x1.jpg", "q": "img/tw/testrite-x1-q.jpg", "w": 759, "h": 569, "m": [], "fx": 0.5, "fy": 0.5, "a": "arpha.com.tw", "l": "授權使用", "d": "https://arpha.com.tw/tw/store/south"},
+  {"b": "tra", "rg": "tw", "u": "img/tw/tra-x1.jpg", "q": "img/tw/tra-x1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "commons.wikimedia.org", "l": "授權使用", "d": "https://commons.wikimedia.org/wiki/File%3ATaipei_Taiwan_Taipei-Station-02.jpg"},
+  {"b": "xiaomi", "rg": "tw", "u": "img/tw/xiaomi-x1.jpg", "q": "img/tw/xiaomi-x1-q.jpg", "w": 800, "h": 600, "m": [], "fx": 0.5, "fy": 0.5, "a": "funfunhan.com", "l": "授權使用", "d": "https://funfunhan.com/2477753"},
+  {"b": "familydollar", "rg": "us", "u": "img/us/familydollar-us-x1.jpg", "q": "img/us/familydollar-us-x1-q.jpg", "w": 784, "h": 588, "m": [], "fx": 0.5, "fy": 0.5, "a": "loopnet.com", "l": "授權使用", "d": "https://www.loopnet.com/Listing/20-East-Ave-Lewiston-ME/11976630/"},
+  {"b": "quiktrip", "rg": "us", "u": "img/us/quiktrip-us-x1.jpg", "q": "img/us/quiktrip-us-x1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "travel.alot.com", "l": "授權使用", "d": "https://travel.alot.com/travel-tips/the-most-popular-gas-station-in-these-southern-states--23372"},
+  {"b": "statefarm", "rg": "us", "u": "img/us/statefarm-us-x1.jpg", "q": "img/us/statefarm-us-x1-q.jpg", "w": 960, "h": 720, "m": [], "fx": 0.5, "fy": 0.5, "a": "app.careerplug.com", "l": "授權使用", "d": "https://app.careerplug.com/accounts/513137"}
+];
