@@ -1,0 +1,203 @@
+[
+ {
+  "title": "File:Ross Modesto, California 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ross_Modesto%2C_California_2.jpg/960px-Ross_Modesto%2C_California_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 2812,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Modesto,_California_2.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.582,
+    0.38,
+    0.646,
+    0.452,
+    "For",
+    0.82,
+    1.0
+   ],
+   [
+    0.458,
+    0.183,
+    0.736,
+    0.446,
+    "ross",
+    0.78,
+    1.0
+   ],
+   [
+    0.222,
+    0.192,
+    0.442,
+    0.482,
+    "72055",
+    0.93,
+    0
+   ],
+   [
+    0.328,
+    0.345,
+    0.408,
+    0.44,
+    "455",
+    0.26,
+    0
+   ],
+   [
+    0.631,
+    0.395,
+    0.712,
+    0.476,
+    "LESS",
+    0.3,
+    1.0
+   ]
+  ],
+  "mh": 0.263,
+  "score": 40.3,
+  "i": 0
+ },
+ {
+  "title": "File:Ross Modesto, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ross_Modesto%2C_California.jpg/960px-Ross_Modesto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3909,
+  "h": 2805,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Modesto,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.261,
+    0.108,
+    0.728,
+    0.346,
+    "roSs",
+    0.5,
+    1.0
+   ],
+   [
+    0.218,
+    0.323,
+    0.779,
+    0.453,
+    "DrESS For LESS",
+    0.21,
+    1.0
+   ]
+  ],
+  "mh": 0.238,
+  "score": 37.8,
+  "i": 1
+ },
+ {
+  "title": "File:Ross Stockton, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ross_Stockton%2C_California.jpg/960px-Ross_Stockton%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Stockton,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.128,
+    0.313,
+    0.451,
+    0.522,
+    "roSS",
+    0.63,
+    1.0
+   ],
+   [
+    0.433,
+    0.35,
+    0.718,
+    0.474,
+    "For LESS",
+    0.56,
+    1.0
+   ],
+   [
+    0.478,
+    0.283,
+    0.665,
+    0.397,
+    "Drzess",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.209,
+  "score": 34.900000000000006,
+  "i": 2
+ },
+ {
+  "title": "File:Ross Dress for Less, Colorado Springs (54556049627).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ross_Dress_for_Less%2C_Colorado_Springs_%2854556049627%29.jpg/960px-Ross_Dress_for_Less%2C_Colorado_Springs_%2854556049627%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4637,
+  "h": 3060,
+  "artist": "Lumen Wilde",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_Dress_for_Less,_Colorado_Springs_(54556049627).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.393,
+    0.263,
+    0.649,
+    0.397,
+    "ross",
+    0.3,
+    1.0
+   ],
+   [
+    0.369,
+    0.387,
+    0.669,
+    0.454,
+    "Dress For Less",
+    0.53,
+    1.0
+   ]
+  ],
+  "mh": 0.134,
+  "score": 27.4,
+  "i": 3
+ },
+ {
+  "title": "File:Ross store at night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ross_store_at_night.jpg/960px-Ross_store_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3303,
+  "h": 2477,
+  "artist": "Thomasfan1916",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ross_store_at_night.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.369,
+    0.363,
+    0.508,
+    0.422,
+    "Ros5",
+    0.28,
+    0.75
+   ],
+   [
+    0.415,
+    0.42,
+    0.535,
+    0.454,
+    "2us",
+    0.23,
+    0
+   ]
+  ],
+  "mh": 0.059,
+  "score": 19.9,
+  "i": 4
+ }
+]

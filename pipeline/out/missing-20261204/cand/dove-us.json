@@ -1,0 +1,91 @@
+[
+ {
+  "title": "File:Arthur Dove-Helen Torr HM.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Arthur_Dove-Helen_Torr_HM.jpg/960px-Arthur_Dove-Helen_Torr_HM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "DanTD",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arthur_Dove-Helen_Torr_HM.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.482,
+    0.343,
+    0.554,
+    0.372,
+    "1380-1946",
+    0.64,
+    0
+   ],
+   [
+    0.392,
+    0.349,
+    0.487,
+    0.388,
+    "AAThUA DOVE",
+    0.29,
+    1.0
+   ]
+  ],
+  "mh": 0.039,
+  "score": 17.900000000000006,
+  "i": 0
+ },
+ {
+  "title": "File:Arthur Dove-Helen Torr Cottage.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Arthur_Dove-Helen_Torr_Cottage.jpg/960px-Arthur_Dove-Helen_Torr_Cottage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "artist": "DanTD",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arthur_Dove-Helen_Torr_Cottage.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Arthur dove, porto nella luce, 1929.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Arthur_dove%2C_porto_nella_luce%2C_1929.jpg/960px-Arthur_dove%2C_porto_nella_luce%2C_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2564,
+  "h": 1924,
+  "artist": "Sailko",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arthur_dove,_porto_nella_luce,_1929.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Red Sun by Arthur Dove.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Red_Sun_by_Arthur_Dove.jpg/960px-Red_Sun_by_Arthur_Dove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1746,
+  "h": 1239,
+  "artist": "Arthur Dove",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Red_Sun_by_Arthur_Dove.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:DenmarkHallAU.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/DenmarkHallAU.jpg/960px-DenmarkHallAU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3872,
+  "h": 2592,
+  "artist": "Excel23",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:DenmarkHallAU.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

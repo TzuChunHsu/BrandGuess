@@ -1,0 +1,138 @@
+[
+ {
+  "title": "File:5th Av Oct 2020 10.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/5th_Av_Oct_2020_10.jpg/960px-5th_Av_Oct_2020_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Epicgenius",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:5th_Av_Oct_2020_10.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.407,
+    0.265,
+    0.636,
+    0.444,
+    "THE]",
+    0.22,
+    1.0
+   ],
+   [
+    0.315,
+    0.381,
+    0.642,
+    0.59,
+    "QRTH",
+    0.37,
+    0
+   ],
+   [
+    0.357,
+    0.519,
+    0.653,
+    0.727,
+    "FACE",
+    0.91,
+    1.0
+   ]
+  ],
+  "mh": 0.208,
+  "score": 33.8,
+  "i": 0
+ },
+ {
+  "title": "File:The North Face Action Sports - Flickr - Joe Parks.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_North_Face_Action_Sports_-_Flickr_-_Joe_Parks.jpg/960px-The_North_Face_Action_Sports_-_Flickr_-_Joe_Parks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2848,
+  "h": 4272,
+  "artist": "Joe Parks from Berkeley, CA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_North_Face_Action_Sports_-_Flickr_-_Joe_Parks.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.311,
+    0.189,
+    0.344,
+    0.222,
+    "A",
+    1.0,
+    0
+   ],
+   [
+    0.0,
+    0.448,
+    0.039,
+    0.485,
+    "C",
+    0.83,
+    0
+   ],
+   [
+    0.483,
+    0.051,
+    0.804,
+    0.19,
+    "ISPORIS]",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:The North Face Mountain Athletics (2) - Flickr - Joe Parks.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/The_North_Face_Mountain_Athletics_%282%29_-_Flickr_-_Joe_Parks.jpg/960px-The_North_Face_Mountain_Athletics_%282%29_-_Flickr_-_Joe_Parks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5235,
+  "h": 3218,
+  "artist": "Joe Parks from Berkeley, CA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_North_Face_Mountain_Athletics_(2)_-_Flickr_-_Joe_Parks.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:The North Face Outdoor Outerwear - Flickr - Joe Parks.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/The_North_Face_Outdoor_Outerwear_-_Flickr_-_Joe_Parks.jpg/960px-The_North_Face_Outdoor_Outerwear_-_Flickr_-_Joe_Parks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4098,
+  "h": 2789,
+  "artist": "Joe Parks from Berkeley, CA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_North_Face_Outdoor_Outerwear_-_Flickr_-_Joe_Parks.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.031,
+    0.204,
+    0.381,
+    0.351,
+    "UOUTDOOR",
+    0.27,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:The North Face Outdoor Sportswear - Flickr - Joe Parks (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_North_Face_Outdoor_Sportswear_-_Flickr_-_Joe_Parks_%28cropped%29.jpg/960px-The_North_Face_Outdoor_Sportswear_-_Flickr_-_Joe_Parks_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1537,
+  "h": 980,
+  "artist": "Joe Parks from Berkeley, CA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_North_Face_Outdoor_Sportswear_-_Flickr_-_Joe_Parks_(cropped).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

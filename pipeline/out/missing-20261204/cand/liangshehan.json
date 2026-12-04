@@ -1,0 +1,77 @@
+[
+ {
+  "title": "File:In a Liang-She-Han Restaurant 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/In_a_Liang-She-Han_Restaurant_02.jpg/960px-In_a_Liang-She-Han_Restaurant_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:In_a_Liang-She-Han_Restaurant_02.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.351,
+    0.18,
+    0.376,
+    0.239,
+    "囂",
+    0.61,
+    0
+   ],
+   [
+    0.282,
+    0.372,
+    0.332,
+    0.409,
+    "取餐",
+    0.31,
+    0
+   ],
+   [
+    0.343,
+    0.654,
+    0.642,
+    0.752,
+    "梁社漢排舅",
+    0.24,
+    0.8
+   ]
+  ],
+  "mh": 0.098,
+  "score": 21.799999999999997,
+  "i": 0
+ },
+ {
+  "title": "File:In a Liang-She-Han Restaurant 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/In_a_Liang-She-Han_Restaurant_01.jpg/960px-In_a_Liang-She-Han_Restaurant_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:In_a_Liang-She-Han_Restaurant_01.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.676,
+    0.417,
+    0.724,
+    0.443,
+    "35-",
+    0.25,
+    0
+   ],
+   [
+    0.436,
+    0.611,
+    0.517,
+    0.663,
+    "翠社",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ }
+]
