@@ -1,0 +1,30 @@
+{
+ "key": "underarmour-us-w1",
+ "id": "underarmour",
+ "rg": "us",
+ "title": "File:Under Armour, Disney Springs.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Under_Armour,_Disney_Springs.jpg",
+ "boxes": [
+  [
+   561,
+   660,
+   773,
+   713,
+   "ARMOUR",
+   1.0
+  ],
+  [
+   468,
+   674,
+   566,
+   725,
+   "Uder",
+   0.22
+  ]
+ ],
+ "src": "commons"
+}

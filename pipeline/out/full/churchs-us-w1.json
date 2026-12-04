@@ -1,0 +1,62 @@
+{
+ "key": "churchs-us-w1",
+ "id": "churchs",
+ "rg": "us",
+ "title": "File:Church's Chicken, Valdosta.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Church%27s_Chicken,_Valdosta.jpg",
+ "boxes": [
+  [
+   423,
+   420,
+   586,
+   470,
+   "12PCi ZPC",
+   0.32
+  ],
+  [
+   983,
+   420,
+   1063,
+   470,
+   "9Pc",
+   0.5
+  ],
+  [
+   426,
+   490,
+   590,
+   540,
+   "'1399 (5299",
+   0.22
+  ],
+  [
+   978,
+   478,
+   1075,
+   541,
+   "5899",
+   0.81
+  ],
+  [
+   1193,
+   480,
+   1276,
+   530,
+   "5489",
+   0.98
+  ],
+  [
+   718,
+   335,
+   781,
+   366,
+   "Since",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

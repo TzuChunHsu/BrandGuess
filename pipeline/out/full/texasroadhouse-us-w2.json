@@ -1,0 +1,22 @@
+{
+ "key": "texasroadhouse-us-w2",
+ "id": "texasroadhouse",
+ "rg": "us",
+ "title": "File:Texas Roadhouse Restaurant Building.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Rick Obst",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse_Restaurant_Building.jpg",
+ "boxes": [
+  [
+   493,
+   488,
+   691,
+   575,
+   "IS",
+   0.39
+  ]
+ ],
+ "src": "commons"
+}

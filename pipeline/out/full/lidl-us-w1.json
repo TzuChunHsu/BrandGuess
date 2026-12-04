@@ -1,0 +1,46 @@
+{
+ "key": "lidl-us-w1",
+ "id": "lidl",
+ "rg": "us",
+ "title": "File:Lidl Food Market Massapequa NY.jpg",
+ "w": 1600,
+ "h": 1141,
+ "artist": "Bonnachoven",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lidl_Food_Market_Massapequa_NY.jpg",
+ "boxes": [
+  [
+   1243,
+   486,
+   1303,
+   530,
+   "Vopp",
+   0.26
+  ],
+  [
+   93,
+   676,
+   208,
+   718,
+   "seeing is",
+   0.95
+  ],
+  [
+   1491,
+   685,
+   1598,
+   705,
+   "ECLEANEKS",
+   0.37
+  ],
+  [
+   95,
+   701,
+   216,
+   743,
+   "believing ",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

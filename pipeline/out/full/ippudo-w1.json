@@ -1,0 +1,30 @@
+{
+ "key": "ippudo-w1",
+ "id": "ippudo",
+ "rg": "tw",
+ "title": "File:一風堂, 廣島, Hiroshima (6238322090).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "bryan... from Taipei, Taiwan",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E9%A2%A8%E5%A0%82,_%E5%BB%A3%E5%B3%B6,_Hiroshima_(6238322090).jpg",
+ "boxes": [
+  [
+   590,
+   790,
+   694,
+   838,
+   "HAKATA",
+   0.48
+  ],
+  [
+   686,
+   801,
+   791,
+   851,
+   "IppuD0",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

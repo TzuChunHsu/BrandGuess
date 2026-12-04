@@ -1,0 +1,54 @@
+{
+ "key": "skechers-us-w1",
+ "id": "skechers",
+ "rg": "us",
+ "title": "File:Skechers Shoe Store in Texas (50986686396).jpg",
+ "w": 1600,
+ "h": 1057,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Skechers_Shoe_Store_in_Texas_(50986686396).jpg",
+ "boxes": [
+  [
+   333,
+   406,
+   975,
+   513,
+   "SKECHERS",
+   1.0
+  ],
+  [
+   543,
+   730,
+   630,
+   770,
+   "SALE",
+   1.0
+  ],
+  [
+   1295,
+   741,
+   1388,
+   765,
+   "OFERTA",
+   1.0
+  ],
+  [
+   543,
+   760,
+   630,
+   810,
+   "50%",
+   0.93
+  ],
+  [
+   1288,
+   755,
+   1400,
+   816,
+   "50%",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

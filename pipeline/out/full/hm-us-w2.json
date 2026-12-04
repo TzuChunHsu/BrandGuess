@@ -1,0 +1,30 @@
+{
+ "key": "hm-us-w2",
+ "id": "hm",
+ "rg": "us",
+ "title": "File:H&M - Silver Spring, Maryland 01.jpg",
+ "w": 1600,
+ "h": 1092,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:H%26M_-_Silver_Spring,_Maryland_01.jpg",
+ "boxes": [
+  [
+   1035,
+   555,
+   1125,
+   621,
+   "Hm",
+   0.27
+  ],
+  [
+   1048,
+   651,
+   1085,
+   671,
+   "6518",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

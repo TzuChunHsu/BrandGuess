@@ -1,0 +1,22 @@
+{
+ "key": "homegoods-us-w1",
+ "id": "homegoods",
+ "rg": "us",
+ "title": "File:HomeGoods (Vernon, Connecticut) (36990921773).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HomeGoods_(Vernon,_Connecticut)_(36990921773).jpg",
+ "boxes": [
+  [
+   307,
+   380,
+   1341,
+   697,
+   "HomeGoods",
+   0.89
+  ]
+ ],
+ "src": "commons"
+}

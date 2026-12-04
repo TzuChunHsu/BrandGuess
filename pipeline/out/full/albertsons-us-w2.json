@@ -1,0 +1,30 @@
+{
+ "key": "albertsons-us-w2",
+ "id": "albertsons",
+ "rg": "us",
+ "title": "File:Albertsons 4.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Caldorwards4 at English Wikipedia",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Albertsons_4.JPG",
+ "boxes": [
+  [
+   601,
+   386,
+   1260,
+   521,
+   "Albentsons Sx",
+   0.23
+  ],
+  [
+   1181,
+   485,
+   1248,
+   508,
+   "R MACY",
+   0.51
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "lafitness-us-w2",
+ "id": "lafitness",
+ "rg": "us",
+ "title": "File:LA Fitness Center Gym, Brooklyn Center, Minnesota (28052569521).jpg",
+ "w": 1600,
+ "h": 1026,
+ "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_Center_Gym,_Brooklyn_Center,_Minnesota_(28052569521).jpg",
+ "boxes": [
+  [
+   210,
+   403,
+   953,
+   608,
+   "LAIFITNESS",
+   0.56
+  ]
+ ],
+ "src": "commons"
+}

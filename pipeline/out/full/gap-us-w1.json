@@ -1,0 +1,102 @@
+{
+ "key": "gap-us-w1",
+ "id": "gap",
+ "rg": "us",
+ "title": "File:Gap Factory Store, Tanger Outlets Savannah.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gap_Factory_Store,_Tanger_Outlets_Savannah.jpg",
+ "boxes": [
+  [
+   621,
+   161,
+   815,
+   308,
+   "Gap",
+   0.9
+  ],
+  [
+   873,
+   193,
+   1280,
+   285,
+   "Factory Store",
+   0.99
+  ],
+  [
+   938,
+   608,
+   991,
+   635,
+   "ADUL",
+   1.0
+  ],
+  [
+   1211,
+   611,
+   1248,
+   635,
+   "511",
+   1.0
+  ],
+  [
+   1428,
+   645,
+   1468,
+   665,
+   "MEN",
+   0.7
+  ],
+  [
+   698,
+   641,
+   851,
+   741,
+   "Igap",
+   0.19
+  ],
+  [
+   950,
+   673,
+   1000,
+   713,
+   "'569",
+   0.19
+  ],
+  [
+   1431,
+   675,
+   1475,
+   698,
+   "JOME",
+   0.29
+  ],
+  [
+   711,
+   731,
+   841,
+   761,
+   "FactorySipre",
+   0.85
+  ],
+  [
+   938,
+   721,
+   1001,
+   748,
+   "SHOR",
+   1.0
+  ],
+  [
+   1423,
+   706,
+   1480,
+   750,
+   "503",
+   0.86
+  ]
+ ],
+ "src": "commons"
+}

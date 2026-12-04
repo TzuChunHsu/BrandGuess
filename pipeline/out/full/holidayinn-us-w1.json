@@ -1,0 +1,38 @@
+{
+ "key": "holidayinn-us-w1",
+ "id": "holidayinn",
+ "rg": "us",
+ "title": "File:29th St 7th 8th Avs Mid 03 - Holiday Inn Express.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:29th_St_7th_8th_Avs_Mid_03_-_Holiday_Inn_Express.jpg",
+ "boxes": [
+  [
+   930,
+   426,
+   1026,
+   513,
+   "Ilnn",
+   0.53
+  ],
+  [
+   776,
+   443,
+   963,
+   571,
+   "(Holidayl",
+   0.49
+  ],
+  [
+   770,
+   494,
+   1053,
+   682,
+   "[Express",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

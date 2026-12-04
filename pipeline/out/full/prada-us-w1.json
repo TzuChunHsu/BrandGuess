@@ -1,0 +1,62 @@
+{
+ "key": "prada-us-w1",
+ "id": "prada",
+ "rg": "us",
+ "title": "File:Prada SF 1.JPG",
+ "w": 1600,
+ "h": 2133,
+ "artist": "BrokenSphere",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Prada_SF_1.JPG",
+ "boxes": [
+  [
+   635,
+   746,
+   1251,
+   958,
+   "PRADA",
+   0.69
+  ],
+  [
+   655,
+   1381,
+   738,
+   1405,
+   "PRAA",
+   0.96
+  ],
+  [
+   0,
+   1440,
+   140,
+   1483,
+   "RADA",
+   0.99
+  ],
+  [
+   693,
+   200,
+   958,
+   339,
+   "PRAA",
+   0.93
+  ],
+  [
+   935,
+   263,
+   1108,
+   364,
+   "~IDA",
+   0.25
+  ],
+  [
+   838,
+   315,
+   1023,
+   408,
+   "MLANO",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

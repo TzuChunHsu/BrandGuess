@@ -1,0 +1,38 @@
+{
+ "key": "peets-us-w1",
+ "id": "peets",
+ "rg": "us",
+ "title": "File:Peets Coffee Tanasbourne - Hillsboro, Oregon.JPG",
+ "w": 1600,
+ "h": 1424,
+ "artist": "M.O. Stevens",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Peets_Coffee_Tanasbourne_-_Hillsboro,_Oregon.JPG",
+ "boxes": [
+  [
+   515,
+   420,
+   1118,
+   571,
+   "[Peets Coffee & Jea ",
+   0.85
+  ],
+  [
+   1445,
+   835,
+   1511,
+   905,
+   "Ikp",
+   0.21
+  ],
+  [
+   496,
+   910,
+   590,
+   950,
+   "19250",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

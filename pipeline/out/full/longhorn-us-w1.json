@@ -1,0 +1,46 @@
+{
+ "key": "longhorn-us-w1",
+ "id": "longhorn",
+ "rg": "us",
+ "title": "File:Exterior of a LongHorn Steakhouse restaurant in Blairsville, Georgia 05.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Exterior_of_a_LongHorn_Steakhouse_restaurant_in_Blairsville,_Georgia_05.jpg",
+ "boxes": [
+  [
+   1553,
+   770,
+   1600,
+   850,
+   "W",
+   0.76
+  ],
+  [
+   1560,
+   836,
+   1600,
+   880,
+   "J",
+   0.35
+  ],
+  [
+   342,
+   342,
+   868,
+   560,
+   "ZONGHORN",
+   0.85
+  ],
+  [
+   348,
+   471,
+   846,
+   603,
+   "STEAKHOUSE",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

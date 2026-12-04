@@ -1,0 +1,38 @@
+{
+ "key": "ross-us-w2",
+ "id": "ross",
+ "rg": "us",
+ "title": "File:Ross Stockton, California.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ross_Stockton,_California.jpg",
+ "boxes": [
+  [
+   206,
+   375,
+   716,
+   625,
+   "roSS",
+   0.44
+  ],
+  [
+   698,
+   423,
+   1150,
+   571,
+   "For LeSS",
+   0.56
+  ],
+  [
+   771,
+   345,
+   1063,
+   473,
+   "Dizzss",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "regal-us-w1",
+ "id": "regal",
+ "rg": "us",
+ "title": "File:Regal Cinema Ft Lauderdale Florida (37919347722).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Regal_Cinema_Ft_Lauderdale_Florida_(37919347722).jpg",
+ "boxes": [
+  [
+   833,
+   530,
+   1100,
+   620,
+   "REBAL",
+   0.7
+  ]
+ ],
+ "src": "commons"
+}

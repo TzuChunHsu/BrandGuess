@@ -1,0 +1,54 @@
+{
+ "key": "dicks-us-w2",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Dick's Sporting Goods (Crossgates Mall, Albany, New York) (29603763197).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_(Crossgates_Mall,_Albany,_New_York)_(29603763197).jpg",
+ "boxes": [
+  [
+   613,
+   350,
+   1071,
+   571,
+   "DICK $",
+   0.53
+  ],
+  [
+   891,
+   541,
+   1053,
+   603,
+   "GOODS",
+   0.82
+  ],
+  [
+   741,
+   1038,
+   851,
+   1068,
+   "~BEST PAICE",
+   0.62
+  ],
+  [
+   738,
+   1061,
+   958,
+   1128,
+   "CUAR INTEE",
+   0.48
+  ],
+  [
+   631,
+   505,
+   899,
+   591,
+   "SPORTING",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

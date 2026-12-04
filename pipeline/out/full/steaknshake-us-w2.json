@@ -1,0 +1,22 @@
+{
+ "key": "steaknshake-us-w2",
+ "id": "steaknshake",
+ "rg": "us",
+ "title": "File:Steak 'n Shake, Portage, Indiana, 2021.jpg",
+ "w": 1600,
+ "h": 1032,
+ "artist": "Chris Light",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Steak_%27n_Shake,_Portage,_Indiana,_2021.jpg",
+ "boxes": [
+  [
+   715,
+   481,
+   1018,
+   545,
+   "SeelaSheke",
+   0.49
+  ]
+ ],
+ "src": "commons"
+}
