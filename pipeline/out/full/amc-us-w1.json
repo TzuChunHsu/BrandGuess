@@ -1,0 +1,38 @@
+{
+ "key": "amc-us-w1",
+ "id": "amc",
+ "rg": "us",
+ "title": "File:2025-06-11 09 44 29 Sign at the entrance to the AMC Hamilton 24 in Hamilton Township, Mercer County, New Jersey.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Famartin",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2025-06-11_09_44_29_Sign_at_the_entrance_to_the_AMC_Hamilton_24_in_Hamilton_Township,_Mercer_County,_New_Jersey.jpg",
+ "boxes": [
+  [
+   423,
+   176,
+   1250,
+   456,
+   "Cm6",
+   0.25
+  ],
+  [
+   666,
+   396,
+   998,
+   648,
+   "24",
+   1.0
+  ],
+  [
+   475,
+   641,
+   1155,
+   755,
+   "HAJTLTC A",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

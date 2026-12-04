@@ -1,0 +1,46 @@
+{
+ "key": "studioa-w1",
+ "id": "studioa",
+ "rg": "tw",
+ "title": "File:Studio A Daan Store 20170715.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "MiNe",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Studio_A_Daan_Store_20170715.jpg",
+ "boxes": [
+  [
+   825,
+   268,
+   968,
+   425,
+   "A",
+   0.52
+  ],
+  [
+   1526,
+   416,
+   1600,
+   466,
+   "79",
+   1.0
+  ],
+  [
+   153,
+   570,
+   386,
+   776,
+   "82",
+   0.24
+  ],
+  [
+   569,
+   348,
+   843,
+   490,
+   "STUDl0",
+   0.56
+  ]
+ ],
+ "src": "commons"
+}

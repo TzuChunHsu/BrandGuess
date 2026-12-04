@@ -1,0 +1,38 @@
+{
+ "key": "harborfreight-us-w1",
+ "id": "harborfreight",
+ "rg": "us",
+ "title": "File:Harbor Freight Tools (Vernon, Connecticut) (37403728920).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_(Vernon,_Connecticut)_(37403728920).jpg",
+ "boxes": [
+  [
+   431,
+   431,
+   1110,
+   521,
+   "HARBOR FrEIGHT",
+   0.33
+  ],
+  [
+   643,
+   506,
+   946,
+   596,
+   "TOOLS",
+   0.75
+  ],
+  [
+   1341,
+   841,
+   1408,
+   865,
+   "2056-9000",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

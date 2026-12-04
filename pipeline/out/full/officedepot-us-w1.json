@@ -1,0 +1,54 @@
+{
+ "key": "officedepot-us-w1",
+ "id": "officedepot",
+ "rg": "us",
+ "title": "File:Office Depot - S. Westnedge AVE, Kalamazoo -CLOSED- (43106892690).jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Kzoo Cowboy",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Office_Depot_-_S._Westnedge_AVE,_Kalamazoo_-CLOSED-_(43106892690).jpg",
+ "boxes": [
+  [
+   118,
+   66,
+   686,
+   250,
+   "Office",
+   0.99
+  ],
+  [
+   1065,
+   165,
+   1428,
+   225,
+   "CLOSING SALE Benon",
+   0.25
+  ],
+  [
+   118,
+   201,
+   673,
+   348,
+   "DEPOT",
+   1.0
+  ],
+  [
+   140,
+   366,
+   210,
+   410,
+   "344",
+   0.32
+  ],
+  [
+   576,
+   380,
+   650,
+   430,
+   "Sa0",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

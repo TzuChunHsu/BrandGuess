@@ -1,0 +1,46 @@
+{
+ "key": "elpolloloco-us-w2",
+ "id": "elpolloloco",
+ "rg": "us",
+ "title": "File:ElPolloLocoLA.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Minnaert",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:ElPolloLocoLA.jpg",
+ "boxes": [
+  [
+   585,
+   408,
+   668,
+   475,
+   "CC",
+   0.17
+  ],
+  [
+   993,
+   660,
+   1050,
+   700,
+   "cmER]",
+   0.17
+  ],
+  [
+   1268,
+   685,
+   1341,
+   711,
+   "drive Uv",
+   0.28
+  ],
+  [
+   370,
+   499,
+   443,
+   554,
+   "0",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "thenorthface-us-w1",
+ "id": "thenorthface",
+ "rg": "us",
+ "title": "File:5th Av Oct 2020 10.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Epicgenius",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:5th_Av_Oct_2020_10.jpg",
+ "boxes": [
+  [
+   646,
+   283,
+   1018,
+   473,
+   "TEI",
+   0.3
+  ],
+  [
+   506,
+   401,
+   1028,
+   628,
+   "QRTH",
+   0.46
+  ],
+  [
+   561,
+   556,
+   1040,
+   766,
+   "FACE",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}

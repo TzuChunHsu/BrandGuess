@@ -1,0 +1,22 @@
+{
+ "key": "marshalls-us-w2",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshalls store Dearborn Michigan.JPG",
+ "w": 1600,
+ "h": 840,
+ "artist": "Dwight Burdette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshalls_store_Dearborn_Michigan.JPG",
+ "boxes": [
+  [
+   490,
+   220,
+   1061,
+   440,
+   "Marshalls",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

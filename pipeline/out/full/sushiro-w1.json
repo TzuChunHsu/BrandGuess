@@ -1,0 +1,62 @@
+{
+ "key": "sushiro-w1",
+ "id": "sushiro",
+ "rg": "tw",
+ "title": "File:Taipei Zhonghua Road Store, Sushiro Taiwan main entrance closed 20250720.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhonghua_Road_Store,_Sushiro_Taiwan_main_entrance_closed_20250720.jpg",
+ "boxes": [
+  [
+   328,
+   171,
+   550,
+   266,
+   "SUSHIRo",
+   0.46
+  ],
+  [
+   553,
+   90,
+   1360,
+   336,
+   "入y口-",
+   0.17
+  ],
+  [
+   138,
+   608,
+   328,
+   671,
+   "日本第一",
+   0.43
+  ],
+  [
+   1250,
+   626,
+   1416,
+   680,
+   "日本第",
+   1.0
+  ],
+  [
+   156,
+   793,
+   306,
+   836,
+   "SUSHIRO",
+   0.64
+  ],
+  [
+   1268,
+   801,
+   1398,
+   835,
+   "SUSHIRO",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

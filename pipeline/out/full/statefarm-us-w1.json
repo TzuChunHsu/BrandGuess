@@ -1,0 +1,46 @@
+{
+ "key": "statefarm-us-w1",
+ "id": "statefarm",
+ "rg": "us",
+ "title": "File:State Farm (13479954984).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Paul Sableman",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:State_Farm_(13479954984).jpg",
+ "boxes": [
+  [
+   416,
+   203,
+   763,
+   290,
+   "SStateFarm",
+   0.23
+  ],
+  [
+   856,
+   323,
+   936,
+   366,
+   "360 ",
+   0.3
+  ],
+  [
+   271,
+   601,
+   785,
+   628,
+   "PROVIDING INSURANCE & FINANCIAL SERVICES",
+   0.79
+  ],
+  [
+   841,
+   631,
+   965,
+   655,
+   "973-274-I000",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

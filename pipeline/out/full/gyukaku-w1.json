@@ -1,0 +1,62 @@
+{
+ "key": "gyukaku-w1",
+ "id": "gyukaku",
+ "rg": "tw",
+ "title": "File:Gyu-kaku Yakiniku Fuxing Store 20140527.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "玄史生",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gyu-kaku_Yakiniku_Fuxing_Store_20140527.jpg",
+ "boxes": [
+  [
+   653,
+   433,
+   776,
+   553,
+   "$",
+   0.56
+  ],
+  [
+   813,
+   430,
+   1208,
+   553,
+   "Gyu-Kaku",
+   0.6
+  ],
+  [
+   1236,
+   466,
+   1330,
+   513,
+   "chalanitoite",
+   0.31
+  ],
+  [
+   1230,
+   506,
+   1350,
+   550,
+   "canisomimcilai.",
+   0.15
+  ],
+  [
+   901,
+   523,
+   1116,
+   573,
+   "日本燒肉專門店",
+   0.85
+  ],
+  [
+   1455,
+   561,
+   1555,
+   665,
+   "$",
+   0.61
+  ]
+ ],
+ "src": "commons"
+}

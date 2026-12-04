@@ -1,0 +1,30 @@
+{
+ "key": "xfinity-us-w1",
+ "id": "xfinity",
+ "rg": "us",
+ "title": "File:Xfinity 1879.jpg",
+ "w": 1600,
+ "h": 1102,
+ "artist": "Chris Light",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Xfinity_1879.jpg",
+ "boxes": [
+  [
+   708,
+   415,
+   971,
+   521,
+   "xfinity",
+   0.82
+  ],
+  [
+   1178,
+   491,
+   1248,
+   525,
+   "5614",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

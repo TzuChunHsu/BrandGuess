@@ -1,0 +1,54 @@
+{
+ "key": "planetfitness-us-w1",
+ "id": "planetfitness",
+ "rg": "us",
+ "title": "File:Planet Fitness (50836368738).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "ajay_suresh",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Planet_Fitness_(50836368738).jpg",
+ "boxes": [
+  [
+   881,
+   321,
+   978,
+   385,
+   "(pf)",
+   0.51
+  ],
+  [
+   635,
+   395,
+   1130,
+   608,
+   "planet",
+   1.0
+  ],
+  [
+   713,
+   541,
+   1213,
+   695,
+   "fitness",
+   0.62
+  ],
+  [
+   650,
+   933,
+   690,
+   946,
+   "TDO",
+   0.28
+  ],
+  [
+   645,
+   948,
+   681,
+   968,
+   "J\"",
+   0.35
+  ]
+ ],
+ "src": "commons"
+}

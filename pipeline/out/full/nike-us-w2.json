@@ -1,0 +1,46 @@
+{
+ "key": "nike-us-w2",
+ "id": "nike",
+ "rg": "us",
+ "title": "File:Entrance of the Nike Employee Store, red swoosh, Beaverton, Oregon, USA (7247115976).jpg",
+ "w": 1600,
+ "h": 1065,
+ "artist": "Wonderlane from Seattle, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_Nike_Employee_Store,_red_swoosh,_Beaverton,_Oregon,_USA_(7247115976).jpg",
+ "boxes": [
+  [
+   993,
+   65,
+   1168,
+   169,
+   "MIKE",
+   0.35
+  ],
+  [
+   656,
+   82,
+   840,
+   222,
+   "TIORE",
+   0.3
+  ],
+  [
+   1386,
+   155,
+   1544,
+   241,
+   "STORE",
+   0.9
+  ],
+  [
+   483,
+   155,
+   713,
+   321,
+   "TTEMPTOYE",
+   0.21
+  ]
+ ],
+ "src": "commons"
+}

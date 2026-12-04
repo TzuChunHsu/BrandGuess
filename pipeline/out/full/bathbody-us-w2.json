@@ -1,0 +1,38 @@
+{
+ "key": "bathbody-us-w2",
+ "id": "bathbody",
+ "rg": "us",
+ "title": "File:Bath & Body Works - Kensington Valley Outlets.png",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Bray0829",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Bath_%26_Body_Works_-_Kensington_Valley_Outlets.png",
+ "boxes": [
+  [
+   755,
+   421,
+   1068,
+   528,
+   "& BODY",
+   0.9
+  ],
+  [
+   483,
+   383,
+   759,
+   504,
+   "BATH",
+   1.0
+  ],
+  [
+   1063,
+   445,
+   1331,
+   553,
+   "WORKS",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

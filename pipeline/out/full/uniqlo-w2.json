@@ -1,0 +1,22 @@
+{
+ "key": "uniqlo-w2",
+ "id": "uniqlo",
+ "rg": "tw",
+ "title": "File:UNIQLO Xinzhuang Zhongzheng Road Store.jpg",
+ "w": 1600,
+ "h": 911,
+ "artist": "Dquai",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:UNIQLO_Xinzhuang_Zhongzheng_Road_Store.jpg",
+ "boxes": [
+  [
+   703,
+   306,
+   753,
+   370,
+   "品",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

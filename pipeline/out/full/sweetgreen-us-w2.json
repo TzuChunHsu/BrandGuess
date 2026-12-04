@@ -1,0 +1,30 @@
+{
+ "key": "sweetgreen-us-w2",
+ "id": "sweetgreen",
+ "rg": "us",
+ "title": "File:6th Av Bleecker Downing 02 - sweetgreen.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:6th_Av_Bleecker_Downing_02_-_sweetgreen.jpg",
+ "boxes": [
+  [
+   686,
+   560,
+   876,
+   600,
+   "sweetgreen",
+   0.75
+  ],
+  [
+   1188,
+   661,
+   1238,
+   691,
+   "AT&T",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,70 @@
+{
+ "key": "dennys-us-w2",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:2015-03-16 15 09 22 Denny's restaurant at the Elko Junction Shopping Center in Elko, Nevada.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Famartin",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2015-03-16_15_09_22_Denny%27s_restaurant_at_the_Elko_Junction_Shopping_Center_in_Elko,_Nevada.JPG",
+ "boxes": [
+  [
+   1095,
+   88,
+   1433,
+   256,
+   "Ratevs",
+   0.55
+  ],
+  [
+   1290,
+   201,
+   1421,
+   245,
+   "Pharmacy",
+   0.66
+  ],
+  [
+   1123,
+   236,
+   1190,
+   268,
+   "Fresh",
+   0.89
+  ],
+  [
+   1341,
+   418,
+   1391,
+   448,
+   "13",
+   0.43
+  ],
+  [
+   745,
+   758,
+   848,
+   791,
+   "Dennys",
+   1.0
+  ],
+  [
+   1187,
+   222,
+   1284,
+   259,
+   "Market",
+   1.0
+  ],
+  [
+   1153,
+   288,
+   1408,
+   389,
+   "Dennys",
+   0.97
+  ]
+ ],
+ "src": "commons"
+}

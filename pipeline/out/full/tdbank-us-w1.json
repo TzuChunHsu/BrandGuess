@@ -1,0 +1,30 @@
+{
+ "key": "tdbank-us-w1",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "File:TD Bank, S Ohio Ave, Live Oak.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TD_Bank,_S_Ohio_Ave,_Live_Oak.JPG",
+ "boxes": [
+  [
+   548,
+   228,
+   618,
+   298,
+   "TD",
+   0.36
+  ],
+  [
+   848,
+   345,
+   908,
+   371,
+   "Bank",
+   0.93
+  ]
+ ],
+ "src": "commons"
+}

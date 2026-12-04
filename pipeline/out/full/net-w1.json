@@ -1,0 +1,46 @@
+{
+ "key": "net-w1",
+ "id": "net",
+ "rg": "tw",
+ "title": "File:NET Bade 2nd Store 20190813.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "DuinaI woungheu",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:NET_Bade_2nd_Store_20190813.jpg",
+ "boxes": [
+  [
+   351,
+   21,
+   801,
+   215,
+   "NET",
+   0.87
+  ],
+  [
+   601,
+   711,
+   708,
+   771,
+   "NET",
+   1.0
+  ],
+  [
+   1216,
+   966,
+   1373,
+   1048,
+   "7688",
+   0.93
+  ],
+  [
+   1231,
+   1038,
+   1405,
+   1105,
+   "7;1088",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}
