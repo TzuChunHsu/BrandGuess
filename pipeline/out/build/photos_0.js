@@ -1,0 +1,12 @@
+// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸
+// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處
+export const PHOTOS = [
+  {"b": "apple", "rg": "tw", "u": "img/tw/apple-w2.jpg", "q": "img/tw/apple-w2-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "毛貓大少爺 from Taipei, Taiwan", "l": "CC BY-SA 2.0", "d": "https://commons.wikimedia.org/wiki/File:Apple_Store_Taipei_Xinyi_A13_(Taiwan)_20191128.jpg"},
+  {"b": "chishang", "rg": "tw", "u": "img/tw/chishang-w1.jpg", "q": "img/tw/chishang-w1-q.jpg", "w": 1032, "h": 774, "m": [], "fx": 0.5, "fy": 0.5, "a": "Solomon203", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Taipei_Nangang_Store,_Woo_Ricebox_20210821.jpg"},
+  {"b": "etwarm", "rg": "tw", "u": "img/tw/etwarm-w1.jpg", "q": "img/tw/etwarm-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Tianmu peter", "l": "CC BY 3.0", "d": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%A3%AE%E6%88%BF%E5%B1%8B%E5%A4%A9%E6%AF%8DSogo%E5%8A%A0%E7%9B%9F%E5%BA%97_20080717.jpg"},
+  {"b": "partyworldstar", "rg": "tw", "u": "img/tw/partyworldstar-w1.jpg", "q": "img/tw/partyworldstar-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Solomon203", "l": "CC BY-SA 3.0", "d": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_and_zebra_crossings_20100928_T1535.jpg"},
+  {"b": "songqing", "rg": "tw", "u": "img/tw/songqing-w1.jpg", "q": "img/tw/songqing-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "玄史生", "l": "CC0", "d": "https://commons.wikimedia.org/wiki/File:Matsusei_Super_Market_Minsheng_Store_20150716.jpg"},
+  {"b": "teamagic", "rg": "tw", "u": "img/tw/teamagic-w1.jpg", "q": "img/tw/teamagic-w1-q.jpg", "w": 653, "h": 490, "m": [], "fx": 0.5, "fy": 0.5, "a": "Mint2005", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Tea_%26_Magic_Hand_Tainan_Anzhong_Store,_Nov_2024.jpg"},
+  {"b": "adidas", "rg": "us", "u": "img/us/adidas-us-w1.jpg", "q": "img/us/adidas-us-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "BrokenSphere", "l": "CC BY-SA 3.0", "d": "https://commons.wikimedia.org/wiki/File:Adidas,_Westfield_SF_Centre_1.JPG"},
+  {"b": "holidayinn", "rg": "us", "u": "img/us/holidayinn-us-w1.jpg", "q": "img/us/holidayinn-us-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Tdorante10", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:29th_St_7th_8th_Avs_Mid_03_-_Holiday_Inn_Express.jpg"}
+];
