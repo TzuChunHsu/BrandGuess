@@ -1,0 +1,248 @@
+[
+ {
+  "title": "File:Sunnyvale Netflix.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sunnyvale_Netflix.jpg/960px-Sunnyvale_Netflix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1364,
+  "h": 713,
+  "artist": "Coolcaesar at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sunnyvale_Netflix.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.91,
+    0.739,
+    0.994,
+    0.814,
+    "HETfLIX",
+    0.3,
+    0.86
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.499999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:43rd St Bway 7th Av td 05 - Keep Moving.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/43rd_St_Bway_7th_Av_td_05_-_Keep_Moving.jpg/960px-43rd_St_Bway_7th_Av_td_05_-_Keep_Moving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:43rd_St_Bway_7th_Av_td_05_-_Keep_Moving.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.225,
+    0.438,
+    0.294,
+    0.492,
+    "S P",
+    0.37,
+    0
+   ],
+   [
+    0.338,
+    0.41,
+    0.41,
+    0.485,
+    "Kai=",
+    0.28,
+    0
+   ],
+   [
+    0.224,
+    0.785,
+    0.358,
+    0.869,
+    "NEIFLIX",
+    0.27,
+    0.86
+   ],
+   [
+    0.771,
+    0.179,
+    0.914,
+    0.378,
+    "'ZONE",
+    0.78,
+    0
+   ],
+   [
+    0.119,
+    0.252,
+    0.34,
+    0.408,
+    "PEDESTRIAN !",
+    0.38,
+    0
+   ],
+   [
+    0.684,
+    0.289,
+    0.813,
+    0.469,
+    "'FLOW ",
+    0.78,
+    0
+   ],
+   [
+    0.106,
+    0.306,
+    0.218,
+    0.423,
+    "KEEP",
+    1.0,
+    0
+   ],
+   [
+    0.314,
+    0.334,
+    0.418,
+    0.441,
+    "FLOR`",
+    0.27,
+    0
+   ],
+   [
+    0.199,
+    0.344,
+    0.346,
+    0.471,
+    "Moving",
+    0.97,
+    0
+   ],
+   [
+    0.395,
+    0.367,
+    0.492,
+    0.473,
+    "ZONE",
+    0.98,
+    0
+   ],
+   [
+    0.544,
+    0.382,
+    0.729,
+    0.621,
+    "PEDESTRIAN F",
+    0.51,
+    0
+   ],
+   [
+    0.604,
+    0.442,
+    0.751,
+    0.636,
+    "' moving",
+    0.53,
+    0
+   ],
+   [
+    0.616,
+    0.706,
+    0.682,
+    1.01,
+    "8",
+    0.97,
+    0
+   ]
+  ],
+  "mh": 0.084,
+  "score": 21.4,
+  "i": 1
+ },
+ {
+  "title": "File:Netflix House at King of Prussia Mall.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Netflix_House_at_King_of_Prussia_Mall.jpeg/960px-Netflix_House_at_King_of_Prussia_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5712,
+  "h": 4284,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Netflix_House_at_King_of_Prussia_Mall.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.801,
+    0.487,
+    0.926,
+    0.565,
+    "HOUSE",
+    0.99,
+    0
+   ],
+   [
+    0.504,
+    0.78,
+    0.554,
+    0.802,
+    "Top",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Netflix House in King of Prussia Mall first floor mall entrance.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Netflix_House_in_King_of_Prussia_Mall_first_floor_mall_entrance.jpeg/960px-Netflix_House_in_King_of_Prussia_Mall_first_floor_mall_entrance.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5712,
+  "h": 4284,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Netflix_House_in_King_of_Prussia_Mall_first_floor_mall_entrance.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.138,
+    0.55,
+    0.182,
+    0.587,
+    "'PLY",
+    0.31,
+    0
+   ],
+   [
+    0.779,
+    0.502,
+    0.915,
+    0.591,
+    "HOUSE",
+    0.68,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Netflix House in King of Prussia Mall second floor mall entrance.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Netflix_House_in_King_of_Prussia_Mall_second_floor_mall_entrance.jpeg/960px-Netflix_House_in_King_of_Prussia_Mall_second_floor_mall_entrance.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5712,
+  "h": 4284,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Netflix_House_in_King_of_Prussia_Mall_second_floor_mall_entrance.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.772,
+    0.507,
+    0.965,
+    0.628,
+    "HOUSE",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

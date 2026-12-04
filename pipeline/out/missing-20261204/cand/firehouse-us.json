@@ -1,0 +1,184 @@
+[
+ {
+  "title": "File:Firehouse Subs Franchise Brighton Michigan.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Firehouse_Subs_Franchise_Brighton_Michigan.JPG/960px-Firehouse_Subs_Franchise_Brighton_Michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4752,
+  "h": 3168,
+  "artist": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Firehouse_Subs_Franchise_Brighton_Michigan.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.488,
+    0.346,
+    0.649,
+    0.412,
+    "FIREHOUSE",
+    0.99,
+    1.0
+   ],
+   [
+    0.54,
+    0.39,
+    0.601,
+    0.423,
+    "SUBS",
+    0.86,
+    1.0
+   ],
+   [
+    0.057,
+    0.512,
+    0.203,
+    0.579,
+    "FIREHOUSE",
+    0.99,
+    1.0
+   ],
+   [
+    0.096,
+    0.556,
+    0.157,
+    0.598,
+    "SUBS",
+    0.97,
+    1.0
+   ],
+   [
+    0.501,
+    0.577,
+    0.615,
+    0.665,
+    "101",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.067,
+  "score": 20.699999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:Firehouse Subs medium meatball sub.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Firehouse_Subs_medium_meatball_sub.jpeg/960px-Firehouse_Subs_medium_meatball_sub.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Firehouse_Subs_medium_meatball_sub.jpeg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.965,
+    0.002,
+    1.0,
+    0.028,
+    "372u",
+    0.42,
+    0
+   ],
+   [
+    0.058,
+    0.889,
+    0.092,
+    0.933,
+    "2",
+    0.78,
+    0
+   ],
+   [
+    0.083,
+    0.944,
+    0.119,
+    0.996,
+    "2",
+    0.21,
+    0
+   ],
+   [
+    0.563,
+    0.148,
+    0.626,
+    0.237,
+    "1",
+    0.43,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Firehouse Subs wall.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Firehouse_Subs_wall.jpg/960px-Firehouse_Subs_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2448,
+  "h": 3059,
+  "artist": "Forsaken Fotos",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Firehouse_Subs_wall.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.124,
+    -0.08,
+    0.847,
+    0.282,
+    "FIREHQUSE",
+    0.51,
+    0
+   ],
+   [
+    0.038,
+    0.302,
+    0.101,
+    0.329,
+    "LCOME",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Entrance, Firehouse Subs, Springfield, Virginia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Entrance%2C_Firehouse_Subs%2C_Springfield%2C_Virginia.jpg/960px-Entrance%2C_Firehouse_Subs%2C_Springfield%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2560,
+  "h": 1920,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance,_Firehouse_Subs,_Springfield,_Virginia.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.306,
+    0.356,
+    0.643,
+    0.48,
+    "FIREUBUSE",
+    0.28,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Kingstowne Moby Dick and Firehouse Subs at night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kingstowne_Moby_Dick_and_Firehouse_Subs_at_night.jpg/960px-Kingstowne_Moby_Dick_and_Firehouse_Subs_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kingstowne_Moby_Dick_and_Firehouse_Subs_at_night.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

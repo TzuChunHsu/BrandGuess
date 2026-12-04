@@ -1,0 +1,128 @@
+[
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20130425.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Asacyan",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20130425.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.004,
+    0.623,
+    0.021,
+    0.644,
+    "直",
+    0.98,
+    0
+   ],
+   [
+    0.433,
+    0.646,
+    0.489,
+    0.67,
+    "0",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20201213.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 2763,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20201213.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20210605.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2080,
+  "h": 1560,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20210605.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:CoCo Ichibanya Taipei Hanzhong Store 20180929.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg/960px-CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2400,
+  "h": 2100,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CoCo_Ichibanya_Taipei_Hanzhong_Store_20180929.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:ココイチベーカリー サンロード店.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg/960px-%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3175,
+  "h": 1968,
+  "artist": "Kyu3a",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%82%B3%E3%82%B3%E3%82%A4%E3%83%81%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC_%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.265,
+    0.267,
+    0.393,
+    0.336,
+    "coCoCH",
+    0.43,
+    0
+   ],
+   [
+    0.293,
+    0.316,
+    0.361,
+    0.361,
+    "BHKERY",
+    0.31,
+    0
+   ],
+   [
+    0.582,
+    0.37,
+    0.649,
+    0.41,
+    "noiil",
+    0.24,
+    0
+   ],
+   [
+    0.202,
+    -0.0,
+    0.328,
+    0.112,
+    "cocoiCHl",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

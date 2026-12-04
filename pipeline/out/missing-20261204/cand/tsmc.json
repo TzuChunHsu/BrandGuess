@@ -1,0 +1,91 @@
+[
+ {
+  "title": "File:曾泰明攝 國立臺灣科技大學 TSMC台積電徵才.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%E6%9B%BE%E6%B3%B0%E6%98%8E%E6%94%9D_%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8_TSMC%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B5%E6%89%8D.jpg/960px-%E6%9B%BE%E6%B3%B0%E6%98%8E%E6%94%9D_%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8_TSMC%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B5%E6%89%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4624,
+  "h": 3468,
+  "artist": "Taiming2003",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E6%9B%BE%E6%B3%B0%E6%98%8E%E6%94%9D_%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8_TSMC%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B5%E6%89%8D.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.401,
+    0.713,
+    0.446,
+    0.743,
+    "tsmc",
+    0.83,
+    1.0
+   ],
+   [
+    0.809,
+    0.644,
+    0.866,
+    0.697,
+    "tsitic",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 16.000000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:TSMC factory in Taichung's Central Taiwan Science Park.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/TSMC_factory_in_Taichung%27s_Central_Taiwan_Science_Park.jpg/960px-TSMC_factory_in_Taichung%27s_Central_Taiwan_Science_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3928,
+  "h": 2208,
+  "artist": "Briáxis F. Mendes (孟必思)",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TSMC_factory_in_Taichung%27s_Central_Taiwan_Science_Park.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:TSMC Fab 18 May 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/TSMC_Fab_18_May_2025.jpg/960px-TSMC_Fab_18_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8256,
+  "h": 5504,
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_18_May_2025.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:TSMC Fab 18 and fields May 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/TSMC_Fab_18_and_fields_May_2025.jpg/960px-TSMC_Fab_18_and_fields_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8256,
+  "h": 5504,
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_18_and_fields_May_2025.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:TSMC Fab 14B May 2025 4.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/TSMC_Fab_14B_May_2025_4.jpg/960px-TSMC_Fab_14B_May_2025_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8213,
+  "h": 5475,
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_14B_May_2025_4.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

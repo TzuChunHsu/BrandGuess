@@ -1,0 +1,111 @@
+[
+ {
+  "title": "File:United States Virgin Islands Police Department Cadet Unit (Chevrolet vans).JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/United_States_Virgin_Islands_Police_Department_Cadet_Unit_%28Chevrolet_vans%29.JPG/960px-United_States_Virgin_Islands_Police_Department_Cadet_Unit_%28Chevrolet_vans%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4896,
+  "h": 3672,
+  "artist": "User:Mattes",
+  "license": "CC BY 2.0 de",
+  "desc": "https://commons.wikimedia.org/wiki/File:United_States_Virgin_Islands_Police_Department_Cadet_Unit_(Chevrolet_vans).JPG",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:RadioShack Exterior Modified.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/RadioShack_Exterior_Modified.jpg/960px-RadioShack_Exterior_Modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1692,
+  "h": 909,
+  "artist": "RadioShack_exterior.jpg : en:user:freakofnurture derivative work: Ubcule ( talk )",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:RadioShack_Exterior_Modified.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.268,
+    0.253,
+    0.717,
+    0.444,
+    "RadioShack",
+    0.98,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:RadioShack exterior.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/RadioShack_exterior.jpg/960px-RadioShack_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1376,
+  "artist": "en:user:freakofnurture",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:RadioShack_exterior.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.278,
+    0.302,
+    0.649,
+    0.428,
+    "RadioShack",
+    0.95,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:Arches National Park Entrance Station, Moab, United States (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Arches_National_Park_Entrance_Station%2C_Moab%2C_United_States_%28Unsplash%29.jpg/960px-Arches_National_Park_Entrance_Station%2C_Moab%2C_United_States_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7952,
+  "h": 5622,
+  "artist": "Dino Reichmuth dinoreichmuth",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arches_National_Park_Entrance_Station,_Moab,_United_States_(Unsplash).jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ },
+ {
+  "title": "File:West 32nd Street, New York, United States (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/West_32nd_Street%2C_New_York%2C_United_States_%28Unsplash%29.jpg/960px-West_32nd_Street%2C_New_York%2C_United_States_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3061,
+  "h": 4591,
+  "artist": "James Barker barkernotbaker",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:West_32nd_Street,_New_York,_United_States_(Unsplash).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.619,
+    0.48,
+    0.664,
+    0.506,
+    "996",
+    0.48,
+    0
+   ],
+   [
+    0.621,
+    0.588,
+    0.649,
+    0.619,
+    "4",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

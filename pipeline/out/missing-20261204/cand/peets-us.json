@@ -1,0 +1,157 @@
+[
+ {
+  "title": "File:Peet's Coffee, Reagan National Airport DCA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Peet%27s_Coffee%2C_Reagan_National_Airport_DCA.jpg/960px-Peet%27s_Coffee%2C_Reagan_National_Airport_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Bonnachoven",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Peet%27s_Coffee,_Reagan_National_Airport_DCA.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.235,
+    0.206,
+    0.432,
+    0.328,
+    "ReesOofee",
+    0.49,
+    0.7
+   ],
+   [
+    0.449,
+    0.331,
+    0.493,
+    0.357,
+    "e",
+    0.26,
+    0
+   ],
+   [
+    0.401,
+    0.387,
+    0.446,
+    0.424,
+    "Lm",
+    0.8,
+    0
+   ]
+  ],
+  "mh": 0.122,
+  "score": 24.200000000000003,
+  "i": 0
+ },
+ {
+  "title": "File:Peets Coffee Tanasbourne - Hillsboro, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Peets_Coffee_Tanasbourne_-_Hillsboro%2C_Oregon.JPG/960px-Peets_Coffee_Tanasbourne_-_Hillsboro%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1885,
+  "h": 1678,
+  "artist": "M.O. Stevens",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Peets_Coffee_Tanasbourne_-_Hillsboro,_Oregon.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.324,
+    0.298,
+    0.699,
+    0.398,
+    "Peets Coffee & Tea ]",
+    0.58,
+    1.0
+   ],
+   [
+    0.906,
+    0.593,
+    0.942,
+    0.633,
+    "kaeb",
+    0.43,
+    0
+   ],
+   [
+    0.312,
+    0.644,
+    0.371,
+    0.669,
+    "19250",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.1,
+  "score": 24.000000000000004,
+  "i": 1
+ },
+ {
+  "title": "File:Olsen Weygandt Bldg 1 corner - Portland Oregon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Olsen_Weygandt_Bldg_1_corner_-_Portland_Oregon.jpg/960px-Olsen_Weygandt_Bldg_1_corner_-_Portland_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3982,
+  "h": 2317,
+  "artist": "Ian Poellet ( User:Werewombat )",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Olsen_Weygandt_Bldg_1_corner_-_Portland_Oregon.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.453,
+    0.401,
+    0.55,
+    0.458,
+    "Peets Colfee ",
+    0.4,
+    1.0
+   ],
+   [
+    0.46,
+    0.632,
+    0.54,
+    0.68,
+    "Pects Coffee",
+    0.75,
+    0.91
+   ]
+  ],
+  "mh": 0.057,
+  "score": 18.7,
+  "i": 2
+ },
+ {
+  "title": "File:Peet's Coffee stand in Chesapeake House, Maryland.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Peet%27s_Coffee_stand_in_Chesapeake_House%2C_Maryland.jpg/960px-Peet%27s_Coffee_stand_in_Chesapeake_House%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Bonnachoven",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Peet%27s_Coffee_stand_in_Chesapeake_House,_Maryland.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.121,
+    0.15,
+    0.191,
+    0.216,
+    "Peets =",
+    0.24,
+    1.0
+   ]
+  ],
+  "mh": 0.066,
+  "score": 18.6,
+  "i": 3
+ },
+ {
+  "title": "File:PeetsStore.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/PeetsStore.jpg/960px-PeetsStore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "No machine-readable author provided. Calton assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:PeetsStore.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
