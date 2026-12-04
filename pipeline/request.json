@@ -1,1106 +1,190 @@
 {
-"phase": "select",
-"maxw": 1600,
-"shards": 6,
-"picks": [
-{
-"key": "adidas-w1",
-"id": "adidas",
-"rg": "tw",
-"title": "File:Emei Street, Wanha District, Taipei, 2023 (02).jpg"
-},
-{
-"key": "adidas-w2",
-"id": "adidas",
-"rg": "tw",
-"title": "File:A dance show at Ximending, Taipei.jpg"
-},
-{
-"key": "adidas-us-w1",
-"id": "adidas",
-"rg": "us",
-"title": "File:Adidas, Westfield SF Centre 1.JPG"
-},
-{
-"key": "jiuntofu-w1",
-"id": "jiuntofu",
-"rg": "tw",
-"title": "File:涓豆腐 Jonn Doufu - panoramio.jpg"
-},
-{
-"key": "tptea-w1",
-"id": "tptea",
-"rg": "tw",
-"title": "File:Teapatea Yilan Zhongshan Store 20151230.jpg"
-},
-{
-"key": "yizhixuan-w1",
-"id": "yizhixuan",
-"rg": "tw",
-"title": "File:Xinyi Yongkang Store, I Jy Sheng 20240311.jpg"
-},
-{
-"key": "mk-us-w1",
-"id": "mk",
-"rg": "us",
-"title": "File:A Michael Kors retail store in Rehoboth Beach, Delaware.jpg"
-},
-{
-"key": "mk-us-w2",
-"id": "mk",
-"rg": "us",
-"title": "File:Michael Kors Outlet Store (14957988825).jpg"
-},
-{
-"key": "spectrum-us-w1",
-"id": "spectrum",
-"rg": "us",
-"title": "File:Bay Terrace Shopping Center td (2022-02-16) 11 - Spectrum.jpg"
-},
-{
-"key": "churchs-us-w1",
-"id": "churchs",
-"rg": "us",
-"title": "File:Church's Chicken, Valdosta.jpg"
-},
-{
-"key": "apple-w1",
-"id": "apple",
-"rg": "tw",
-"title": "File:Apple Store Taipei Xinyi A13 01.jpg"
-},
-{
-"key": "apple-w2",
-"id": "apple",
-"rg": "tw",
-"title": "File:Apple Store Taipei Xinyi A13 (Taiwan) 20191128.jpg"
-},
-{
-"key": "kurasushi-us-w1",
-"id": "kurasushi",
-"rg": "us",
-"title": "File:Kura Sushi west Harris.jpg"
-},
-{
-"key": "uhaul-us-w1",
-"id": "uhaul",
-"rg": "us",
-"title": "File:A U-Haul Center in Greenville, South Carolina 03.jpg"
-},
-{
-"key": "parker-w1",
-"id": "parker",
-"rg": "tw",
-"title": "File:McDonald's, KFC and FCB Jiancheng Branch 20190814.jpg"
-},
-{
-"key": "geico-us-w1",
-"id": "geico",
-"rg": "us",
-"title": "File:A GEICO (Government Employees Insurance Company) office in Knoxville, Tennessee 01.jpg"
-},
-{
-"key": "geico-us-w2",
-"id": "geico",
-"rg": "us",
-"title": "File:A GEICO (Government Employees Insurance Company) office in Knoxville, Tennessee 02.jpg"
-},
-{
-"key": "officedepot-us-w1",
-"id": "officedepot",
-"rg": "us",
-"title": "File:Office Depot - S. Westnedge AVE, Kalamazoo -CLOSED- (43106892690).jpg"
-},
-{
-"key": "officedepot-us-w2",
-"id": "officedepot",
-"rg": "us",
-"title": "File:Office Depot - South Westnedge Avenue, Portage (49703331477).jpg"
-},
-{
-"key": "sprouts-us-w1",
-"id": "sprouts",
-"rg": "us",
-"title": "File:Sprouts Farmers Market Stockton, California.jpg"
-},
-{
-"key": "sprouts-us-w2",
-"id": "sprouts",
-"rg": "us",
-"title": "File:Sprouts Farmers Market - Grocery Store - Baseline Road - Boulder - Colorado.jpg"
-},
-{
-"key": "fengkang-w1",
-"id": "fengkang",
-"rg": "tw",
-"title": "File:Fun Come Fresh Supermarket Pujiu and TTL Convenience Store Puli 20170819.jpg"
-},
-{
-"key": "haagen-w1",
-"id": "haagen",
-"rg": "tw",
-"title": "File:天母街頭攝影2008年7月 - panoramio - Tianmu peter.jpg"
-},
-{
-"key": "statefarm-us-w1",
-"id": "statefarm",
-"rg": "us",
-"title": "File:State Farm (13479954984).jpg"
-},
-{
-"key": "statefarm-us-w2",
-"id": "statefarm",
-"rg": "us",
-"title": "File:Frank Stevens State Farm (5444549553).jpg"
-},
-{
-"key": "guiji-w1",
-"id": "guiji",
-"rg": "tw",
-"title": "File:Guiji Guanghua Syntrend Store, black miniskirt and traffic cone 20260920.jpg"
-},
-{
-"key": "apple-us-w1",
-"id": "apple",
-"rg": "us",
-"title": "File:Apple Store Ardmore PA.jpg"
-},
-{
-"key": "underarmour-us-w1",
-"id": "underarmour",
-"rg": "us",
-"title": "File:Under Armour, Disney Springs.jpg"
-},
-{
-"key": "etwarm-w1",
-"id": "etwarm",
-"rg": "tw",
-"title": "File:東森房屋天母Sogo加盟店 20080717.jpg"
-},
-{
-"key": "studioa-w1",
-"id": "studioa",
-"rg": "tw",
-"title": "File:Studio A Daan Store 20170715.jpg"
-},
-{
-"key": "zhajidashi-w1",
-"id": "zhajidashi",
-"rg": "tw",
-"title": "File:Nangang Store, Fried Chicken Master 20190601.jpg"
-},
-{
-"key": "partyworldstar-w1",
-"id": "partyworldstar",
-"rg": "tw",
-"title": "File:Sesame Plaza and zebra crossings 20100928 T1535.jpg"
-},
-{
-"key": "mms-us-w1",
-"id": "mms",
-"rg": "us",
-"title": "File:M&M's World (5367196170).jpg"
-},
-{
-"key": "mms-us-w2",
-"id": "mms",
-"rg": "us",
-"title": "File:M&M's World, New York City, outside (May 2023).JPG"
-},
-{
-"key": "chishang-w1",
-"id": "chishang",
-"rg": "tw",
-"title": "File:Taipei Nangang Store, Woo Ricebox 20210821.jpg"
-},
-{
-"key": "harborfreight-us-w1",
-"id": "harborfreight",
-"rg": "us",
-"title": "File:Harbor Freight Tools (Vernon, Connecticut) (37403728920).jpg"
-},
-{
-"key": "harborfreight-us-w2",
-"id": "harborfreight",
-"rg": "us",
-"title": "File:Harbor Freight Tools Austin (4855559225).jpg"
-},
-{
-"key": "pandora-us-w1",
-"id": "pandora",
-"rg": "us",
-"title": "File:Pandora Times Square NYC - May 2026.jpg"
-},
-{
-"key": "steaknshake-us-w1",
-"id": "steaknshake",
-"rg": "us",
-"title": "File:Steak n Shake Restaurant (52930561989).jpg"
-},
-{
-"key": "steaknshake-us-w2",
-"id": "steaknshake",
-"rg": "us",
-"title": "File:Steak 'n Shake, Portage, Indiana, 2021.jpg"
-},
-{
-"key": "elpolloloco-us-w1",
-"id": "elpolloloco",
-"rg": "us",
-"title": "File:ElPolloLocoHouston.JPG"
-},
-{
-"key": "elpolloloco-us-w2",
-"id": "elpolloloco",
-"rg": "us",
-"title": "File:ElPolloLocoLA.jpg"
-},
-{
-"key": "coke-w1",
-"id": "coke",
-"rg": "tw",
-"title": "File:Swire Coca-Cola Taiwan KEA-9913 left side at Carrefour San Min Store 20230626.jpg"
-},
-{
-"key": "netflix-us-w1",
-"id": "netflix",
-"rg": "us",
-"title": "File:Netflix House at King of Prussia Mall.jpeg"
-},
-{
-"key": "hct-w1",
-"id": "hct",
-"rg": "tw",
-"title": "File:Hi-Life Taipei Yuanjie Store and HCT Logistics 041-W8 20230818.jpg"
-},
-{
-"key": "hct-w2",
-"id": "hct",
-"rg": "tw",
-"title": "File:HCT Logistics 465-JD at SF3C Taipei Store 20220521.jpg"
-},
-{
-"key": "dennys-us-w1",
-"id": "dennys",
-"rg": "us",
-"title": "File:Denny's in Pacific Beach, California (26172653162).jpg"
-},
-{
-"key": "dennys-us-w2",
-"id": "dennys",
-"rg": "us",
-"title": "File:2015-03-16 15 09 22 Denny's restaurant at the Elko Junction Shopping Center in Elko, Nevada.JPG"
-},
-{
-"key": "mobil-us-w1",
-"id": "mobil",
-"rg": "us",
-"title": "File:1965 Pontiac GTO Mobil Station U.S. Route 5 Lyndonville VT October 2017.jpg"
-},
-{
-"key": "mobil-us-w2",
-"id": "mobil",
-"rg": "us",
-"title": "File:Exterior of a Mobil gas station in Shelburne, Vermont 02.jpg"
-},
-{
-"key": "cocoichi-w1",
-"id": "cocoichi",
-"rg": "tw",
-"title": "File:CoCo Ichibanya Taipei Hanzhong Store 20201213.jpg"
-},
-{
-"key": "cocoichi-w2",
-"id": "cocoichi",
-"rg": "tw",
-"title": "File:CoCo Ichibanya Taipei Hanzhong Store 20210605.jpg"
-},
-{
-"key": "pchome-w1",
-"id": "pchome",
-"rg": "tw",
-"title": "File:PChome Express KPA-2629 at TWTCITB main entrance 20190126.jpg"
-},
-{
-"key": "sushiro-w1",
-"id": "sushiro",
-"rg": "tw",
-"title": "File:Taipei Zhonghua Road Store, Sushiro Taiwan main entrance closed 20250720.jpg"
-},
-{
-"key": "sushiro-w2",
-"id": "sushiro",
-"rg": "tw",
-"title": "File:Taipei Zhonghua Road Store, Sushiro Taiwan (30741876097).jpg"
-},
-{
-"key": "hobbylobby-us-w1",
-"id": "hobbylobby",
-"rg": "us",
-"title": "File:Hobby Lobby (14120584948).jpg"
-},
-{
-"key": "hobbylobby-us-w2",
-"id": "hobbylobby",
-"rg": "us",
-"title": "File:A Hobby Lobby store in Knoxville, Tennessee.jpg"
-},
-{
-"key": "peets-us-w1",
-"id": "peets",
-"rg": "us",
-"title": "File:Peets Coffee Tanasbourne - Hillsboro, Oregon.JPG"
-},
-{
-"key": "sweetgreen-us-w1",
-"id": "sweetgreen",
-"rg": "us",
-"title": "File:Sweetgreen - Silver Spring, Maryland.jpg"
-},
-{
-"key": "sweetgreen-us-w2",
-"id": "sweetgreen",
-"rg": "us",
-"title": "File:6th Av Bleecker Downing 02 - sweetgreen.jpg"
-},
-{
-"key": "ikari-w1",
-"id": "ikari",
-"rg": "tw",
-"title": "File:怡客咖啡延吉店 劉賢平婦產科診所 20080813.jpg"
-},
-{
-"key": "firehouse-us-w1",
-"id": "firehouse",
-"rg": "us",
-"title": "File:Entrance, Firehouse Subs, Springfield, Virginia.jpg"
-},
-{
-"key": "firehouse-us-w2",
-"id": "firehouse",
-"rg": "us",
-"title": "File:Firehouse Subs Franchise Brighton Michigan.JPG"
-},
-{
-"key": "coke-us-w1",
-"id": "coke",
-"rg": "us",
-"title": "File:Coca-Cola Store - panoramio.jpg"
-},
-{
-"key": "nike-us-w1",
-"id": "nike",
-"rg": "us",
-"title": "File:Nike Factory Store in Woodburn, Oregon (2012).jpg"
-},
-{
-"key": "nike-us-w2",
-"id": "nike",
-"rg": "us",
-"title": "File:Entrance of the Nike Employee Store, red swoosh, Beaverton, Oregon, USA (7247115976).jpg"
-},
-{
-"key": "napoli-w1",
-"id": "napoli",
-"rg": "tw",
-"title": "File:2011-06-05 拿坡里披薩天母店 莎諾歐法西餐天母店.jpg"
-},
-{
-"key": "acehardware-us-w1",
-"id": "acehardware",
-"rg": "us",
-"title": "File:Congdon's Ace Hardware, 111 Pearl Street, Ypsilanti, Michigan - panoramio.jpg"
-},
-{
-"key": "acehardware-us-w2",
-"id": "acehardware",
-"rg": "us",
-"title": "File:Ace Hardware in Villas.jpg"
-},
-{
-"key": "homegoods-us-w1",
-"id": "homegoods",
-"rg": "us",
-"title": "File:HomeGoods (Vernon, Connecticut) (36990921773).jpg"
-},
-{
-"key": "homegoods-us-w2",
-"id": "homegoods",
-"rg": "us",
-"title": "File:HomeGoods - panoramio.jpg"
-},
-{
-"key": "tdbank-us-w1",
-"id": "tdbank",
-"rg": "us",
-"title": "File:TD Bank, S Ohio Ave, Live Oak.JPG"
-},
-{
-"key": "heb-us-w1",
-"id": "heb",
-"rg": "us",
-"title": "File:HEB MacGregor Market.jpg"
-},
-{
-"key": "heb-us-w2",
-"id": "heb",
-"rg": "us",
-"title": "File:Corsicana September 2017 24 (H-E-B).jpg"
-},
-{
-"key": "costco-us-w1",
-"id": "costco",
-"rg": "us",
-"title": "File:Costco Gas Station Gasoline (15948834050).jpg"
-},
-{
-"key": "nintendo-us-w1",
-"id": "nintendo",
-"rg": "us",
-"title": "File:Nintendo Store - 4429025911.jpg"
-},
-{
-"key": "hola-w1",
-"id": "hola",
-"rg": "tw",
-"title": "File:士林特力屋Hola - panoramio (1).jpg"
-},
-{
-"key": "planetfitness-us-w1",
-"id": "planetfitness",
-"rg": "us",
-"title": "File:Planet Fitness (50836368738).jpg"
-},
-{
-"key": "planetfitness-us-w2",
-"id": "planetfitness",
-"rg": "us",
-"title": "File:Planet Fitness (14823110081).jpg"
-},
-{
-"key": "giordano-w1",
-"id": "giordano",
-"rg": "tw",
-"title": "File:桃園牛排(不過是在新竹......) - panoramio.jpg"
-},
-{
-"key": "albertsons-us-w1",
-"id": "albertsons",
-"rg": "us",
-"title": "File:Albertsons Grocery Store in Idaho Falls (52445974198).jpg"
-},
-{
-"key": "albertsons-us-w2",
-"id": "albertsons",
-"rg": "us",
-"title": "File:Albertsons 4.JPG"
-},
-{
-"key": "petsmart-us-w1",
-"id": "petsmart",
-"rg": "us",
-"title": "File:Pet Smart, Valdosta far.JPG"
-},
-{
-"key": "petsmart-us-w2",
-"id": "petsmart",
-"rg": "us",
-"title": "File:PetSmart, Griffin.JPG"
-},
-{
-"key": "tenhoyun-us-w1",
-"id": "tenhoyun",
-"rg": "us",
-"title": "File:Tim Ho Wan Harris County.jpg"
-},
-{
-"key": "fiveguys-us-w1",
-"id": "fiveguys",
-"rg": "us",
-"title": "File:Five Guys South Beach (34404305101).jpg"
-},
-{
-"key": "fiveguys-us-w2",
-"id": "fiveguys",
-"rg": "us",
-"title": "File:Five Guys Bayside Miami Florida July 2016.jpg"
-},
-{
-"key": "prada-us-w1",
-"id": "prada",
-"rg": "us",
-"title": "File:Prada SF 1.JPG"
-},
-{
-"key": "prada-us-w2",
-"id": "prada",
-"rg": "us",
-"title": "File:Prada - Store (51395501261).jpg"
-},
-{
-"key": "gyukaku-w1",
-"id": "gyukaku",
-"rg": "tw",
-"title": "File:Gyu-kaku Yakiniku Fuxing Store 20140527.jpg"
-},
-{
-"key": "pnc-us-w1",
-"id": "pnc",
-"rg": "us",
-"title": "File:PNC Bank Mariemont OH USA.JPG"
-},
-{
-"key": "pnc-us-w2",
-"id": "pnc",
-"rg": "us",
-"title": "File:PNC Bank (8209719045).jpg"
-},
-{
-"key": "texasroadhouse-us-w1",
-"id": "texasroadhouse",
-"rg": "us",
-"title": "File:Texas Roadhouse, Tallahassee, Florida.jpg"
-},
-{
-"key": "texasroadhouse-us-w2",
-"id": "texasroadhouse",
-"rg": "us",
-"title": "File:Texas Roadhouse Restaurant Building.jpg"
-},
-{
-"key": "footlocker-us-w1",
-"id": "footlocker",
-"rg": "us",
-"title": "File:14th St 6th Av td (2018-03-22) 02 - Foot Locker (58 West 14th Street).jpg"
-},
-{
-"key": "footlocker-us-w2",
-"id": "footlocker",
-"rg": "us",
-"title": "File:Foot Locker (54572069011).jpg"
-},
-{
-"key": "dapu-w1",
-"id": "dapu",
-"rg": "tw",
-"title": "File:20251129 164854 Dapu Teppanyaki Nantun Branch.jpg"
-},
-{
-"key": "bjs-us-w1",
-"id": "bjs",
-"rg": "us",
-"title": "File:BJ's Wholesale Club (Waterford, Connecticut) (50339451876).jpg"
-},
-{
-"key": "lafitness-us-w1",
-"id": "lafitness",
-"rg": "us",
-"title": "File:LA Fitness in Providence Town Center.jpg"
-},
-{
-"key": "lafitness-us-w2",
-"id": "lafitness",
-"rg": "us",
-"title": "File:LA Fitness Center Gym, Brooklyn Center, Minnesota (28052569521).jpg"
-},
-{
-"key": "publix-us-w1",
-"id": "publix",
-"rg": "us",
-"title": "File:Publix supermarket Tradition, Port St. Lucie FL.jpg"
-},
-{
-"key": "timhortons-us-w1",
-"id": "timhortons",
-"rg": "us",
-"title": "File:Tim Hortons storefront 2527 Lebanon Pike Nashville TN September 2025.jpg"
-},
-{
-"key": "timhortons-us-w2",
-"id": "timhortons",
-"rg": "us",
-"title": "File:Tim Horton's (8063137516).jpg"
-},
-{
-"key": "renai-w1",
-"id": "renai",
-"rg": "tw",
-"title": "File:斗六市 Doliou - panoramio.jpg"
-},
-{
-"key": "renai-w2",
-"id": "renai",
-"rg": "tw",
-"title": "File:大甲 蔣公路 - panoramio.jpg"
-},
-{
-"key": "gap-us-w1",
-"id": "gap",
-"rg": "us",
-"title": "File:Gap Factory Store, Tanger Outlets Savannah.jpg"
-},
-{
-"key": "gap-us-w2",
-"id": "gap",
-"rg": "us",
-"title": "File:Gap in Madison, Wisconsin.jpg"
-},
-{
-"key": "ralphlauren-us-w1",
-"id": "ralphlauren",
-"rg": "us",
-"title": "File:Polo Ralph Lauren Outlet Store (14771396248).jpg"
-},
-{
-"key": "ashoe-w1",
-"id": "ashoe",
-"rg": "tw",
-"title": "File:阿瘦皮鞋(天母店) - panoramio.jpg"
-},
-{
-"key": "ashoe-w2",
-"id": "ashoe",
-"rg": "tw",
-"title": "File:忠孝東路三段與大安路口 - panoramio - Tianmu peter (4).jpg"
-},
-{
-"key": "seattlecoffee-w1",
-"id": "seattlecoffee",
-"rg": "tw",
-"title": "File:Barista Coffee Zhongxiao Beili Store 20180505.jpg"
-},
-{
-"key": "tcb-w1",
-"id": "tcb",
-"rg": "tw",
-"title": "File:Chengnei Branch, Taiwan Cooperative Bank 20190812.jpg"
-},
-{
-"key": "tcb-w2",
-"id": "tcb",
-"rg": "tw",
-"title": "File:Sijhih Branch, Taiwan Cooperative Bank 20120705.jpg"
-},
-{
-"key": "xiaobei-w1",
-"id": "xiaobei",
-"rg": "tw",
-"title": "File:Heping West Road side, Showba Kangding Store 20200725.jpg"
-},
-{
-"key": "xiaobei-w2",
-"id": "xiaobei",
-"rg": "tw",
-"title": "File:Showba Ningxia Store and Enjoy Hotel 20200718.jpg"
-},
-{
-"key": "capitalone-us-w1",
-"id": "capitalone",
-"rg": "us",
-"title": "File:Capital One Cafe Switched from Peet’s to Verve, Miami FL September 2023 - 2.jpg"
-},
-{
-"key": "capitalone-us-w2",
-"id": "capitalone",
-"rg": "us",
-"title": "File:CapitalOne exterior.jpg"
-},
-{
-"key": "lidl-us-w1",
-"id": "lidl",
-"rg": "us",
-"title": "File:Lidl Food Market Massapequa NY.jpg"
-},
-{
-"key": "lidl-us-w2",
-"id": "lidl",
-"rg": "us",
-"title": "File:Lidl - Lexington, SC.jpg"
-},
-{
-"key": "raisingcanes-us-w1",
-"id": "raisingcanes",
-"rg": "us",
-"title": "File:Raising Cane's (33435431591).jpg"
-},
-{
-"key": "wegmans-us-w1",
-"id": "wegmans",
-"rg": "us",
-"title": "File:Wegmans Dulles (5867322569).jpg"
-},
-{
-"key": "wegmans-us-w2",
-"id": "wegmans",
-"rg": "us",
-"title": "File:Wegmans - Gainesville, VA - Front Facade.jpg"
-},
-{
-"key": "teamagic-w1",
-"id": "teamagic",
-"rg": "tw",
-"title": "File:Tea & Magic Hand Tainan Anzhong Store, Nov 2024.jpg"
-},
-{
-"key": "longhorn-us-w1",
-"id": "longhorn",
-"rg": "us",
-"title": "File:Exterior of a LongHorn Steakhouse restaurant in Blairsville, Georgia 05.jpg"
-},
-{
-"key": "longhorn-us-w2",
-"id": "longhorn",
-"rg": "us",
-"title": "File:Exterior of a LongHorn Steakhouse restaurant in Blairsville, Georgia 01.jpg"
-},
-{
-"key": "redlobster-us-w1",
-"id": "redlobster",
-"rg": "us",
-"title": "File:Red Lobster (3298929118).jpg"
-},
-{
-"key": "redlobster-us-w2",
-"id": "redlobster",
-"rg": "us",
-"title": "File:Red Lobster, Gaithersburg, Maryland, September 9, 2013.JPG"
-},
-{
-"key": "wingstop-us-w1",
-"id": "wingstop",
-"rg": "us",
-"title": "File:Wing Stop, Gateway Shopping Center, Thomasville.jpg"
-},
-{
-"key": "wingstop-us-w2",
-"id": "wingstop",
-"rg": "us",
-"title": "File:Wingstop Exterior Night.jpg"
-},
-{
-"key": "sharetea-w1",
-"id": "sharetea",
-"rg": "tw",
-"title": "File:歇腳亭忠孝明曜店招牌 20080813.jpg"
-},
-{
-"key": "uniqlo-w1",
-"id": "uniqlo",
-"rg": "tw",
-"title": "File:岡山樂購站前廣場A區大型街邊店舖「UNIQLO」.jpg"
-},
-{
-"key": "uniqlo-w2",
-"id": "uniqlo",
-"rg": "tw",
-"title": "File:UNIQLO Xinzhuang Zhongzheng Road Store.jpg"
-},
-{
-"key": "starbucks-us-w1",
-"id": "starbucks",
-"rg": "us",
-"title": "File:Starbucks Coffee Downtown Burbank, California.jpg"
-},
-{
-"key": "yamaha-w1",
-"id": "yamaha",
-"rg": "tw",
-"title": "File:Chi Ji Motorcycles 20160827.jpg"
-},
-{
-"key": "yamaha-w2",
-"id": "yamaha",
-"rg": "tw",
-"title": "File:Chi Ji Motorcycles 20220310.jpg"
-},
-{
-"key": "skechers-us-w1",
-"id": "skechers",
-"rg": "us",
-"title": "File:Skechers Shoe Store in Texas (50986686396).jpg"
-},
-{
-"key": "blackwood-w1",
-"id": "blackwood",
-"rg": "tw",
-"title": "File:Taoyuan Zhonghua Store, HWC Roasters 20211120.jpg"
-},
-{
-"key": "net-w1",
-"id": "net",
-"rg": "tw",
-"title": "File:NET Bade 2nd Store 20190813.jpg"
-},
-{
-"key": "testrite-w1",
-"id": "testrite",
-"rg": "tw",
-"title": "File:特力屋.jpg"
-},
-{
-"key": "testrite-w2",
-"id": "testrite",
-"rg": "tw",
-"title": "File:特力屋與HOLA北屯店.JPG"
-},
-{
-"key": "cpk-us-w1",
-"id": "cpk",
-"rg": "us",
-"title": "File:California Pizza Kitchen, St Johns Town Center, Jacksonville.jpg"
-},
-{
-"key": "regal-us-w1",
-"id": "regal",
-"rg": "us",
-"title": "File:Regal Cinema Ft Lauderdale Florida (37919347722).jpg"
-},
-{
-"key": "regal-us-w2",
-"id": "regal",
-"rg": "us",
-"title": "File:Atlantic Station Regal Cinemas.jpg"
-},
-{
-"key": "xfinity-us-w1",
-"id": "xfinity",
-"rg": "us",
-"title": "File:Xfinity 1879.jpg"
-},
-{
-"key": "xfinity-us-w2",
-"id": "xfinity",
-"rg": "us",
-"title": "File:Gt Clips, Postal Pros, Pet Pros, Xfinity 1877.jpg"
-},
-{
-"key": "songqing-w1",
-"id": "songqing",
-"rg": "tw",
-"title": "File:Matsusei Super Market Minsheng Store 20150716.jpg"
-},
-{
-"key": "hm-us-w1",
-"id": "hm",
-"rg": "us",
-"title": "File:H&M closing before Hurricane Lane (30718125108).jpg"
-},
-{
-"key": "hm-us-w2",
-"id": "hm",
-"rg": "us",
-"title": "File:H&M - Silver Spring, Maryland 01.jpg"
-},
-{
-"key": "tesla-us-w1",
-"id": "tesla",
-"rg": "us",
-"title": "File:Tesla store at Tchoupitoulas & Washington, Irish Channel, New Orleans 4 April 2025 - 03.jpg"
-},
-{
-"key": "amc-us-w1",
-"id": "amc",
-"rg": "us",
-"title": "File:2025-06-11 09 44 29 Sign at the entrance to the AMC Hamilton 24 in Hamilton Township, Mercer County, New Jersey.jpg"
-},
-{
-"key": "amc-us-w2",
-"id": "amc",
-"rg": "us",
-"title": "File:AMC Veterans 24 exterior in Tampa, Florida, US, at night on 14 March 2025.jpg"
-},
-{
-"key": "hertz-us-w1",
-"id": "hertz",
-"rg": "us",
-"title": "File:Hertz - Silver Spring, Maryland.jpg"
-},
-{
-"key": "dicks-us-w1",
-"id": "dicks",
-"rg": "us",
-"title": "File:Dick's Sporting Goods (Newington, Connecticut) (51583901944).jpg"
-},
-{
-"key": "dicks-us-w2",
-"id": "dicks",
-"rg": "us",
-"title": "File:Dick's Sporting Goods (Crossgates Mall, Albany, New York) (29603763197).jpg"
-},
-{
-"key": "marshalls-us-w1",
-"id": "marshalls",
-"rg": "us",
-"title": "File:Marshalls, Erie PA (54955130027).jpg"
-},
-{
-"key": "marshalls-us-w2",
-"id": "marshalls",
-"rg": "us",
-"title": "File:Marshalls store Dearborn Michigan.JPG"
-},
-{
-"key": "rei-us-w1",
-"id": "rei",
-"rg": "us",
-"title": "File:Mountain View REI.jpg"
-},
-{
-"key": "uniqlo-us-w1",
-"id": "uniqlo",
-"rg": "us",
-"title": "File:Uniqlo - Silver Spring.jpg"
-},
-{
-"key": "auntieannes-us-w1",
-"id": "auntieannes",
-"rg": "us",
-"title": "File:Auntie Anne's Bayside Downtown Miami (28036959642).jpg"
-},
-{
-"key": "holidayinn-us-w1",
-"id": "holidayinn",
-"rg": "us",
-"title": "File:29th St 7th 8th Avs Mid 03 - Holiday Inn Express.jpg"
-},
-{
-"key": "holidayinn-us-w2",
-"id": "holidayinn",
-"rg": "us",
-"title": "File:Holiday Inn, Valdosta.JPG"
-},
-{
-"key": "thenorthface-us-w1",
-"id": "thenorthface",
-"rg": "us",
-"title": "File:5th Av Oct 2020 10.jpg"
-},
-{
-"key": "c21-w1",
-"id": "c21",
-"rg": "tw",
-"title": "File:Songjiang Nanjing Store, Century 21 Real Estate 20180505.jpg"
-},
-{
-"key": "c21-w2",
-"id": "c21",
-"rg": "tw",
-"title": "File:Minsheng Rotary Store, Century 21 Real Estate closed 20161019.jpg"
-},
-{
-"key": "ross-us-w1",
-"id": "ross",
-"rg": "us",
-"title": "File:Ross Modesto, California.jpg"
-},
-{
-"key": "ross-us-w2",
-"id": "ross",
-"rg": "us",
-"title": "File:Ross Stockton, California.jpg"
-},
-{
-"key": "wunong-w1",
-"id": "wunong",
-"rg": "tw",
-"title": "File:Unocha Taipei Yuanshan Store 20240512.jpg"
-},
-{
-"key": "baskin-us-w1",
-"id": "baskin",
-"rg": "us",
-"title": "File:Baskin Robbins, Maclay Ave, San Fernando 20250611 174127.jpg"
-},
-{
-"key": "baskin-us-w2",
-"id": "baskin",
-"rg": "us",
-"title": "File:Baskin-Robbins Modesto, California.jpg"
-},
-{
-"key": "tjmaxx-us-w1",
-"id": "tjmaxx",
-"rg": "us",
-"title": "File:TJ Maxx (13932751151).jpg"
-},
-{
-"key": "tjmaxx-us-w2",
-"id": "tjmaxx",
-"rg": "us",
-"title": "File:T.J. Maxx Modesto, California.jpg"
-},
-{
-"key": "ippudo-w1",
-"id": "ippudo",
-"rg": "tw",
-"title": "File:一風堂, 廣島, Hiroshima (6238322090).jpg"
-},
-{
-"key": "yannick-w1",
-"id": "yannick",
-"rg": "tw",
-"title": "File:【台中市。景點】亞尼克旗艦店 (33333642166).jpg"
-},
-{
-"key": "dsw-us-w1",
-"id": "dsw",
-"rg": "us",
-"title": "File:DSW Shoe Warehouse (51788960480).jpg"
-},
-{
-"key": "dsw-us-w2",
-"id": "dsw",
-"rg": "us",
-"title": "File:DSW at Georgetown Square Bethesda MD 2025-01-01 15-53-34.jpg"
-},
-{
-"key": "lego-us-w1",
-"id": "lego",
-"rg": "us",
-"title": "File:Lego Shop - panoramio.jpg"
-},
-{
-"key": "formosaopt-w1",
-"id": "formosaopt",
-"rg": "tw",
-"title": "File:寶島鐘錶新埔店與寶島眼鏡板橋新埔門市 20240518.jpg"
-},
-{
-"key": "formosaopt-w2",
-"id": "formosaopt",
-"rg": "tw",
-"title": "File:Formosa Times and Eye Smart Beitou Branch 20240718.jpg"
-},
-{
-"key": "bathbody-us-w1",
-"id": "bathbody",
-"rg": "us",
-"title": "File:Bath & Body Works Manteca, California.jpg"
-},
-{
-"key": "bathbody-us-w2",
-"id": "bathbody",
-"rg": "us",
-"title": "File:Bath & Body Works - Kensington Valley Outlets.png"
-},
-{
-"key": "showtime-w1",
-"id": "showtime",
-"rg": "tw",
-"title": "File:Before the entrance of Showtime Cinemas Ximending.jpg"
-},
-{
-"key": "familydollar-us-w1",
-"id": "familydollar",
-"rg": "us",
-"title": "File:Union Tpke 149th St td (2019-10-07) 01 - Family Dollar (147-29 Union Turnpike).jpg"
-},
-{
-"key": "familydollar-us-w2",
-"id": "familydollar",
-"rg": "us",
-"title": "File:Family Dollar store.jpg"
-}
-],
-"hires": []
+"phase": "lama",
+"mode": "var",
+"shards": 10,
+"keys": [
+"acehardware-us-w1",
+"acehardware-us-w2",
+"adidas-us-w1",
+"adidas-w1",
+"adidas-w2",
+"albertsons-us-w1",
+"albertsons-us-w2",
+"amc-us-w1",
+"amc-us-w2",
+"apple-us-w1",
+"apple-w1",
+"apple-w2",
+"ashoe-w1",
+"ashoe-w2",
+"auntieannes-us-w1",
+"baskin-us-w1",
+"baskin-us-w2",
+"bathbody-us-w1",
+"bathbody-us-w2",
+"bjs-us-w1",
+"blackwood-w1",
+"c21-w1",
+"c21-w2",
+"capitalone-us-w1",
+"capitalone-us-w2",
+"chishang-w1",
+"churchs-us-w1",
+"cocoichi-w1",
+"cocoichi-w2",
+"coke-us-w1",
+"coke-w1",
+"costco-us-w1",
+"cpk-us-w1",
+"dapu-w1",
+"dennys-us-w1",
+"dennys-us-w2",
+"dicks-us-w1",
+"dicks-us-w2",
+"dsw-us-w1",
+"dsw-us-w2",
+"elpolloloco-us-w1",
+"elpolloloco-us-w2",
+"etwarm-w1",
+"familydollar-us-w1",
+"familydollar-us-w2",
+"fengkang-w1",
+"firehouse-us-w1",
+"firehouse-us-w2",
+"fiveguys-us-w1",
+"fiveguys-us-w2",
+"footlocker-us-w1",
+"footlocker-us-w2",
+"formosaopt-w1",
+"formosaopt-w2",
+"gap-us-w1",
+"gap-us-w2",
+"geico-us-w1",
+"geico-us-w2",
+"giordano-w1",
+"guiji-w1",
+"gyukaku-w1",
+"haagen-w1",
+"harborfreight-us-w1",
+"harborfreight-us-w2",
+"hct-w1",
+"hct-w2",
+"heb-us-w1",
+"heb-us-w2",
+"hertz-us-w1",
+"hm-us-w1",
+"hm-us-w2",
+"hobbylobby-us-w1",
+"hobbylobby-us-w2",
+"hola-w1",
+"holidayinn-us-w1",
+"holidayinn-us-w2",
+"homegoods-us-w1",
+"homegoods-us-w2",
+"ikari-w1",
+"ippudo-w1",
+"jiuntofu-w1",
+"kurasushi-us-w1",
+"lafitness-us-w1",
+"lafitness-us-w2",
+"lego-us-w1",
+"lidl-us-w1",
+"lidl-us-w2",
+"longhorn-us-w1",
+"longhorn-us-w2",
+"marshalls-us-w1",
+"marshalls-us-w2",
+"mk-us-w1",
+"mk-us-w2",
+"mms-us-w1",
+"mms-us-w2",
+"mobil-us-w1",
+"mobil-us-w2",
+"napoli-w1",
+"net-w1",
+"netflix-us-w1",
+"nike-us-w1",
+"nike-us-w2",
+"nintendo-us-w1",
+"officedepot-us-w1",
+"officedepot-us-w2",
+"pandora-us-w1",
+"parker-w1",
+"partyworldstar-w1",
+"pchome-w1",
+"peets-us-w1",
+"petsmart-us-w1",
+"petsmart-us-w2",
+"planetfitness-us-w1",
+"planetfitness-us-w2",
+"pnc-us-w1",
+"pnc-us-w2",
+"prada-us-w1",
+"prada-us-w2",
+"publix-us-w1",
+"raisingcanes-us-w1",
+"ralphlauren-us-w1",
+"redlobster-us-w1",
+"redlobster-us-w2",
+"regal-us-w1",
+"regal-us-w2",
+"rei-us-w1",
+"renai-w1",
+"renai-w2",
+"ross-us-w1",
+"ross-us-w2",
+"seattlecoffee-w1",
+"sharetea-w1",
+"showtime-w1",
+"skechers-us-w1",
+"songqing-w1",
+"spectrum-us-w1",
+"sprouts-us-w1",
+"sprouts-us-w2",
+"starbucks-us-w1",
+"statefarm-us-w1",
+"statefarm-us-w2",
+"steaknshake-us-w1",
+"steaknshake-us-w2",
+"studioa-w1",
+"sushiro-w1",
+"sushiro-w2",
+"sweetgreen-us-w1",
+"sweetgreen-us-w2",
+"tcb-w1",
+"tcb-w2",
+"tdbank-us-w1",
+"teamagic-w1",
+"tenhoyun-us-w1",
+"tesla-us-w1",
+"testrite-w1",
+"testrite-w2",
+"texasroadhouse-us-w1",
+"texasroadhouse-us-w2",
+"thenorthface-us-w1",
+"timhortons-us-w1",
+"timhortons-us-w2",
+"tjmaxx-us-w1",
+"tjmaxx-us-w2",
+"tptea-w1",
+"uhaul-us-w1",
+"underarmour-us-w1",
+"uniqlo-us-w1",
+"uniqlo-w1",
+"uniqlo-w2",
+"wegmans-us-w1",
+"wegmans-us-w2",
+"wingstop-us-w1",
+"wingstop-us-w2",
+"wunong-w1",
+"xfinity-us-w1",
+"xfinity-us-w2",
+"xiaobei-w1",
+"xiaobei-w2",
+"yamaha-w1",
+"yamaha-w2",
+"yannick-w1",
+"yizhixuan-w1",
+"zhajidashi-w1"
+]
 }
