@@ -1,0 +1,38 @@
+{
+ "key": "dennys-us-w1",
+ "id": "dennys",
+ "rg": "us",
+ "title": "File:Denny's in Pacific Beach, California (26172653162).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "chrisinphilly5448 from San Diego, United States",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Denny%27s_in_Pacific_Beach,_California_(26172653162).jpg",
+ "boxes": [
+  [
+   0,
+   481,
+   71,
+   511,
+   "NET Av.",
+   0.67
+  ],
+  [
+   818,
+   590,
+   961,
+   658,
+   "Dennys]",
+   0.47
+  ],
+  [
+   211,
+   238,
+   509,
+   469,
+   "Dennys",
+   0.67
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "tesla-us-w1",
+ "id": "tesla",
+ "rg": "us",
+ "title": "File:Tesla store at Tchoupitoulas & Washington, Irish Channel, New Orleans 4 April 2025 - 03.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Infrogmation",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tesla_store_at_Tchoupitoulas_%26_Washington,_Irish_Channel,_New_Orleans_4_April_2025_-_03.jpg",
+ "boxes": [
+  [
+   376,
+   46,
+   463,
+   163,
+   "0",
+   0.71
+  ],
+  [
+   391,
+   131,
+   458,
+   231,
+   "4",
+   0.24
+  ],
+  [
+   673,
+   300,
+   1166,
+   390,
+   "T =5LA",
+   0.37
+  ],
+  [
+   375,
+   401,
+   435,
+   461,
+   "@",
+   0.17
+  ],
+  [
+   363,
+   298,
+   478,
+   401,
+   "Gia",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

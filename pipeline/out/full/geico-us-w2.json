@@ -1,0 +1,30 @@
+{
+ "key": "geico-us-w2",
+ "id": "geico",
+ "rg": "us",
+ "title": "File:A GEICO (Government Employees Insurance Company) office in Knoxville, Tennessee 02.jpg",
+ "w": 1600,
+ "h": 1112,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_GEICO_(Government_Employees_Insurance_Company)_office_in_Knoxville,_Tennessee_02.jpg",
+ "boxes": [
+  [
+   643,
+   390,
+   966,
+   476,
+   "GEICO",
+   0.99
+  ],
+  [
+   975,
+   648,
+   1011,
+   668,
+   "Hout",
+   0.23
+  ]
+ ],
+ "src": "commons"
+}

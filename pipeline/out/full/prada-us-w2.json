@@ -1,0 +1,22 @@
+{
+ "key": "prada-us-w2",
+ "id": "prada",
+ "rg": "us",
+ "title": "File:Prada - Store (51395501261).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "ajay_suresh",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Prada_-_Store_(51395501261).jpg",
+ "boxes": [
+  [
+   540,
+   153,
+   1046,
+   276,
+   "PRADA",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

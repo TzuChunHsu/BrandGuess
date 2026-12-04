@@ -1,0 +1,22 @@
+{
+ "key": "homegoods-us-w2",
+ "id": "homegoods",
+ "rg": "us",
+ "title": "File:HomeGoods - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:HomeGoods_-_panoramio.jpg",
+ "boxes": [
+  [
+   731,
+   493,
+   1258,
+   691,
+   "HomeGoody",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

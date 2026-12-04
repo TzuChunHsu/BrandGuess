@@ -1,0 +1,46 @@
+{
+ "key": "sweetgreen-us-w1",
+ "id": "sweetgreen",
+ "rg": "us",
+ "title": "File:Sweetgreen - Silver Spring, Maryland.jpg",
+ "w": 1600,
+ "h": 1155,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sweetgreen_-_Silver_Spring,_Maryland.jpg",
+ "boxes": [
+  [
+   696,
+   683,
+   786,
+   726,
+   "8517",
+   1.0
+  ],
+  [
+   1333,
+   670,
+   1486,
+   720,
+   "'RE OPEM",
+   0.57
+  ],
+  [
+   1318,
+   715,
+   1385,
+   735,
+   "PICRuP",
+   0.21
+  ],
+  [
+   1398,
+   715,
+   1478,
+   738,
+   "DELIVER",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

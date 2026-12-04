@@ -1,0 +1,46 @@
+{
+ "key": "blackwood-w1",
+ "id": "blackwood",
+ "rg": "tw",
+ "title": "File:Taoyuan Zhonghua Store, HWC Roasters 20211120.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taoyuan_Zhonghua_Store,_HWC_Roasters_20211120.jpg",
+ "boxes": [
+  [
+   196,
+   276,
+   506,
+   406,
+   "HWC",
+   0.98
+  ],
+  [
+   1240,
+   340,
+   1360,
+   380,
+   "黑沃咖啡",
+   0.66
+  ],
+  [
+   1243,
+   376,
+   1296,
+   390,
+   "口",
+   0.64
+  ],
+  [
+   216,
+   833,
+   266,
+   880,
+   "啡",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

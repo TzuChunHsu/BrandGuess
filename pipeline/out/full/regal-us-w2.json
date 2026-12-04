@@ -1,0 +1,38 @@
+{
+ "key": "regal-us-w2",
+ "id": "regal",
+ "rg": "us",
+ "title": "File:Atlantic Station Regal Cinemas.jpg",
+ "w": 1600,
+ "h": 1009,
+ "artist": "Scott Ehardt",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:Atlantic_Station_Regal_Cinemas.jpg",
+ "boxes": [
+  [
+   1025,
+   298,
+   1085,
+   361,
+   "'6",
+   0.35
+  ],
+  [
+   805,
+   205,
+   1046,
+   326,
+   "CINema$",
+   0.25
+  ],
+  [
+   642,
+   218,
+   822,
+   385,
+   "Regal",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}

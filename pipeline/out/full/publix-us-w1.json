@@ -1,0 +1,22 @@
+{
+ "key": "publix-us-w1",
+ "id": "publix",
+ "rg": "us",
+ "title": "File:Publix supermarket Tradition, Port St. Lucie FL.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Computermusic1999 (Nicholas Osorio)",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Publix_supermarket_Tradition,_Port_St._Lucie_FL.jpg",
+ "boxes": [
+  [
+   885,
+   201,
+   1210,
+   333,
+   "Pueli",
+   0.82
+  ]
+ ],
+ "src": "commons"
+}

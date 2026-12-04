@@ -1,0 +1,46 @@
+{
+ "key": "lidl-us-w2",
+ "id": "lidl",
+ "rg": "us",
+ "title": "File:Lidl - Lexington, SC.jpg",
+ "w": 1024,
+ "h": 768,
+ "artist": "Dr. Blazer",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lidl_-_Lexington,_SC.jpg",
+ "boxes": [
+  [
+   30,
+   542,
+   62,
+   560,
+   "Kss",
+   0.21
+  ],
+  [
+   531,
+   202,
+   619,
+   254,
+   "DL",
+   0.93
+  ],
+  [
+   526,
+   391,
+   579,
+   420,
+   "5215",
+   1.0
+  ],
+  [
+   355,
+   546,
+   445,
+   597,
+   "Yexingion",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

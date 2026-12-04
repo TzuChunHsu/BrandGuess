@@ -1,0 +1,46 @@
+{
+ "key": "uniqlo-w1",
+ "id": "uniqlo",
+ "rg": "tw",
+ "title": "File:岡山樂購站前廣場A區大型街邊店舖「UNIQLO」.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Lumery",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%B2%A1%E5%B1%B1%E6%A8%82%E8%B3%BC%E7%AB%99%E5%89%8D%E5%BB%A3%E5%A0%B4A%E5%8D%80%E5%A4%A7%E5%9E%8B%E8%A1%97%E9%82%8A%E5%BA%97%E8%88%96%E3%80%8CUNIQLO%E3%80%8D.jpg",
+ "boxes": [
+  [
+   466,
+   373,
+   553,
+   476,
+   "p",
+   0.52
+  ],
+  [
+   991,
+   708,
+   1061,
+   768,
+   "1_",
+   0.57
+  ],
+  [
+   483,
+   6,
+   776,
+   224,
+   "UNI",
+   0.99
+  ],
+  [
+   475,
+   128,
+   785,
+   344,
+   "QLo",
+   0.71
+  ]
+ ],
+ "src": "commons"
+}

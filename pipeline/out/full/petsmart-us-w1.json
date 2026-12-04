@@ -1,0 +1,30 @@
+{
+ "key": "petsmart-us-w1",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "File:Pet Smart, Valdosta far.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pet_Smart,_Valdosta_far.JPG",
+ "boxes": [
+  [
+   555,
+   375,
+   1156,
+   516,
+   "PETSMART",
+   0.43
+  ],
+  [
+   206,
+   716,
+   270,
+   730,
+   "MCFTTIF",
+   0.46
+  ]
+ ],
+ "src": "commons"
+}

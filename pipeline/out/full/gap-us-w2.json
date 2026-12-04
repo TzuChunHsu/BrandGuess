@@ -1,0 +1,30 @@
+{
+ "key": "gap-us-w2",
+ "id": "gap",
+ "rg": "us",
+ "title": "File:Gap in Madison, Wisconsin.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Corey Coyle",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gap_in_Madison,_Wisconsin.jpg",
+ "boxes": [
+  [
+   728,
+   538,
+   811,
+   608,
+   "Gap",
+   0.62
+  ],
+  [
+   618,
+   745,
+   658,
+   775,
+   "J02",
+   0.25
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "etwarm-w1",
+ "id": "etwarm",
+ "rg": "tw",
+ "title": "File:東森房屋天母Sogo加盟店 20080717.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%A3%AE%E6%88%BF%E5%B1%8B%E5%A4%A9%E6%AF%8DSogo%E5%8A%A0%E7%9B%9F%E5%BA%97_20080717.jpg",
+ "boxes": [
+  [
+   0,
+   56,
+   46,
+   136,
+   "2",
+   0.72
+  ],
+  [
+   170,
+   270,
+   340,
+   433,
+   "專",
+   1.0
+  ],
+  [
+   950,
+   780,
+   1243,
+   830,
+   "EASTERN REALTY",
+   0.62
+  ],
+  [
+   391,
+   280,
+   1126,
+   518,
+   "天日蒙宅透天別墅",
+   0.5
+  ],
+  [
+   1340,
+   650,
+   1441,
+   720,
+   "Nak",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

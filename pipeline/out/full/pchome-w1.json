@@ -1,0 +1,62 @@
+{
+ "key": "pchome-w1",
+ "id": "pchome",
+ "rg": "tw",
+ "title": "File:PChome Express KPA-2629 at TWTCITB main entrance 20190126.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:PChome_Express_KPA-2629_at_TWTCITB_main_entrance_20190126.jpg",
+ "boxes": [
+  [
+   1216,
+   513,
+   1540,
+   603,
+   "PChome24\"購物",
+   0.47
+  ],
+  [
+   1211,
+   611,
+   1540,
+   686,
+   "網家速配股份有限公司",
+   0.9
+  ],
+  [
+   355,
+   683,
+   603,
+   750,
+   "網家速配股份有限2司",
+   0.36
+  ],
+  [
+   360,
+   803,
+   438,
+   833,
+   "KPA-2629",
+   0.18
+  ],
+  [
+   603,
+   692,
+   654,
+   712,
+   "#",
+   0.24
+  ],
+  [
+   733,
+   839,
+   789,
+   865,
+   "YU451",
+   0.15
+  ]
+ ],
+ "src": "commons"
+}

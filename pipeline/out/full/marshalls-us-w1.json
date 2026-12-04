@@ -1,0 +1,22 @@
+{
+ "key": "marshalls-us-w1",
+ "id": "marshalls",
+ "rg": "us",
+ "title": "File:Marshalls, Erie PA (54955130027).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Glenn Samonte - Own Work",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Marshalls,_Erie_PA_(54955130027).jpg",
+ "boxes": [
+  [
+   573,
+   263,
+   1106,
+   403,
+   "Marshalls",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

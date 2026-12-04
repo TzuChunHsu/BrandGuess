@@ -1,0 +1,22 @@
+{
+ "key": "holidayinn-us-w2",
+ "id": "holidayinn",
+ "rg": "us",
+ "title": "File:Holiday Inn, Valdosta.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Michael Rivera",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Holiday_Inn,_Valdosta.JPG",
+ "boxes": [
+  [
+   213,
+   860,
+   283,
+   903,
+   "(STOP)",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

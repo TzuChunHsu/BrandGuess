@@ -1,0 +1,38 @@
+{
+ "key": "nike-us-w1",
+ "id": "nike",
+ "rg": "us",
+ "title": "File:Nike Factory Store in Woodburn, Oregon (2012).jpg",
+ "w": 1558,
+ "h": 1053,
+ "artist": "Rick Obst from Eugene, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Nike_Factory_Store_in_Woodburn,_Oregon_(2012).jpg",
+ "boxes": [
+  [
+   8,
+   511,
+   459,
+   611,
+   "NikeFactoryStore",
+   0.99
+  ],
+  [
+   1411,
+   593,
+   1506,
+   671,
+   "Sip",
+   1.0
+  ],
+  [
+   1382,
+   658,
+   1532,
+   697,
+   "Wine & Bistro",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

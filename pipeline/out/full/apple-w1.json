@@ -1,0 +1,22 @@
+{
+ "key": "apple-w1",
+ "id": "apple",
+ "rg": "tw",
+ "title": "File:Apple Store Taipei Xinyi A13 01.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "MiNe",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Apple_Store_Taipei_Xinyi_A13_01.jpg",
+ "boxes": [
+  [
+   355,
+   491,
+   454,
+   568,
+   "二",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}
