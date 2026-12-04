@@ -1,0 +1,102 @@
+[
+ {
+  "title": "File:Ferrari of North America Club, New England Chapter, Lakeville, Connecticut (USA) (54802921099).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ferrari_of_North_America_Club%2C_New_England_Chapter%2C_Lakeville%2C_Connecticut_%28USA%29_%2854802921099%29.jpg/960px-Ferrari_of_North_America_Club%2C_New_England_Chapter%2C_Lakeville%2C_Connecticut_%28USA%29_%2854802921099%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 3703,
+  "artist": "Charles from Port Chester, New York",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ferrari_of_North_America_Club,_New_England_Chapter,_Lakeville,_Connecticut_(USA)_(54802921099).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 0
+ },
+ {
+  "title": "File:Ferrari of North America Club, New England Chapter, Lakeville, Connecticut (USA) (54802931138).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ferrari_of_North_America_Club%2C_New_England_Chapter%2C_Lakeville%2C_Connecticut_%28USA%29_%2854802931138%29.jpg/960px-Ferrari_of_North_America_Club%2C_New_England_Chapter%2C_Lakeville%2C_Connecticut_%28USA%29_%2854802931138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5707,
+  "h": 3726,
+  "artist": "Charles from Port Chester, New York",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ferrari_of_North_America_Club,_New_England_Chapter,_Lakeville,_Connecticut_(USA)_(54802931138).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.15,
+    0.132,
+    0.625,
+    0.285,
+    "PNLMEIMAN STRAIGHT",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Custom Ferrari 458 Italia x 2 (8932514550).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Custom_Ferrari_458_Italia_x_2_%288932514550%29.jpg/960px-Custom_Ferrari_458_Italia_x_2_%288932514550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4800,
+  "h": 3179,
+  "artist": "Axion23",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Custom_Ferrari_458_Italia_x_2_(8932514550).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.404,
+    0.05,
+    0.528,
+    0.151,
+    "AVAKIANE",
+    0.4,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Classic Ferrari Cool (53519929438).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Classic_Ferrari_Cool_%2853519929438%29.jpg/960px-Classic_Ferrari_Cool_%2853519929438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4972,
+  "h": 3315,
+  "artist": "crudmucosa",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Classic_Ferrari_Cool_(53519929438).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Ferrari Races 169 (53519764586).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ferrari_Races_169_%2853519764586%29.jpg/960px-Ferrari_Races_169_%2853519764586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4786,
+  "h": 3191,
+  "artist": "crudmucosa",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ferrari_Races_169_(53519764586).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.229,
+    0.423,
+    0.288,
+    0.519,
+    "669",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

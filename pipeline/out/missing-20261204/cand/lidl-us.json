@@ -1,0 +1,165 @@
+[
+ {
+  "title": "File:Lidl Opening Banner.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lidl_Opening_Banner.jpg/960px-Lidl_Opening_Banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2852,
+  "h": 2852,
+  "artist": "Elliott R. Plack",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lidl_Opening_Banner.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.476,
+    0.3,
+    0.769,
+    0.4,
+    "rethink",
+    1.0,
+    0
+   ],
+   [
+    0.274,
+    0.412,
+    0.421,
+    0.496,
+    "DL",
+    1.0,
+    0.67
+   ],
+   [
+    0.474,
+    0.393,
+    0.918,
+    0.521,
+    "grocery:",
+    0.99,
+    0
+   ],
+   [
+    0.474,
+    0.528,
+    0.915,
+    0.635,
+    "now open.",
+    0.74,
+    0
+   ]
+  ],
+  "mh": 0.084,
+  "score": 22.400000000000002,
+  "i": 0
+ },
+ {
+  "title": "File:Lidl - Bethesda.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Lidl_-_Bethesda.jpg/960px-Lidl_-_Bethesda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4335,
+  "h": 3212,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lidl_-_Bethesda.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Lidl - Lexington, SC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lidl_-_Lexington%2C_SC.jpg/960px-Lidl_-_Lexington%2C_SC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "Dr. Blazer",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lidl_-_Lexington,_SC.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.525,
+    0.274,
+    0.589,
+    0.322,
+    "DI",
+    0.47,
+    0
+   ],
+   [
+    0.518,
+    0.517,
+    0.565,
+    0.546,
+    "5215",
+    1.0,
+    0
+   ],
+   [
+    0.317,
+    0.615,
+    0.436,
+    0.715,
+    "Yblu",
+    0.22,
+    0
+   ],
+   [
+    0.346,
+    0.708,
+    0.439,
+    0.783,
+    "exingion .",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Lidl Food Market Massapequa NY.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lidl_Food_Market_Massapequa_NY.jpg/960px-Lidl_Food_Market_Massapequa_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3621,
+  "h": 2581,
+  "artist": "Bonnachoven",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lidl_Food_Market_Massapequa_NY.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.056,
+    0.593,
+    0.131,
+    0.631,
+    "sceing is ",
+    0.28,
+    0
+   ],
+   [
+    0.061,
+    0.615,
+    0.134,
+    0.65,
+    "believing ",
+    0.43,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Lidl US.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Lidl_US.png/960px-Lidl_US.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1319,
+  "h": 724,
+  "artist": "DoulosBen",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lidl_US.png",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

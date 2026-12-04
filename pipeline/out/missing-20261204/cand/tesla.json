@@ -1,0 +1,101 @@
+[
+ {
+  "title": "File:20260115 154806 Tesla Model 3 demo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/20260115_154806_Tesla_Model_3_demo.jpg/960px-20260115_154806_Tesla_Model_3_demo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20260115_154806_Tesla_Model_3_demo.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.26,
+    0.074,
+    0.43,
+    0.172,
+    "RBUCS",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:20260115 154817 Taichung Tesla Model Y demo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/20260115_154817_Taichung_Tesla_Model_Y_demo.jpg/960px-20260115_154817_Taichung_Tesla_Model_Y_demo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20260115_154817_Taichung_Tesla_Model_Y_demo.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:20260115 154743 Taichung Tesla Model X demo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/20260115_154743_Taichung_Tesla_Model_X_demo.jpg/960px-20260115_154743_Taichung_Tesla_Model_X_demo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20260115_154743_Taichung_Tesla_Model_X_demo.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:Nvidia@16nm@Pascal@GP100@Tesla P100@T Taiwan 1912A1 PN9G70.S6W GP100-897-A1 DSCx07 poly(photoshopped)@5x.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nvidia%4016nm%40Pascal%40GP100%40Tesla_P100%40T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1_DSCx07_poly%28photoshopped%29%405x.jpg/960px-Nvidia%4016nm%40Pascal%40GP100%40Tesla_P100%40T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1_DSCx07_poly%28photoshopped%29%405x.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 24083,
+  "h": 19731,
+  "artist": "Fritzchens Fritz",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1_DSCx07_poly(photoshopped)@5x.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:Louisa Coffee, EBC-7370 and CAL-0376 20251017.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Louisa_Coffee%2C_EBC-7370_and_CAL-0376_20251017.jpg/960px-Louisa_Coffee%2C_EBC-7370_and_CAL-0376_20251017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2700,
+  "h": 3600,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Louisa_Coffee,_EBC-7370_and_CAL-0376_20251017.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.282,
+    0.457,
+    0.754,
+    0.499,
+    "LOUISA COFFEE 路易莎",
+    0.73,
+    0
+   ],
+   [
+    0.453,
+    0.544,
+    0.497,
+    0.569,
+    "28",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

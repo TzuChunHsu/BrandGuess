@@ -1,0 +1,102 @@
+[
+ {
+  "title": "File:Wegmans - Gainesville, VA - Front Facade.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wegmans_-_Gainesville%2C_VA_-_Front_Facade.jpg/960px-Wegmans_-_Gainesville%2C_VA_-_Front_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Shoppes of Battery Mill",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_-_Gainesville,_VA_-_Front_Facade.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.342,
+    0.685,
+    0.721,
+    0.967,
+    "Wegmons",
+    0.67,
+    0.86
+   ]
+  ],
+  "mh": 0.282,
+  "score": 42.19999999999999,
+  "i": 0
+ },
+ {
+  "title": "File:Wegmans Dulles (5867322569).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wegmans_Dulles_%285867322569%29.jpg/960px-Wegmans_Dulles_%285867322569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "_BuBBy_",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_Dulles_(5867322569).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.371,
+    0.526,
+    0.737,
+    0.708,
+    "Wegmons",
+    0.91,
+    0.86
+   ]
+  ],
+  "mh": 0.182,
+  "score": 32.199999999999996,
+  "i": 1
+ },
+ {
+  "title": "File:Motorized shopping carts charging for the night, Wegmans.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Motorized_shopping_carts_charging_for_the_night%2C_Wegmans.jpg/960px-Motorized_shopping_carts_charging_for_the_night%2C_Wegmans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8160,
+  "h": 6120,
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Motorized_shopping_carts_charging_for_the_night,_Wegmans.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.588,
+    0.191,
+    0.651,
+    0.228,
+    "{Uegans",
+    0.2,
+    0.77
+   ]
+  ],
+  "mh": 0.037,
+  "score": 17.700000000000003,
+  "i": 2
+ },
+ {
+  "title": "File:Wegmans Cash Register.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Wegmans_Cash_Register.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 960,
+  "h": 1000,
+  "artist": "Stilfehler",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_Cash_Register.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Wegmans Landing, Onondaga Lake Park, July 2023.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Wegmans_Landing%2C_Onondaga_Lake_Park%2C_July_2023.jpg/960px-Wegmans_Landing%2C_Onondaga_Lake_Park%2C_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3671,
+  "h": 2753,
+  "artist": "Mr. Matté (if there is an issue with this image, contact me using this image's Commons talk page , m",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_Landing,_Onondaga_Lake_Park,_July_2023.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

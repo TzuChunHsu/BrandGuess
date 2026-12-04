@@ -1,0 +1,105 @@
+[
+ {
+  "title": "File:City Cafe light box of 7-Eleven XinDongYu Store 20141205.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/City_Cafe_light_box_of_7-Eleven_XinDongYu_Store_20141205.jpg/960px-City_Cafe_light_box_of_7-Eleven_XinDongYu_Store_20141205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1891,
+  "h": 2153,
+  "artist": "Asacyan",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:City_Cafe_light_box_of_7-Eleven_XinDongYu_Store_20141205.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.265,
+    0.826,
+    0.749,
+    0.909,
+    "咖 啡外送",
+    0.71,
+    0
+   ],
+   [
+    0.35,
+    0.895,
+    0.744,
+    0.961,
+    "236-0105",
+    0.82,
+    0
+   ],
+   [
+    0.502,
+    0.435,
+    0.811,
+    0.586,
+    "CAFE",
+    1.0,
+    1.0
+   ],
+   [
+    0.252,
+    0.5,
+    0.52,
+    0.636,
+    "CITY",
+    0.92,
+    1.0
+   ]
+  ],
+  "mh": 0.151,
+  "score": 28.099999999999994,
+  "i": 0
+ },
+ {
+  "title": "File:CMC Zinger BBS-6201 end and Flowers City Cafe 20241102.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CMC_Zinger_BBS-6201_end_and_Flowers_City_Cafe_20241102.jpg/960px-CMC_Zinger_BBS-6201_end_and_Flowers_City_Cafe_20241102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4800,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CMC_Zinger_BBS-6201_end_and_Flowers_City_Cafe_20241102.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:CMC Zinger BBS-6201 left side and Flowers City Cafe 20241102.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/CMC_Zinger_BBS-6201_left_side_and_Flowers_City_Cafe_20241102.jpg/960px-CMC_Zinger_BBS-6201_left_side_and_Flowers_City_Cafe_20241102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5600,
+  "h": 3150,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CMC_Zinger_BBS-6201_left_side_and_Flowers_City_Cafe_20241102.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.143,
+    0.605,
+    0.165,
+    0.679,
+    "哄",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:CMC Zinger BBS-6201 head and Flowers City Cafe 20241102.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CMC_Zinger_BBS-6201_head_and_Flowers_City_Cafe_20241102.jpg/960px-CMC_Zinger_BBS-6201_head_and_Flowers_City_Cafe_20241102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5200,
+  "h": 2925,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:CMC_Zinger_BBS-6201_head_and_Flowers_City_Cafe_20241102.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ }
+]
