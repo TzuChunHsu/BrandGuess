@@ -1,0 +1,110 @@
+[
+ {
+  "title": "File:Occupy SF - Fuck Facebook.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Occupy_SF_-_Fuck_Facebook.jpg/960px-Occupy_SF_-_Fuck_Facebook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2560,
+  "h": 1920,
+  "artist": "Christian Heilmann",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Occupy_SF_-_Fuck_Facebook.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.321,
+    0.295,
+    0.625,
+    0.522,
+    "FUCK",
+    0.98,
+    0
+   ],
+   [
+    0.268,
+    0.389,
+    0.76,
+    0.709,
+    "FACEbOOK",
+    0.63,
+    1.0
+   ],
+   [
+    0.253,
+    0.582,
+    0.365,
+    0.624,
+    "Stereo(tech)",
+    0.86,
+    0
+   ]
+  ],
+  "mh": 0.32,
+  "score": 44.0,
+  "i": 0
+ },
+ {
+  "title": "File:Anwar Husnoo at US Embassy workshop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Anwar_Husnoo_at_US_Embassy_workshop.jpg/960px-Anwar_Husnoo_at_US_Embassy_workshop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1066,
+  "artist": "US Embassy Mauritius",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Anwar_Husnoo_at_US_Embassy_workshop.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.853,
+    0.804,
+    0.924,
+    0.842,
+    "NNESSY",
+    0.52,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:David Owsley Museum of Art.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/David_Owsley_Museum_of_Art.jpg/960px-David_Owsley_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1382,
+  "h": 923,
+  "artist": "Matt Ruddick",
+  "license": "CC BY 1.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:David_Owsley_Museum_of_Art.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:Kamla Persad-Bissessar and Candace Bond.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kamla_Persad-Bissessar_and_Candace_Bond.jpg/960px-Kamla_Persad-Bissessar_and_Candace_Bond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1420,
+  "h": 1327,
+  "artist": "US Embassy Trinidad and Tobago",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kamla_Persad-Bissessar_and_Candace_Bond.jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 3
+ },
+ {
+  "title": "File:Aaron Marko.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Aaron_Marko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 960,
+  "h": 638,
+  "artist": "US Embassy Slovenia Facebook",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Aaron_Marko.jpg",
+  "pre": 1,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 1,
+  "i": 4
+ }
+]

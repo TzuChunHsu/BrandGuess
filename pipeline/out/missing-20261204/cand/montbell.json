@@ -1,0 +1,50 @@
+[
+ {
+  "title": "File:モンベル 名古屋栄店 - 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_1.jpg/960px-%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Kyu3a",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_1.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.479,
+    0.295,
+    0.653,
+    0.405,
+    "mOntbell",
+    0.25,
+    1.0
+   ]
+  ],
+  "mh": 0.11,
+  "score": 23.000000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:モンベル 名古屋栄店 - 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_2.jpg/960px-%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Kyu3a",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%83%B3%E3%83%99%E3%83%AB_%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A0%84%E5%BA%97_-_2.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.357,
+    0.461,
+    0.421,
+    0.487,
+    "nontbell",
+    0.26,
+    0.88
+   ]
+  ],
+  "mh": 0.026,
+  "score": 14.599999999999998,
+  "i": 1
+ }
+]

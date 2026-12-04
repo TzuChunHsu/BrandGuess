@@ -1,0 +1,119 @@
+[
+ {
+  "title": "File:Taiwan Taxi Corp light box on Nanjing East Road 20130213.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Taiwan_Taxi_Corp_light_box_on_Nanjing_East_Road_20130213.jpg/960px-Taiwan_Taxi_Corp_light_box_on_Nanjing_East_Road_20130213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Osyuan993",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taiwan_Taxi_Corp_light_box_on_Nanjing_East_Road_20130213.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.717,
+    0.011,
+    0.756,
+    0.056,
+    "un2",
+    0.71,
+    0
+   ],
+   [
+    0.858,
+    0.519,
+    0.914,
+    0.567,
+    "診所",
+    0.99,
+    0
+   ],
+   [
+    0.268,
+    0.831,
+    0.421,
+    0.898,
+    "台灣大車隊",
+    0.53,
+    1.0
+   ],
+   [
+    0.756,
+    0.522,
+    0.866,
+    0.586,
+    "明昇牙醫",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.067,
+  "score": 19.700000000000006,
+  "i": 0
+ },
+ {
+  "title": "File:McDonald's Shilin Flagship Store and Taiwan Taxi TDV-6939 20250504.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/McDonald%27s_Shilin_Flagship_Store_and_Taiwan_Taxi_TDV-6939_20250504.jpg/960px-McDonald%27s_Shilin_Flagship_Store_and_Taiwan_Taxi_TDV-6939_20250504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5336,
+  "h": 4002,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Shilin_Flagship_Store_and_Taiwan_Taxi_TDV-6939_20250504.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.135,
+    0.213,
+    0.179,
+    0.239,
+    "Mep",
+    0.41,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:7-Eleven Zhengdong Store and Taiwan Taxi Corp TDJ-2186 20240229.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/7-Eleven_Zhengdong_Store_and_Taiwan_Taxi_Corp_TDJ-2186_20240229.jpg/960px-7-Eleven_Zhengdong_Store_and_Taiwan_Taxi_Corp_TDJ-2186_20240229.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 2268,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Zhengdong_Store_and_Taiwan_Taxi_Corp_TDJ-2186_20240229.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:7-Eleven Fuju Store and Taiwan Taxi TDU-1730 end 20241217 night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/7-Eleven_Fuju_Store_and_Taiwan_Taxi_TDU-1730_end_20241217_night.jpg/960px-7-Eleven_Fuju_Store_and_Taiwan_Taxi_TDU-1730_end_20241217_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2512,
+  "h": 1884,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Fuju_Store_and_Taiwan_Taxi_TDU-1730_end_20241217_night.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:7-Eleven Zhongjing Store and Taiwan Taxi Corp TDE-1218 20211120.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/7-Eleven_Zhongjing_Store_and_Taiwan_Taxi_Corp_TDE-1218_20211120.jpg/960px-7-Eleven_Zhongjing_Store_and_Taiwan_Taxi_Corp_TDE-1218_20211120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 2763,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Zhongjing_Store_and_Taiwan_Taxi_Corp_TDE-1218_20211120.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

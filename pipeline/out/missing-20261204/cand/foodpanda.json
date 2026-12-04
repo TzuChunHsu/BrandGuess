@@ -1,0 +1,138 @@
+[
+ {
+  "title": "File:7-Eleven Xinwufu Store and Foodpanda MJX-9726 20210131.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/7-Eleven_Xinwufu_Store_and_Foodpanda_MJX-9726_20210131.jpg/960px-7-Eleven_Xinwufu_Store_and_Foodpanda_MJX-9726_20210131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 1800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Xinwufu_Store_and_Foodpanda_MJX-9726_20210131.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.515,
+    0.121,
+    0.576,
+    0.165,
+    "ELEUn",
+    0.21,
+    0
+   ],
+   [
+    0.093,
+    0.669,
+    0.143,
+    0.699,
+    "CAFE",
+    0.58,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:50 Lan MRT Shandao Temple Store and Foodpanda NCR-9721 20211107.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/50_Lan_MRT_Shandao_Temple_Store_and_Foodpanda_NCR-9721_20211107.jpg/960px-50_Lan_MRT_Shandao_Temple_Store_and_Foodpanda_NCR-9721_20211107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 1500,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:50_Lan_MRT_Shandao_Temple_Store_and_Foodpanda_NCR-9721_20211107.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:50 Lan Minsheng Store and Foodpanda worker (51053502392).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/50_Lan_Minsheng_Store_and_Foodpanda_worker_%2851053502392%29.jpg/960px-50_Lan_Minsheng_Store_and_Foodpanda_worker_%2851053502392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4928,
+  "h": 3264,
+  "artist": "玄史生",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:50_Lan_Minsheng_Store_and_Foodpanda_worker_(51053502392).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.885,
+    0.193,
+    0.994,
+    0.247,
+    "Nature,",
+    0.7,
+    0
+   ],
+   [
+    0.332,
+    0.189,
+    0.468,
+    0.344,
+    "S崮",
+    0.23,
+    0
+   ],
+   [
+    0.835,
+    0.06,
+    1.008,
+    0.23,
+    "泉發",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:COMEBUY Keelung Qidu Store and Foodpanda scooter 20200913.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/COMEBUY_Keelung_Qidu_Store_and_Foodpanda_scooter_20200913.jpg/960px-COMEBUY_Keelung_Qidu_Store_and_Foodpanda_scooter_20200913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 2400,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:COMEBUY_Keelung_Qidu_Store_and_Foodpanda_scooter_20200913.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.526,
+    0.115,
+    0.772,
+    0.211,
+    "COfEBUY.",
+    0.66,
+    0
+   ],
+   [
+    0.738,
+    0.472,
+    0.774,
+    0.498,
+    "代的",
+    0.98,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:FDAFC Keelung Qidu Store and Foodpanda scooter 20201008 night.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FDAFC_Keelung_Qidu_Store_and_Foodpanda_scooter_20201008_night.jpg/960px-FDAFC_Keelung_Qidu_Store_and_Foodpanda_scooter_20201008_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 2400,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:FDAFC_Keelung_Qidu_Store_and_Foodpanda_scooter_20201008_night.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

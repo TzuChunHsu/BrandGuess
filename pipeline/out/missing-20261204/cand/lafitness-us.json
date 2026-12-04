@@ -1,0 +1,158 @@
+[
+ {
+  "title": "File:LA Fitness in Providence Town Center.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LA_Fitness_in_Providence_Town_Center.jpg/960px-LA_Fitness_in_Providence_Town_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6016,
+  "h": 4000,
+  "artist": "Montgomery County Planning Commission",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_in_Providence_Town_Center.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.365,
+    0.228,
+    0.494,
+    0.364,
+    "LAL",
+    0.38,
+    0
+   ],
+   [
+    0.488,
+    0.222,
+    0.796,
+    0.456,
+    "FITNESS",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.234,
+  "score": 37.400000000000006,
+  "i": 0
+ },
+ {
+  "title": "File:LA Fitness - Hillsboro, Oregon.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/LA_Fitness_-_Hillsboro%2C_Oregon.JPG/960px-LA_Fitness_-_Hillsboro%2C_Oregon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3254,
+  "h": 2093,
+  "artist": "M.O. Stevens",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_-_Hillsboro,_Oregon.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.583,
+    0.292,
+    0.833,
+    0.523,
+    "LAIFITNES?",
+    0.56,
+    0.89
+   ],
+   [
+    0.296,
+    0.316,
+    0.581,
+    0.538,
+    "ZAJFITNESS",
+    0.92,
+    0.84
+   ]
+  ],
+  "mh": 0.231,
+  "score": 37.10000000000001,
+  "i": 1
+ },
+ {
+  "title": "File:LA Fitness Center Gym, Brooklyn Center, Minnesota (28052569521).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/LA_Fitness_Center_Gym%2C_Brooklyn_Center%2C_Minnesota_%2828052569521%29.jpg/960px-LA_Fitness_Center_Gym%2C_Brooklyn_Center%2C_Minnesota_%2828052569521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4713,
+  "h": 3021,
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_Center_Gym,_Brooklyn_Center,_Minnesota_(28052569521).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.126,
+    0.38,
+    0.597,
+    0.605,
+    "LAIFITNESS",
+    0.46,
+    0.95
+   ]
+  ],
+  "mh": 0.225,
+  "score": 36.5,
+  "i": 2
+ },
+ {
+  "title": "File:LA Fitness - Silver Spring, Maryland.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/LA_Fitness_-_Silver_Spring%2C_Maryland.jpg/960px-LA_Fitness_-_Silver_Spring%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4357,
+  "h": 3269,
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_-_Silver_Spring,_Maryland.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.385,
+    0.109,
+    0.404,
+    0.254,
+    "1",
+    0.32,
+    0
+   ],
+   [
+    0.382,
+    0.246,
+    0.401,
+    0.317,
+    "9",
+    0.22,
+    0
+   ],
+   [
+    0.094,
+    0.32,
+    0.506,
+    0.489,
+    "LAJFITNESS",
+    0.53,
+    0.95
+   ]
+  ],
+  "mh": 0.169,
+  "score": 30.9,
+  "i": 3
+ },
+ {
+  "title": "File:LA Fitness (51136332023).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/LA_Fitness_%2851136332023%29.jpg/960px-LA_Fitness_%2851136332023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3034,
+  "h": 1707,
+  "artist": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_(51136332023).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.318,
+    0.331,
+    0.675,
+    0.454,
+    "LAIFITNI:SS",
+    0.96,
+    0.84
+   ]
+  ],
+  "mh": 0.123,
+  "score": 26.3,
+  "i": 4
+ }
+]

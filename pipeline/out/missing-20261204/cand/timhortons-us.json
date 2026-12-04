@@ -1,0 +1,174 @@
+[
+ {
+  "title": "File:Tim Hortons storefront 2527 Lebanon Pike Nashville TN September 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg/960px-Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Artaxerxes",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_storefront_2527_Lebanon_Pike_Nashville_TN_September_2025.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.34,
+    0.461,
+    0.718,
+    0.532,
+    "THottons",
+    0.32,
+    0.78
+   ],
+   [
+    0.428,
+    0.523,
+    0.628,
+    0.548,
+    "coffee & Bakery",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.071,
+  "score": 21.1,
+  "i": 0
+ },
+ {
+  "title": "File:Abandoned Tim Hortons in Connecticut.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Abandoned_Tim_Hortons_in_Connecticut.jpg/960px-Abandoned_Tim_Hortons_in_Connecticut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6764,
+  "h": 4831,
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Abandoned_Tim_Hortons_in_Connecticut.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.161,
+    0.449,
+    0.218,
+    0.502,
+    "Tim",
+    0.88,
+    1.0
+   ],
+   [
+    0.135,
+    0.479,
+    0.242,
+    0.551,
+    "Hottows",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.053,
+  "score": 19.299999999999997,
+  "i": 1
+ },
+ {
+  "title": "File:A Tim Horton's in NYC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/A_Tim_Horton%27s_in_NYC.jpg/960px-A_Tim_Horton%27s_in_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1400,
+  "h": 932,
+  "artist": "Jazz Guy from New Jersey, United States",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_Tim_Horton%27s_in_NYC.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.379,
+    0.123,
+    0.457,
+    0.148,
+    "Aloys Fresh",
+    0.46,
+    0
+   ],
+   [
+    0.646,
+    0.177,
+    0.743,
+    0.219,
+    "coffee &",
+    1.0,
+    0
+   ],
+   [
+    0.633,
+    0.205,
+    0.757,
+    0.259,
+    "bake shop",
+    0.71,
+    0
+   ],
+   [
+    0.892,
+    0.697,
+    1.0,
+    0.747,
+    "@in Hotton",
+    0.43,
+    0.67
+   ],
+   [
+    0.949,
+    0.762,
+    1.0,
+    0.795,
+    "Warm",
+    1.0,
+    0
+   ],
+   [
+    0.908,
+    0.781,
+    1.0,
+    0.831,
+    "Breakfa",
+    0.85,
+    0
+   ],
+   [
+    0.762,
+    0.862,
+    0.801,
+    0.904,
+    "Fe",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.05,
+  "score": 19.000000000000004,
+  "i": 2
+ },
+ {
+  "title": "File:2021 - Tim Hortons - Allentown PA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2021_-_Tim_Hortons_-_Allentown_PA.jpg/960px-2021_-_Tim_Hortons_-_Allentown_PA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "Atwngirl",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2021_-_Tim_Hortons_-_Allentown_PA.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Tim Horton's (8063137516).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tim_Horton%27s_%288063137516%29.jpg/960px-Tim_Horton%27s_%288063137516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "Peter Broster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tim_Horton%27s_(8063137516).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

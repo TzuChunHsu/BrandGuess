@@ -1,0 +1,129 @@
+[
+ {
+  "title": "File:20261116 161639 Taichung Puma Wave.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/20261116_161639_Taichung_Puma_Wave.jpg/960px-20261116_161639_Taichung_Puma_Wave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3060,
+  "h": 4080,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20261116_161639_Taichung_Puma_Wave.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.65,
+    0.0,
+    0.964,
+    0.21,
+    "二",
+    0.2,
+    0
+   ],
+   [
+    0.081,
+    0.234,
+    0.136,
+    0.369,
+    "*",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:20261116 161707 Taichung Puma Wave Hori.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20261116_161707_Taichung_Puma_Wave_Hori.jpg/960px-20261116_161707_Taichung_Puma_Wave_Hori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20261116_161707_Taichung_Puma_Wave_Hori.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.026,
+    0.517,
+    0.169,
+    0.567,
+    "禪芳香美妍館",
+    0.36,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:20261116 161644 Taichung Puma Wave.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20261116_161644_Taichung_Puma_Wave.jpg/960px-20261116_161644_Taichung_Puma_Wave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3060,
+  "h": 4080,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20261116_161644_Taichung_Puma_Wave.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ },
+ {
+  "title": "File:20261116 161627 Taichung Puma Wave and Chun Current.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/20261116_161627_Taichung_Puma_Wave_and_Chun_Current.jpg/960px-20261116_161627_Taichung_Puma_Wave_and_Chun_Current.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3060,
+  "h": 4080,
+  "artist": "Saimmx",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:20261116_161627_Taichung_Puma_Wave_and_Chun_Current.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 3
+ },
+ {
+  "title": "File:西門町走一圈 - panoramio - Tianmu peter (281).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%E8%A5%BF%E9%96%80%E7%94%BA%E8%B5%B0%E4%B8%80%E5%9C%88_-_panoramio_-_Tianmu_peter_%28281%29.jpg/960px-%E8%A5%BF%E9%96%80%E7%94%BA%E8%B5%B0%E4%B8%80%E5%9C%88_-_panoramio_-_Tianmu_peter_%28281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1944,
+  "h": 2592,
+  "artist": "Tianmu peter",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%94%BA%E8%B5%B0%E4%B8%80%E5%9C%88_-_panoramio_-_Tianmu_peter_(281).jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.821,
+    0.028,
+    0.854,
+    0.049,
+    "Cuf",
+    0.54,
+    0
+   ],
+   [
+    0.06,
+    0.211,
+    0.129,
+    0.255,
+    "hike",
+    0.84,
+    0
+   ],
+   [
+    0.772,
+    0.034,
+    0.827,
+    0.058,
+    "Croxy",
+    0.43,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

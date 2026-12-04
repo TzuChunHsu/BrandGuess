@@ -1,0 +1,120 @@
+[
+ {
+  "title": "File:US Navy 070922-N-0555B-548 Red Bull Air Race San Diego Harbor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/US_Navy_070922-N-0555B-548_Red_Bull_Air_Race_San_Diego_Harbor.jpg/960px-US_Navy_070922-N-0555B-548_Red_Bull_Air_Race_San_Diego_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2434,
+  "h": 1584,
+  "artist": "U.S. Navy photo by Mass Communication Specialist 2nd Class Christopher D. Blachly",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:US_Navy_070922-N-0555B-548_Red_Bull_Air_Race_San_Diego_Harbor.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.0,
+    0.262,
+    0.032,
+    0.292,
+    "Bull",
+    0.58,
+    1.0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 16.999999999999996,
+  "i": 0
+ },
+ {
+  "title": "File:Red Bull Air Races, San Diego California, September 2007 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Red_Bull_Air_Races%2C_San_Diego_California%2C_September_2007_-_panoramio.jpg/960px-Red_Bull_Air_Races%2C_San_Diego_California%2C_September_2007_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Kevin.Daniels",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Red_Bull_Air_Races,_San_Diego_California,_September_2007_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.51,
+    0.365,
+    0.565,
+    0.394,
+    "RedBi",
+    0.31,
+    0.67
+   ]
+  ],
+  "mh": 0.029,
+  "score": 16.900000000000002,
+  "i": 1
+ },
+ {
+  "title": "File:Red Bull Arena exterior 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Red_Bull_Arena_exterior_1.jpg/960px-Red_Bull_Arena_exterior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 683,
+  "artist": "Claude Betancourt",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_exterior_1.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Red Bull Arena exterior 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Red_Bull_Arena_exterior_2.jpg/960px-Red_Bull_Arena_exterior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 683,
+  "artist": "Claude Betancourt",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_exterior_2.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Red Bull Arena exterior 3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Red_Bull_Arena_exterior_3.jpg/960px-Red_Bull_Arena_exterior_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 683,
+  "artist": "Claude Betancourt",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_exterior_3.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.072,
+    0.738,
+    0.179,
+    0.8,
+    "(orona",
+    0.89,
+    0
+   ],
+   [
+    0.685,
+    0.856,
+    0.836,
+    0.923,
+    "RedDullAreng",
+    0.29,
+    0
+   ],
+   [
+    0.0,
+    0.946,
+    0.047,
+    1.0,
+    "3u",
+    0.58,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
