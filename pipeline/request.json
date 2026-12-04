@@ -1,39 +1,6377 @@
 {
-"phase": "lama",
-"mode": "build",
-"shards": 6,
-"keys": [
-"aesop-us-v1",
-"birkenstock-us-v1",
-"ck-us-v1",
-"cpk-us-v1",
-"cricket-us-v1",
-"cyclebar-us-v1",
-"fendi-v1",
-"fila-us-v1",
-"insomnia-us-v1",
-"komeda-v1",
-"leezen-v1",
-"midas-us-v1",
-"metrobytmobile-us-v1",
-"mizuno-us-v1",
-"mk-us-v1",
-"moes-us-v1",
-"omega-us-v1",
-"pacsun-us-v1",
-"pandora-us-v1",
-"pandora-v1",
-"patagonia-v1",
-"prada-v1",
-"potbelly-us-v1",
-"savealot-us-v1",
-"sbarro-us-v1",
-"skechers-v1",
-"springhill-us-v1",
-"swatch-v1",
-"vans-v1",
-"yayoi-v1",
-"gucci-us-v1",
-"mrwish-v1"
-]
+  "phase": "cand2",
+  "output_batch": "missing-20261204",
+  "shards": 16,
+  "budget": 165,
+  "nocr": 10,
+  "keep": 5,
+  "brands": [
+    {
+      "id": "adidas",
+      "brand_id": "adidas",
+      "rg": "tw",
+      "label": "adidas",
+      "priority": 1,
+      "category": "運動品牌",
+      "kw": [
+        "adidas",
+        "Adidas"
+      ],
+      "queries": [
+        "\"adidas\" Taiwan storefront",
+        "\"adidas\" 門市",
+        "\"Adidas\" Taiwan store",
+        "\"adidas\" Taiwan"
+      ]
+    },
+    {
+      "id": "apple",
+      "brand_id": "apple",
+      "rg": "tw",
+      "label": "Apple",
+      "priority": 1,
+      "category": "3C",
+      "kw": [
+        "Apple"
+      ],
+      "queries": [
+        "\"Apple\" Taiwan storefront",
+        "\"Apple\" 門市",
+        "\"Apple\" Taiwan store",
+        "\"Apple\" Taiwan"
+      ]
+    },
+    {
+      "id": "benz",
+      "brand_id": "benz",
+      "rg": "tw",
+      "label": "Mercedes-Benz",
+      "priority": 1,
+      "category": "汽車",
+      "kw": [
+        "Mercedes-Benz"
+      ],
+      "queries": [
+        "\"Mercedes-Benz\" Taiwan storefront",
+        "\"Mercedes-Benz\" 門市",
+        "\"Mercedes-Benz\" Taiwan store",
+        "\"Mercedes-Benz\" Taiwan"
+      ]
+    },
+    {
+      "id": "bmw",
+      "brand_id": "bmw",
+      "rg": "tw",
+      "label": "BMW",
+      "priority": 1,
+      "category": "汽車",
+      "kw": [
+        "BMW"
+      ],
+      "queries": [
+        "\"BMW\" Taiwan storefront",
+        "\"BMW\" 門市",
+        "\"BMW\" Taiwan store",
+        "\"BMW\" Taiwan"
+      ]
+    },
+    {
+      "id": "coke",
+      "brand_id": "coke",
+      "rg": "tw",
+      "label": "可口可樂",
+      "priority": 1,
+      "category": "飲料",
+      "kw": [
+        "可口可樂",
+        "Coca-Cola"
+      ],
+      "queries": [
+        "\"可口可樂\" Taiwan storefront",
+        "\"可口可樂\" 門市",
+        "\"Coca-Cola\" Taiwan store",
+        "\"可口可樂\" Taiwan"
+      ]
+    },
+    {
+      "id": "easycard",
+      "brand_id": "easycard",
+      "rg": "tw",
+      "label": "悠遊卡",
+      "priority": 1,
+      "category": "電子票證",
+      "kw": [
+        "悠遊卡",
+        "EasyCard"
+      ],
+      "queries": [
+        "\"悠遊卡\" Taiwan storefront",
+        "\"悠遊卡\" 門市",
+        "\"EasyCard\" Taiwan store",
+        "\"悠遊卡\" Taiwan"
+      ]
+    },
+    {
+      "id": "facebook",
+      "brand_id": "facebook",
+      "rg": "tw",
+      "label": "Facebook",
+      "priority": 1,
+      "category": "社群",
+      "kw": [
+        "Facebook"
+      ],
+      "queries": [
+        "\"Facebook\" Taiwan storefront",
+        "\"Facebook\" 門市",
+        "\"Facebook\" Taiwan store",
+        "\"Facebook\" Taiwan"
+      ]
+    },
+    {
+      "id": "ferrari",
+      "brand_id": "ferrari",
+      "rg": "tw",
+      "label": "法拉利",
+      "priority": 1,
+      "category": "跑車",
+      "kw": [
+        "法拉利",
+        "Ferrari"
+      ],
+      "queries": [
+        "\"法拉利\" Taiwan storefront",
+        "\"法拉利\" 門市",
+        "\"Ferrari\" Taiwan store",
+        "\"法拉利\" Taiwan"
+      ]
+    },
+    {
+      "id": "foodpanda",
+      "brand_id": "foodpanda",
+      "rg": "tw",
+      "label": "foodpanda",
+      "priority": 1,
+      "category": "外送",
+      "kw": [
+        "foodpanda"
+      ],
+      "queries": [
+        "\"foodpanda\" Taiwan storefront",
+        "\"foodpanda\" 門市",
+        "\"foodpanda\" Taiwan store",
+        "\"foodpanda\" Taiwan"
+      ]
+    },
+    {
+      "id": "google",
+      "brand_id": "google",
+      "rg": "tw",
+      "label": "Google",
+      "priority": 1,
+      "category": "網路",
+      "kw": [
+        "Google"
+      ],
+      "queries": [
+        "\"Google\" Taiwan storefront",
+        "\"Google\" 門市",
+        "\"Google\" Taiwan store",
+        "\"Google\" Taiwan"
+      ]
+    },
+    {
+      "id": "hm",
+      "brand_id": "hm",
+      "rg": "tw",
+      "label": "H&M",
+      "priority": 1,
+      "category": "服飾",
+      "kw": [
+        "H&M"
+      ],
+      "queries": [
+        "\"H&M\" Taiwan storefront",
+        "\"H&M\" 門市",
+        "\"H&M\" Taiwan store",
+        "\"H&M\" Taiwan"
+      ]
+    },
+    {
+      "id": "honda",
+      "brand_id": "honda",
+      "rg": "tw",
+      "label": "Honda",
+      "priority": 1,
+      "category": "汽機車",
+      "kw": [
+        "Honda"
+      ],
+      "queries": [
+        "\"Honda\" Taiwan storefront",
+        "\"Honda\" 門市",
+        "\"Honda\" Taiwan store",
+        "\"Honda\" Taiwan"
+      ]
+    },
+    {
+      "id": "instagram",
+      "brand_id": "instagram",
+      "rg": "tw",
+      "label": "Instagram",
+      "priority": 1,
+      "category": "社群",
+      "kw": [
+        "Instagram"
+      ],
+      "queries": [
+        "\"Instagram\" Taiwan storefront",
+        "\"Instagram\" 門市",
+        "\"Instagram\" Taiwan store",
+        "\"Instagram\" Taiwan"
+      ]
+    },
+    {
+      "id": "lego",
+      "brand_id": "lego",
+      "rg": "tw",
+      "label": "LEGO",
+      "priority": 1,
+      "category": "玩具",
+      "kw": [
+        "LEGO"
+      ],
+      "queries": [
+        "\"LEGO\" Taiwan storefront",
+        "\"LEGO\" 門市",
+        "\"LEGO\" Taiwan store",
+        "\"LEGO\" Taiwan"
+      ]
+    },
+    {
+      "id": "line",
+      "brand_id": "line",
+      "rg": "tw",
+      "label": "LINE",
+      "priority": 1,
+      "category": "通訊 App",
+      "kw": [
+        "LINE"
+      ],
+      "queries": [
+        "\"LINE\" Taiwan storefront",
+        "\"LINE\" 門市",
+        "\"LINE\" Taiwan store",
+        "\"LINE\" Taiwan"
+      ]
+    },
+    {
+      "id": "mastercard",
+      "brand_id": "mastercard",
+      "rg": "tw",
+      "label": "Mastercard",
+      "priority": 1,
+      "category": "信用卡",
+      "kw": [
+        "Mastercard"
+      ],
+      "queries": [
+        "\"Mastercard\" Taiwan storefront",
+        "\"Mastercard\" 門市",
+        "\"Mastercard\" Taiwan store",
+        "\"Mastercard\" Taiwan"
+      ]
+    },
+    {
+      "id": "metro",
+      "brand_id": "metro",
+      "rg": "tw",
+      "label": "台北捷運",
+      "priority": 1,
+      "category": "捷運",
+      "kw": [
+        "台北捷運",
+        "Taipei Metro"
+      ],
+      "queries": [
+        "\"台北捷運\" Taiwan storefront",
+        "\"台北捷運\" 門市",
+        "\"Taipei Metro\" Taiwan store",
+        "\"台北捷運\" Taiwan"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "brand_id": "microsoft",
+      "rg": "tw",
+      "label": "微軟",
+      "priority": 1,
+      "category": "軟體",
+      "kw": [
+        "微軟",
+        "Microsoft"
+      ],
+      "queries": [
+        "\"微軟\" Taiwan storefront",
+        "\"微軟\" 門市",
+        "\"Microsoft\" Taiwan store",
+        "\"微軟\" Taiwan"
+      ]
+    },
+    {
+      "id": "netflix",
+      "brand_id": "netflix",
+      "rg": "tw",
+      "label": "Netflix",
+      "priority": 1,
+      "category": "影音串流",
+      "kw": [
+        "Netflix"
+      ],
+      "queries": [
+        "\"Netflix\" Taiwan storefront",
+        "\"Netflix\" 門市",
+        "\"Netflix\" Taiwan store",
+        "\"Netflix\" Taiwan"
+      ]
+    },
+    {
+      "id": "nike",
+      "brand_id": "nike",
+      "rg": "tw",
+      "label": "Nike",
+      "priority": 1,
+      "category": "運動品牌",
+      "kw": [
+        "Nike"
+      ],
+      "queries": [
+        "\"Nike\" Taiwan storefront",
+        "\"Nike\" 門市",
+        "\"Nike\" Taiwan store",
+        "\"Nike\" Taiwan"
+      ]
+    },
+    {
+      "id": "nintendo",
+      "brand_id": "nintendo",
+      "rg": "tw",
+      "label": "任天堂",
+      "priority": 1,
+      "category": "遊戲",
+      "kw": [
+        "任天堂",
+        "Nintendo"
+      ],
+      "queries": [
+        "\"任天堂\" Taiwan storefront",
+        "\"任天堂\" 門市",
+        "\"Nintendo\" Taiwan store",
+        "\"任天堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "nokia",
+      "brand_id": "nokia",
+      "rg": "tw",
+      "label": "Nokia",
+      "priority": 1,
+      "category": "手機",
+      "kw": [
+        "Nokia"
+      ],
+      "queries": [
+        "\"Nokia\" Taiwan storefront",
+        "\"Nokia\" 門市",
+        "\"Nokia\" Taiwan store",
+        "\"Nokia\" Taiwan"
+      ]
+    },
+    {
+      "id": "pepsi",
+      "brand_id": "pepsi",
+      "rg": "tw",
+      "label": "百事可樂",
+      "priority": 1,
+      "category": "飲料",
+      "kw": [
+        "百事可樂",
+        "Pepsi"
+      ],
+      "queries": [
+        "\"百事可樂\" Taiwan storefront",
+        "\"百事可樂\" 門市",
+        "\"Pepsi\" Taiwan store",
+        "\"百事可樂\" Taiwan"
+      ]
+    },
+    {
+      "id": "redbull",
+      "brand_id": "redbull",
+      "rg": "tw",
+      "label": "Red Bull",
+      "priority": 1,
+      "category": "能量飲料",
+      "kw": [
+        "Red Bull"
+      ],
+      "queries": [
+        "\"Red Bull\" Taiwan storefront",
+        "\"Red Bull\" 門市",
+        "\"Red Bull\" Taiwan store",
+        "\"Red Bull\" Taiwan"
+      ]
+    },
+    {
+      "id": "sony",
+      "brand_id": "sony",
+      "rg": "tw",
+      "label": "Sony",
+      "priority": 1,
+      "category": "3C",
+      "kw": [
+        "Sony"
+      ],
+      "queries": [
+        "\"Sony\" Taiwan storefront",
+        "\"Sony\" 門市",
+        "\"Sony\" Taiwan store",
+        "\"Sony\" Taiwan"
+      ]
+    },
+    {
+      "id": "tesla",
+      "brand_id": "tesla",
+      "rg": "tw",
+      "label": "Tesla",
+      "priority": 1,
+      "category": "電動車",
+      "kw": [
+        "Tesla"
+      ],
+      "queries": [
+        "\"Tesla\" Taiwan storefront",
+        "\"Tesla\" 門市",
+        "\"Tesla\" Taiwan store",
+        "\"Tesla\" Taiwan"
+      ]
+    },
+    {
+      "id": "toyota",
+      "brand_id": "toyota",
+      "rg": "tw",
+      "label": "Toyota",
+      "priority": 1,
+      "category": "汽車",
+      "kw": [
+        "Toyota"
+      ],
+      "queries": [
+        "\"Toyota\" Taiwan storefront",
+        "\"Toyota\" 門市",
+        "\"Toyota\" Taiwan store",
+        "\"Toyota\" Taiwan"
+      ]
+    },
+    {
+      "id": "uniqlo",
+      "brand_id": "uniqlo",
+      "rg": "tw",
+      "label": "UNIQLO",
+      "priority": 1,
+      "category": "服飾",
+      "kw": [
+        "UNIQLO",
+        "Uniqlo"
+      ],
+      "queries": [
+        "\"UNIQLO\" Taiwan storefront",
+        "\"UNIQLO\" 門市",
+        "\"Uniqlo\" Taiwan store",
+        "\"UNIQLO\" Taiwan"
+      ]
+    },
+    {
+      "id": "visa",
+      "brand_id": "visa",
+      "rg": "tw",
+      "label": "VISA",
+      "priority": 1,
+      "category": "信用卡",
+      "kw": [
+        "VISA",
+        "Visa"
+      ],
+      "queries": [
+        "\"VISA\" Taiwan storefront",
+        "\"VISA\" 門市",
+        "\"Visa\" Taiwan store",
+        "\"VISA\" Taiwan"
+      ]
+    },
+    {
+      "id": "youbike",
+      "brand_id": "youbike",
+      "rg": "tw",
+      "label": "YouBike",
+      "priority": 1,
+      "category": "公共自行車",
+      "kw": [
+        "YouBike"
+      ],
+      "queries": [
+        "\"YouBike\" Taiwan storefront",
+        "\"YouBike\" 門市",
+        "\"YouBike\" Taiwan store",
+        "\"YouBike\" Taiwan"
+      ]
+    },
+    {
+      "id": "youtube",
+      "brand_id": "youtube",
+      "rg": "tw",
+      "label": "YouTube",
+      "priority": 1,
+      "category": "影音平台",
+      "kw": [
+        "YouTube"
+      ],
+      "queries": [
+        "\"YouTube\" Taiwan storefront",
+        "\"YouTube\" 門市",
+        "\"YouTube\" Taiwan store",
+        "\"YouTube\" Taiwan"
+      ]
+    },
+    {
+      "id": "zara",
+      "brand_id": "zara",
+      "rg": "tw",
+      "label": "ZARA",
+      "priority": 1,
+      "category": "服飾",
+      "kw": [
+        "ZARA",
+        "Zara"
+      ],
+      "queries": [
+        "\"ZARA\" Taiwan storefront",
+        "\"ZARA\" 門市",
+        "\"Zara\" Taiwan store",
+        "\"ZARA\" Taiwan"
+      ]
+    },
+    {
+      "id": "adidas-us",
+      "brand_id": "adidas",
+      "rg": "us",
+      "label": "adidas",
+      "priority": 1,
+      "category": "運動品牌",
+      "kw": [
+        "adidas",
+        "Adidas"
+      ],
+      "queries": [
+        "\"Adidas\" United States storefront",
+        "\"Adidas\" store exterior",
+        "\"Adidas\" United States"
+      ]
+    },
+    {
+      "id": "amazon-us",
+      "brand_id": "amazon",
+      "rg": "us",
+      "label": "Amazon",
+      "priority": 1,
+      "category": "電商",
+      "kw": [
+        "Amazon"
+      ],
+      "queries": [
+        "\"Amazon\" United States storefront",
+        "\"Amazon\" store exterior",
+        "\"Amazon\" United States"
+      ]
+    },
+    {
+      "id": "apple-us",
+      "brand_id": "apple",
+      "rg": "us",
+      "label": "Apple",
+      "priority": 1,
+      "category": "3C",
+      "kw": [
+        "Apple"
+      ],
+      "queries": [
+        "\"Apple\" United States storefront",
+        "\"Apple\" store exterior",
+        "\"Apple\" United States"
+      ]
+    },
+    {
+      "id": "benz-us",
+      "brand_id": "benz",
+      "rg": "us",
+      "label": "Mercedes-Benz",
+      "priority": 1,
+      "category": "汽車",
+      "kw": [
+        "Mercedes-Benz"
+      ],
+      "queries": [
+        "\"Mercedes-Benz\" United States storefront",
+        "\"Mercedes-Benz\" store exterior",
+        "\"Mercedes-Benz\" United States"
+      ]
+    },
+    {
+      "id": "bmw-us",
+      "brand_id": "bmw",
+      "rg": "us",
+      "label": "BMW",
+      "priority": 1,
+      "category": "汽車",
+      "kw": [
+        "BMW"
+      ],
+      "queries": [
+        "\"BMW\" United States storefront",
+        "\"BMW\" store exterior",
+        "\"BMW\" United States"
+      ]
+    },
+    {
+      "id": "coke-us",
+      "brand_id": "coke",
+      "rg": "us",
+      "label": "可口可樂",
+      "priority": 1,
+      "category": "飲料",
+      "kw": [
+        "可口可樂",
+        "Coca-Cola"
+      ],
+      "queries": [
+        "\"Coca-Cola\" United States storefront",
+        "\"Coca-Cola\" store exterior",
+        "\"Coca-Cola\" United States"
+      ]
+    },
+    {
+      "id": "costco-us",
+      "brand_id": "costco",
+      "rg": "us",
+      "label": "好市多",
+      "priority": 1,
+      "category": "會員制量販店",
+      "kw": [
+        "好市多",
+        "Costco"
+      ],
+      "queries": [
+        "\"Costco\" United States storefront",
+        "\"Costco\" store exterior",
+        "\"Costco\" United States"
+      ]
+    },
+    {
+      "id": "cvs-us",
+      "brand_id": "cvs",
+      "rg": "us",
+      "label": "CVS",
+      "priority": 1,
+      "category": "藥局",
+      "kw": [
+        "CVS",
+        "CVS Pharmacy"
+      ],
+      "queries": [
+        "\"CVS Pharmacy\" United States storefront",
+        "\"CVS Pharmacy\" store exterior",
+        "\"CVS Pharmacy\" United States"
+      ]
+    },
+    {
+      "id": "facebook-us",
+      "brand_id": "facebook",
+      "rg": "us",
+      "label": "Facebook",
+      "priority": 1,
+      "category": "社群",
+      "kw": [
+        "Facebook"
+      ],
+      "queries": [
+        "\"Facebook\" United States storefront",
+        "\"Facebook\" store exterior",
+        "\"Facebook\" United States"
+      ]
+    },
+    {
+      "id": "ferrari-us",
+      "brand_id": "ferrari",
+      "rg": "us",
+      "label": "法拉利",
+      "priority": 1,
+      "category": "跑車",
+      "kw": [
+        "法拉利",
+        "Ferrari"
+      ],
+      "queries": [
+        "\"Ferrari\" United States storefront",
+        "\"Ferrari\" store exterior",
+        "\"Ferrari\" United States"
+      ]
+    },
+    {
+      "id": "google-us",
+      "brand_id": "google",
+      "rg": "us",
+      "label": "Google",
+      "priority": 1,
+      "category": "網路",
+      "kw": [
+        "Google"
+      ],
+      "queries": [
+        "\"Google\" United States storefront",
+        "\"Google\" store exterior",
+        "\"Google\" United States"
+      ]
+    },
+    {
+      "id": "gucci-us",
+      "brand_id": "gucci",
+      "rg": "us",
+      "label": "GUCCI",
+      "priority": 1,
+      "category": "精品",
+      "kw": [
+        "GUCCI",
+        "Gucci"
+      ],
+      "queries": [
+        "\"Gucci\" United States storefront",
+        "\"Gucci\" store exterior",
+        "\"Gucci\" United States"
+      ]
+    },
+    {
+      "id": "hm-us",
+      "brand_id": "hm",
+      "rg": "us",
+      "label": "H&M",
+      "priority": 1,
+      "category": "服飾",
+      "kw": [
+        "H&M"
+      ],
+      "queries": [
+        "\"H&M\" United States storefront",
+        "\"H&M\" store exterior",
+        "\"H&M\" United States"
+      ]
+    },
+    {
+      "id": "honda-us",
+      "brand_id": "honda",
+      "rg": "us",
+      "label": "Honda",
+      "priority": 1,
+      "category": "汽機車",
+      "kw": [
+        "Honda"
+      ],
+      "queries": [
+        "\"Honda\" United States storefront",
+        "\"Honda\" store exterior",
+        "\"Honda\" United States"
+      ]
+    },
+    {
+      "id": "instagram-us",
+      "brand_id": "instagram",
+      "rg": "us",
+      "label": "Instagram",
+      "priority": 1,
+      "category": "社群",
+      "kw": [
+        "Instagram"
+      ],
+      "queries": [
+        "\"Instagram\" United States storefront",
+        "\"Instagram\" store exterior",
+        "\"Instagram\" United States"
+      ]
+    },
+    {
+      "id": "lego-us",
+      "brand_id": "lego",
+      "rg": "us",
+      "label": "LEGO",
+      "priority": 1,
+      "category": "玩具",
+      "kw": [
+        "LEGO"
+      ],
+      "queries": [
+        "\"LEGO\" United States storefront",
+        "\"LEGO\" store exterior",
+        "\"LEGO\" United States"
+      ]
+    },
+    {
+      "id": "macys-us",
+      "brand_id": "macys",
+      "rg": "us",
+      "label": "Macy's",
+      "priority": 1,
+      "category": "百貨公司",
+      "kw": [
+        "Macy's"
+      ],
+      "queries": [
+        "\"Macy's\" United States storefront",
+        "\"Macy's\" store exterior",
+        "\"Macy's\" United States"
+      ]
+    },
+    {
+      "id": "mastercard-us",
+      "brand_id": "mastercard",
+      "rg": "us",
+      "label": "Mastercard",
+      "priority": 1,
+      "category": "信用卡",
+      "kw": [
+        "Mastercard"
+      ],
+      "queries": [
+        "\"Mastercard\" United States storefront",
+        "\"Mastercard\" store exterior",
+        "\"Mastercard\" United States"
+      ]
+    },
+    {
+      "id": "microsoft-us",
+      "brand_id": "microsoft",
+      "rg": "us",
+      "label": "微軟",
+      "priority": 1,
+      "category": "軟體",
+      "kw": [
+        "微軟",
+        "Microsoft"
+      ],
+      "queries": [
+        "\"Microsoft\" United States storefront",
+        "\"Microsoft\" store exterior",
+        "\"Microsoft\" United States"
+      ]
+    },
+    {
+      "id": "muji-us",
+      "brand_id": "muji",
+      "rg": "us",
+      "label": "無印良品",
+      "priority": 1,
+      "category": "生活雜貨",
+      "kw": [
+        "無印良品",
+        "MUJI"
+      ],
+      "queries": [
+        "\"MUJI\" United States storefront",
+        "\"MUJI\" store exterior",
+        "\"MUJI\" United States"
+      ]
+    },
+    {
+      "id": "netflix-us",
+      "brand_id": "netflix",
+      "rg": "us",
+      "label": "Netflix",
+      "priority": 1,
+      "category": "影音串流",
+      "kw": [
+        "Netflix"
+      ],
+      "queries": [
+        "\"Netflix\" United States storefront",
+        "\"Netflix\" store exterior",
+        "\"Netflix\" United States"
+      ]
+    },
+    {
+      "id": "nike-us",
+      "brand_id": "nike",
+      "rg": "us",
+      "label": "Nike",
+      "priority": 1,
+      "category": "運動品牌",
+      "kw": [
+        "Nike"
+      ],
+      "queries": [
+        "\"Nike\" United States storefront",
+        "\"Nike\" store exterior",
+        "\"Nike\" United States"
+      ]
+    },
+    {
+      "id": "nintendo-us",
+      "brand_id": "nintendo",
+      "rg": "us",
+      "label": "任天堂",
+      "priority": 1,
+      "category": "遊戲",
+      "kw": [
+        "任天堂",
+        "Nintendo"
+      ],
+      "queries": [
+        "\"Nintendo\" United States storefront",
+        "\"Nintendo\" store exterior",
+        "\"Nintendo\" United States"
+      ]
+    },
+    {
+      "id": "pepsi-us",
+      "brand_id": "pepsi",
+      "rg": "us",
+      "label": "百事可樂",
+      "priority": 1,
+      "category": "飲料",
+      "kw": [
+        "百事可樂",
+        "Pepsi"
+      ],
+      "queries": [
+        "\"Pepsi\" United States storefront",
+        "\"Pepsi\" store exterior",
+        "\"Pepsi\" United States"
+      ]
+    },
+    {
+      "id": "redbull-us",
+      "brand_id": "redbull",
+      "rg": "us",
+      "label": "Red Bull",
+      "priority": 1,
+      "category": "能量飲料",
+      "kw": [
+        "Red Bull"
+      ],
+      "queries": [
+        "\"Red Bull\" United States storefront",
+        "\"Red Bull\" store exterior",
+        "\"Red Bull\" United States"
+      ]
+    },
+    {
+      "id": "samsung-us",
+      "brand_id": "samsung",
+      "rg": "us",
+      "label": "三星",
+      "priority": 1,
+      "category": "3C",
+      "kw": [
+        "三星",
+        "Samsung"
+      ],
+      "queries": [
+        "\"Samsung\" United States storefront",
+        "\"Samsung\" store exterior",
+        "\"Samsung\" United States"
+      ]
+    },
+    {
+      "id": "sony-us",
+      "brand_id": "sony",
+      "rg": "us",
+      "label": "Sony",
+      "priority": 1,
+      "category": "3C",
+      "kw": [
+        "Sony"
+      ],
+      "queries": [
+        "\"Sony\" United States storefront",
+        "\"Sony\" store exterior",
+        "\"Sony\" United States"
+      ]
+    },
+    {
+      "id": "starbucks-us",
+      "brand_id": "starbucks",
+      "rg": "us",
+      "label": "星巴克",
+      "priority": 1,
+      "category": "咖啡",
+      "kw": [
+        "星巴克",
+        "Starbucks"
+      ],
+      "queries": [
+        "\"Starbucks\" United States storefront",
+        "\"Starbucks\" store exterior",
+        "\"Starbucks\" United States"
+      ]
+    },
+    {
+      "id": "tesla-us",
+      "brand_id": "tesla",
+      "rg": "us",
+      "label": "Tesla",
+      "priority": 1,
+      "category": "電動車",
+      "kw": [
+        "Tesla"
+      ],
+      "queries": [
+        "\"Tesla\" United States storefront",
+        "\"Tesla\" store exterior",
+        "\"Tesla\" United States"
+      ]
+    },
+    {
+      "id": "uniqlo-us",
+      "brand_id": "uniqlo",
+      "rg": "us",
+      "label": "UNIQLO",
+      "priority": 1,
+      "category": "服飾",
+      "kw": [
+        "UNIQLO",
+        "Uniqlo"
+      ],
+      "queries": [
+        "\"Uniqlo\" United States storefront",
+        "\"Uniqlo\" store exterior",
+        "\"Uniqlo\" United States"
+      ]
+    },
+    {
+      "id": "usps-us",
+      "brand_id": "usps",
+      "rg": "us",
+      "label": "USPS",
+      "priority": 1,
+      "category": "郵局",
+      "kw": [
+        "USPS",
+        "United States Postal Service"
+      ],
+      "queries": [
+        "\"United States Postal Service\" United States storefront",
+        "\"United States Postal Service\" store exterior",
+        "\"United States Postal Service\" United States"
+      ]
+    },
+    {
+      "id": "visa-us",
+      "brand_id": "visa",
+      "rg": "us",
+      "label": "VISA",
+      "priority": 1,
+      "category": "信用卡",
+      "kw": [
+        "VISA",
+        "Visa"
+      ],
+      "queries": [
+        "\"Visa\" United States storefront",
+        "\"Visa\" store exterior",
+        "\"Visa\" United States"
+      ]
+    },
+    {
+      "id": "youtube-us",
+      "brand_id": "youtube",
+      "rg": "us",
+      "label": "YouTube",
+      "priority": 1,
+      "category": "影音平台",
+      "kw": [
+        "YouTube"
+      ],
+      "queries": [
+        "\"YouTube\" United States storefront",
+        "\"YouTube\" store exterior",
+        "\"YouTube\" United States"
+      ]
+    },
+    {
+      "id": "21century",
+      "brand_id": "21century",
+      "rg": "tw",
+      "label": "21世紀風味館",
+      "priority": 2,
+      "category": "烤雞",
+      "kw": [
+        "21世紀風味館"
+      ],
+      "queries": [
+        "\"21世紀風味館\" Taiwan storefront",
+        "\"21世紀風味館\" 門市",
+        "\"21世紀風味館\" Taiwan"
+      ]
+    },
+    {
+      "id": "abcmart",
+      "brand_id": "abcmart",
+      "rg": "tw",
+      "label": "ABC-MART",
+      "priority": 2,
+      "category": "鞋店",
+      "kw": [
+        "ABC-MART"
+      ],
+      "queries": [
+        "\"ABC-MART\" Taiwan storefront",
+        "\"ABC-MART\" 門市",
+        "\"ABC-MART\" Taiwan store",
+        "\"ABC-MART\" Taiwan"
+      ]
+    },
+    {
+      "id": "acer",
+      "brand_id": "acer",
+      "rg": "tw",
+      "label": "宏碁",
+      "priority": 2,
+      "category": "3C",
+      "kw": [
+        "宏碁",
+        "Acer"
+      ],
+      "queries": [
+        "\"宏碁\" Taiwan storefront",
+        "\"宏碁\" 門市",
+        "\"Acer\" Taiwan store",
+        "\"宏碁\" Taiwan"
+      ]
+    },
+    {
+      "id": "burberry",
+      "brand_id": "burberry",
+      "rg": "tw",
+      "label": "Burberry",
+      "priority": 2,
+      "category": "精品",
+      "kw": [
+        "Burberry"
+      ],
+      "queries": [
+        "\"Burberry\" Taiwan storefront",
+        "\"Burberry\" 門市",
+        "\"Burberry\" Taiwan store",
+        "\"Burberry\" Taiwan"
+      ]
+    },
+    {
+      "id": "cartier",
+      "brand_id": "cartier",
+      "rg": "tw",
+      "label": "Cartier",
+      "priority": 2,
+      "category": "珠寶",
+      "kw": [
+        "Cartier"
+      ],
+      "queries": [
+        "\"Cartier\" Taiwan storefront",
+        "\"Cartier\" 門市",
+        "\"Cartier\" Taiwan store",
+        "\"Cartier\" Taiwan"
+      ]
+    },
+    {
+      "id": "cashbox",
+      "brand_id": "cashbox",
+      "rg": "tw",
+      "label": "錢櫃",
+      "priority": 2,
+      "category": "KTV",
+      "kw": [
+        "錢櫃",
+        "Cashbox"
+      ],
+      "queries": [
+        "\"錢櫃\" Taiwan storefront",
+        "\"錢櫃\" 門市",
+        "\"Cashbox\" Taiwan store",
+        "\"錢櫃\" Taiwan"
+      ]
+    },
+    {
+      "id": "chb",
+      "brand_id": "chb",
+      "rg": "tw",
+      "label": "彰化銀行",
+      "priority": 2,
+      "category": "銀行",
+      "kw": [
+        "彰化銀行",
+        "Chang Hwa Bank"
+      ],
+      "queries": [
+        "\"彰化銀行\" Taiwan storefront",
+        "\"彰化銀行\" 門市",
+        "\"Chang Hwa Bank\" Taiwan store",
+        "\"彰化銀行\" Taiwan"
+      ]
+    },
+    {
+      "id": "ci",
+      "brand_id": "ci",
+      "rg": "tw",
+      "label": "中華航空",
+      "priority": 2,
+      "category": "航空",
+      "kw": [
+        "中華航空",
+        "China Airlines"
+      ],
+      "queries": [
+        "\"中華航空\" Taiwan storefront",
+        "\"中華航空\" 門市",
+        "\"China Airlines\" Taiwan store",
+        "\"中華航空\" Taiwan"
+      ]
+    },
+    {
+      "id": "citycafe",
+      "brand_id": "citycafe",
+      "rg": "tw",
+      "label": "CITY CAFE",
+      "priority": 2,
+      "category": "超商咖啡",
+      "kw": [
+        "CITY CAFE",
+        "City Cafe"
+      ],
+      "queries": [
+        "\"CITY CAFE\" Taiwan storefront",
+        "\"CITY CAFE\" 門市",
+        "\"City Cafe\" Taiwan store",
+        "\"CITY CAFE\" Taiwan"
+      ]
+    },
+    {
+      "id": "converse",
+      "brand_id": "converse",
+      "rg": "tw",
+      "label": "Converse",
+      "priority": 2,
+      "category": "鞋",
+      "kw": [
+        "Converse"
+      ],
+      "queries": [
+        "\"Converse\" Taiwan storefront",
+        "\"Converse\" 門市",
+        "\"Converse\" Taiwan store",
+        "\"Converse\" Taiwan"
+      ]
+    },
+    {
+      "id": "darlie",
+      "brand_id": "darlie",
+      "rg": "tw",
+      "label": "黑人牙膏",
+      "priority": 2,
+      "category": "牙膏",
+      "kw": [
+        "黑人牙膏",
+        "Darlie"
+      ],
+      "queries": [
+        "\"黑人牙膏\" Taiwan storefront",
+        "\"黑人牙膏\" 門市",
+        "\"Darlie\" Taiwan store",
+        "\"黑人牙膏\" Taiwan"
+      ]
+    },
+    {
+      "id": "dtf",
+      "brand_id": "dtf",
+      "rg": "tw",
+      "label": "鼎泰豐",
+      "priority": 2,
+      "category": "餐廳",
+      "kw": [
+        "鼎泰豐",
+        "Din Tai Fung"
+      ],
+      "queries": [
+        "\"鼎泰豐\" Taiwan storefront",
+        "\"鼎泰豐\" 門市",
+        "\"Din Tai Fung\" Taiwan store",
+        "\"鼎泰豐\" Taiwan"
+      ]
+    },
+    {
+      "id": "dyson",
+      "brand_id": "dyson",
+      "rg": "tw",
+      "label": "Dyson",
+      "priority": 2,
+      "category": "家電",
+      "kw": [
+        "Dyson"
+      ],
+      "queries": [
+        "\"Dyson\" Taiwan storefront",
+        "\"Dyson\" 門市",
+        "\"Dyson\" Taiwan store",
+        "\"Dyson\" Taiwan"
+      ]
+    },
+    {
+      "id": "eva",
+      "brand_id": "eva",
+      "rg": "tw",
+      "label": "長榮航空",
+      "priority": 2,
+      "category": "航空",
+      "kw": [
+        "長榮航空",
+        "EVA Air"
+      ],
+      "queries": [
+        "\"長榮航空\" Taiwan storefront",
+        "\"長榮航空\" 門市",
+        "\"EVA Air\" Taiwan store",
+        "\"長榮航空\" Taiwan"
+      ]
+    },
+    {
+      "id": "formosaopt",
+      "brand_id": "formosaopt",
+      "rg": "tw",
+      "label": "寶島眼鏡",
+      "priority": 2,
+      "category": "眼鏡",
+      "kw": [
+        "寶島眼鏡",
+        "Formosa Optical"
+      ],
+      "queries": [
+        "\"寶島眼鏡\" Taiwan storefront",
+        "\"寶島眼鏡\" 門市",
+        "\"Formosa Optical\" Taiwan store",
+        "\"寶島眼鏡\" Taiwan"
+      ]
+    },
+    {
+      "id": "gu",
+      "brand_id": "gu",
+      "rg": "tw",
+      "label": "GU",
+      "priority": 2,
+      "category": "服飾",
+      "kw": [
+        "GU"
+      ],
+      "queries": [
+        "\"GU\" Taiwan storefront",
+        "\"GU\" 門市",
+        "\"GU\" Taiwan store",
+        "\"GU\" Taiwan"
+      ]
+    },
+    {
+      "id": "guaiguai",
+      "brand_id": "guaiguai",
+      "rg": "tw",
+      "label": "乖乖",
+      "priority": 2,
+      "category": "零食",
+      "kw": [
+        "乖乖",
+        "Kuai Kuai"
+      ],
+      "queries": [
+        "\"乖乖\" Taiwan storefront",
+        "\"乖乖\" 門市",
+        "\"Kuai Kuai\" Taiwan store",
+        "\"乖乖\" Taiwan"
+      ]
+    },
+    {
+      "id": "haagen",
+      "brand_id": "haagen",
+      "rg": "tw",
+      "label": "Häagen-Dazs",
+      "priority": 2,
+      "category": "冰淇淋",
+      "kw": [
+        "Häagen-Dazs",
+        "Haagen-Dazs"
+      ],
+      "queries": [
+        "\"Häagen-Dazs\" Taiwan storefront",
+        "\"Häagen-Dazs\" 門市",
+        "\"Haagen-Dazs\" Taiwan store",
+        "\"Häagen-Dazs\" Taiwan"
+      ]
+    },
+    {
+      "id": "haidilao",
+      "brand_id": "haidilao",
+      "rg": "tw",
+      "label": "海底撈",
+      "priority": 2,
+      "category": "火鍋",
+      "kw": [
+        "海底撈",
+        "Haidilao"
+      ],
+      "queries": [
+        "\"海底撈\" Taiwan storefront",
+        "\"海底撈\" 門市",
+        "\"Haidilao\" Taiwan store",
+        "\"海底撈\" Taiwan"
+      ]
+    },
+    {
+      "id": "hct",
+      "brand_id": "hct",
+      "rg": "tw",
+      "label": "新竹物流",
+      "priority": 2,
+      "category": "物流",
+      "kw": [
+        "新竹物流",
+        "HCT"
+      ],
+      "queries": [
+        "\"新竹物流\" Taiwan storefront",
+        "\"新竹物流\" 門市",
+        "\"HCT\" Taiwan store",
+        "\"新竹物流\" Taiwan"
+      ]
+    },
+    {
+      "id": "heysong",
+      "brand_id": "heysong",
+      "rg": "tw",
+      "label": "黑松",
+      "priority": 2,
+      "category": "飲料",
+      "kw": [
+        "黑松",
+        "HeySong"
+      ],
+      "queries": [
+        "\"黑松\" Taiwan storefront",
+        "\"黑松\" 門市",
+        "\"HeySong\" Taiwan store",
+        "\"黑松\" Taiwan"
+      ]
+    },
+    {
+      "id": "hola",
+      "brand_id": "hola",
+      "rg": "tw",
+      "label": "HOLA",
+      "priority": 2,
+      "category": "居家用品",
+      "kw": [
+        "HOLA"
+      ],
+      "queries": [
+        "\"HOLA\" Taiwan storefront",
+        "\"HOLA\" 門市",
+        "\"HOLA\" Taiwan store",
+        "\"HOLA\" Taiwan"
+      ]
+    },
+    {
+      "id": "holiday",
+      "brand_id": "holiday",
+      "rg": "tw",
+      "label": "好樂迪",
+      "priority": 2,
+      "category": "KTV",
+      "kw": [
+        "好樂迪",
+        "Holiday KTV"
+      ],
+      "queries": [
+        "\"好樂迪\" Taiwan storefront",
+        "\"好樂迪\" 門市",
+        "\"Holiday KTV\" Taiwan store",
+        "\"好樂迪\" Taiwan"
+      ]
+    },
+    {
+      "id": "htc",
+      "brand_id": "htc",
+      "rg": "tw",
+      "label": "HTC",
+      "priority": 2,
+      "category": "3C",
+      "kw": [
+        "HTC"
+      ],
+      "queries": [
+        "\"HTC\" Taiwan storefront",
+        "\"HTC\" 門市",
+        "\"HTC\" Taiwan store",
+        "\"HTC\" Taiwan"
+      ]
+    },
+    {
+      "id": "intel",
+      "brand_id": "intel",
+      "rg": "tw",
+      "label": "Intel",
+      "priority": 2,
+      "category": "晶片",
+      "kw": [
+        "Intel"
+      ],
+      "queries": [
+        "\"Intel\" Taiwan storefront",
+        "\"Intel\" 門市",
+        "\"Intel\" Taiwan store",
+        "\"Intel\" Taiwan"
+      ]
+    },
+    {
+      "id": "kitkat",
+      "brand_id": "kitkat",
+      "rg": "tw",
+      "label": "KitKat",
+      "priority": 2,
+      "category": "巧克力",
+      "kw": [
+        "KitKat"
+      ],
+      "queries": [
+        "\"KitKat\" Taiwan storefront",
+        "\"KitKat\" 門市",
+        "\"KitKat\" Taiwan store",
+        "\"KitKat\" Taiwan"
+      ]
+    },
+    {
+      "id": "kymco",
+      "brand_id": "kymco",
+      "rg": "tw",
+      "label": "光陽",
+      "priority": 2,
+      "category": "機車",
+      "kw": [
+        "光陽",
+        "KYMCO"
+      ],
+      "queries": [
+        "\"光陽\" Taiwan storefront",
+        "\"光陽\" 門市",
+        "\"KYMCO\" Taiwan store",
+        "\"光陽\" Taiwan"
+      ]
+    },
+    {
+      "id": "lambo",
+      "brand_id": "lambo",
+      "rg": "tw",
+      "label": "藍寶堅尼",
+      "priority": 2,
+      "category": "跑車",
+      "kw": [
+        "藍寶堅尼",
+        "Lamborghini"
+      ],
+      "queries": [
+        "\"藍寶堅尼\" Taiwan storefront",
+        "\"藍寶堅尼\" 門市",
+        "\"Lamborghini\" Taiwan store",
+        "\"藍寶堅尼\" Taiwan"
+      ]
+    },
+    {
+      "id": "liangshehan",
+      "brand_id": "liangshehan",
+      "rg": "tw",
+      "label": "梁社漢排骨",
+      "priority": 2,
+      "category": "便當",
+      "kw": [
+        "梁社漢排骨"
+      ],
+      "queries": [
+        "\"梁社漢排骨\" Taiwan storefront",
+        "\"梁社漢排骨\" 門市",
+        "\"梁社漢排骨\" Taiwan"
+      ]
+    },
+    {
+      "id": "manbull",
+      "brand_id": "manbull",
+      "rg": "tw",
+      "label": "蠻牛",
+      "priority": 2,
+      "category": "提神飲料",
+      "kw": [
+        "蠻牛",
+        "Man Bull"
+      ],
+      "queries": [
+        "\"蠻牛\" Taiwan storefront",
+        "\"蠻牛\" 門市",
+        "\"Man Bull\" Taiwan store",
+        "\"蠻牛\" Taiwan"
+      ]
+    },
+    {
+      "id": "meetfresh",
+      "brand_id": "meetfresh",
+      "rg": "tw",
+      "label": "鮮芋仙",
+      "priority": 2,
+      "category": "甜品",
+      "kw": [
+        "鮮芋仙",
+        "Meet Fresh"
+      ],
+      "queries": [
+        "\"鮮芋仙\" Taiwan storefront",
+        "\"鮮芋仙\" 門市",
+        "\"Meet Fresh\" Taiwan store",
+        "\"鮮芋仙\" Taiwan"
+      ]
+    },
+    {
+      "id": "meiermei",
+      "brand_id": "meiermei",
+      "rg": "tw",
+      "label": "美而美",
+      "priority": 2,
+      "category": "早餐店",
+      "kw": [
+        "美而美",
+        "Mei Er Mei"
+      ],
+      "queries": [
+        "\"美而美\" Taiwan storefront",
+        "\"美而美\" 門市",
+        "\"Mei Er Mei\" Taiwan store",
+        "\"美而美\" Taiwan"
+      ]
+    },
+    {
+      "id": "milksha",
+      "brand_id": "milksha",
+      "rg": "tw",
+      "label": "迷客夏",
+      "priority": 2,
+      "category": "手搖飲",
+      "kw": [
+        "迷客夏",
+        "Milksha"
+      ],
+      "queries": [
+        "\"迷客夏\" Taiwan storefront",
+        "\"迷客夏\" 門市",
+        "\"Milksha\" Taiwan store",
+        "\"迷客夏\" Taiwan"
+      ]
+    },
+    {
+      "id": "mms",
+      "brand_id": "mms",
+      "rg": "tw",
+      "label": "M&M's",
+      "priority": 2,
+      "category": "巧克力",
+      "kw": [
+        "M&M's"
+      ],
+      "queries": [
+        "\"M&M's\" Taiwan storefront",
+        "\"M&M's\" 門市",
+        "\"M&M's\" Taiwan store",
+        "\"M&M's\" Taiwan"
+      ]
+    },
+    {
+      "id": "momo",
+      "brand_id": "momo",
+      "rg": "tw",
+      "label": "momo購物網",
+      "priority": 2,
+      "category": "電商",
+      "kw": [
+        "momo購物網",
+        "momo"
+      ],
+      "queries": [
+        "\"momo購物網\" Taiwan storefront",
+        "\"momo購物網\" 門市",
+        "\"momo\" Taiwan store",
+        "\"momo購物網\" Taiwan"
+      ]
+    },
+    {
+      "id": "msn",
+      "brand_id": "msn",
+      "rg": "tw",
+      "label": "MSN",
+      "priority": 2,
+      "category": "即時通訊",
+      "kw": [
+        "MSN",
+        "MSN Messenger"
+      ],
+      "queries": [
+        "\"MSN\" Taiwan storefront",
+        "\"MSN\" 門市",
+        "\"MSN Messenger\" Taiwan store",
+        "\"MSN\" Taiwan"
+      ]
+    },
+    {
+      "id": "napoli",
+      "brand_id": "napoli",
+      "rg": "tw",
+      "label": "拿坡里",
+      "priority": 2,
+      "category": "披薩炸雞",
+      "kw": [
+        "拿坡里"
+      ],
+      "queries": [
+        "\"拿坡里\" Taiwan storefront",
+        "\"拿坡里\" 門市",
+        "\"拿坡里\" Taiwan"
+      ]
+    },
+    {
+      "id": "nb",
+      "brand_id": "nb",
+      "rg": "tw",
+      "label": "New Balance",
+      "priority": 2,
+      "category": "運動品牌",
+      "kw": [
+        "New Balance"
+      ],
+      "queries": [
+        "\"New Balance\" Taiwan storefront",
+        "\"New Balance\" 門市",
+        "\"New Balance\" Taiwan store",
+        "\"New Balance\" Taiwan"
+      ]
+    },
+    {
+      "id": "prada",
+      "brand_id": "prada",
+      "rg": "tw",
+      "label": "PRADA",
+      "priority": 2,
+      "category": "精品",
+      "kw": [
+        "PRADA",
+        "Prada"
+      ],
+      "queries": [
+        "\"PRADA\" Taiwan storefront",
+        "\"PRADA\" 門市",
+        "\"Prada\" Taiwan store",
+        "\"PRADA\" Taiwan"
+      ]
+    },
+    {
+      "id": "puma",
+      "brand_id": "puma",
+      "rg": "tw",
+      "label": "PUMA",
+      "priority": 2,
+      "category": "運動品牌",
+      "kw": [
+        "PUMA",
+        "Puma"
+      ],
+      "queries": [
+        "\"PUMA\" Taiwan storefront",
+        "\"PUMA\" 門市",
+        "\"Puma\" Taiwan store",
+        "\"PUMA\" Taiwan"
+      ]
+    },
+    {
+      "id": "rolex",
+      "brand_id": "rolex",
+      "rg": "tw",
+      "label": "勞力士",
+      "priority": 2,
+      "category": "名錶",
+      "kw": [
+        "勞力士",
+        "Rolex"
+      ],
+      "queries": [
+        "\"勞力士\" Taiwan storefront",
+        "\"勞力士\" 門市",
+        "\"Rolex\" Taiwan store",
+        "\"勞力士\" Taiwan"
+      ]
+    },
+    {
+      "id": "sanma",
+      "brand_id": "sanma",
+      "rg": "tw",
+      "label": "三媽臭臭鍋",
+      "priority": 2,
+      "category": "臭臭鍋",
+      "kw": [
+        "三媽臭臭鍋"
+      ],
+      "queries": [
+        "\"三媽臭臭鍋\" Taiwan storefront",
+        "\"三媽臭臭鍋\" 門市",
+        "\"三媽臭臭鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "sephora",
+      "brand_id": "sephora",
+      "rg": "tw",
+      "label": "Sephora",
+      "priority": 2,
+      "category": "美妝",
+      "kw": [
+        "Sephora"
+      ],
+      "queries": [
+        "\"Sephora\" Taiwan storefront",
+        "\"Sephora\" 門市",
+        "\"Sephora\" Taiwan store",
+        "\"Sephora\" Taiwan"
+      ]
+    },
+    {
+      "id": "shiergo",
+      "brand_id": "shiergo",
+      "rg": "tw",
+      "label": "石二鍋",
+      "priority": 2,
+      "category": "小火鍋",
+      "kw": [
+        "石二鍋",
+        "Shi Er Guo"
+      ],
+      "queries": [
+        "\"石二鍋\" Taiwan storefront",
+        "\"石二鍋\" 門市",
+        "\"Shi Er Guo\" Taiwan store",
+        "\"石二鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "skechers",
+      "brand_id": "skechers",
+      "rg": "tw",
+      "label": "SKECHERS",
+      "priority": 2,
+      "category": "鞋",
+      "kw": [
+        "SKECHERS",
+        "Skechers"
+      ],
+      "queries": [
+        "\"SKECHERS\" Taiwan storefront",
+        "\"SKECHERS\" 門市",
+        "\"Skechers\" Taiwan store",
+        "\"SKECHERS\" Taiwan"
+      ]
+    },
+    {
+      "id": "spotify",
+      "brand_id": "spotify",
+      "rg": "tw",
+      "label": "Spotify",
+      "priority": 2,
+      "category": "音樂串流",
+      "kw": [
+        "Spotify"
+      ],
+      "queries": [
+        "\"Spotify\" Taiwan storefront",
+        "\"Spotify\" 門市",
+        "\"Spotify\" Taiwan store",
+        "\"Spotify\" Taiwan"
+      ]
+    },
+    {
+      "id": "sukiya",
+      "brand_id": "sukiya",
+      "rg": "tw",
+      "label": "すき家",
+      "priority": 2,
+      "category": "牛丼",
+      "kw": [
+        "すき家",
+        "Sukiya"
+      ],
+      "queries": [
+        "\"すき家\" Taiwan storefront",
+        "\"すき家\" 門市",
+        "\"Sukiya\" Taiwan store",
+        "\"すき家\" Taiwan"
+      ]
+    },
+    {
+      "id": "thenorthface",
+      "brand_id": "thenorthface",
+      "rg": "tw",
+      "label": "The North Face",
+      "priority": 2,
+      "category": "戶外服飾",
+      "kw": [
+        "The North Face"
+      ],
+      "queries": [
+        "\"The North Face\" Taiwan storefront",
+        "\"The North Face\" 門市",
+        "\"The North Face\" Taiwan store",
+        "\"The North Face\" Taiwan"
+      ]
+    },
+    {
+      "id": "thsr",
+      "brand_id": "thsr",
+      "rg": "tw",
+      "label": "台灣高鐵",
+      "priority": 2,
+      "category": "鐵路",
+      "kw": [
+        "台灣高鐵",
+        "Taiwan High Speed Rail"
+      ],
+      "queries": [
+        "\"台灣高鐵\" Taiwan storefront",
+        "\"台灣高鐵\" 門市",
+        "\"Taiwan High Speed Rail\" Taiwan store",
+        "\"台灣高鐵\" Taiwan"
+      ]
+    },
+    {
+      "id": "tkk",
+      "brand_id": "tkk",
+      "rg": "tw",
+      "label": "頂呱呱",
+      "priority": 2,
+      "category": "速食",
+      "kw": [
+        "頂呱呱",
+        "TKK Fried Chicken"
+      ],
+      "queries": [
+        "\"頂呱呱\" Taiwan storefront",
+        "\"頂呱呱\" 門市",
+        "\"TKK Fried Chicken\" Taiwan store",
+        "\"頂呱呱\" Taiwan"
+      ]
+    },
+    {
+      "id": "tommy",
+      "brand_id": "tommy",
+      "rg": "tw",
+      "label": "Tommy Hilfiger",
+      "priority": 2,
+      "category": "服飾",
+      "kw": [
+        "Tommy Hilfiger"
+      ],
+      "queries": [
+        "\"Tommy Hilfiger\" Taiwan storefront",
+        "\"Tommy Hilfiger\" 門市",
+        "\"Tommy Hilfiger\" Taiwan store",
+        "\"Tommy Hilfiger\" Taiwan"
+      ]
+    },
+    {
+      "id": "tsmc",
+      "brand_id": "tsmc",
+      "rg": "tw",
+      "label": "台積電",
+      "priority": 2,
+      "category": "半導體",
+      "kw": [
+        "台積電",
+        "TSMC"
+      ],
+      "queries": [
+        "\"台積電\" Taiwan storefront",
+        "\"台積電\" 門市",
+        "\"TSMC\" Taiwan store",
+        "\"台積電\" Taiwan"
+      ]
+    },
+    {
+      "id": "twitter",
+      "brand_id": "twitter",
+      "rg": "tw",
+      "label": "Twitter",
+      "priority": 2,
+      "category": "社群",
+      "kw": [
+        "Twitter"
+      ],
+      "queries": [
+        "\"Twitter\" Taiwan storefront",
+        "\"Twitter\" 門市",
+        "\"Twitter\" Taiwan store",
+        "\"Twitter\" Taiwan"
+      ]
+    },
+    {
+      "id": "ubereats",
+      "brand_id": "ubereats",
+      "rg": "tw",
+      "label": "Uber Eats",
+      "priority": 2,
+      "category": "外送",
+      "kw": [
+        "Uber Eats"
+      ],
+      "queries": [
+        "\"Uber Eats\" Taiwan storefront",
+        "\"Uber Eats\" 門市",
+        "\"Uber Eats\" Taiwan store",
+        "\"Uber Eats\" Taiwan"
+      ]
+    },
+    {
+      "id": "wangsteak",
+      "brand_id": "wangsteak",
+      "rg": "tw",
+      "label": "王品牛排",
+      "priority": 2,
+      "category": "牛排",
+      "kw": [
+        "王品牛排",
+        "Wang Steak"
+      ],
+      "queries": [
+        "\"王品牛排\" Taiwan storefront",
+        "\"王品牛排\" 門市",
+        "\"Wang Steak\" Taiwan store",
+        "\"王品牛排\" Taiwan"
+      ]
+    },
+    {
+      "id": "wantwant",
+      "brand_id": "wantwant",
+      "rg": "tw",
+      "label": "旺旺",
+      "priority": 2,
+      "category": "零食",
+      "kw": [
+        "旺旺",
+        "Want Want"
+      ],
+      "queries": [
+        "\"旺旺\" Taiwan storefront",
+        "\"旺旺\" 門市",
+        "\"Want Want\" Taiwan store",
+        "\"旺旺\" Taiwan"
+      ]
+    },
+    {
+      "id": "worldgym",
+      "brand_id": "worldgym",
+      "rg": "tw",
+      "label": "World Gym",
+      "priority": 2,
+      "category": "健身房",
+      "kw": [
+        "World Gym"
+      ],
+      "queries": [
+        "\"World Gym\" Taiwan storefront",
+        "\"World Gym\" 門市",
+        "\"World Gym\" Taiwan store",
+        "\"World Gym\" Taiwan"
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "brand_id": "xiaomi",
+      "rg": "tw",
+      "label": "小米",
+      "priority": 2,
+      "category": "3C",
+      "kw": [
+        "小米",
+        "Xiaomi"
+      ],
+      "queries": [
+        "\"小米\" Taiwan storefront",
+        "\"小米\" 門市",
+        "\"Xiaomi\" Taiwan store",
+        "\"小米\" Taiwan"
+      ]
+    },
+    {
+      "id": "yamaha",
+      "brand_id": "yamaha",
+      "rg": "tw",
+      "label": "YAMAHA",
+      "priority": 2,
+      "category": "機車・樂器",
+      "kw": [
+        "YAMAHA",
+        "Yamaha"
+      ],
+      "queries": [
+        "\"YAMAHA\" Taiwan storefront",
+        "\"YAMAHA\" 門市",
+        "\"Yamaha\" Taiwan store",
+        "\"YAMAHA\" Taiwan"
+      ]
+    },
+    {
+      "id": "amc-us",
+      "brand_id": "amc",
+      "rg": "us",
+      "label": "AMC Theatres",
+      "priority": 2,
+      "category": "電影院",
+      "kw": [
+        "AMC Theatres",
+        "AMC"
+      ],
+      "queries": [
+        "\"AMC\" United States storefront",
+        "\"AMC\" store exterior",
+        "\"AMC\" United States"
+      ]
+    },
+    {
+      "id": "auntieannes-us",
+      "brand_id": "auntieannes",
+      "rg": "us",
+      "label": "Auntie Anne's",
+      "priority": 2,
+      "category": "蝴蝶餅",
+      "kw": [
+        "Auntie Anne's"
+      ],
+      "queries": [
+        "\"Auntie Anne's\" United States storefront",
+        "\"Auntie Anne's\" store exterior",
+        "\"Auntie Anne's\" United States"
+      ]
+    },
+    {
+      "id": "baskin-us",
+      "brand_id": "baskin",
+      "rg": "us",
+      "label": "Baskin-Robbins",
+      "priority": 2,
+      "category": "冰淇淋",
+      "kw": [
+        "Baskin-Robbins"
+      ],
+      "queries": [
+        "\"Baskin-Robbins\" United States storefront",
+        "\"Baskin-Robbins\" store exterior",
+        "\"Baskin-Robbins\" United States"
+      ]
+    },
+    {
+      "id": "bathbody-us",
+      "brand_id": "bathbody",
+      "rg": "us",
+      "label": "Bath & Body Works",
+      "priority": 2,
+      "category": "香氛",
+      "kw": [
+        "Bath & Body Works"
+      ],
+      "queries": [
+        "\"Bath & Body Works\" United States storefront",
+        "\"Bath & Body Works\" store exterior",
+        "\"Bath & Body Works\" United States"
+      ]
+    },
+    {
+      "id": "bp-us",
+      "brand_id": "bp",
+      "rg": "us",
+      "label": "BP",
+      "priority": 2,
+      "category": "加油站",
+      "kw": [
+        "BP"
+      ],
+      "queries": [
+        "\"BP\" United States storefront",
+        "\"BP\" store exterior",
+        "\"BP\" United States"
+      ]
+    },
+    {
+      "id": "cartier-us",
+      "brand_id": "cartier",
+      "rg": "us",
+      "label": "Cartier",
+      "priority": 2,
+      "category": "珠寶",
+      "kw": [
+        "Cartier"
+      ],
+      "queries": [
+        "\"Cartier\" United States storefront",
+        "\"Cartier\" store exterior",
+        "\"Cartier\" United States"
+      ]
+    },
+    {
+      "id": "ck-us",
+      "brand_id": "ck",
+      "rg": "us",
+      "label": "Calvin Klein",
+      "priority": 2,
+      "category": "服飾",
+      "kw": [
+        "Calvin Klein"
+      ],
+      "queries": [
+        "\"Calvin Klein\" United States storefront",
+        "\"Calvin Klein\" store exterior",
+        "\"Calvin Klein\" United States"
+      ]
+    },
+    {
+      "id": "converse-us",
+      "brand_id": "converse",
+      "rg": "us",
+      "label": "Converse",
+      "priority": 2,
+      "category": "鞋",
+      "kw": [
+        "Converse"
+      ],
+      "queries": [
+        "\"Converse\" United States storefront",
+        "\"Converse\" store exterior",
+        "\"Converse\" United States"
+      ]
+    },
+    {
+      "id": "dennys-us",
+      "brand_id": "dennys",
+      "rg": "us",
+      "label": "Denny's",
+      "priority": 2,
+      "category": "家庭餐廳",
+      "kw": [
+        "Denny's"
+      ],
+      "queries": [
+        "\"Denny's\" United States storefront",
+        "\"Denny's\" store exterior",
+        "\"Denny's\" United States"
+      ]
+    },
+    {
+      "id": "dyson-us",
+      "brand_id": "dyson",
+      "rg": "us",
+      "label": "Dyson",
+      "priority": 2,
+      "category": "家電",
+      "kw": [
+        "Dyson"
+      ],
+      "queries": [
+        "\"Dyson\" United States storefront",
+        "\"Dyson\" store exterior",
+        "\"Dyson\" United States"
+      ]
+    },
+    {
+      "id": "enterprise-us",
+      "brand_id": "enterprise",
+      "rg": "us",
+      "label": "Enterprise Rent-A-Car",
+      "priority": 2,
+      "category": "租車",
+      "kw": [
+        "Enterprise Rent-A-Car",
+        "Enterprise"
+      ],
+      "queries": [
+        "\"Enterprise\" United States storefront",
+        "\"Enterprise\" store exterior",
+        "\"Enterprise\" United States"
+      ]
+    },
+    {
+      "id": "fiveguys-us",
+      "brand_id": "fiveguys",
+      "rg": "us",
+      "label": "Five Guys",
+      "priority": 2,
+      "category": "漢堡",
+      "kw": [
+        "Five Guys"
+      ],
+      "queries": [
+        "\"Five Guys\" United States storefront",
+        "\"Five Guys\" store exterior",
+        "\"Five Guys\" United States"
+      ]
+    },
+    {
+      "id": "footlocker-us",
+      "brand_id": "footlocker",
+      "rg": "us",
+      "label": "Foot Locker",
+      "priority": 2,
+      "category": "鞋店",
+      "kw": [
+        "Foot Locker"
+      ],
+      "queries": [
+        "\"Foot Locker\" United States storefront",
+        "\"Foot Locker\" store exterior",
+        "\"Foot Locker\" United States"
+      ]
+    },
+    {
+      "id": "gap-us",
+      "brand_id": "gap",
+      "rg": "us",
+      "label": "Gap",
+      "priority": 2,
+      "category": "服飾",
+      "kw": [
+        "Gap"
+      ],
+      "queries": [
+        "\"Gap\" United States storefront",
+        "\"Gap\" store exterior",
+        "\"Gap\" United States"
+      ]
+    },
+    {
+      "id": "haagen-us",
+      "brand_id": "haagen",
+      "rg": "us",
+      "label": "Häagen-Dazs",
+      "priority": 2,
+      "category": "冰淇淋",
+      "kw": [
+        "Häagen-Dazs",
+        "Haagen-Dazs"
+      ],
+      "queries": [
+        "\"Haagen-Dazs\" United States storefront",
+        "\"Haagen-Dazs\" store exterior",
+        "\"Haagen-Dazs\" United States"
+      ]
+    },
+    {
+      "id": "haidilao-us",
+      "brand_id": "haidilao",
+      "rg": "us",
+      "label": "海底撈",
+      "priority": 2,
+      "category": "火鍋",
+      "kw": [
+        "海底撈",
+        "Haidilao"
+      ],
+      "queries": [
+        "\"Haidilao\" United States storefront",
+        "\"Haidilao\" store exterior",
+        "\"Haidilao\" United States"
+      ]
+    },
+    {
+      "id": "hertz-us",
+      "brand_id": "hertz",
+      "rg": "us",
+      "label": "Hertz",
+      "priority": 2,
+      "category": "租車",
+      "kw": [
+        "Hertz"
+      ],
+      "queries": [
+        "\"Hertz\" United States storefront",
+        "\"Hertz\" store exterior",
+        "\"Hertz\" United States"
+      ]
+    },
+    {
+      "id": "holidayinn-us",
+      "brand_id": "holidayinn",
+      "rg": "us",
+      "label": "Holiday Inn",
+      "priority": 2,
+      "category": "飯店",
+      "kw": [
+        "Holiday Inn"
+      ],
+      "queries": [
+        "\"Holiday Inn\" United States storefront",
+        "\"Holiday Inn\" store exterior",
+        "\"Holiday Inn\" United States"
+      ]
+    },
+    {
+      "id": "intel-us",
+      "brand_id": "intel",
+      "rg": "us",
+      "label": "Intel",
+      "priority": 2,
+      "category": "晶片",
+      "kw": [
+        "Intel"
+      ],
+      "queries": [
+        "\"Intel\" United States storefront",
+        "\"Intel\" store exterior",
+        "\"Intel\" United States"
+      ]
+    },
+    {
+      "id": "kitkat-us",
+      "brand_id": "kitkat",
+      "rg": "us",
+      "label": "KitKat",
+      "priority": 2,
+      "category": "巧克力",
+      "kw": [
+        "KitKat"
+      ],
+      "queries": [
+        "\"KitKat\" United States storefront",
+        "\"KitKat\" store exterior",
+        "\"KitKat\" United States"
+      ]
+    },
+    {
+      "id": "kohls-us",
+      "brand_id": "kohls",
+      "rg": "us",
+      "label": "Kohl's",
+      "priority": 2,
+      "category": "百貨",
+      "kw": [
+        "Kohl's"
+      ],
+      "queries": [
+        "\"Kohl's\" United States storefront",
+        "\"Kohl's\" store exterior",
+        "\"Kohl's\" United States"
+      ]
+    },
+    {
+      "id": "kurasushi-us",
+      "brand_id": "kurasushi",
+      "rg": "us",
+      "label": "藏壽司",
+      "priority": 2,
+      "category": "迴轉壽司",
+      "kw": [
+        "藏壽司",
+        "Kura Sushi"
+      ],
+      "queries": [
+        "\"Kura Sushi\" United States storefront",
+        "\"Kura Sushi\" store exterior",
+        "\"Kura Sushi\" United States"
+      ]
+    },
+    {
+      "id": "lambo-us",
+      "brand_id": "lambo",
+      "rg": "us",
+      "label": "藍寶堅尼",
+      "priority": 2,
+      "category": "跑車",
+      "kw": [
+        "藍寶堅尼",
+        "Lamborghini"
+      ],
+      "queries": [
+        "\"Lamborghini\" United States storefront",
+        "\"Lamborghini\" store exterior",
+        "\"Lamborghini\" United States"
+      ]
+    },
+    {
+      "id": "mms-us",
+      "brand_id": "mms",
+      "rg": "us",
+      "label": "M&M's",
+      "priority": 2,
+      "category": "巧克力",
+      "kw": [
+        "M&M's"
+      ],
+      "queries": [
+        "\"M&M's\" United States storefront",
+        "\"M&M's\" store exterior",
+        "\"M&M's\" United States"
+      ]
+    },
+    {
+      "id": "mobil-us",
+      "brand_id": "mobil",
+      "rg": "us",
+      "label": "Mobil",
+      "priority": 2,
+      "category": "加油站",
+      "kw": [
+        "Mobil"
+      ],
+      "queries": [
+        "\"Mobil\" United States storefront",
+        "\"Mobil\" store exterior",
+        "\"Mobil\" United States"
+      ]
+    },
+    {
+      "id": "nb-us",
+      "brand_id": "nb",
+      "rg": "us",
+      "label": "New Balance",
+      "priority": 2,
+      "category": "運動品牌",
+      "kw": [
+        "New Balance"
+      ],
+      "queries": [
+        "\"New Balance\" United States storefront",
+        "\"New Balance\" store exterior",
+        "\"New Balance\" United States"
+      ]
+    },
+    {
+      "id": "planetfitness-us",
+      "brand_id": "planetfitness",
+      "rg": "us",
+      "label": "Planet Fitness",
+      "priority": 2,
+      "category": "健身房",
+      "kw": [
+        "Planet Fitness"
+      ],
+      "queries": [
+        "\"Planet Fitness\" United States storefront",
+        "\"Planet Fitness\" store exterior",
+        "\"Planet Fitness\" United States"
+      ]
+    },
+    {
+      "id": "prada-us",
+      "brand_id": "prada",
+      "rg": "us",
+      "label": "PRADA",
+      "priority": 2,
+      "category": "精品",
+      "kw": [
+        "PRADA",
+        "Prada"
+      ],
+      "queries": [
+        "\"Prada\" United States storefront",
+        "\"Prada\" store exterior",
+        "\"Prada\" United States"
+      ]
+    },
+    {
+      "id": "puma-us",
+      "brand_id": "puma",
+      "rg": "us",
+      "label": "PUMA",
+      "priority": 2,
+      "category": "運動品牌",
+      "kw": [
+        "PUMA",
+        "Puma"
+      ],
+      "queries": [
+        "\"Puma\" United States storefront",
+        "\"Puma\" store exterior",
+        "\"Puma\" United States"
+      ]
+    },
+    {
+      "id": "ralphlauren-us",
+      "brand_id": "ralphlauren",
+      "rg": "us",
+      "label": "Ralph Lauren",
+      "priority": 2,
+      "category": "服飾",
+      "kw": [
+        "Ralph Lauren"
+      ],
+      "queries": [
+        "\"Ralph Lauren\" United States storefront",
+        "\"Ralph Lauren\" store exterior",
+        "\"Ralph Lauren\" United States"
+      ]
+    },
+    {
+      "id": "rolex-us",
+      "brand_id": "rolex",
+      "rg": "us",
+      "label": "勞力士",
+      "priority": 2,
+      "category": "名錶",
+      "kw": [
+        "勞力士",
+        "Rolex"
+      ],
+      "queries": [
+        "\"Rolex\" United States storefront",
+        "\"Rolex\" store exterior",
+        "\"Rolex\" United States"
+      ]
+    },
+    {
+      "id": "skechers-us",
+      "brand_id": "skechers",
+      "rg": "us",
+      "label": "SKECHERS",
+      "priority": 2,
+      "category": "鞋",
+      "kw": [
+        "SKECHERS",
+        "Skechers"
+      ],
+      "queries": [
+        "\"Skechers\" United States storefront",
+        "\"Skechers\" store exterior",
+        "\"Skechers\" United States"
+      ]
+    },
+    {
+      "id": "spotify-us",
+      "brand_id": "spotify",
+      "rg": "us",
+      "label": "Spotify",
+      "priority": 2,
+      "category": "音樂串流",
+      "kw": [
+        "Spotify"
+      ],
+      "queries": [
+        "\"Spotify\" United States storefront",
+        "\"Spotify\" store exterior",
+        "\"Spotify\" United States"
+      ]
+    },
+    {
+      "id": "thenorthface-us",
+      "brand_id": "thenorthface",
+      "rg": "us",
+      "label": "The North Face",
+      "priority": 2,
+      "category": "戶外服飾",
+      "kw": [
+        "The North Face"
+      ],
+      "queries": [
+        "\"The North Face\" United States storefront",
+        "\"The North Face\" store exterior",
+        "\"The North Face\" United States"
+      ]
+    },
+    {
+      "id": "tjmaxx-us",
+      "brand_id": "tjmaxx",
+      "rg": "us",
+      "label": "T.J. Maxx",
+      "priority": 2,
+      "category": "折扣服飾",
+      "kw": [
+        "T.J. Maxx",
+        "TJ Maxx"
+      ],
+      "queries": [
+        "\"TJ Maxx\" United States storefront",
+        "\"TJ Maxx\" store exterior",
+        "\"TJ Maxx\" United States"
+      ]
+    },
+    {
+      "id": "traderjoes-us",
+      "brand_id": "traderjoes",
+      "rg": "us",
+      "label": "Trader Joe's",
+      "priority": 2,
+      "category": "超市",
+      "kw": [
+        "Trader Joe's"
+      ],
+      "queries": [
+        "\"Trader Joe's\" United States storefront",
+        "\"Trader Joe's\" store exterior",
+        "\"Trader Joe's\" United States"
+      ]
+    },
+    {
+      "id": "ubereats-us",
+      "brand_id": "ubereats",
+      "rg": "us",
+      "label": "Uber Eats",
+      "priority": 2,
+      "category": "外送",
+      "kw": [
+        "Uber Eats"
+      ],
+      "queries": [
+        "\"Uber Eats\" United States storefront",
+        "\"Uber Eats\" store exterior",
+        "\"Uber Eats\" United States"
+      ]
+    },
+    {
+      "id": "uhaul-us",
+      "brand_id": "uhaul",
+      "rg": "us",
+      "label": "U-Haul",
+      "priority": 2,
+      "category": "搬家租車",
+      "kw": [
+        "U-Haul"
+      ],
+      "queries": [
+        "\"U-Haul\" United States storefront",
+        "\"U-Haul\" store exterior",
+        "\"U-Haul\" United States"
+      ]
+    },
+    {
+      "id": "underarmour-us",
+      "brand_id": "underarmour",
+      "rg": "us",
+      "label": "Under Armour",
+      "priority": 2,
+      "category": "運動品牌",
+      "kw": [
+        "Under Armour"
+      ],
+      "queries": [
+        "\"Under Armour\" United States storefront",
+        "\"Under Armour\" store exterior",
+        "\"Under Armour\" United States"
+      ]
+    },
+    {
+      "id": "usbank-us",
+      "brand_id": "usbank",
+      "rg": "us",
+      "label": "U.S. Bank",
+      "priority": 2,
+      "category": "銀行",
+      "kw": [
+        "U.S. Bank"
+      ],
+      "queries": [
+        "\"U.S. Bank\" United States storefront",
+        "\"U.S. Bank\" store exterior",
+        "\"U.S. Bank\" United States"
+      ]
+    },
+    {
+      "id": "vans-us",
+      "brand_id": "vans",
+      "rg": "us",
+      "label": "VANS",
+      "priority": 2,
+      "category": "鞋",
+      "kw": [
+        "VANS",
+        "Vans"
+      ],
+      "queries": [
+        "\"Vans\" United States storefront",
+        "\"Vans\" store exterior",
+        "\"Vans\" United States"
+      ]
+    },
+    {
+      "id": "xiaomi-us",
+      "brand_id": "xiaomi",
+      "rg": "us",
+      "label": "小米",
+      "priority": 2,
+      "category": "3C",
+      "kw": [
+        "小米",
+        "Xiaomi"
+      ],
+      "queries": [
+        "\"Xiaomi\" United States storefront",
+        "\"Xiaomi\" store exterior",
+        "\"Xiaomi\" United States"
+      ]
+    },
+    {
+      "id": "yamaha-us",
+      "brand_id": "yamaha",
+      "rg": "us",
+      "label": "YAMAHA",
+      "priority": 2,
+      "category": "機車・樂器",
+      "kw": [
+        "YAMAHA",
+        "Yamaha"
+      ],
+      "queries": [
+        "\"Yamaha\" United States storefront",
+        "\"Yamaha\" store exterior",
+        "\"Yamaha\" United States"
+      ]
+    },
+    {
+      "id": "anytime",
+      "brand_id": "anytime",
+      "rg": "tw",
+      "label": "Anytime Fitness",
+      "priority": 3,
+      "category": "健身房",
+      "kw": [
+        "Anytime Fitness"
+      ],
+      "queries": [
+        "\"Anytime Fitness\" Taiwan storefront",
+        "\"Anytime Fitness\" 門市",
+        "\"Anytime Fitness\" Taiwan store",
+        "\"Anytime Fitness\" Taiwan"
+      ]
+    },
+    {
+      "id": "anzu",
+      "brand_id": "anzu",
+      "rg": "tw",
+      "label": "杏子豬排",
+      "priority": 3,
+      "category": "炸豬排",
+      "kw": [
+        "杏子豬排"
+      ],
+      "queries": [
+        "\"杏子豬排\" Taiwan storefront",
+        "\"杏子豬排\" 門市",
+        "\"杏子豬排\" Taiwan"
+      ]
+    },
+    {
+      "id": "ashoe",
+      "brand_id": "ashoe",
+      "rg": "tw",
+      "label": "阿瘦皮鞋",
+      "priority": 3,
+      "category": "鞋店",
+      "kw": [
+        "阿瘦皮鞋"
+      ],
+      "queries": [
+        "\"阿瘦皮鞋\" Taiwan storefront",
+        "\"阿瘦皮鞋\" 門市",
+        "\"阿瘦皮鞋\" Taiwan"
+      ]
+    },
+    {
+      "id": "blackberry",
+      "brand_id": "blackberry",
+      "rg": "tw",
+      "label": "黑莓機",
+      "priority": 3,
+      "category": "手機",
+      "kw": [
+        "黑莓機",
+        "BlackBerry"
+      ],
+      "queries": [
+        "\"黑莓機\" Taiwan storefront",
+        "\"黑莓機\" 門市",
+        "\"BlackBerry\" Taiwan store",
+        "\"黑莓機\" Taiwan"
+      ]
+    },
+    {
+      "id": "blackwood",
+      "brand_id": "blackwood",
+      "rg": "tw",
+      "label": "黑沃咖啡",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "黑沃咖啡",
+        "Black Wood Coffee"
+      ],
+      "queries": [
+        "\"黑沃咖啡\" Taiwan storefront",
+        "\"黑沃咖啡\" 門市",
+        "\"Black Wood Coffee\" Taiwan store",
+        "\"黑沃咖啡\" Taiwan"
+      ]
+    },
+    {
+      "id": "blockbuster",
+      "brand_id": "blockbuster",
+      "rg": "tw",
+      "label": "百視達",
+      "priority": 3,
+      "category": "影片出租",
+      "kw": [
+        "百視達",
+        "Blockbuster"
+      ],
+      "queries": [
+        "\"百視達\" Taiwan storefront",
+        "\"百視達\" 門市",
+        "\"Blockbuster\" Taiwan store",
+        "\"百視達\" Taiwan"
+      ]
+    },
+    {
+      "id": "c21",
+      "brand_id": "c21",
+      "rg": "tw",
+      "label": "21世紀不動產",
+      "priority": 3,
+      "category": "房仲",
+      "kw": [
+        "21世紀不動產",
+        "Century 21"
+      ],
+      "queries": [
+        "\"21世紀不動產\" Taiwan storefront",
+        "\"21世紀不動產\" 門市",
+        "\"Century 21\" Taiwan store",
+        "\"21世紀不動產\" Taiwan"
+      ]
+    },
+    {
+      "id": "carlsberg",
+      "brand_id": "carlsberg",
+      "rg": "tw",
+      "label": "嘉士伯",
+      "priority": 3,
+      "category": "啤酒",
+      "kw": [
+        "嘉士伯",
+        "Carlsberg"
+      ],
+      "queries": [
+        "\"嘉士伯\" Taiwan storefront",
+        "\"嘉士伯\" 門市",
+        "\"Carlsberg\" Taiwan store",
+        "\"嘉士伯\" Taiwan"
+      ]
+    },
+    {
+      "id": "chaju",
+      "brand_id": "chaju",
+      "rg": "tw",
+      "label": "茶聚",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "茶聚"
+      ],
+      "queries": [
+        "\"茶聚\" Taiwan storefront",
+        "\"茶聚\" 門市",
+        "\"茶聚\" Taiwan"
+      ]
+    },
+    {
+      "id": "chengzhen",
+      "brand_id": "chengzhen",
+      "rg": "tw",
+      "label": "成真咖啡",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "成真咖啡"
+      ],
+      "queries": [
+        "\"成真咖啡\" Taiwan storefront",
+        "\"成真咖啡\" 門市",
+        "\"成真咖啡\" Taiwan"
+      ]
+    },
+    {
+      "id": "chiandu",
+      "brand_id": "chiandu",
+      "rg": "tw",
+      "label": "錢都涮涮鍋",
+      "priority": 3,
+      "category": "涮涮鍋",
+      "kw": [
+        "錢都涮涮鍋"
+      ],
+      "queries": [
+        "\"錢都涮涮鍋\" Taiwan storefront",
+        "\"錢都涮涮鍋\" 門市",
+        "\"錢都涮涮鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "chicha",
+      "brand_id": "chicha",
+      "rg": "tw",
+      "label": "吃茶三千",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "吃茶三千",
+        "CHICHA San Chen"
+      ],
+      "queries": [
+        "\"吃茶三千\" Taiwan storefront",
+        "\"吃茶三千\" 門市",
+        "\"CHICHA San Chen\" Taiwan store",
+        "\"吃茶三千\" Taiwan"
+      ]
+    },
+    {
+      "id": "chishang",
+      "brand_id": "chishang",
+      "rg": "tw",
+      "label": "悟饕池上飯包",
+      "priority": 3,
+      "category": "便當",
+      "kw": [
+        "悟饕池上飯包"
+      ],
+      "queries": [
+        "\"悟饕池上飯包\" Taiwan storefront",
+        "\"悟饕池上飯包\" 門市",
+        "\"悟饕池上飯包\" Taiwan"
+      ]
+    },
+    {
+      "id": "cocoichi",
+      "brand_id": "cocoichi",
+      "rg": "tw",
+      "label": "CoCo壹番屋",
+      "priority": 3,
+      "category": "咖哩飯",
+      "kw": [
+        "CoCo壹番屋",
+        "CoCo Ichibanya"
+      ],
+      "queries": [
+        "\"CoCo壹番屋\" Taiwan storefront",
+        "\"CoCo壹番屋\" 門市",
+        "\"CoCo Ichibanya\" Taiwan store",
+        "\"CoCo壹番屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "columbia",
+      "brand_id": "columbia",
+      "rg": "tw",
+      "label": "Columbia",
+      "priority": 3,
+      "category": "戶外服飾",
+      "kw": [
+        "Columbia"
+      ],
+      "queries": [
+        "\"Columbia\" Taiwan storefront",
+        "\"Columbia\" 門市",
+        "\"Columbia\" Taiwan store",
+        "\"Columbia\" Taiwan"
+      ]
+    },
+    {
+      "id": "curves",
+      "brand_id": "curves",
+      "rg": "tw",
+      "label": "Curves",
+      "priority": 3,
+      "category": "女性健身房",
+      "kw": [
+        "Curves"
+      ],
+      "queries": [
+        "\"Curves\" Taiwan storefront",
+        "\"Curves\" 門市",
+        "\"Curves\" Taiwan store",
+        "\"Curves\" Taiwan"
+      ]
+    },
+    {
+      "id": "daming",
+      "brand_id": "daming",
+      "rg": "tw",
+      "label": "大茗本位製茶堂",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "大茗本位製茶堂",
+        "Da Ming"
+      ],
+      "queries": [
+        "\"大茗本位製茶堂\" Taiwan storefront",
+        "\"大茗本位製茶堂\" 門市",
+        "\"Da Ming\" Taiwan store",
+        "\"大茗本位製茶堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "dapu",
+      "brand_id": "dapu",
+      "rg": "tw",
+      "label": "大埔鐵板燒",
+      "priority": 3,
+      "category": "鐵板燒",
+      "kw": [
+        "大埔鐵板燒",
+        "Dapu Teppanyaki"
+      ],
+      "queries": [
+        "\"大埔鐵板燒\" Taiwan storefront",
+        "\"大埔鐵板燒\" 門市",
+        "\"Dapu Teppanyaki\" Taiwan store",
+        "\"大埔鐵板燒\" Taiwan"
+      ]
+    },
+    {
+      "id": "daxin",
+      "brand_id": "daxin",
+      "rg": "tw",
+      "label": "大心新泰式麵食",
+      "priority": 3,
+      "category": "泰式麵食",
+      "kw": [
+        "大心新泰式麵食"
+      ],
+      "queries": [
+        "\"大心新泰式麵食\" Taiwan storefront",
+        "\"大心新泰式麵食\" 門市",
+        "\"大心新泰式麵食\" Taiwan"
+      ]
+    },
+    {
+      "id": "daxueoptical",
+      "brand_id": "daxueoptical",
+      "rg": "tw",
+      "label": "大學眼鏡",
+      "priority": 3,
+      "category": "眼鏡",
+      "kw": [
+        "大學眼鏡"
+      ],
+      "queries": [
+        "\"大學眼鏡\" Taiwan storefront",
+        "\"大學眼鏡\" 門市",
+        "\"大學眼鏡\" Taiwan"
+      ]
+    },
+    {
+      "id": "dingding",
+      "brand_id": "dingding",
+      "rg": "tw",
+      "label": "丁丁藥局",
+      "priority": 3,
+      "category": "藥局",
+      "kw": [
+        "丁丁藥局"
+      ],
+      "queries": [
+        "\"丁丁藥局\" Taiwan storefront",
+        "\"丁丁藥局\" 門市",
+        "\"丁丁藥局\" Taiwan"
+      ]
+    },
+    {
+      "id": "dingshi8",
+      "brand_id": "dingshi8",
+      "rg": "tw",
+      "label": "定食8",
+      "priority": 3,
+      "category": "日式定食",
+      "kw": [
+        "定食8"
+      ],
+      "queries": [
+        "\"定食8\" Taiwan storefront",
+        "\"定食8\" 門市",
+        "\"定食8\" Taiwan"
+      ]
+    },
+    {
+      "id": "dingwang",
+      "brand_id": "dingwang",
+      "rg": "tw",
+      "label": "鼎王麻辣鍋",
+      "priority": 3,
+      "category": "麻辣鍋",
+      "kw": [
+        "鼎王麻辣鍋",
+        "Tripod King"
+      ],
+      "queries": [
+        "\"鼎王麻辣鍋\" Taiwan storefront",
+        "\"鼎王麻辣鍋\" 門市",
+        "\"Tripod King\" Taiwan store",
+        "\"鼎王麻辣鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "dove",
+      "brand_id": "dove",
+      "rg": "tw",
+      "label": "多芬",
+      "priority": 3,
+      "category": "清潔保養",
+      "kw": [
+        "多芬",
+        "Dove"
+      ],
+      "queries": [
+        "\"多芬\" Taiwan storefront",
+        "\"多芬\" 門市",
+        "\"Dove\" Taiwan store",
+        "\"多芬\" Taiwan"
+      ]
+    },
+    {
+      "id": "drmartens",
+      "brand_id": "drmartens",
+      "rg": "tw",
+      "label": "Dr. Martens",
+      "priority": 3,
+      "category": "靴",
+      "kw": [
+        "Dr. Martens"
+      ],
+      "queries": [
+        "\"Dr. Martens\" Taiwan storefront",
+        "\"Dr. Martens\" 門市",
+        "\"Dr. Martens\" Taiwan store",
+        "\"Dr. Martens\" Taiwan"
+      ]
+    },
+    {
+      "id": "duoheshui",
+      "brand_id": "duoheshui",
+      "rg": "tw",
+      "label": "多喝水",
+      "priority": 3,
+      "category": "礦泉水",
+      "kw": [
+        "多喝水",
+        "Duo He Shui"
+      ],
+      "queries": [
+        "\"多喝水\" Taiwan storefront",
+        "\"多喝水\" 門市",
+        "\"Duo He Shui\" Taiwan store",
+        "\"多喝水\" Taiwan"
+      ]
+    },
+    {
+      "id": "eatogether",
+      "brand_id": "eatogether",
+      "rg": "tw",
+      "label": "饗食天堂",
+      "priority": 3,
+      "category": "吃到飽",
+      "kw": [
+        "饗食天堂",
+        "Eatogether"
+      ],
+      "queries": [
+        "\"饗食天堂\" Taiwan storefront",
+        "\"饗食天堂\" 門市",
+        "\"Eatogether\" Taiwan store",
+        "\"饗食天堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "etwarm",
+      "brand_id": "etwarm",
+      "rg": "tw",
+      "label": "東森房屋",
+      "priority": 3,
+      "category": "房仲",
+      "kw": [
+        "東森房屋",
+        "ETwarm"
+      ],
+      "queries": [
+        "\"東森房屋\" Taiwan storefront",
+        "\"東森房屋\" 門市",
+        "\"ETwarm\" Taiwan store",
+        "\"東森房屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "fendi",
+      "brand_id": "fendi",
+      "rg": "tw",
+      "label": "FENDI",
+      "priority": 3,
+      "category": "精品",
+      "kw": [
+        "FENDI",
+        "Fendi"
+      ],
+      "queries": [
+        "\"FENDI\" Taiwan storefront",
+        "\"FENDI\" 門市",
+        "\"Fendi\" Taiwan store",
+        "\"FENDI\" Taiwan"
+      ]
+    },
+    {
+      "id": "fitfactory",
+      "brand_id": "fitfactory",
+      "rg": "tw",
+      "label": "健身工廠",
+      "priority": 3,
+      "category": "健身房",
+      "kw": [
+        "健身工廠",
+        "Fitness Factory"
+      ],
+      "queries": [
+        "\"健身工廠\" Taiwan storefront",
+        "\"健身工廠\" 門市",
+        "\"Fitness Factory\" Taiwan store",
+        "\"健身工廠\" Taiwan"
+      ]
+    },
+    {
+      "id": "gillette",
+      "brand_id": "gillette",
+      "rg": "tw",
+      "label": "吉列",
+      "priority": 3,
+      "category": "刮鬍刀",
+      "kw": [
+        "吉列",
+        "Gillette"
+      ],
+      "queries": [
+        "\"吉列\" Taiwan storefront",
+        "\"吉列\" 門市",
+        "\"Gillette\" Taiwan store",
+        "\"吉列\" Taiwan"
+      ]
+    },
+    {
+      "id": "giordano",
+      "brand_id": "giordano",
+      "rg": "tw",
+      "label": "佐丹奴",
+      "priority": 3,
+      "category": "服飾",
+      "kw": [
+        "佐丹奴",
+        "Giordano"
+      ],
+      "queries": [
+        "\"佐丹奴\" Taiwan storefront",
+        "\"佐丹奴\" 門市",
+        "\"Giordano\" Taiwan store",
+        "\"佐丹奴\" Taiwan"
+      ]
+    },
+    {
+      "id": "gyukaku",
+      "brand_id": "gyukaku",
+      "rg": "tw",
+      "label": "牛角",
+      "priority": 3,
+      "category": "燒肉",
+      "kw": [
+        "牛角",
+        "Gyu-Kaku"
+      ],
+      "queries": [
+        "\"牛角\" Taiwan storefront",
+        "\"牛角\" 門市",
+        "\"Gyu-Kaku\" Taiwan store",
+        "\"牛角\" Taiwan"
+      ]
+    },
+    {
+      "id": "hamazushi",
+      "brand_id": "hamazushi",
+      "rg": "tw",
+      "label": "はま壽司",
+      "priority": 3,
+      "category": "迴轉壽司",
+      "kw": [
+        "はま壽司",
+        "Hamazushi"
+      ],
+      "queries": [
+        "\"はま壽司\" Taiwan storefront",
+        "\"はま壽司\" 門市",
+        "\"Hamazushi\" Taiwan store",
+        "\"はま壽司\" Taiwan"
+      ]
+    },
+    {
+      "id": "hangten",
+      "brand_id": "hangten",
+      "rg": "tw",
+      "label": "Hang Ten",
+      "priority": 3,
+      "category": "服飾",
+      "kw": [
+        "Hang Ten"
+      ],
+      "queries": [
+        "\"Hang Ten\" Taiwan storefront",
+        "\"Hang Ten\" 門市",
+        "\"Hang Ten\" Taiwan store",
+        "\"Hang Ten\" Taiwan"
+      ]
+    },
+    {
+      "id": "hechalou",
+      "brand_id": "hechalou",
+      "rg": "tw",
+      "label": "鶴茶樓",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "鶴茶樓",
+        "Hechalou"
+      ],
+      "queries": [
+        "\"鶴茶樓\" Taiwan storefront",
+        "\"鶴茶樓\" 門市",
+        "\"Hechalou\" Taiwan store",
+        "\"鶴茶樓\" Taiwan"
+      ]
+    },
+    {
+      "id": "hoshino",
+      "brand_id": "hoshino",
+      "rg": "tw",
+      "label": "星乃珈琲店",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "星乃珈琲店",
+        "Hoshino Coffee"
+      ],
+      "queries": [
+        "\"星乃珈琲店\" Taiwan storefront",
+        "\"星乃珈琲店\" 門市",
+        "\"Hoshino Coffee\" Taiwan store",
+        "\"星乃珈琲店\" Taiwan"
+      ]
+    },
+    {
+      "id": "huada",
+      "brand_id": "huada",
+      "rg": "tw",
+      "label": "樺達奶茶",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "樺達奶茶"
+      ],
+      "queries": [
+        "\"樺達奶茶\" Taiwan storefront",
+        "\"樺達奶茶\" 門市",
+        "\"樺達奶茶\" Taiwan"
+      ]
+    },
+    {
+      "id": "ichiran",
+      "brand_id": "ichiran",
+      "rg": "tw",
+      "label": "一蘭拉麵",
+      "priority": 3,
+      "category": "拉麵",
+      "kw": [
+        "一蘭拉麵",
+        "Ichiran"
+      ],
+      "queries": [
+        "\"一蘭拉麵\" Taiwan storefront",
+        "\"一蘭拉麵\" 門市",
+        "\"Ichiran\" Taiwan store",
+        "\"一蘭拉麵\" Taiwan"
+      ]
+    },
+    {
+      "id": "ippudo",
+      "brand_id": "ippudo",
+      "rg": "tw",
+      "label": "一風堂",
+      "priority": 3,
+      "category": "拉麵",
+      "kw": [
+        "一風堂",
+        "Ippudo"
+      ],
+      "queries": [
+        "\"一風堂\" Taiwan storefront",
+        "\"一風堂\" 門市",
+        "\"Ippudo\" Taiwan store",
+        "\"一風堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "jiashangbao",
+      "brand_id": "jiashangbao",
+      "rg": "tw",
+      "label": "呷尚寶",
+      "priority": 3,
+      "category": "早餐店",
+      "kw": [
+        "呷尚寶"
+      ],
+      "queries": [
+        "\"呷尚寶\" Taiwan storefront",
+        "\"呷尚寶\" 門市",
+        "\"呷尚寶\" Taiwan"
+      ]
+    },
+    {
+      "id": "jiuntofu",
+      "brand_id": "jiuntofu",
+      "rg": "tw",
+      "label": "涓豆腐",
+      "priority": 3,
+      "category": "韓式豆腐鍋",
+      "kw": [
+        "涓豆腐",
+        "Jiun Tofu"
+      ],
+      "queries": [
+        "\"涓豆腐\" Taiwan storefront",
+        "\"涓豆腐\" 門市",
+        "\"Jiun Tofu\" Taiwan store",
+        "\"涓豆腐\" Taiwan"
+      ]
+    },
+    {
+      "id": "jkopay",
+      "brand_id": "jkopay",
+      "rg": "tw",
+      "label": "街口支付",
+      "priority": 3,
+      "category": "行動支付",
+      "kw": [
+        "街口支付",
+        "JKOPAY"
+      ],
+      "queries": [
+        "\"街口支付\" Taiwan storefront",
+        "\"街口支付\" 門市",
+        "\"JKOPAY\" Taiwan store",
+        "\"街口支付\" Taiwan"
+      ]
+    },
+    {
+      "id": "kangqinglong",
+      "brand_id": "kangqinglong",
+      "rg": "tw",
+      "label": "康青龍",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "康青龍"
+      ],
+      "queries": [
+        "\"康青龍\" Taiwan storefront",
+        "\"康青龍\" 門市",
+        "\"康青龍\" Taiwan"
+      ]
+    },
+    {
+      "id": "kanpai",
+      "brand_id": "kanpai",
+      "rg": "tw",
+      "label": "乾杯",
+      "priority": 3,
+      "category": "燒肉",
+      "kw": [
+        "乾杯",
+        "Kanpai"
+      ],
+      "queries": [
+        "\"乾杯\" Taiwan storefront",
+        "\"乾杯\" 門市",
+        "\"Kanpai\" Taiwan store",
+        "\"乾杯\" Taiwan"
+      ]
+    },
+    {
+      "id": "karuizawa",
+      "brand_id": "karuizawa",
+      "rg": "tw",
+      "label": "輕井澤鍋物",
+      "priority": 3,
+      "category": "火鍋",
+      "kw": [
+        "輕井澤鍋物"
+      ],
+      "queries": [
+        "\"輕井澤鍋物\" Taiwan storefront",
+        "\"輕井澤鍋物\" 門市",
+        "\"輕井澤鍋物\" Taiwan"
+      ]
+    },
+    {
+      "id": "kerou",
+      "brand_id": "kerou",
+      "rg": "tw",
+      "label": "嗑肉石鍋",
+      "priority": 3,
+      "category": "石鍋",
+      "kw": [
+        "嗑肉石鍋"
+      ],
+      "queries": [
+        "\"嗑肉石鍋\" Taiwan storefront",
+        "\"嗑肉石鍋\" 門市",
+        "\"嗑肉石鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "kiehls",
+      "brand_id": "kiehls",
+      "rg": "tw",
+      "label": "Kiehl's",
+      "priority": 3,
+      "category": "保養品",
+      "kw": [
+        "Kiehl's"
+      ],
+      "queries": [
+        "\"Kiehl's\" Taiwan storefront",
+        "\"Kiehl's\" 門市",
+        "\"Kiehl's\" Taiwan store",
+        "\"Kiehl's\" Taiwan"
+      ]
+    },
+    {
+      "id": "kobayashi",
+      "brand_id": "kobayashi",
+      "rg": "tw",
+      "label": "小林眼鏡",
+      "priority": 3,
+      "category": "眼鏡行",
+      "kw": [
+        "小林眼鏡",
+        "Kobayashi Optical"
+      ],
+      "queries": [
+        "\"小林眼鏡\" Taiwan storefront",
+        "\"小林眼鏡\" 門市",
+        "\"Kobayashi Optical\" Taiwan store",
+        "\"小林眼鏡\" Taiwan"
+      ]
+    },
+    {
+      "id": "komeda",
+      "brand_id": "komeda",
+      "rg": "tw",
+      "label": "客美多咖啡",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "客美多咖啡",
+        "Komeda's Coffee"
+      ],
+      "queries": [
+        "\"客美多咖啡\" Taiwan storefront",
+        "\"客美多咖啡\" 門市",
+        "\"Komeda's Coffee\" Taiwan store",
+        "\"客美多咖啡\" Taiwan"
+      ]
+    },
+    {
+      "id": "lacoste",
+      "brand_id": "lacoste",
+      "rg": "tw",
+      "label": "Lacoste",
+      "priority": 3,
+      "category": "服飾",
+      "kw": [
+        "Lacoste"
+      ],
+      "queries": [
+        "\"Lacoste\" Taiwan storefront",
+        "\"Lacoste\" 門市",
+        "\"Lacoste\" Taiwan store",
+        "\"Lacoste\" Taiwan"
+      ]
+    },
+    {
+      "id": "landmark",
+      "brand_id": "landmark",
+      "rg": "tw",
+      "label": "地標網通",
+      "priority": 3,
+      "category": "通訊行",
+      "kw": [
+        "地標網通"
+      ],
+      "queries": [
+        "\"地標網通\" Taiwan storefront",
+        "\"地標網通\" 門市",
+        "\"地標網通\" Taiwan"
+      ]
+    },
+    {
+      "id": "laolai",
+      "brand_id": "laolai",
+      "rg": "tw",
+      "label": "老賴茶棧",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "老賴茶棧"
+      ],
+      "queries": [
+        "\"老賴茶棧\" Taiwan storefront",
+        "\"老賴茶棧\" 門市",
+        "\"老賴茶棧\" Taiwan"
+      ]
+    },
+    {
+      "id": "laoxianjue",
+      "brand_id": "laoxianjue",
+      "rg": "tw",
+      "label": "老先覺",
+      "priority": 3,
+      "category": "個人鍋",
+      "kw": [
+        "老先覺"
+      ],
+      "queries": [
+        "\"老先覺\" Taiwan storefront",
+        "\"老先覺\" 門市",
+        "\"老先覺\" Taiwan"
+      ]
+    },
+    {
+      "id": "lativ",
+      "brand_id": "lativ",
+      "rg": "tw",
+      "label": "lativ",
+      "priority": 3,
+      "category": "服飾",
+      "kw": [
+        "lativ"
+      ],
+      "queries": [
+        "\"lativ\" Taiwan storefront",
+        "\"lativ\" 門市",
+        "\"lativ\" Taiwan store",
+        "\"lativ\" Taiwan"
+      ]
+    },
+    {
+      "id": "letscafe",
+      "brand_id": "letscafe",
+      "rg": "tw",
+      "label": "Let's Café",
+      "priority": 3,
+      "category": "超商咖啡",
+      "kw": [
+        "Let's Café",
+        "Let's Cafe"
+      ],
+      "queries": [
+        "\"Let's Café\" Taiwan storefront",
+        "\"Let's Café\" 門市",
+        "\"Let's Cafe\" Taiwan store",
+        "\"Let's Café\" Taiwan"
+      ]
+    },
+    {
+      "id": "loreal",
+      "brand_id": "loreal",
+      "rg": "tw",
+      "label": "巴黎萊雅",
+      "priority": 3,
+      "category": "美妝",
+      "kw": [
+        "巴黎萊雅",
+        "L'Oréal"
+      ],
+      "queries": [
+        "\"巴黎萊雅\" Taiwan storefront",
+        "\"巴黎萊雅\" 門市",
+        "\"L'Oréal\" Taiwan store",
+        "\"巴黎萊雅\" Taiwan"
+      ]
+    },
+    {
+      "id": "lush",
+      "brand_id": "lush",
+      "rg": "tw",
+      "label": "LUSH",
+      "priority": 3,
+      "category": "手工香皂",
+      "kw": [
+        "LUSH"
+      ],
+      "queries": [
+        "\"LUSH\" Taiwan storefront",
+        "\"LUSH\" 門市",
+        "\"LUSH\" Taiwan store",
+        "\"LUSH\" Taiwan"
+      ]
+    },
+    {
+      "id": "machimachi",
+      "brand_id": "machimachi",
+      "rg": "tw",
+      "label": "麥吉",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "麥吉",
+        "machi machi"
+      ],
+      "queries": [
+        "\"麥吉\" Taiwan storefront",
+        "\"麥吉\" 門市",
+        "\"machi machi\" Taiwan store",
+        "\"麥吉\" Taiwan"
+      ]
+    },
+    {
+      "id": "mala",
+      "brand_id": "mala",
+      "rg": "tw",
+      "label": "馬辣",
+      "priority": 3,
+      "category": "麻辣鍋",
+      "kw": [
+        "馬辣",
+        "Mala Hot Pot"
+      ],
+      "queries": [
+        "\"馬辣\" Taiwan storefront",
+        "\"馬辣\" 門市",
+        "\"Mala Hot Pot\" Taiwan store",
+        "\"馬辣\" Taiwan"
+      ]
+    },
+    {
+      "id": "marugame",
+      "brand_id": "marugame",
+      "rg": "tw",
+      "label": "丸龜製麵",
+      "priority": 3,
+      "category": "烏龍麵",
+      "kw": [
+        "丸龜製麵",
+        "Marugame Seimen"
+      ],
+      "queries": [
+        "\"丸龜製麵\" Taiwan storefront",
+        "\"丸龜製麵\" 門市",
+        "\"Marugame Seimen\" Taiwan store",
+        "\"丸龜製麵\" Taiwan"
+      ]
+    },
+    {
+      "id": "matsuya",
+      "brand_id": "matsuya",
+      "rg": "tw",
+      "label": "松屋",
+      "priority": 3,
+      "category": "牛丼",
+      "kw": [
+        "松屋",
+        "Matsuya"
+      ],
+      "queries": [
+        "\"松屋\" Taiwan storefront",
+        "\"松屋\" 門市",
+        "\"Matsuya\" Taiwan store",
+        "\"松屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "maxwell",
+      "brand_id": "maxwell",
+      "rg": "tw",
+      "label": "麥斯威爾",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "麥斯威爾",
+        "Maxwell House"
+      ],
+      "queries": [
+        "\"麥斯威爾\" Taiwan storefront",
+        "\"麥斯威爾\" 門市",
+        "\"Maxwell House\" Taiwan store",
+        "\"麥斯威爾\" Taiwan"
+      ]
+    },
+    {
+      "id": "merida",
+      "brand_id": "merida",
+      "rg": "tw",
+      "label": "美利達",
+      "priority": 3,
+      "category": "自行車",
+      "kw": [
+        "美利達",
+        "Merida"
+      ],
+      "queries": [
+        "\"美利達\" Taiwan storefront",
+        "\"美利達\" 門市",
+        "\"Merida\" Taiwan store",
+        "\"美利達\" Taiwan"
+      ]
+    },
+    {
+      "id": "momentum",
+      "brand_id": "momentum",
+      "rg": "tw",
+      "label": "摩曼頓",
+      "priority": 3,
+      "category": "運動用品",
+      "kw": [
+        "摩曼頓",
+        "Momentum"
+      ],
+      "queries": [
+        "\"摩曼頓\" Taiwan storefront",
+        "\"摩曼頓\" 門市",
+        "\"Momentum\" Taiwan store",
+        "\"摩曼頓\" Taiwan"
+      ]
+    },
+    {
+      "id": "montbell",
+      "brand_id": "montbell",
+      "rg": "tw",
+      "label": "mont-bell",
+      "priority": 3,
+      "category": "登山用品",
+      "kw": [
+        "mont-bell"
+      ],
+      "queries": [
+        "\"mont-bell\" Taiwan storefront",
+        "\"mont-bell\" 門市",
+        "\"mont-bell\" Taiwan store",
+        "\"mont-bell\" Taiwan"
+      ]
+    },
+    {
+      "id": "morningkitchen",
+      "brand_id": "morningkitchen",
+      "rg": "tw",
+      "label": "晨間廚房",
+      "priority": 3,
+      "category": "早餐店",
+      "kw": [
+        "晨間廚房"
+      ],
+      "queries": [
+        "\"晨間廚房\" Taiwan storefront",
+        "\"晨間廚房\" 門市",
+        "\"晨間廚房\" Taiwan"
+      ]
+    },
+    {
+      "id": "mrwish",
+      "brand_id": "mrwish",
+      "rg": "tw",
+      "label": "Mr.Wish",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "Mr.Wish"
+      ],
+      "queries": [
+        "\"Mr.Wish\" Taiwan storefront",
+        "\"Mr.Wish\" 門市",
+        "\"Mr.Wish\" Taiwan store",
+        "\"Mr.Wish\" Taiwan"
+      ]
+    },
+    {
+      "id": "net",
+      "brand_id": "net",
+      "rg": "tw",
+      "label": "NET",
+      "priority": 3,
+      "category": "服飾",
+      "kw": [
+        "NET"
+      ],
+      "queries": [
+        "\"NET\" Taiwan storefront",
+        "\"NET\" 門市",
+        "\"NET\" Taiwan store",
+        "\"NET\" Taiwan"
+      ]
+    },
+    {
+      "id": "nine9",
+      "brand_id": "nine9",
+      "rg": "tw",
+      "label": "九乘九文具",
+      "priority": 3,
+      "category": "文具",
+      "kw": [
+        "九乘九文具"
+      ],
+      "queries": [
+        "\"九乘九文具\" Taiwan storefront",
+        "\"九乘九文具\" 門市",
+        "\"九乘九文具\" Taiwan"
+      ]
+    },
+    {
+      "id": "nobel",
+      "brand_id": "nobel",
+      "rg": "tw",
+      "label": "諾貝爾書城",
+      "priority": 3,
+      "category": "書店",
+      "kw": [
+        "諾貝爾書城"
+      ],
+      "queries": [
+        "\"諾貝爾書城\" Taiwan storefront",
+        "\"諾貝爾書城\" 門市",
+        "\"諾貝爾書城\" Taiwan"
+      ]
+    },
+    {
+      "id": "ootoya",
+      "brand_id": "ootoya",
+      "rg": "tw",
+      "label": "大戶屋",
+      "priority": 3,
+      "category": "日式定食",
+      "kw": [
+        "大戶屋",
+        "Ootoya"
+      ],
+      "queries": [
+        "\"大戶屋\" Taiwan storefront",
+        "\"大戶屋\" 門市",
+        "\"Ootoya\" Taiwan store",
+        "\"大戶屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "palsaik",
+      "brand_id": "palsaik",
+      "rg": "tw",
+      "label": "八色烤肉",
+      "priority": 3,
+      "category": "韓式烤肉",
+      "kw": [
+        "八色烤肉",
+        "Palsaik"
+      ],
+      "queries": [
+        "\"八色烤肉\" Taiwan storefront",
+        "\"八色烤肉\" 門市",
+        "\"Palsaik\" Taiwan store",
+        "\"八色烤肉\" Taiwan"
+      ]
+    },
+    {
+      "id": "paolyta",
+      "brand_id": "paolyta",
+      "rg": "tw",
+      "label": "保力達B",
+      "priority": 3,
+      "category": "提神藥酒",
+      "kw": [
+        "保力達B",
+        "Paolyta B"
+      ],
+      "queries": [
+        "\"保力達B\" Taiwan storefront",
+        "\"保力達B\" 門市",
+        "\"Paolyta B\" Taiwan store",
+        "\"保力達B\" Taiwan"
+      ]
+    },
+    {
+      "id": "parker",
+      "brand_id": "parker",
+      "rg": "tw",
+      "label": "派克雞排",
+      "priority": 3,
+      "category": "雞排",
+      "kw": [
+        "派克雞排",
+        "Parker Chicken"
+      ],
+      "queries": [
+        "\"派克雞排\" Taiwan storefront",
+        "\"派克雞排\" 門市",
+        "\"Parker Chicken\" Taiwan store",
+        "\"派克雞排\" Taiwan"
+      ]
+    },
+    {
+      "id": "partyworldstar",
+      "brand_id": "partyworldstar",
+      "rg": "tw",
+      "label": "星聚點",
+      "priority": 3,
+      "category": "KTV",
+      "kw": [
+        "星聚點",
+        "Partyworld Star"
+      ],
+      "queries": [
+        "\"星聚點\" Taiwan storefront",
+        "\"星聚點\" 門市",
+        "\"Partyworld Star\" Taiwan store",
+        "\"星聚點\" Taiwan"
+      ]
+    },
+    {
+      "id": "patagonia",
+      "brand_id": "patagonia",
+      "rg": "tw",
+      "label": "Patagonia",
+      "priority": 3,
+      "category": "戶外服飾",
+      "kw": [
+        "Patagonia"
+      ],
+      "queries": [
+        "\"Patagonia\" Taiwan storefront",
+        "\"Patagonia\" 門市",
+        "\"Patagonia\" Taiwan store",
+        "\"Patagonia\" Taiwan"
+      ]
+    },
+    {
+      "id": "pchome",
+      "brand_id": "pchome",
+      "rg": "tw",
+      "label": "PChome",
+      "priority": 3,
+      "category": "電商",
+      "kw": [
+        "PChome"
+      ],
+      "queries": [
+        "\"PChome\" Taiwan storefront",
+        "\"PChome\" 門市",
+        "\"PChome\" Taiwan store",
+        "\"PChome\" Taiwan"
+      ]
+    },
+    {
+      "id": "pepperlunch",
+      "brand_id": "pepperlunch",
+      "rg": "tw",
+      "label": "胡椒廚房",
+      "priority": 3,
+      "category": "鐵板飯",
+      "kw": [
+        "胡椒廚房",
+        "Pepper Lunch"
+      ],
+      "queries": [
+        "\"胡椒廚房\" Taiwan storefront",
+        "\"胡椒廚房\" 門市",
+        "\"Pepper Lunch\" Taiwan store",
+        "\"胡椒廚房\" Taiwan"
+      ]
+    },
+    {
+      "id": "qbhouse",
+      "brand_id": "qbhouse",
+      "rg": "tw",
+      "label": "QB HOUSE",
+      "priority": 3,
+      "category": "快剪",
+      "kw": [
+        "QB HOUSE"
+      ],
+      "queries": [
+        "\"QB HOUSE\" Taiwan storefront",
+        "\"QB HOUSE\" 門市",
+        "\"QB HOUSE\" Taiwan store",
+        "\"QB HOUSE\" Taiwan"
+      ]
+    },
+    {
+      "id": "qingyuan",
+      "brand_id": "qingyuan",
+      "rg": "tw",
+      "label": "清原芋圓",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "清原芋圓",
+        "Ching Yuan"
+      ],
+      "queries": [
+        "\"清原芋圓\" Taiwan storefront",
+        "\"清原芋圓\" 門市",
+        "\"Ching Yuan\" Taiwan store",
+        "\"清原芋圓\" Taiwan"
+      ]
+    },
+    {
+      "id": "sasa",
+      "brand_id": "sasa",
+      "rg": "tw",
+      "label": "莎莎",
+      "priority": 3,
+      "category": "美妝",
+      "kw": [
+        "莎莎",
+        "Sasa"
+      ],
+      "queries": [
+        "\"莎莎\" Taiwan storefront",
+        "\"莎莎\" 門市",
+        "\"Sasa\" Taiwan store",
+        "\"莎莎\" Taiwan"
+      ]
+    },
+    {
+      "id": "seattlecoffee",
+      "brand_id": "seattlecoffee",
+      "rg": "tw",
+      "label": "西雅圖極品咖啡",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "西雅圖極品咖啡"
+      ],
+      "queries": [
+        "\"西雅圖極品咖啡\" Taiwan storefront",
+        "\"西雅圖極品咖啡\" 門市",
+        "\"西雅圖極品咖啡\" Taiwan"
+      ]
+    },
+    {
+      "id": "secondfloor",
+      "brand_id": "secondfloor",
+      "rg": "tw",
+      "label": "貳樓",
+      "priority": 3,
+      "category": "早午餐",
+      "kw": [
+        "貳樓",
+        "Second Floor"
+      ],
+      "queries": [
+        "\"貳樓\" Taiwan storefront",
+        "\"貳樓\" 門市",
+        "\"Second Floor\" Taiwan store",
+        "\"貳樓\" Taiwan"
+      ]
+    },
+    {
+      "id": "senao",
+      "brand_id": "senao",
+      "rg": "tw",
+      "label": "神腦國際",
+      "priority": 3,
+      "category": "通訊行",
+      "kw": [
+        "神腦國際",
+        "Senao"
+      ],
+      "queries": [
+        "\"神腦國際\" Taiwan storefront",
+        "\"神腦國際\" 門市",
+        "\"Senao\" Taiwan store",
+        "\"神腦國際\" Taiwan"
+      ]
+    },
+    {
+      "id": "shabuyou",
+      "brand_id": "shabuyou",
+      "rg": "tw",
+      "label": "涮乃葉",
+      "priority": 3,
+      "category": "涮涮鍋",
+      "kw": [
+        "涮乃葉",
+        "Shabu-Yo"
+      ],
+      "queries": [
+        "\"涮乃葉\" Taiwan storefront",
+        "\"涮乃葉\" 門市",
+        "\"Shabu-Yo\" Taiwan store",
+        "\"涮乃葉\" Taiwan"
+      ]
+    },
+    {
+      "id": "shinyeh",
+      "brand_id": "shinyeh",
+      "rg": "tw",
+      "label": "欣葉",
+      "priority": 3,
+      "category": "台菜",
+      "kw": [
+        "欣葉",
+        "Shin Yeh"
+      ],
+      "queries": [
+        "\"欣葉\" Taiwan storefront",
+        "\"欣葉\" 門市",
+        "\"Shin Yeh\" Taiwan store",
+        "\"欣葉\" Taiwan"
+      ]
+    },
+    {
+      "id": "shoesfamily",
+      "brand_id": "shoesfamily",
+      "rg": "tw",
+      "label": "鞋全家福",
+      "priority": 3,
+      "category": "鞋店",
+      "kw": [
+        "鞋全家福",
+        "Shoes Family"
+      ],
+      "queries": [
+        "\"鞋全家福\" Taiwan storefront",
+        "\"鞋全家福\" 門市",
+        "\"Shoes Family\" Taiwan store",
+        "\"鞋全家福\" Taiwan"
+      ]
+    },
+    {
+      "id": "showtime",
+      "brand_id": "showtime",
+      "rg": "tw",
+      "label": "秀泰影城",
+      "priority": 3,
+      "category": "電影院",
+      "kw": [
+        "秀泰影城",
+        "Showtime Cinemas"
+      ],
+      "queries": [
+        "\"秀泰影城\" Taiwan storefront",
+        "\"秀泰影城\" 門市",
+        "\"Showtime Cinemas\" Taiwan store",
+        "\"秀泰影城\" Taiwan"
+      ]
+    },
+    {
+      "id": "sisi",
+      "brand_id": "sisi",
+      "rg": "tw",
+      "label": "斯斯",
+      "priority": 3,
+      "category": "感冒藥",
+      "kw": [
+        "斯斯",
+        "Sisi"
+      ],
+      "queries": [
+        "\"斯斯\" Taiwan storefront",
+        "\"斯斯\" 門市",
+        "\"Sisi\" Taiwan store",
+        "\"斯斯\" Taiwan"
+      ]
+    },
+    {
+      "id": "starlux",
+      "brand_id": "starlux",
+      "rg": "tw",
+      "label": "星宇航空",
+      "priority": 3,
+      "category": "航空",
+      "kw": [
+        "星宇航空",
+        "STARLUX"
+      ],
+      "queries": [
+        "\"星宇航空\" Taiwan storefront",
+        "\"星宇航空\" 門市",
+        "\"STARLUX\" Taiwan store",
+        "\"星宇航空\" Taiwan"
+      ]
+    },
+    {
+      "id": "studioa",
+      "brand_id": "studioa",
+      "rg": "tw",
+      "label": "Studio A",
+      "priority": 3,
+      "category": "蘋果經銷",
+      "kw": [
+        "Studio A"
+      ],
+      "queries": [
+        "\"Studio A\" Taiwan storefront",
+        "\"Studio A\" 門市",
+        "\"Studio A\" Taiwan store",
+        "\"Studio A\" Taiwan"
+      ]
+    },
+    {
+      "id": "sundongbao",
+      "brand_id": "sundongbao",
+      "rg": "tw",
+      "label": "孫東寶",
+      "priority": 3,
+      "category": "牛排",
+      "kw": [
+        "孫東寶"
+      ],
+      "queries": [
+        "\"孫東寶\" Taiwan storefront",
+        "\"孫東寶\" 門市",
+        "\"孫東寶\" Taiwan"
+      ]
+    },
+    {
+      "id": "sushiro",
+      "brand_id": "sushiro",
+      "rg": "tw",
+      "label": "壽司郎",
+      "priority": 3,
+      "category": "迴轉壽司",
+      "kw": [
+        "壽司郎",
+        "Sushiro"
+      ],
+      "queries": [
+        "\"壽司郎\" Taiwan storefront",
+        "\"壽司郎\" 門市",
+        "\"Sushiro\" Taiwan store",
+        "\"壽司郎\" Taiwan"
+      ]
+    },
+    {
+      "id": "swatch",
+      "brand_id": "swatch",
+      "rg": "tw",
+      "label": "Swatch",
+      "priority": 3,
+      "category": "手錶",
+      "kw": [
+        "Swatch"
+      ],
+      "queries": [
+        "\"Swatch\" Taiwan storefront",
+        "\"Swatch\" 門市",
+        "\"Swatch\" Taiwan store",
+        "\"Swatch\" Taiwan"
+      ]
+    },
+    {
+      "id": "sym",
+      "brand_id": "sym",
+      "rg": "tw",
+      "label": "三陽",
+      "priority": 3,
+      "category": "機車",
+      "kw": [
+        "三陽",
+        "SYM"
+      ],
+      "queries": [
+        "\"三陽\" Taiwan storefront",
+        "\"三陽\" 門市",
+        "\"SYM\" Taiwan store",
+        "\"三陽\" Taiwan"
+      ]
+    },
+    {
+      "id": "tasty",
+      "brand_id": "tasty",
+      "rg": "tw",
+      "label": "西堤牛排",
+      "priority": 3,
+      "category": "牛排",
+      "kw": [
+        "西堤牛排",
+        "Tasty"
+      ],
+      "queries": [
+        "\"西堤牛排\" Taiwan storefront",
+        "\"西堤牛排\" 門市",
+        "\"Tasty\" Taiwan store",
+        "\"西堤牛排\" Taiwan"
+      ]
+    },
+    {
+      "id": "taxi",
+      "brand_id": "taxi",
+      "rg": "tw",
+      "label": "台灣大車隊",
+      "priority": 3,
+      "category": "計程車",
+      "kw": [
+        "台灣大車隊",
+        "Taiwan Taxi"
+      ],
+      "queries": [
+        "\"台灣大車隊\" Taiwan storefront",
+        "\"台灣大車隊\" 門市",
+        "\"Taiwan Taxi\" Taiwan store",
+        "\"台灣大車隊\" Taiwan"
+      ]
+    },
+    {
+      "id": "tcb",
+      "brand_id": "tcb",
+      "rg": "tw",
+      "label": "合作金庫",
+      "priority": 3,
+      "category": "銀行",
+      "kw": [
+        "合作金庫",
+        "Taiwan Cooperative Bank"
+      ],
+      "queries": [
+        "\"合作金庫\" Taiwan storefront",
+        "\"合作金庫\" 門市",
+        "\"Taiwan Cooperative Bank\" Taiwan store",
+        "\"合作金庫\" Taiwan"
+      ]
+    },
+    {
+      "id": "teamagic",
+      "brand_id": "teamagic",
+      "rg": "tw",
+      "label": "茶之魔手",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "茶之魔手",
+        "Tea Magic"
+      ],
+      "queries": [
+        "\"茶之魔手\" Taiwan storefront",
+        "\"茶之魔手\" 門市",
+        "\"Tea Magic\" Taiwan store",
+        "\"茶之魔手\" Taiwan"
+      ]
+    },
+    {
+      "id": "testrite",
+      "brand_id": "testrite",
+      "rg": "tw",
+      "label": "特力屋",
+      "priority": 3,
+      "category": "居家修繕",
+      "kw": [
+        "特力屋",
+        "Test Rite"
+      ],
+      "queries": [
+        "\"特力屋\" Taiwan storefront",
+        "\"特力屋\" 門市",
+        "\"Test Rite\" Taiwan store",
+        "\"特力屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "thaitown",
+      "brand_id": "thaitown",
+      "rg": "tw",
+      "label": "瓦城",
+      "priority": 3,
+      "category": "泰式料理",
+      "kw": [
+        "瓦城",
+        "Thai Town"
+      ],
+      "queries": [
+        "\"瓦城\" Taiwan storefront",
+        "\"瓦城\" 門市",
+        "\"Thai Town\" Taiwan store",
+        "\"瓦城\" Taiwan"
+      ]
+    },
+    {
+      "id": "tigersugar",
+      "brand_id": "tigersugar",
+      "rg": "tw",
+      "label": "老虎堂",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "老虎堂",
+        "Tiger Sugar"
+      ],
+      "queries": [
+        "\"老虎堂\" Taiwan storefront",
+        "\"老虎堂\" 門市",
+        "\"Tiger Sugar\" Taiwan store",
+        "\"老虎堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "tokiya",
+      "brand_id": "tokiya",
+      "rg": "tw",
+      "label": "陶板屋",
+      "priority": 3,
+      "category": "和風料理",
+      "kw": [
+        "陶板屋",
+        "Tokiya"
+      ],
+      "queries": [
+        "\"陶板屋\" Taiwan storefront",
+        "\"陶板屋\" 門市",
+        "\"Tokiya\" Taiwan store",
+        "\"陶板屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "tomods",
+      "brand_id": "tomods",
+      "rg": "tw",
+      "label": "Tomod's",
+      "priority": 3,
+      "category": "藥妝",
+      "kw": [
+        "Tomod's"
+      ],
+      "queries": [
+        "\"Tomod's\" Taiwan storefront",
+        "\"Tomod's\" 門市",
+        "\"Tomod's\" Taiwan store",
+        "\"Tomod's\" Taiwan"
+      ]
+    },
+    {
+      "id": "tptea",
+      "brand_id": "tptea",
+      "rg": "tw",
+      "label": "茶湯會",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "茶湯會",
+        "TP TEA"
+      ],
+      "queries": [
+        "\"茶湯會\" Taiwan storefront",
+        "\"茶湯會\" 門市",
+        "\"TP TEA\" Taiwan store",
+        "\"茶湯會\" Taiwan"
+      ]
+    },
+    {
+      "id": "truedan",
+      "brand_id": "truedan",
+      "rg": "tw",
+      "label": "珍煮丹",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "珍煮丹",
+        "Truedan"
+      ],
+      "queries": [
+        "\"珍煮丹\" Taiwan storefront",
+        "\"珍煮丹\" 門市",
+        "\"Truedan\" Taiwan store",
+        "\"珍煮丹\" Taiwan"
+      ]
+    },
+    {
+      "id": "twhouse",
+      "brand_id": "twhouse",
+      "rg": "tw",
+      "label": "台灣房屋",
+      "priority": 3,
+      "category": "房仲",
+      "kw": [
+        "台灣房屋",
+        "Taiwan Realty"
+      ],
+      "queries": [
+        "\"台灣房屋\" Taiwan storefront",
+        "\"台灣房屋\" 門市",
+        "\"Taiwan Realty\" Taiwan store",
+        "\"台灣房屋\" Taiwan"
+      ]
+    },
+    {
+      "id": "ugg",
+      "brand_id": "ugg",
+      "rg": "tw",
+      "label": "UGG",
+      "priority": 3,
+      "category": "雪靴",
+      "kw": [
+        "UGG"
+      ],
+      "queries": [
+        "\"UGG\" Taiwan storefront",
+        "\"UGG\" 門市",
+        "\"UGG\" Taiwan store",
+        "\"UGG\" Taiwan"
+      ]
+    },
+    {
+      "id": "wanpo",
+      "brand_id": "wanpo",
+      "rg": "tw",
+      "label": "萬波島嶼紅茶",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "萬波島嶼紅茶",
+        "Wanpo Tea Shop"
+      ],
+      "queries": [
+        "\"萬波島嶼紅茶\" Taiwan storefront",
+        "\"萬波島嶼紅茶\" 門市",
+        "\"Wanpo Tea Shop\" Taiwan store",
+        "\"萬波島嶼紅茶\" Taiwan"
+      ]
+    },
+    {
+      "id": "workinghouse",
+      "brand_id": "workinghouse",
+      "rg": "tw",
+      "label": "生活工場",
+      "priority": 3,
+      "category": "居家用品",
+      "kw": [
+        "生活工場",
+        "Working House"
+      ],
+      "queries": [
+        "\"生活工場\" Taiwan storefront",
+        "\"生活工場\" 門市",
+        "\"Working House\" Taiwan store",
+        "\"生活工場\" Taiwan"
+      ]
+    },
+    {
+      "id": "wretch",
+      "brand_id": "wretch",
+      "rg": "tw",
+      "label": "無名小站",
+      "priority": 3,
+      "category": "部落格・相簿",
+      "kw": [
+        "無名小站",
+        "Wretch"
+      ],
+      "queries": [
+        "\"無名小站\" Taiwan storefront",
+        "\"無名小站\" 門市",
+        "\"Wretch\" Taiwan store",
+        "\"無名小站\" Taiwan"
+      ]
+    },
+    {
+      "id": "wubaochun",
+      "brand_id": "wubaochun",
+      "rg": "tw",
+      "label": "吳寶春麥方店",
+      "priority": 3,
+      "category": "麵包店",
+      "kw": [
+        "吳寶春麥方店",
+        "Wu Pao Chun Bakery"
+      ],
+      "queries": [
+        "\"吳寶春麥方店\" Taiwan storefront",
+        "\"吳寶春麥方店\" 門市",
+        "\"Wu Pao Chun Bakery\" Taiwan store",
+        "\"吳寶春麥方店\" Taiwan"
+      ]
+    },
+    {
+      "id": "xianhedao",
+      "brand_id": "xianhedao",
+      "rg": "tw",
+      "label": "先喝道",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "先喝道"
+      ],
+      "queries": [
+        "\"先喝道\" Taiwan storefront",
+        "\"先喝道\" 門市",
+        "\"先喝道\" Taiwan"
+      ]
+    },
+    {
+      "id": "xiaobei",
+      "brand_id": "xiaobei",
+      "rg": "tw",
+      "label": "小北百貨",
+      "priority": 3,
+      "category": "五金百貨",
+      "kw": [
+        "小北百貨",
+        "Xiaobei"
+      ],
+      "queries": [
+        "\"小北百貨\" Taiwan storefront",
+        "\"小北百貨\" 門市",
+        "\"Xiaobei\" Taiwan store",
+        "\"小北百貨\" Taiwan"
+      ]
+    },
+    {
+      "id": "xiaoquexing",
+      "brand_id": "xiaoquexing",
+      "rg": "tw",
+      "label": "小確幸紅豆餅",
+      "priority": 3,
+      "category": "紅豆餅",
+      "kw": [
+        "小確幸紅豆餅",
+        "Xiao Que Xing"
+      ],
+      "queries": [
+        "\"小確幸紅豆餅\" Taiwan storefront",
+        "\"小確幸紅豆餅\" 門市",
+        "\"Xiao Que Xing\" Taiwan store",
+        "\"小確幸紅豆餅\" Taiwan"
+      ]
+    },
+    {
+      "id": "xiaosan",
+      "brand_id": "xiaosan",
+      "rg": "tw",
+      "label": "小三美日",
+      "priority": 3,
+      "category": "美妝",
+      "kw": [
+        "小三美日",
+        "Mister Sanmeiri"
+      ],
+      "queries": [
+        "\"小三美日\" Taiwan storefront",
+        "\"小三美日\" 門市",
+        "\"Mister Sanmeiri\" Taiwan store",
+        "\"小三美日\" Taiwan"
+      ]
+    },
+    {
+      "id": "xingfutang",
+      "brand_id": "xingfutang",
+      "rg": "tw",
+      "label": "幸福堂",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "幸福堂",
+        "Xing Fu Tang"
+      ],
+      "queries": [
+        "\"幸福堂\" Taiwan storefront",
+        "\"幸福堂\" 門市",
+        "\"Xing Fu Tang\" Taiwan store",
+        "\"幸福堂\" Taiwan"
+      ]
+    },
+    {
+      "id": "yakiyan",
+      "brand_id": "yakiyan",
+      "rg": "tw",
+      "label": "原燒",
+      "priority": 3,
+      "category": "燒肉",
+      "kw": [
+        "原燒"
+      ],
+      "queries": [
+        "\"原燒\" Taiwan storefront",
+        "\"原燒\" 門市",
+        "\"原燒\" Taiwan"
+      ]
+    },
+    {
+      "id": "yannick",
+      "brand_id": "yannick",
+      "rg": "tw",
+      "label": "亞尼克",
+      "priority": 3,
+      "category": "甜點",
+      "kw": [
+        "亞尼克",
+        "Yannick"
+      ],
+      "queries": [
+        "\"亞尼克\" Taiwan storefront",
+        "\"亞尼克\" 門市",
+        "\"Yannick\" Taiwan store",
+        "\"亞尼克\" Taiwan"
+      ]
+    },
+    {
+      "id": "yifang",
+      "brand_id": "yifang",
+      "rg": "tw",
+      "label": "一芳",
+      "priority": 3,
+      "category": "手搖飲",
+      "kw": [
+        "一芳",
+        "Yi Fang"
+      ],
+      "queries": [
+        "\"一芳\" Taiwan storefront",
+        "\"一芳\" 門市",
+        "\"Yi Fang\" Taiwan store",
+        "\"一芳\" Taiwan"
+      ]
+    },
+    {
+      "id": "yizhixuan",
+      "brand_id": "yizhixuan",
+      "rg": "tw",
+      "label": "一之軒",
+      "priority": 3,
+      "category": "麵包店",
+      "kw": [
+        "一之軒"
+      ],
+      "queries": [
+        "\"一之軒\" Taiwan storefront",
+        "\"一之軒\" 門市",
+        "\"一之軒\" Taiwan"
+      ]
+    },
+    {
+      "id": "ymsg",
+      "brand_id": "ymsg",
+      "rg": "tw",
+      "label": "Yahoo!奇摩即時通",
+      "priority": 3,
+      "category": "即時通訊",
+      "kw": [
+        "Yahoo!奇摩即時通",
+        "Yahoo Messenger"
+      ],
+      "queries": [
+        "\"Yahoo!奇摩即時通\" Taiwan storefront",
+        "\"Yahoo!奇摩即時通\" 門市",
+        "\"Yahoo Messenger\" Taiwan store",
+        "\"Yahoo!奇摩即時通\" Taiwan"
+      ]
+    },
+    {
+      "id": "zhajidashi",
+      "brand_id": "zhajidashi",
+      "rg": "tw",
+      "label": "炸雞大獅",
+      "priority": 3,
+      "category": "炸雞",
+      "kw": [
+        "炸雞大獅",
+        "Fried Chicken Master"
+      ],
+      "queries": [
+        "\"炸雞大獅\" Taiwan storefront",
+        "\"炸雞大獅\" 門市",
+        "\"Fried Chicken Master\" Taiwan store",
+        "\"炸雞大獅\" Taiwan"
+      ]
+    },
+    {
+      "id": "zheyiguo",
+      "brand_id": "zheyiguo",
+      "rg": "tw",
+      "label": "這一鍋",
+      "priority": 3,
+      "category": "火鍋",
+      "kw": [
+        "這一鍋"
+      ],
+      "queries": [
+        "\"這一鍋\" Taiwan storefront",
+        "\"這一鍋\" 門市",
+        "\"這一鍋\" Taiwan"
+      ]
+    },
+    {
+      "id": "zhujian",
+      "brand_id": "zhujian",
+      "rg": "tw",
+      "label": "築間幸福鍋物",
+      "priority": 3,
+      "category": "火鍋",
+      "kw": [
+        "築間幸福鍋物"
+      ],
+      "queries": [
+        "\"築間幸福鍋物\" Taiwan storefront",
+        "\"築間幸福鍋物\" 門市",
+        "\"築間幸福鍋物\" Taiwan"
+      ]
+    },
+    {
+      "id": "acehardware-us",
+      "brand_id": "acehardware",
+      "rg": "us",
+      "label": "Ace Hardware",
+      "priority": 3,
+      "category": "五金",
+      "kw": [
+        "Ace Hardware"
+      ],
+      "queries": [
+        "\"Ace Hardware\" United States storefront",
+        "\"Ace Hardware\" store exterior",
+        "\"Ace Hardware\" United States"
+      ]
+    },
+    {
+      "id": "albertsons-us",
+      "brand_id": "albertsons",
+      "rg": "us",
+      "label": "Albertsons",
+      "priority": 3,
+      "category": "超市",
+      "kw": [
+        "Albertsons"
+      ],
+      "queries": [
+        "\"Albertsons\" United States storefront",
+        "\"Albertsons\" store exterior",
+        "\"Albertsons\" United States"
+      ]
+    },
+    {
+      "id": "aw-us",
+      "brand_id": "aw",
+      "rg": "us",
+      "label": "A&W",
+      "priority": 3,
+      "category": "速食",
+      "kw": [
+        "A&W",
+        "A&W Restaurants"
+      ],
+      "queries": [
+        "\"A&W Restaurants\" United States storefront",
+        "\"A&W Restaurants\" store exterior",
+        "\"A&W Restaurants\" United States"
+      ]
+    },
+    {
+      "id": "bjs-us",
+      "brand_id": "bjs",
+      "rg": "us",
+      "label": "BJ's Wholesale Club",
+      "priority": 3,
+      "category": "會員量販",
+      "kw": [
+        "BJ's Wholesale Club",
+        "BJ's"
+      ],
+      "queries": [
+        "\"BJ's\" United States storefront",
+        "\"BJ's\" store exterior",
+        "\"BJ's\" United States"
+      ]
+    },
+    {
+      "id": "capitalone-us",
+      "brand_id": "capitalone",
+      "rg": "us",
+      "label": "Capital One",
+      "priority": 3,
+      "category": "銀行",
+      "kw": [
+        "Capital One"
+      ],
+      "queries": [
+        "\"Capital One\" United States storefront",
+        "\"Capital One\" store exterior",
+        "\"Capital One\" United States"
+      ]
+    },
+    {
+      "id": "cava-us",
+      "brand_id": "cava",
+      "rg": "us",
+      "label": "CAVA",
+      "priority": 3,
+      "category": "地中海料理",
+      "kw": [
+        "CAVA"
+      ],
+      "queries": [
+        "\"CAVA\" United States storefront",
+        "\"CAVA\" store exterior",
+        "\"CAVA\" United States"
+      ]
+    },
+    {
+      "id": "cpk-us",
+      "brand_id": "cpk",
+      "rg": "us",
+      "label": "California Pizza Kitchen",
+      "priority": 3,
+      "category": "披薩",
+      "kw": [
+        "California Pizza Kitchen"
+      ],
+      "queries": [
+        "\"California Pizza Kitchen\" United States storefront",
+        "\"California Pizza Kitchen\" store exterior",
+        "\"California Pizza Kitchen\" United States"
+      ]
+    },
+    {
+      "id": "dicks-us",
+      "brand_id": "dicks",
+      "rg": "us",
+      "label": "Dick's Sporting Goods",
+      "priority": 3,
+      "category": "運動用品",
+      "kw": [
+        "Dick's Sporting Goods"
+      ],
+      "queries": [
+        "\"Dick's Sporting Goods\" United States storefront",
+        "\"Dick's Sporting Goods\" store exterior",
+        "\"Dick's Sporting Goods\" United States"
+      ]
+    },
+    {
+      "id": "dove-us",
+      "brand_id": "dove",
+      "rg": "us",
+      "label": "多芬",
+      "priority": 3,
+      "category": "清潔保養",
+      "kw": [
+        "多芬",
+        "Dove"
+      ],
+      "queries": [
+        "\"Dove\" United States storefront",
+        "\"Dove\" store exterior",
+        "\"Dove\" United States"
+      ]
+    },
+    {
+      "id": "dsw-us",
+      "brand_id": "dsw",
+      "rg": "us",
+      "label": "DSW",
+      "priority": 3,
+      "category": "鞋店",
+      "kw": [
+        "DSW",
+        "DSW Designer Shoe Warehouse"
+      ],
+      "queries": [
+        "\"DSW Designer Shoe Warehouse\" United States storefront",
+        "\"DSW Designer Shoe Warehouse\" store exterior",
+        "\"DSW Designer Shoe Warehouse\" United States"
+      ]
+    },
+    {
+      "id": "familydollar-us",
+      "brand_id": "familydollar",
+      "rg": "us",
+      "label": "Family Dollar",
+      "priority": 3,
+      "category": "平價商店",
+      "kw": [
+        "Family Dollar"
+      ],
+      "queries": [
+        "\"Family Dollar\" United States storefront",
+        "\"Family Dollar\" store exterior",
+        "\"Family Dollar\" United States"
+      ]
+    },
+    {
+      "id": "fila-us",
+      "brand_id": "fila",
+      "rg": "us",
+      "label": "FILA",
+      "priority": 3,
+      "category": "運動品牌",
+      "kw": [
+        "FILA"
+      ],
+      "queries": [
+        "\"FILA\" United States storefront",
+        "\"FILA\" store exterior",
+        "\"FILA\" United States"
+      ]
+    },
+    {
+      "id": "geico-us",
+      "brand_id": "geico",
+      "rg": "us",
+      "label": "GEICO",
+      "priority": 3,
+      "category": "保險",
+      "kw": [
+        "GEICO"
+      ],
+      "queries": [
+        "\"GEICO\" United States storefront",
+        "\"GEICO\" store exterior",
+        "\"GEICO\" United States"
+      ]
+    },
+    {
+      "id": "gillette-us",
+      "brand_id": "gillette",
+      "rg": "us",
+      "label": "吉列",
+      "priority": 3,
+      "category": "刮鬍刀",
+      "kw": [
+        "吉列",
+        "Gillette"
+      ],
+      "queries": [
+        "\"Gillette\" United States storefront",
+        "\"Gillette\" store exterior",
+        "\"Gillette\" United States"
+      ]
+    },
+    {
+      "id": "harborfreight-us",
+      "brand_id": "harborfreight",
+      "rg": "us",
+      "label": "Harbor Freight",
+      "priority": 3,
+      "category": "工具",
+      "kw": [
+        "Harbor Freight"
+      ],
+      "queries": [
+        "\"Harbor Freight\" United States storefront",
+        "\"Harbor Freight\" store exterior",
+        "\"Harbor Freight\" United States"
+      ]
+    },
+    {
+      "id": "hobbylobby-us",
+      "brand_id": "hobbylobby",
+      "rg": "us",
+      "label": "Hobby Lobby",
+      "priority": 3,
+      "category": "手工藝",
+      "kw": [
+        "Hobby Lobby"
+      ],
+      "queries": [
+        "\"Hobby Lobby\" United States storefront",
+        "\"Hobby Lobby\" store exterior",
+        "\"Hobby Lobby\" United States"
+      ]
+    },
+    {
+      "id": "homegoods-us",
+      "brand_id": "homegoods",
+      "rg": "us",
+      "label": "HomeGoods",
+      "priority": 3,
+      "category": "家居",
+      "kw": [
+        "HomeGoods"
+      ],
+      "queries": [
+        "\"HomeGoods\" United States storefront",
+        "\"HomeGoods\" store exterior",
+        "\"HomeGoods\" United States"
+      ]
+    },
+    {
+      "id": "hyatt-us",
+      "brand_id": "hyatt",
+      "rg": "us",
+      "label": "Hyatt",
+      "priority": 3,
+      "category": "飯店",
+      "kw": [
+        "Hyatt"
+      ],
+      "queries": [
+        "\"Hyatt\" United States storefront",
+        "\"Hyatt\" store exterior",
+        "\"Hyatt\" United States"
+      ]
+    },
+    {
+      "id": "jerseymikes-us",
+      "brand_id": "jerseymikes",
+      "rg": "us",
+      "label": "Jersey Mike's",
+      "priority": 3,
+      "category": "潛艇堡",
+      "kw": [
+        "Jersey Mike's"
+      ],
+      "queries": [
+        "\"Jersey Mike's\" United States storefront",
+        "\"Jersey Mike's\" store exterior",
+        "\"Jersey Mike's\" United States"
+      ]
+    },
+    {
+      "id": "lafitness-us",
+      "brand_id": "lafitness",
+      "rg": "us",
+      "label": "LA Fitness",
+      "priority": 3,
+      "category": "健身房",
+      "kw": [
+        "LA Fitness"
+      ],
+      "queries": [
+        "\"LA Fitness\" United States storefront",
+        "\"LA Fitness\" store exterior",
+        "\"LA Fitness\" United States"
+      ]
+    },
+    {
+      "id": "lidl-us",
+      "brand_id": "lidl",
+      "rg": "us",
+      "label": "Lidl",
+      "priority": 3,
+      "category": "超市",
+      "kw": [
+        "Lidl"
+      ],
+      "queries": [
+        "\"Lidl\" United States storefront",
+        "\"Lidl\" store exterior",
+        "\"Lidl\" United States"
+      ]
+    },
+    {
+      "id": "longhorn-us",
+      "brand_id": "longhorn",
+      "rg": "us",
+      "label": "LongHorn Steakhouse",
+      "priority": 3,
+      "category": "牛排",
+      "kw": [
+        "LongHorn Steakhouse"
+      ],
+      "queries": [
+        "\"LongHorn Steakhouse\" United States storefront",
+        "\"LongHorn Steakhouse\" store exterior",
+        "\"LongHorn Steakhouse\" United States"
+      ]
+    },
+    {
+      "id": "loreal-us",
+      "brand_id": "loreal",
+      "rg": "us",
+      "label": "巴黎萊雅",
+      "priority": 3,
+      "category": "美妝",
+      "kw": [
+        "巴黎萊雅",
+        "L'Oréal"
+      ],
+      "queries": [
+        "\"L'Oréal\" United States storefront",
+        "\"L'Oréal\" store exterior",
+        "\"L'Oréal\" United States"
+      ]
+    },
+    {
+      "id": "marshalls-us",
+      "brand_id": "marshalls",
+      "rg": "us",
+      "label": "Marshalls",
+      "priority": 3,
+      "category": "折扣服飾",
+      "kw": [
+        "Marshalls"
+      ],
+      "queries": [
+        "\"Marshalls\" United States storefront",
+        "\"Marshalls\" store exterior",
+        "\"Marshalls\" United States"
+      ]
+    },
+    {
+      "id": "maxwell-us",
+      "brand_id": "maxwell",
+      "rg": "us",
+      "label": "麥斯威爾",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "麥斯威爾",
+        "Maxwell House"
+      ],
+      "queries": [
+        "\"Maxwell House\" United States storefront",
+        "\"Maxwell House\" store exterior",
+        "\"Maxwell House\" United States"
+      ]
+    },
+    {
+      "id": "michaels-us",
+      "brand_id": "michaels",
+      "rg": "us",
+      "label": "Michaels",
+      "priority": 3,
+      "category": "手工藝",
+      "kw": [
+        "Michaels"
+      ],
+      "queries": [
+        "\"Michaels\" United States storefront",
+        "\"Michaels\" store exterior",
+        "\"Michaels\" United States"
+      ]
+    },
+    {
+      "id": "midas-us",
+      "brand_id": "midas",
+      "rg": "us",
+      "label": "Midas",
+      "priority": 3,
+      "category": "汽車保養",
+      "kw": [
+        "Midas"
+      ],
+      "queries": [
+        "\"Midas\" United States storefront",
+        "\"Midas\" store exterior",
+        "\"Midas\" United States"
+      ]
+    },
+    {
+      "id": "mk-us",
+      "brand_id": "mk",
+      "rg": "us",
+      "label": "Michael Kors",
+      "priority": 3,
+      "category": "皮件",
+      "kw": [
+        "Michael Kors"
+      ],
+      "queries": [
+        "\"Michael Kors\" United States storefront",
+        "\"Michael Kors\" store exterior",
+        "\"Michael Kors\" United States"
+      ]
+    },
+    {
+      "id": "officedepot-us",
+      "brand_id": "officedepot",
+      "rg": "us",
+      "label": "Office Depot",
+      "priority": 3,
+      "category": "文具",
+      "kw": [
+        "Office Depot"
+      ],
+      "queries": [
+        "\"Office Depot\" United States storefront",
+        "\"Office Depot\" store exterior",
+        "\"Office Depot\" United States"
+      ]
+    },
+    {
+      "id": "outback-us",
+      "brand_id": "outback",
+      "rg": "us",
+      "label": "Outback Steakhouse",
+      "priority": 3,
+      "category": "牛排",
+      "kw": [
+        "Outback Steakhouse"
+      ],
+      "queries": [
+        "\"Outback Steakhouse\" United States storefront",
+        "\"Outback Steakhouse\" store exterior",
+        "\"Outback Steakhouse\" United States"
+      ]
+    },
+    {
+      "id": "pandora-us",
+      "brand_id": "pandora",
+      "rg": "us",
+      "label": "PANDORA",
+      "priority": 3,
+      "category": "飾品",
+      "kw": [
+        "PANDORA",
+        "Pandora"
+      ],
+      "queries": [
+        "\"Pandora\" United States storefront",
+        "\"Pandora\" store exterior",
+        "\"Pandora\" United States"
+      ]
+    },
+    {
+      "id": "peets-us",
+      "brand_id": "peets",
+      "rg": "us",
+      "label": "Peet's Coffee",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "Peet's Coffee",
+        "Peet's"
+      ],
+      "queries": [
+        "\"Peet's\" United States storefront",
+        "\"Peet's\" store exterior",
+        "\"Peet's\" United States"
+      ]
+    },
+    {
+      "id": "pepperlunch-us",
+      "brand_id": "pepperlunch",
+      "rg": "us",
+      "label": "胡椒廚房",
+      "priority": 3,
+      "category": "鐵板飯",
+      "kw": [
+        "胡椒廚房",
+        "Pepper Lunch"
+      ],
+      "queries": [
+        "\"Pepper Lunch\" United States storefront",
+        "\"Pepper Lunch\" store exterior",
+        "\"Pepper Lunch\" United States"
+      ]
+    },
+    {
+      "id": "petsmart-us",
+      "brand_id": "petsmart",
+      "rg": "us",
+      "label": "PetSmart",
+      "priority": 3,
+      "category": "寵物用品",
+      "kw": [
+        "PetSmart"
+      ],
+      "queries": [
+        "\"PetSmart\" United States storefront",
+        "\"PetSmart\" store exterior",
+        "\"PetSmart\" United States"
+      ]
+    },
+    {
+      "id": "pnc-us",
+      "brand_id": "pnc",
+      "rg": "us",
+      "label": "PNC Bank",
+      "priority": 3,
+      "category": "銀行",
+      "kw": [
+        "PNC Bank"
+      ],
+      "queries": [
+        "\"PNC Bank\" United States storefront",
+        "\"PNC Bank\" store exterior",
+        "\"PNC Bank\" United States"
+      ]
+    },
+    {
+      "id": "publix-us",
+      "brand_id": "publix",
+      "rg": "us",
+      "label": "Publix",
+      "priority": 3,
+      "category": "超市",
+      "kw": [
+        "Publix"
+      ],
+      "queries": [
+        "\"Publix\" United States storefront",
+        "\"Publix\" store exterior",
+        "\"Publix\" United States"
+      ]
+    },
+    {
+      "id": "raisingcanes-us",
+      "brand_id": "raisingcanes",
+      "rg": "us",
+      "label": "Raising Cane's",
+      "priority": 3,
+      "category": "炸雞柳",
+      "kw": [
+        "Raising Cane's"
+      ],
+      "queries": [
+        "\"Raising Cane's\" United States storefront",
+        "\"Raising Cane's\" store exterior",
+        "\"Raising Cane's\" United States"
+      ]
+    },
+    {
+      "id": "redlobster-us",
+      "brand_id": "redlobster",
+      "rg": "us",
+      "label": "Red Lobster",
+      "priority": 3,
+      "category": "海鮮餐廳",
+      "kw": [
+        "Red Lobster"
+      ],
+      "queries": [
+        "\"Red Lobster\" United States storefront",
+        "\"Red Lobster\" store exterior",
+        "\"Red Lobster\" United States"
+      ]
+    },
+    {
+      "id": "regal-us",
+      "brand_id": "regal",
+      "rg": "us",
+      "label": "Regal Cinemas",
+      "priority": 3,
+      "category": "電影院",
+      "kw": [
+        "Regal Cinemas",
+        "Regal"
+      ],
+      "queries": [
+        "\"Regal\" United States storefront",
+        "\"Regal\" store exterior",
+        "\"Regal\" United States"
+      ]
+    },
+    {
+      "id": "rei-us",
+      "brand_id": "rei",
+      "rg": "us",
+      "label": "REI",
+      "priority": 3,
+      "category": "戶外用品",
+      "kw": [
+        "REI"
+      ],
+      "queries": [
+        "\"REI\" United States storefront",
+        "\"REI\" store exterior",
+        "\"REI\" United States"
+      ]
+    },
+    {
+      "id": "ross-us",
+      "brand_id": "ross",
+      "rg": "us",
+      "label": "Ross",
+      "priority": 3,
+      "category": "折扣服飾",
+      "kw": [
+        "Ross",
+        "Ross Dress for Less"
+      ],
+      "queries": [
+        "\"Ross Dress for Less\" United States storefront",
+        "\"Ross Dress for Less\" store exterior",
+        "\"Ross Dress for Less\" United States"
+      ]
+    },
+    {
+      "id": "salomon-us",
+      "brand_id": "salomon",
+      "rg": "us",
+      "label": "Salomon",
+      "priority": 3,
+      "category": "戶外鞋",
+      "kw": [
+        "Salomon"
+      ],
+      "queries": [
+        "\"Salomon\" United States storefront",
+        "\"Salomon\" store exterior",
+        "\"Salomon\" United States"
+      ]
+    },
+    {
+      "id": "sbarro-us",
+      "brand_id": "sbarro",
+      "rg": "us",
+      "label": "Sbarro",
+      "priority": 3,
+      "category": "披薩",
+      "kw": [
+        "Sbarro"
+      ],
+      "queries": [
+        "\"Sbarro\" United States storefront",
+        "\"Sbarro\" store exterior",
+        "\"Sbarro\" United States"
+      ]
+    },
+    {
+      "id": "spectrum-us",
+      "brand_id": "spectrum",
+      "rg": "us",
+      "label": "Spectrum",
+      "priority": 3,
+      "category": "電信",
+      "kw": [
+        "Spectrum"
+      ],
+      "queries": [
+        "\"Spectrum\" United States storefront",
+        "\"Spectrum\" store exterior",
+        "\"Spectrum\" United States"
+      ]
+    },
+    {
+      "id": "sprouts-us",
+      "brand_id": "sprouts",
+      "rg": "us",
+      "label": "Sprouts Farmers Market",
+      "priority": 3,
+      "category": "超市",
+      "kw": [
+        "Sprouts Farmers Market",
+        "Sprouts"
+      ],
+      "queries": [
+        "\"Sprouts\" United States storefront",
+        "\"Sprouts\" store exterior",
+        "\"Sprouts\" United States"
+      ]
+    },
+    {
+      "id": "statefarm-us",
+      "brand_id": "statefarm",
+      "rg": "us",
+      "label": "State Farm",
+      "priority": 3,
+      "category": "保險",
+      "kw": [
+        "State Farm"
+      ],
+      "queries": [
+        "\"State Farm\" United States storefront",
+        "\"State Farm\" store exterior",
+        "\"State Farm\" United States"
+      ]
+    },
+    {
+      "id": "steaknshake-us",
+      "brand_id": "steaknshake",
+      "rg": "us",
+      "label": "Steak 'n Shake",
+      "priority": 3,
+      "category": "漢堡",
+      "kw": [
+        "Steak 'n Shake"
+      ],
+      "queries": [
+        "\"Steak 'n Shake\" United States storefront",
+        "\"Steak 'n Shake\" store exterior",
+        "\"Steak 'n Shake\" United States"
+      ]
+    },
+    {
+      "id": "sweetgreen-us",
+      "brand_id": "sweetgreen",
+      "rg": "us",
+      "label": "sweetgreen",
+      "priority": 3,
+      "category": "沙拉",
+      "kw": [
+        "sweetgreen"
+      ],
+      "queries": [
+        "\"sweetgreen\" United States storefront",
+        "\"sweetgreen\" store exterior",
+        "\"sweetgreen\" United States"
+      ]
+    },
+    {
+      "id": "tdbank-us",
+      "brand_id": "tdbank",
+      "rg": "us",
+      "label": "TD Bank",
+      "priority": 3,
+      "category": "銀行",
+      "kw": [
+        "TD Bank"
+      ],
+      "queries": [
+        "\"TD Bank\" United States storefront",
+        "\"TD Bank\" store exterior",
+        "\"TD Bank\" United States"
+      ]
+    },
+    {
+      "id": "tenhoyun-us",
+      "brand_id": "tenhoyun",
+      "rg": "us",
+      "label": "添好運",
+      "priority": 3,
+      "category": "港式點心",
+      "kw": [
+        "添好運",
+        "Tim Ho Wan"
+      ],
+      "queries": [
+        "\"Tim Ho Wan\" United States storefront",
+        "\"Tim Ho Wan\" store exterior",
+        "\"Tim Ho Wan\" United States"
+      ]
+    },
+    {
+      "id": "texasroadhouse-us",
+      "brand_id": "texasroadhouse",
+      "rg": "us",
+      "label": "Texas Roadhouse",
+      "priority": 3,
+      "category": "牛排",
+      "kw": [
+        "Texas Roadhouse"
+      ],
+      "queries": [
+        "\"Texas Roadhouse\" United States storefront",
+        "\"Texas Roadhouse\" store exterior",
+        "\"Texas Roadhouse\" United States"
+      ]
+    },
+    {
+      "id": "timhortons-us",
+      "brand_id": "timhortons",
+      "rg": "us",
+      "label": "Tim Hortons",
+      "priority": 3,
+      "category": "咖啡",
+      "kw": [
+        "Tim Hortons"
+      ],
+      "queries": [
+        "\"Tim Hortons\" United States storefront",
+        "\"Tim Hortons\" store exterior",
+        "\"Tim Hortons\" United States"
+      ]
+    },
+    {
+      "id": "wegmans-us",
+      "brand_id": "wegmans",
+      "rg": "us",
+      "label": "Wegmans",
+      "priority": 3,
+      "category": "超市",
+      "kw": [
+        "Wegmans"
+      ],
+      "queries": [
+        "\"Wegmans\" United States storefront",
+        "\"Wegmans\" store exterior",
+        "\"Wegmans\" United States"
+      ]
+    },
+    {
+      "id": "wingstop-us",
+      "brand_id": "wingstop",
+      "rg": "us",
+      "label": "Wingstop",
+      "priority": 3,
+      "category": "雞翅",
+      "kw": [
+        "Wingstop"
+      ],
+      "queries": [
+        "\"Wingstop\" United States storefront",
+        "\"Wingstop\" store exterior",
+        "\"Wingstop\" United States"
+      ]
+    },
+    {
+      "id": "xfinity-us",
+      "brand_id": "xfinity",
+      "rg": "us",
+      "label": "Xfinity",
+      "priority": 3,
+      "category": "電信",
+      "kw": [
+        "Xfinity"
+      ],
+      "queries": [
+        "\"Xfinity\" United States storefront",
+        "\"Xfinity\" store exterior",
+        "\"Xfinity\" United States"
+      ]
+    },
+    {
+      "id": "alexander",
+      "brand_id": "alexander",
+      "rg": "tw",
+      "label": "亞歷山大",
+      "priority": 4,
+      "category": "健身房",
+      "kw": [
+        "亞歷山大",
+        "Alexander Health Club"
+      ],
+      "queries": [
+        "\"亞歷山大\" Taiwan storefront",
+        "\"亞歷山大\" 門市",
+        "\"Alexander Health Club\" Taiwan store",
+        "\"亞歷山大\" Taiwan"
+      ]
+    },
+    {
+      "id": "debeers",
+      "brand_id": "debeers",
+      "rg": "tw",
+      "label": "De Beers",
+      "priority": 4,
+      "category": "鑽石",
+      "kw": [
+        "De Beers"
+      ],
+      "queries": [
+        "\"De Beers\" Taiwan storefront",
+        "\"De Beers\" 門市",
+        "\"De Beers\" Taiwan store",
+        "\"De Beers\" Taiwan"
+      ]
+    },
+    {
+      "id": "dezheng",
+      "brand_id": "dezheng",
+      "rg": "tw",
+      "label": "得正",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "得正",
+        "Oolong Tea Project"
+      ],
+      "queries": [
+        "\"得正\" Taiwan storefront",
+        "\"得正\" 門市",
+        "\"Oolong Tea Project\" Taiwan store",
+        "\"得正\" Taiwan"
+      ]
+    },
+    {
+      "id": "dimdimsum",
+      "brand_id": "dimdimsum",
+      "rg": "tw",
+      "label": "點點心",
+      "priority": 4,
+      "category": "港式點心",
+      "kw": [
+        "點點心",
+        "Dim Dim Sum"
+      ],
+      "queries": [
+        "\"點點心\" Taiwan storefront",
+        "\"點點心\" 門市",
+        "\"Dim Dim Sum\" Taiwan store",
+        "\"點點心\" Taiwan"
+      ]
+    },
+    {
+      "id": "dontyell",
+      "brand_id": "dontyell",
+      "rg": "tw",
+      "label": "不要對我尖叫",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "不要對我尖叫",
+        "Don't Yell At Me"
+      ],
+      "queries": [
+        "\"不要對我尖叫\" Taiwan storefront",
+        "\"不要對我尖叫\" 門市",
+        "\"Don't Yell At Me\" Taiwan store",
+        "\"不要對我尖叫\" Taiwan"
+      ]
+    },
+    {
+      "id": "fengkang",
+      "brand_id": "fengkang",
+      "rg": "tw",
+      "label": "楓康超市",
+      "priority": 4,
+      "category": "超市",
+      "kw": [
+        "楓康超市"
+      ],
+      "queries": [
+        "\"楓康超市\" Taiwan storefront",
+        "\"楓康超市\" 門市",
+        "\"楓康超市\" Taiwan"
+      ]
+    },
+    {
+      "id": "guiji",
+      "brand_id": "guiji",
+      "rg": "tw",
+      "label": "龜記",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "龜記",
+        "Guiji"
+      ],
+      "queries": [
+        "\"龜記\" Taiwan storefront",
+        "\"龜記\" 門市",
+        "\"Guiji\" Taiwan store",
+        "\"龜記\" Taiwan"
+      ]
+    },
+    {
+      "id": "hongye",
+      "brand_id": "hongye",
+      "rg": "tw",
+      "label": "弘爺漢堡",
+      "priority": 4,
+      "category": "早餐店",
+      "kw": [
+        "弘爺漢堡",
+        "Hong Ye Burger"
+      ],
+      "queries": [
+        "\"弘爺漢堡\" Taiwan storefront",
+        "\"弘爺漢堡\" 門市",
+        "\"Hong Ye Burger\" Taiwan store",
+        "\"弘爺漢堡\" Taiwan"
+      ]
+    },
+    {
+      "id": "ikari",
+      "brand_id": "ikari",
+      "rg": "tw",
+      "label": "怡客咖啡",
+      "priority": 4,
+      "category": "咖啡",
+      "kw": [
+        "怡客咖啡",
+        "IKARI Coffee"
+      ],
+      "queries": [
+        "\"怡客咖啡\" Taiwan storefront",
+        "\"怡客咖啡\" 門市",
+        "\"IKARI Coffee\" Taiwan store",
+        "\"怡客咖啡\" Taiwan"
+      ]
+    },
+    {
+      "id": "jyesheng",
+      "brand_id": "jyesheng",
+      "rg": "tw",
+      "label": "傑昇通信",
+      "priority": 4,
+      "category": "通訊行",
+      "kw": [
+        "傑昇通信"
+      ],
+      "queries": [
+        "\"傑昇通信\" Taiwan storefront",
+        "\"傑昇通信\" 門市",
+        "\"傑昇通信\" Taiwan"
+      ]
+    },
+    {
+      "id": "laosichuan",
+      "brand_id": "laosichuan",
+      "rg": "tw",
+      "label": "老四川",
+      "priority": 4,
+      "category": "麻辣鍋",
+      "kw": [
+        "老四川"
+      ],
+      "queries": [
+        "\"老四川\" Taiwan storefront",
+        "\"老四川\" 門市",
+        "\"老四川\" Taiwan"
+      ]
+    },
+    {
+      "id": "nap5",
+      "brand_id": "nap5",
+      "rg": "tw",
+      "label": "再睡5分鐘",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "再睡5分鐘",
+        "Nap 5 Minutes"
+      ],
+      "queries": [
+        "\"再睡5分鐘\" Taiwan storefront",
+        "\"再睡5分鐘\" 門市",
+        "\"Nap 5 Minutes\" Taiwan store",
+        "\"再睡5分鐘\" Taiwan"
+      ]
+    },
+    {
+      "id": "renai",
+      "brand_id": "renai",
+      "rg": "tw",
+      "label": "仁愛眼鏡",
+      "priority": 4,
+      "category": "眼鏡",
+      "kw": [
+        "仁愛眼鏡"
+      ],
+      "queries": [
+        "\"仁愛眼鏡\" Taiwan storefront",
+        "\"仁愛眼鏡\" 門市",
+        "\"仁愛眼鏡\" Taiwan"
+      ]
+    },
+    {
+      "id": "scsb",
+      "brand_id": "scsb",
+      "rg": "tw",
+      "label": "上海商銀",
+      "priority": 4,
+      "category": "銀行",
+      "kw": [
+        "上海商銀",
+        "Shanghai Commercial & Savings Bank"
+      ],
+      "queries": [
+        "\"上海商銀\" Taiwan storefront",
+        "\"上海商銀\" 門市",
+        "\"Shanghai Commercial & Savings Bank\" Taiwan store",
+        "\"上海商銀\" Taiwan"
+      ]
+    },
+    {
+      "id": "sharetea",
+      "brand_id": "sharetea",
+      "rg": "tw",
+      "label": "歇腳亭",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "歇腳亭",
+        "Sharetea"
+      ],
+      "queries": [
+        "\"歇腳亭\" Taiwan storefront",
+        "\"歇腳亭\" 門市",
+        "\"Sharetea\" Taiwan store",
+        "\"歇腳亭\" Taiwan"
+      ]
+    },
+    {
+      "id": "songqing",
+      "brand_id": "songqing",
+      "rg": "tw",
+      "label": "松青超市",
+      "priority": 4,
+      "category": "超市",
+      "kw": [
+        "松青超市",
+        "Songqing"
+      ],
+      "queries": [
+        "\"松青超市\" Taiwan storefront",
+        "\"松青超市\" 門市",
+        "\"Songqing\" Taiwan store",
+        "\"松青超市\" Taiwan"
+      ]
+    },
+    {
+      "id": "wootea",
+      "brand_id": "wootea",
+      "rg": "tw",
+      "label": "五桐號",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "五桐號",
+        "WooTea"
+      ],
+      "queries": [
+        "\"五桐號\" Taiwan storefront",
+        "\"五桐號\" 門市",
+        "\"WooTea\" Taiwan store",
+        "\"五桐號\" Taiwan"
+      ]
+    },
+    {
+      "id": "wunong",
+      "brand_id": "wunong",
+      "rg": "tw",
+      "label": "烏弄",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "烏弄"
+      ],
+      "queries": [
+        "\"烏弄\" Taiwan storefront",
+        "\"烏弄\" 門市",
+        "\"烏弄\" Taiwan"
+      ]
+    },
+    {
+      "id": "xianchadao",
+      "brand_id": "xianchadao",
+      "rg": "tw",
+      "label": "鮮茶道",
+      "priority": 4,
+      "category": "手搖飲",
+      "kw": [
+        "鮮茶道",
+        "Presotea"
+      ],
+      "queries": [
+        "\"鮮茶道\" Taiwan storefront",
+        "\"鮮茶道\" 門市",
+        "\"Presotea\" Taiwan store",
+        "\"鮮茶道\" Taiwan"
+      ]
+    },
+    {
+      "id": "xingyi",
+      "brand_id": "xingyi",
+      "rg": "tw",
+      "label": "杏一",
+      "priority": 4,
+      "category": "醫療用品",
+      "kw": [
+        "杏一",
+        "Xing Yi"
+      ],
+      "queries": [
+        "\"杏一\" Taiwan storefront",
+        "\"杏一\" 門市",
+        "\"Xing Yi\" Taiwan store",
+        "\"杏一\" Taiwan"
+      ]
+    },
+    {
+      "id": "churchs-us",
+      "brand_id": "churchs",
+      "rg": "us",
+      "label": "Church's Chicken",
+      "priority": 4,
+      "category": "炸雞",
+      "kw": [
+        "Church's Chicken"
+      ],
+      "queries": [
+        "\"Church's Chicken\" United States storefront",
+        "\"Church's Chicken\" store exterior",
+        "\"Church's Chicken\" United States"
+      ]
+    },
+    {
+      "id": "culvers-us",
+      "brand_id": "culvers",
+      "rg": "us",
+      "label": "Culver's",
+      "priority": 4,
+      "category": "漢堡",
+      "kw": [
+        "Culver's"
+      ],
+      "queries": [
+        "\"Culver's\" United States storefront",
+        "\"Culver's\" store exterior",
+        "\"Culver's\" United States"
+      ]
+    },
+    {
+      "id": "debeers-us",
+      "brand_id": "debeers",
+      "rg": "us",
+      "label": "De Beers",
+      "priority": 4,
+      "category": "鑽石",
+      "kw": [
+        "De Beers"
+      ],
+      "queries": [
+        "\"De Beers\" United States storefront",
+        "\"De Beers\" store exterior",
+        "\"De Beers\" United States"
+      ]
+    },
+    {
+      "id": "elpolloloco-us",
+      "brand_id": "elpolloloco",
+      "rg": "us",
+      "label": "El Pollo Loco",
+      "priority": 4,
+      "category": "烤雞",
+      "kw": [
+        "El Pollo Loco"
+      ],
+      "queries": [
+        "\"El Pollo Loco\" United States storefront",
+        "\"El Pollo Loco\" store exterior",
+        "\"El Pollo Loco\" United States"
+      ]
+    },
+    {
+      "id": "firehouse-us",
+      "brand_id": "firehouse",
+      "rg": "us",
+      "label": "Firehouse Subs",
+      "priority": 4,
+      "category": "潛艇堡",
+      "kw": [
+        "Firehouse Subs"
+      ],
+      "queries": [
+        "\"Firehouse Subs\" United States storefront",
+        "\"Firehouse Subs\" store exterior",
+        "\"Firehouse Subs\" United States"
+      ]
+    },
+    {
+      "id": "heb-us",
+      "brand_id": "heb",
+      "rg": "us",
+      "label": "H-E-B",
+      "priority": 4,
+      "category": "超市",
+      "kw": [
+        "H-E-B"
+      ],
+      "queries": [
+        "\"H-E-B\" United States storefront",
+        "\"H-E-B\" store exterior",
+        "\"H-E-B\" United States"
+      ]
+    }
+  ]
 }
