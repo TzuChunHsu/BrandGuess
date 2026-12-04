@@ -1,0 +1,30 @@
+{
+ "key": "acehardware-us-w1",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Congdon's Ace Hardware, 111 Pearl Street, Ypsilanti, Michigan - panoramio.jpg",
+ "w": 1600,
+ "h": 1183,
+ "artist": "Dwight Burdette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Congdon%27s_Ace_Hardware,_111_Pearl_Street,_Ypsilanti,_Michigan_-_panoramio.jpg",
+ "boxes": [
+  [
+   746,
+   676,
+   830,
+   726,
+   "ACE",
+   0.97
+  ],
+  [
+   865,
+   685,
+   1335,
+   788,
+   "ACE HARDWARE]",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "adidas-w2",
+ "id": "adidas",
+ "rg": "tw",
+ "title": "File:A dance show at Ximending, Taipei.jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Lokseng01",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_dance_show_at_Ximending,_Taipei.jpg",
+ "boxes": [
+  [
+   376,
+   295,
+   673,
+   425,
+   "adidos",
+   0.53
+  ]
+ ],
+ "src": "commons"
+}

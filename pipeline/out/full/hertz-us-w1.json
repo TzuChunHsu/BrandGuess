@@ -1,0 +1,38 @@
+{
+ "key": "hertz-us-w1",
+ "id": "hertz",
+ "rg": "us",
+ "title": "File:Hertz - Silver Spring, Maryland.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hertz_-_Silver_Spring,_Maryland.jpg",
+ "boxes": [
+  [
+   8,
+   111,
+   28,
+   155,
+   "2",
+   0.16
+  ],
+  [
+   8,
+   148,
+   28,
+   185,
+   "5",
+   0.56
+  ],
+  [
+   210,
+   433,
+   343,
+   513,
+   "Hetz",
+   0.55
+  ]
+ ],
+ "src": "commons"
+}

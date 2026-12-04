@@ -1,0 +1,62 @@
+{
+ "key": "guiji-w1",
+ "id": "guiji",
+ "rg": "tw",
+ "title": "File:Guiji Guanghua Syntrend Store, black miniskirt and traffic cone 20260920.jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Guiji_Guanghua_Syntrend_Store,_black_miniskirt_and_traffic_cone_20260920.jpg",
+ "boxes": [
+  [
+   1055,
+   198,
+   1118,
+   228,
+   "TECo",
+   0.99
+  ],
+  [
+   0,
+   516,
+   43,
+   580,
+   "店",
+   0.21
+  ],
+  [
+   1160,
+   673,
+   1313,
+   723,
+   "光華=創店",
+   0.23
+  ],
+  [
+   1098,
+   921,
+   1131,
+   1008,
+   "g",
+   0.42
+  ],
+  [
+   803,
+   1010,
+   853,
+   1023,
+   "=",
+   0.79
+  ],
+  [
+   1465,
+   1498,
+   1538,
+   1521,
+   "[1;11255[",
+   0.29
+  ]
+ ],
+ "src": "commons"
+}

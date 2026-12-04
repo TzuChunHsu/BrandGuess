@@ -1,0 +1,70 @@
+{
+ "key": "lego-us-w1",
+ "id": "lego",
+ "rg": "us",
+ "title": "File:Lego Shop - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "wood26",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Lego_Shop_-_panoramio.jpg",
+ "boxes": [
+  [
+   505,
+   265,
+   701,
+   368,
+   "LCGO",
+   0.22
+  ],
+  [
+   358,
+   441,
+   445,
+   501,
+   "LEGO)",
+   0.57
+  ],
+  [
+   181,
+   601,
+   281,
+   661,
+   "'LEGI)",
+   0.29
+  ],
+  [
+   345,
+   605,
+   441,
+   665,
+   "'LEGO)",
+   0.33
+  ],
+  [
+   183,
+   783,
+   270,
+   836,
+   "LEGU",
+   0.94
+  ],
+  [
+   353,
+   780,
+   436,
+   833,
+   "LEGO",
+   0.9
+  ],
+  [
+   348,
+   948,
+   438,
+   1008,
+   "'LEGO",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}

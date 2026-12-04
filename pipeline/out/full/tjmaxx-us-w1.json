@@ -1,0 +1,30 @@
+{
+ "key": "tjmaxx-us-w1",
+ "id": "tjmaxx",
+ "rg": "us",
+ "title": "File:TJ Maxx (13932751151).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(13932751151).jpg",
+ "boxes": [
+  [
+   388,
+   788,
+   448,
+   821,
+   "iSit",
+   0.67
+  ],
+  [
+   538,
+   888,
+   601,
+   911,
+   "amazing",
+   0.92
+  ]
+ ],
+ "src": "commons"
+}

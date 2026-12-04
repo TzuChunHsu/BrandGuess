@@ -1,0 +1,30 @@
+{
+ "key": "hobbylobby-us-w1",
+ "id": "hobbylobby",
+ "rg": "us",
+ "title": "File:Hobby Lobby (14120584948).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Random Retail",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hobby_Lobby_(14120584948).jpg",
+ "boxes": [
+  [
+   408,
+   355,
+   1321,
+   518,
+   "HOBBY LOBBY",
+   0.75
+  ],
+  [
+   1488,
+   535,
+   1548,
+   568,
+   "RAG",
+   0.63
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "familydollar-us-w1",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "File:Union Tpke 149th St td (2019-10-07) 01 - Family Dollar (147-29 Union Turnpike).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Tdorante10",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Union_Tpke_149th_St_td_(2019-10-07)_01_-_Family_Dollar_(147-29_Union_Turnpike).jpg",
+ "boxes": [
+  [
+   811,
+   315,
+   1086,
+   423,
+   "FAMIYC",
+   0.89
+  ],
+  [
+   1158,
+   305,
+   1433,
+   413,
+   "DLLAQ",
+   0.38
+  ]
+ ],
+ "src": "commons"
+}

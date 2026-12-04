@@ -1,0 +1,22 @@
+{
+ "key": "wegmans-us-w2",
+ "id": "wegmans",
+ "rg": "us",
+ "title": "File:Wegmans - Gainesville, VA - Front Facade.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Shoppes of Battery Mill",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_-_Gainesville,_VA_-_Front_Facade.jpg",
+ "boxes": [
+  [
+   548,
+   823,
+   1153,
+   1164,
+   "Wegmons",
+   0.77
+  ]
+ ],
+ "src": "commons"
+}

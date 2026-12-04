@@ -1,0 +1,46 @@
+{
+ "key": "c21-w2",
+ "id": "c21",
+ "rg": "tw",
+ "title": "File:Minsheng Rotary Store, Century 21 Real Estate closed 20161019.jpg",
+ "w": 1600,
+ "h": 1060,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Minsheng_Rotary_Store,_Century_21_Real_Estate_closed_20161019.jpg",
+ "boxes": [
+  [
+   398,
+   293,
+   1090,
+   453,
+   "21世紀不動產",
+   0.72
+  ],
+  [
+   160,
+   416,
+   323,
+   456,
+   "2|世紀不動產",
+   0.94
+  ],
+  [
+   826,
+   673,
+   880,
+   733,
+   "2",
+   0.75
+  ],
+  [
+   93,
+   275,
+   402,
+   444,
+   "C2",
+   0.24
+  ]
+ ],
+ "src": "commons"
+}

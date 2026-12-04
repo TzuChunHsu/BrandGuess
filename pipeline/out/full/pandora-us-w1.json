@@ -1,0 +1,62 @@
+{
+ "key": "pandora-us-w1",
+ "id": "pandora",
+ "rg": "us",
+ "title": "File:Pandora Times Square NYC - May 2026.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Nielsoncaetanosalmeron",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Pandora_Times_Square_NYC_-_May_2026.jpg",
+ "boxes": [
+  [
+   486,
+   210,
+   1145,
+   370,
+   "PANDORA",
+   1.0
+  ],
+  [
+   386,
+   613,
+   426,
+   670,
+   "W",
+   0.36
+  ],
+  [
+   1071,
+   745,
+   1185,
+   768,
+   "PAnDORA",
+   0.38
+  ],
+  [
+   579,
+   576,
+   682,
+   648,
+   "'PANDI",
+   0.17
+  ],
+  [
+   1209,
+   635,
+   1314,
+   692,
+   "NYC",
+   0.96
+  ],
+  [
+   341,
+   771,
+   391,
+   813,
+   "VSA",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

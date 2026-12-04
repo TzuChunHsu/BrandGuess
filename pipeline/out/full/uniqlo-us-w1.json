@@ -1,0 +1,54 @@
+{
+ "key": "uniqlo-us-w1",
+ "id": "uniqlo",
+ "rg": "us",
+ "title": "File:Uniqlo - Silver Spring.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Farragutful",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Uniqlo_-_Silver_Spring.jpg",
+ "boxes": [
+  [
+   1211,
+   278,
+   1335,
+   348,
+   "UNI",
+   0.87
+  ],
+  [
+   1035,
+   278,
+   1178,
+   428,
+   "68",
+   0.22
+  ],
+  [
+   1211,
+   338,
+   1341,
+   408,
+   "QLO",
+   0.99
+  ],
+  [
+   1506,
+   366,
+   1600,
+   420,
+   "MAHE",
+   0.25
+  ],
+  [
+   1543,
+   416,
+   1600,
+   456,
+   "To",
+   0.89
+  ]
+ ],
+ "src": "commons"
+}

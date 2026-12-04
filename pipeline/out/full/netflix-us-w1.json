@@ -1,0 +1,38 @@
+{
+ "key": "netflix-us-w1",
+ "id": "netflix",
+ "rg": "us",
+ "title": "File:Netflix House at King of Prussia Mall.jpeg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Dough4872",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Netflix_House_at_King_of_Prussia_Mall.jpeg",
+ "boxes": [
+  [
+   1320,
+   556,
+   1433,
+   600,
+   "NETFLIX",
+   0.84
+  ],
+  [
+   1285,
+   585,
+   1483,
+   676,
+   "HOUSE",
+   0.68
+  ],
+  [
+   775,
+   935,
+   891,
+   961,
+   "Stop",
+   0.74
+  ]
+ ],
+ "src": "commons"
+}

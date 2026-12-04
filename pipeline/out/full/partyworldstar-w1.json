@@ -1,0 +1,22 @@
+{
+ "key": "partyworldstar-w1",
+ "id": "partyworldstar",
+ "rg": "tw",
+ "title": "File:Sesame Plaza and zebra crossings 20100928 T1535.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_and_zebra_crossings_20100928_T1535.jpg",
+ "boxes": [
+  [
+   760,
+   590,
+   973,
+   673,
+   "53299",
+   0.64
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "sprouts-us-w1",
+ "id": "sprouts",
+ "rg": "us",
+ "title": "File:Sprouts Farmers Market Stockton, California.jpg",
+ "w": 1600,
+ "h": 1051,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market_Stockton,_California.jpg",
+ "boxes": [
+  [
+   536,
+   263,
+   1090,
+   386,
+   "SPROUTS",
+   0.99
+  ],
+  [
+   565,
+   368,
+   1065,
+   431,
+   "FAMMERS MARKET",
+   0.38
+  ],
+  [
+   0,
+   413,
+   100,
+   456,
+   "LOCAL",
+   0.69
+  ],
+  [
+   1473,
+   410,
+   1600,
+   450,
+   "@REN",
+   0.43
+  ]
+ ],
+ "src": "commons"
+}

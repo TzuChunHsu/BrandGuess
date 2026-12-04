@@ -1,0 +1,62 @@
+{
+ "key": "uhaul-us-w1",
+ "id": "uhaul",
+ "rg": "us",
+ "title": "File:A U-Haul Center in Greenville, South Carolina 03.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_U-Haul_Center_in_Greenville,_South_Carolina_03.jpg",
+ "boxes": [
+  [
+   475,
+   468,
+   565,
+   495,
+   "UHAUL",
+   0.89
+  ],
+  [
+   485,
+   498,
+   555,
+   518,
+   "CENVER",
+   0.82
+  ],
+  [
+   338,
+   731,
+   431,
+   755,
+   "UHAUL",
+   0.88
+  ],
+  [
+   448,
+   725,
+   491,
+   748,
+   "Wh",
+   0.46
+  ],
+  [
+   50,
+   746,
+   96,
+   760,
+   "UHAU",
+   0.47
+  ],
+  [
+   1304,
+   647,
+   1454,
+   697,
+   "UHAUL",
+   0.86
+  ]
+ ],
+ "src": "commons"
+}

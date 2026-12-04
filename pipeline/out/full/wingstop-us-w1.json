@@ -1,0 +1,46 @@
+{
+ "key": "wingstop-us-w1",
+ "id": "wingstop",
+ "rg": "us",
+ "title": "File:Wing Stop, Gateway Shopping Center, Thomasville.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wing_Stop,_Gateway_Shopping_Center,_Thomasville.jpg",
+ "boxes": [
+  [
+   0,
+   245,
+   341,
+   355,
+   "Ig-KoNg",
+   0.49
+  ],
+  [
+   570,
+   300,
+   1055,
+   406,
+   "WING-STOP",
+   0.97
+  ],
+  [
+   931,
+   578,
+   1005,
+   601,
+   "OPET JLATE",
+   0.17
+  ],
+  [
+   -7,
+   562,
+   84,
+   621,
+   "OPEN",
+   0.82
+  ]
+ ],
+ "src": "commons"
+}

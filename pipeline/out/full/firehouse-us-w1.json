@@ -1,0 +1,22 @@
+{
+ "key": "firehouse-us-w1",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:Entrance, Firehouse Subs, Springfield, Virginia.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Ser Amantio di Nicolao",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Entrance,_Firehouse_Subs,_Springfield,_Virginia.jpg",
+ "boxes": [
+  [
+   486,
+   423,
+   1030,
+   576,
+   "FIREHOUSE",
+   0.68
+  ]
+ ],
+ "src": "commons"
+}

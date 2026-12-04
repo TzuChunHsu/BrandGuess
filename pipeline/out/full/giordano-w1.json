@@ -1,0 +1,54 @@
+{
+ "key": "giordano-w1",
+ "id": "giordano",
+ "rg": "tw",
+ "title": "File:桃園牛排(不過是在新竹......) - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E7%89%9B%E6%8E%92(%E4%B8%8D%E9%81%8E%E6%98%AF%E5%9C%A8%E6%96%B0%E7%AB%B9......)_-_panoramio.jpg",
+ "boxes": [
+  [
+   1096,
+   0,
+   1213,
+   36,
+   "1",
+   0.43
+  ],
+  [
+   1316,
+   533,
+   1406,
+   613,
+   "2F",
+   0.94
+  ],
+  [
+   441,
+   845,
+   1023,
+   958,
+   "Cilo RDANo",
+   0.82
+  ],
+  [
+   691,
+   375,
+   1291,
+   624,
+   "枇園牛排",
+   0.39
+  ],
+  [
+   -11,
+   871,
+   183,
+   981,
+   "RDAN0",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "bjs-us-w1",
+ "id": "bjs",
+ "rg": "us",
+ "title": "File:BJ's Wholesale Club (Waterford, Connecticut) (50339451876).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:BJ%27s_Wholesale_Club_(Waterford,_Connecticut)_(50339451876).jpg",
+ "boxes": [
+  [
+   725,
+   221,
+   1025,
+   585,
+   "Bu",
+   0.24
+  ],
+  [
+   1170,
+   906,
+   1230,
+   956,
+   "KHOP",
+   0.2
+  ],
+  [
+   573,
+   466,
+   994,
+   708,
+   "WHOLESALE C",
+   0.5
+  ]
+ ],
+ "src": "commons"
+}

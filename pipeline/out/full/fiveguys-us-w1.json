@@ -1,0 +1,78 @@
+{
+ "key": "fiveguys-us-w1",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:Five Guys South Beach (34404305101).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar from Miami, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_South_Beach_(34404305101).jpg",
+ "boxes": [
+  [
+   416,
+   218,
+   1186,
+   398,
+   "FIVE Guvs",
+   0.43
+  ],
+  [
+   525,
+   365,
+   1075,
+   448,
+   "BURGERS and FRIES",
+   0.32
+  ],
+  [
+   1478,
+   431,
+   1558,
+   501,
+   "m",
+   0.44
+  ],
+  [
+   1315,
+   578,
+   1428,
+   605,
+   "FIVE Guys",
+   0.59
+  ],
+  [
+   836,
+   583,
+   923,
+   623,
+   "OPEN",
+   0.99
+  ],
+  [
+   478,
+   671,
+   531,
+   701,
+   "03PER",
+   0.62
+  ],
+  [
+   691,
+   711,
+   768,
+   735,
+   "FIVE GU",
+   0.74
+  ],
+  [
+   835,
+   715,
+   935,
+   735,
+   "FIVE GuYS",
+   0.53
+  ]
+ ],
+ "src": "commons"
+}
