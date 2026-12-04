@@ -1,0 +1,22 @@
+{
+ "key": "coke-w1",
+ "id": "coke",
+ "rg": "tw",
+ "title": "File:Swire Coca-Cola Taiwan KEA-9913 left side at Carrefour San Min Store 20230626.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "玄史生",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Swire_Coca-Cola_Taiwan_KEA-9913_left_side_at_Carrefour_San_Min_Store_20230626.jpg",
+ "boxes": [
+  [
+   646,
+   573,
+   686,
+   586,
+   "1",
+   0.19
+  ]
+ ],
+ "src": "commons"
+}

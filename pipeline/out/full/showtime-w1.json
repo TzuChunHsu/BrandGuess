@@ -1,0 +1,78 @@
+{
+ "key": "showtime-w1",
+ "id": "showtime",
+ "rg": "tw",
+ "title": "File:Before the entrance of Showtime Cinemas Ximending.jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Lokseng01",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Before_the_entrance_of_Showtime_Cinemas_Ximending.jpg",
+ "boxes": [
+  [
+   41,
+   0,
+   75,
+   88,
+   "*",
+   0.17
+  ],
+  [
+   38,
+   95,
+   65,
+   161,
+   "`",
+   0.28
+  ],
+  [
+   820,
+   163,
+   1071,
+   263,
+   "秀泰影城",
+   1.0
+  ],
+  [
+   6,
+   293,
+   63,
+   343,
+   "U2",
+   0.6
+  ],
+  [
+   115,
+   275,
+   278,
+   345,
+   "02",
+   0.45
+  ],
+  [
+   111,
+   328,
+   280,
+   400,
+   "電影館",
+   1.0
+  ],
+  [
+   843,
+   356,
+   1036,
+   436,
+   "永生戰",
+   0.52
+  ],
+  [
+   963,
+   121,
+   1118,
+   176,
+   "CINElAA$",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

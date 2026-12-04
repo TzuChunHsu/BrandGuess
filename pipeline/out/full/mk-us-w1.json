@@ -1,0 +1,22 @@
+{
+ "key": "mk-us-w1",
+ "id": "mk",
+ "rg": "us",
+ "title": "File:A Michael Kors retail store in Rehoboth Beach, Delaware.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Harrison Keely",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:A_Michael_Kors_retail_store_in_Rehoboth_Beach,_Delaware.jpg",
+ "boxes": [
+  [
+   335,
+   425,
+   1320,
+   556,
+   "MICHAEL KORS",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

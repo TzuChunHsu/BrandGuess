@@ -1,0 +1,22 @@
+{
+ "key": "timhortons-us-w2",
+ "id": "timhortons",
+ "rg": "us",
+ "title": "File:Tim Horton's (8063137516).jpg",
+ "w": 1280,
+ "h": 960,
+ "artist": "Peter Broster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tim_Horton%27s_(8063137516).jpg",
+ "boxes": [
+  [
+   1048,
+   746,
+   1133,
+   778,
+   "aydd: 865 ",
+   0.31
+  ]
+ ],
+ "src": "commons"
+}

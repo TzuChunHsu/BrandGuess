@@ -1,0 +1,30 @@
+{
+ "key": "wegmans-us-w1",
+ "id": "wegmans",
+ "rg": "us",
+ "title": "File:Wegmans Dulles (5867322569).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "_BuBBy_",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wegmans_Dulles_(5867322569).jpg",
+ "boxes": [
+  [
+   866,
+   910,
+   910,
+   953,
+   "@",
+   0.85
+  ],
+  [
+   600,
+   631,
+   1173,
+   844,
+   "Wegmons",
+   0.99
+  ]
+ ],
+ "src": "commons"
+}

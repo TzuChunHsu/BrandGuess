@@ -1,0 +1,62 @@
+{
+ "key": "planetfitness-us-w2",
+ "id": "planetfitness",
+ "rg": "us",
+ "title": "File:Planet Fitness (14823110081).jpg",
+ "w": 1600,
+ "h": 894,
+ "artist": "Mike Mozart from Funny YouTube, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Planet_Fitness_(14823110081).jpg",
+ "boxes": [
+  [
+   1335,
+   181,
+   1375,
+   205,
+   "City",
+   0.67
+  ],
+  [
+   690,
+   350,
+   766,
+   403,
+   "(pf)",
+   0.93
+  ],
+  [
+   801,
+   301,
+   1126,
+   433,
+   "planet",
+   0.98
+  ],
+  [
+   1288,
+   165,
+   1344,
+   201,
+   "Nurec",
+   0.22
+  ],
+  [
+   1261,
+   193,
+   1334,
+   232,
+   "planet _",
+   0.39
+  ],
+  [
+   1320,
+   205,
+   1396,
+   253,
+   "fitnes5",
+   0.57
+  ]
+ ],
+ "src": "commons"
+}

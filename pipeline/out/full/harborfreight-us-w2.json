@@ -1,0 +1,30 @@
+{
+ "key": "harborfreight-us-w2",
+ "id": "harborfreight",
+ "rg": "us",
+ "title": "File:Harbor Freight Tools Austin (4855559225).jpg",
+ "w": 1600,
+ "h": 1195,
+ "artist": "Jeff Keyzer from Seattle, WA, USA",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Harbor_Freight_Tools_Austin_(4855559225).jpg",
+ "boxes": [
+  [
+   408,
+   228,
+   1396,
+   353,
+   "HARBOR FREIGHT",
+   0.5
+  ],
+  [
+   660,
+   333,
+   1120,
+   460,
+   "7oo1s",
+   0.37
+  ]
+ ],
+ "src": "commons"
+}

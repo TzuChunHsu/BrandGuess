@@ -1,0 +1,38 @@
+{
+ "key": "adidas-w1",
+ "id": "adidas",
+ "rg": "tw",
+ "title": "File:Emei Street, Wanha District, Taipei, 2023 (02).jpg",
+ "w": 1600,
+ "h": 1280,
+ "artist": "Bahnfrend",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Emei_Street,_Wanha_District,_Taipei,_2023_(02).jpg",
+ "boxes": [
+  [
+   540,
+   523,
+   580,
+   620,
+   "{",
+   0.2
+  ],
+  [
+   641,
+   695,
+   665,
+   738,
+   "壟",
+   0.35
+  ],
+  [
+   265,
+   1005,
+   393,
+   1066,
+   "假 期",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

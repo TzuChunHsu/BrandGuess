@@ -1,0 +1,22 @@
+{
+ "key": "mobil-us-w1",
+ "id": "mobil",
+ "rg": "us",
+ "title": "File:1965 Pontiac GTO Mobil Station U.S. Route 5 Lyndonville VT October 2017.jpg",
+ "w": 1600,
+ "h": 960,
+ "artist": "Artaxerxes",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:1965_Pontiac_GTO_Mobil_Station_U.S._Route_5_Lyndonville_VT_October_2017.jpg",
+ "boxes": [
+  [
+   1011,
+   132,
+   1279,
+   264,
+   "Mobil",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

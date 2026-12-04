@@ -1,0 +1,30 @@
+{
+ "key": "tenhoyun-us-w1",
+ "id": "tenhoyun",
+ "rg": "us",
+ "title": "File:Tim Ho Wan Harris County.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tim_Ho_Wan_Harris_County.jpg",
+ "boxes": [
+  [
+   716,
+   298,
+   934,
+   413,
+   "TimHowan",
+   0.54
+  ],
+  [
+   484,
+   329,
+   615,
+   442,
+   "Imzollan ",
+   0.18
+  ]
+ ],
+ "src": "commons"
+}

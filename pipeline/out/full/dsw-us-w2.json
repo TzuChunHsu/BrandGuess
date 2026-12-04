@@ -1,0 +1,22 @@
+{
+ "key": "dsw-us-w2",
+ "id": "dsw",
+ "rg": "us",
+ "title": "File:DSW at Georgetown Square Bethesda MD 2025-01-01 15-53-34.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "G. Edward Johnson",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:DSW_at_Georgetown_Square_Bethesda_MD_2025-01-01_15-53-34.jpg",
+ "boxes": [
+  [
+   535,
+   365,
+   951,
+   425,
+   "DSW DESIGNER SHOE WAREHOUSE",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

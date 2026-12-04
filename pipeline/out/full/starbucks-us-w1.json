@@ -1,0 +1,46 @@
+{
+ "key": "starbucks-us-w1",
+ "id": "starbucks",
+ "rg": "us",
+ "title": "File:Starbucks Coffee Downtown Burbank, California.jpg",
+ "w": 1600,
+ "h": 1518,
+ "artist": "TaurusEmerald",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Downtown_Burbank,_California.jpg",
+ "boxes": [
+  [
+   941,
+   486,
+   1390,
+   631,
+   "STARBUCKS",
+   0.98
+  ],
+  [
+   190,
+   561,
+   458,
+   686,
+   "'COFFEE",
+   0.46
+  ],
+  [
+   1025,
+   573,
+   1318,
+   696,
+   "COFFEE",
+   0.92
+  ],
+  [
+   125,
+   472,
+   527,
+   615,
+   "STARBUCKS",
+   0.73
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "sushiro-w2",
+ "id": "sushiro",
+ "rg": "tw",
+ "title": "File:Taipei Zhonghua Road Store, Sushiro Taiwan (30741876097).jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "MiNe",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Taipei_Zhonghua_Road_Store,_Sushiro_Taiwan_(30741876097).jpg",
+ "boxes": [
+  [
+   1431,
+   395,
+   1593,
+   475,
+   "日本第",
+   0.49
+  ],
+  [
+   1461,
+   593,
+   1600,
+   640,
+   "SUSHIRC",
+   1.0
+  ],
+  [
+   1498,
+   635,
+   1575,
+   658,
+   "TAlliil",
+   0.57
+  ],
+  [
+   1524,
+   39,
+   1605,
+   103,
+   "TEL",
+   0.84
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "redlobster-us-w2",
+ "id": "redlobster",
+ "rg": "us",
+ "title": "File:Red Lobster, Gaithersburg, Maryland, September 9, 2013.JPG",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Illegitimate Barrister",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Red_Lobster,_Gaithersburg,_Maryland,_September_9,_2013.JPG",
+ "boxes": [
+  [
+   925,
+   565,
+   1250,
+   638,
+   "RED LOBSTER",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

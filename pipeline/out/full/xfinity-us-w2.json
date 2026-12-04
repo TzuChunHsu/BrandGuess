@@ -1,0 +1,46 @@
+{
+ "key": "xfinity-us-w2",
+ "id": "xfinity",
+ "rg": "us",
+ "title": "File:Gt Clips, Postal Pros, Pet Pros, Xfinity 1877.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Chris Light",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Gt_Clips,_Postal_Pros,_Pet_Pros,_Xfinity_1877.jpg",
+ "boxes": [
+  [
+   255,
+   438,
+   318,
+   465,
+   "Ga0;",
+   0.16
+  ],
+  [
+   1073,
+   200,
+   1308,
+   327,
+   "xfinity",
+   0.93
+  ],
+  [
+   577,
+   359,
+   732,
+   421,
+   "ParPros",
+   0.57
+  ],
+  [
+   395,
+   405,
+   466,
+   435,
+   "DM",
+   0.17
+  ]
+ ],
+ "src": "commons"
+}

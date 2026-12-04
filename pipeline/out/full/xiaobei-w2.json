@@ -1,0 +1,62 @@
+{
+ "key": "xiaobei-w2",
+ "id": "xiaobei",
+ "rg": "tw",
+ "title": "File:Showba Ningxia Store and Enjoy Hotel 20200718.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Showba_Ningxia_Store_and_Enjoy_Hotel_20200718.jpg",
+ "boxes": [
+  [
+   415,
+   228,
+   478,
+   381,
+   "9",
+   0.97
+  ],
+  [
+   406,
+   473,
+   446,
+   516,
+   "2",
+   0.92
+  ],
+  [
+   1390,
+   686,
+   1490,
+   730,
+   "百貨2",
+   0.23
+  ],
+  [
+   1073,
+   740,
+   1113,
+   783,
+   "2/",
+   0.44
+  ],
+  [
+   1178,
+   745,
+   1215,
+   771,
+   "mi",
+   0.24
+  ],
+  [
+   370,
+   358,
+   481,
+   424,
+   "HOTEL",
+   0.9
+  ]
+ ],
+ "src": "commons"
+}

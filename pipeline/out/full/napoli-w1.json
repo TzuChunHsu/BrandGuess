@@ -1,0 +1,46 @@
+{
+ "key": "napoli-w1",
+ "id": "napoli",
+ "rg": "tw",
+ "title": "File:2011-06-05 拿坡里披薩天母店 莎諾歐法西餐天母店.jpg",
+ "w": 1600,
+ "h": 899,
+ "artist": "Tianmu peter",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:2011-06-05_%E6%8B%BF%E5%9D%A1%E9%87%8C%E6%8A%AB%E8%96%A9%E5%A4%A9%E6%AF%8D%E5%BA%97_%E8%8E%8E%E8%AB%BE%E6%AD%90%E6%B3%95%E8%A5%BF%E9%A4%90%E5%A4%A9%E6%AF%8D%E5%BA%97.jpg",
+ "boxes": [
+  [
+   1310,
+   326,
+   1363,
+   433,
+   "%",
+   0.16
+  ],
+  [
+   1331,
+   421,
+   1361,
+   461,
+   "猷",
+   0.42
+  ],
+  [
+   0,
+   528,
+   138,
+   601,
+   "09371",
+   1.0
+  ],
+  [
+   1335,
+   565,
+   1375,
+   585,
+   "I",
+   0.27
+  ]
+ ],
+ "src": "commons"
+}

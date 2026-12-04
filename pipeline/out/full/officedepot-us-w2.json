@@ -1,0 +1,70 @@
+{
+ "key": "officedepot-us-w2",
+ "id": "officedepot",
+ "rg": "us",
+ "title": "File:Office Depot - South Westnedge Avenue, Portage (49703331477).jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Kzoo Cowboy",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Office_Depot_-_South_Westnedge_Avenue,_Portage_(49703331477).jpg",
+ "boxes": [
+  [
+   153,
+   375,
+   1445,
+   601,
+   "Office DEPOT",
+   0.99
+  ],
+  [
+   365,
+   1221,
+   463,
+   1270,
+   "6272",
+   0.97
+  ],
+  [
+   50,
+   1300,
+   233,
+   1380,
+   "Fed  <",
+   0.32
+  ],
+  [
+   605,
+   1351,
+   668,
+   1378,
+   "Deals",
+   1.0
+  ],
+  [
+   365,
+   1428,
+   421,
+   1461,
+   "WE",
+   1.0
+  ],
+  [
+   348,
+   1453,
+   428,
+   1498,
+   "ARE",
+   1.0
+  ],
+  [
+   333,
+   1483,
+   435,
+   1533,
+   "OPEN",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

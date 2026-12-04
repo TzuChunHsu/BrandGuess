@@ -1,0 +1,46 @@
+{
+ "key": "zhajidashi-w1",
+ "id": "zhajidashi",
+ "rg": "tw",
+ "title": "File:Nangang Store, Fried Chicken Master 20190601.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Nangang_Store,_Fried_Chicken_Master_20190601.jpg",
+ "boxes": [
+  [
+   670,
+   220,
+   830,
+   313,
+   "炸鵝",
+   0.17
+  ],
+  [
+   273,
+   490,
+   338,
+   511,
+   "PTolwion",
+   0.15
+  ],
+  [
+   210,
+   660,
+   333,
+   710,
+   "歡迎至",
+   0.98
+  ],
+  [
+   693,
+   733,
+   898,
+   800,
+   "MASTER",
+   0.94
+  ]
+ ],
+ "src": "commons"
+}

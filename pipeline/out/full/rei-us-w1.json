@@ -1,0 +1,22 @@
+{
+ "key": "rei-us-w1",
+ "id": "rei",
+ "rg": "us",
+ "title": "File:Mountain View REI.jpg",
+ "w": 1320,
+ "h": 886,
+ "artist": "Coolcaesar at English Wikipedia",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Mountain_View_REI.jpg",
+ "boxes": [
+  [
+   187,
+   220,
+   247,
+   253,
+   "4EL",
+   0.49
+  ]
+ ],
+ "src": "commons"
+}

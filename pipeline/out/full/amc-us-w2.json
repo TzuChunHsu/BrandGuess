@@ -1,0 +1,30 @@
+{
+ "key": "amc-us-w2",
+ "id": "amc",
+ "rg": "us",
+ "title": "File:AMC Veterans 24 exterior in Tampa, Florida, US, at night on 14 March 2025.jpg",
+ "w": 1600,
+ "h": 900,
+ "artist": "MatthewHoobin",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:AMC_Veterans_24_exterior_in_Tampa,_Florida,_US,_at_night_on_14_March_2025.jpg",
+ "boxes": [
+  [
+   785,
+   655,
+   841,
+   685,
+   "480",
+   0.38
+  ],
+  [
+   540,
+   93,
+   974,
+   369,
+   "amc",
+   0.98
+  ]
+ ],
+ "src": "commons"
+}
