@@ -1,0 +1,22 @@
+{
+ "key": "workinghouse-x1",
+ "id": "workinghouse",
+ "rg": "tw",
+ "title": "TW-084",
+ "w": 1200,
+ "h": 900,
+ "artist": "nownews.com",
+ "license": "授權使用",
+ "desc": "https://www.nownews.com/news/6672153",
+ "boxes": [
+  [
+   257,
+   100,
+   982,
+   280,
+   "生活工場",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

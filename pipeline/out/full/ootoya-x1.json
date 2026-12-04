@@ -1,0 +1,30 @@
+{
+ "key": "ootoya-x1",
+ "id": "ootoya",
+ "rg": "tw",
+ "title": "TW-110",
+ "w": 600,
+ "h": 450,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/149434",
+ "boxes": [
+  [
+   538,
+   74,
+   599,
+   92,
+   "Restaufan",
+   0.47
+  ],
+  [
+   304,
+   80,
+   364,
+   104,
+   "ooToxA",
+   0.36
+  ]
+ ],
+ "src": "file"
+}

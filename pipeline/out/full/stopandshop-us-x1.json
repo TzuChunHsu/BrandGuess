@@ -1,0 +1,30 @@
+{
+ "key": "stopandshop-us-x1",
+ "id": "stopandshop",
+ "rg": "us",
+ "title": "US-078",
+ "w": 1198,
+ "h": 899,
+ "artist": "patch.com",
+ "license": "授權使用",
+ "desc": "https://patch.com/massachusetts/across-ma/8-ma-stop-shop-stores-are-closing-here-s-when",
+ "boxes": [
+  [
+   229,
+   263,
+   884,
+   408,
+   "STOPRSHOP",
+   0.55
+  ],
+  [
+   267,
+   426,
+   758,
+   486,
+   "Serving our communities since 1914",
+   0.98
+  ]
+ ],
+ "src": "file"
+}

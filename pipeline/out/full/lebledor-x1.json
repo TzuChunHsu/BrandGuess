@@ -1,0 +1,30 @@
+{
+ "key": "lebledor-x1",
+ "id": "lebledor",
+ "rg": "tw",
+ "title": "TW-167",
+ "w": 853,
+ "h": 1280,
+ "artist": "dcard.tw",
+ "license": "授權使用",
+ "desc": "https://www.dcard.tw/f/marriage/p/257100440",
+ "boxes": [
+  [
+   430,
+   461,
+   620,
+   559,
+   "金巳三麥",
+   0.16
+  ],
+  [
+   486,
+   576,
+   550,
+   619,
+   "BLE",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

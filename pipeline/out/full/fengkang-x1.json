@@ -1,0 +1,30 @@
+{
+ "key": "fengkang-x1",
+ "id": "fengkang",
+ "rg": "tw",
+ "title": "TW-146",
+ "w": 921,
+ "h": 494,
+ "artist": "news.ebc.net.tw",
+ "license": "授權使用",
+ "desc": "https://news.ebc.net.tw/news/business/164749",
+ "boxes": [
+  [
+   227,
+   24,
+   858,
+   333,
+   "楓康超市",
+   0.43
+  ],
+  [
+   180,
+   358,
+   438,
+   454,
+   "相馬村青森蘋果",
+   0.76
+  ]
+ ],
+ "src": "file"
+}

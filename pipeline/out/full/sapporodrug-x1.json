@@ -1,0 +1,46 @@
+{
+ "key": "sapporodrug-x1",
+ "id": "sapporodrug",
+ "rg": "tw",
+ "title": "TW-185",
+ "w": 850,
+ "h": 638,
+ "artist": "satudora-hd.co.jp",
+ "license": "授權使用",
+ "desc": "https://satudora-hd.co.jp/uploads/2019/04/20190404_newsreleasetaiwan6.pdf#page=1",
+ "boxes": [
+  [
+   617,
+   81,
+   695,
+   121,
+   "札幌",
+   0.97
+  ],
+  [
+   344,
+   128,
+   583,
+   165,
+   "SAPPORO DRUG STORE",
+   0.54
+  ],
+  [
+   619,
+   119,
+   697,
+   157,
+   "葉",
+   0.39
+  ],
+  [
+   627,
+   377,
+   655,
+   391,
+   "二口",
+   0.55
+  ]
+ ],
+ "src": "file"
+}

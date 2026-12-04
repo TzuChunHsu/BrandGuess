@@ -1,0 +1,22 @@
+{
+ "key": "obank-x1",
+ "id": "obank",
+ "rg": "tw",
+ "title": "TW-192",
+ "w": 1280,
+ "h": 960,
+ "artist": "udn.com",
+ "license": "授權使用",
+ "desc": "https://udn.com/news/story/7239/8966988",
+ "boxes": [
+  [
+   833,
+   265,
+   977,
+   316,
+   "BAHK",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "tra-x1",
+ "id": "tra",
+ "rg": "tw",
+ "title": "TW-026",
+ "w": 1600,
+ "h": 850,
+ "artist": "commons.wikimedia.org",
+ "license": "授權使用",
+ "desc": "https://commons.wikimedia.org/wiki/File%3ATaipei_Taiwan_Taipei-Station-02.jpg",
+ "boxes": [
+  [
+   885,
+   738,
+   1371,
+   838,
+   "3TATFO下",
+   0.61
+  ]
+ ],
+ "src": "file"
+}

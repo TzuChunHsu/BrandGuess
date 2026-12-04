@@ -1,0 +1,30 @@
+{
+ "key": "dicks-us-x1",
+ "id": "dicks",
+ "rg": "us",
+ "title": "US-054",
+ "w": 576,
+ "h": 432,
+ "artist": "stores.dickssportinggoods.com",
+ "license": "授權使用",
+ "desc": "https://stores.dickssportinggoods.com/or/bend/676/",
+ "boxes": [
+  [
+   205,
+   84,
+   398,
+   162,
+   "DICK\"S",
+   0.37
+  ],
+  [
+   209,
+   142,
+   388,
+   172,
+   "SPORTING GOODs",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "toyota-x1",
+ "id": "toyota",
+ "rg": "tw",
+ "title": "TW-017",
+ "w": 1439,
+ "h": 809,
+ "artist": "chungcin.com",
+ "license": "授權使用",
+ "desc": "https://www.chungcin.com/project/toyota-banqiao-branch/",
+ "boxes": [
+  [
+   631,
+   40,
+   1047,
+   140,
+   "TOYOT/",
+   0.6
+  ],
+  [
+   445,
+   295,
+   984,
+   349,
+   "國都汽車板橋營業所開幕典禮",
+   0.99
+  ],
+  [
+   1157,
+   554,
+   1193,
+   566,
+   "1+",
+   0.24
+  ]
+ ],
+ "src": "file"
+}

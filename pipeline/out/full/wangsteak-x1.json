@@ -1,0 +1,38 @@
+{
+ "key": "wangsteak-x1",
+ "id": "wangsteak",
+ "rg": "tw",
+ "title": "TW-053",
+ "w": 1600,
+ "h": 1199,
+ "artist": "businesstoday.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.businesstoday.com.tw/article/category/80392/post/202006010029/",
+ "boxes": [
+  [
+   368,
+   28,
+   888,
+   370,
+   "王品",
+   1.0
+  ],
+  [
+   835,
+   216,
+   1076,
+   349,
+   "Wang",
+   1.0
+  ],
+  [
+   1047,
+   241,
+   1254,
+   353,
+   "Steak",
+   0.94
+  ]
+ ],
+ "src": "file"
+}

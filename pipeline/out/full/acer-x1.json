@@ -1,0 +1,22 @@
+{
+ "key": "acer-x1",
+ "id": "acer",
+ "rg": "tw",
+ "title": "TW-004",
+ "w": 1200,
+ "h": 691,
+ "artist": "518.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.518.com.tw/company-1ZWgeY.html",
+ "boxes": [
+  [
+   700,
+   87,
+   957,
+   217,
+   "acer",
+   0.87
+  ]
+ ],
+ "src": "file"
+}

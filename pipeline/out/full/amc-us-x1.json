@@ -1,0 +1,30 @@
+{
+ "key": "amc-us-x1",
+ "id": "amc",
+ "rg": "us",
+ "title": "US-060",
+ "w": 764,
+ "h": 432,
+ "artist": "fox13seattle.com",
+ "license": "授權使用",
+ "desc": "https://www.fox13seattle.com/news/amc-zoom-rooms-us-movie-theaters-videoconferencing",
+ "boxes": [
+  [
+   139,
+   27,
+   627,
+   183,
+   "Dme",
+   0.39
+  ],
+  [
+   533,
+   277,
+   551,
+   307,
+   "8",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

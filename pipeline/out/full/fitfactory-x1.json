@@ -1,0 +1,22 @@
+{
+ "key": "fitfactory-x1",
+ "id": "fitfactory",
+ "rg": "tw",
+ "title": "TW-077",
+ "w": 870,
+ "h": 550,
+ "artist": "fitnessfactory.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.fitnessfactory.com.tw/tw/location",
+ "boxes": [
+  [
+   261,
+   278,
+   594,
+   352,
+   "健身工廠",
+   0.31
+  ]
+ ],
+ "src": "file"
+}

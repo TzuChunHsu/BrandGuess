@@ -1,0 +1,22 @@
+{
+ "key": "enterprise-us-x1",
+ "id": "enterprise",
+ "rg": "us",
+ "title": "US-048",
+ "w": 716,
+ "h": 444,
+ "artist": "crexi.com",
+ "license": "授權使用",
+ "desc": "https://www.crexi.com/properties/NY/Lindenhurst/Retail?pageSize=60",
+ "boxes": [
+  [
+   402,
+   209,
+   581,
+   273,
+   "enterprise",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

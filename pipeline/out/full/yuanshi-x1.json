@@ -1,0 +1,22 @@
+{
+ "key": "yuanshi-x1",
+ "id": "yuanshi",
+ "rg": "tw",
+ "title": "TW-173",
+ "w": 441,
+ "h": 512,
+ "artist": "drink.footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://drink.footinder.com.tw/uncategorized/38312/",
+ "boxes": [
+  [
+   80,
+   64,
+   135,
+   77,
+   "1;:1!1?9#6",
+   0.15
+  ]
+ ],
+ "src": "file"
+}

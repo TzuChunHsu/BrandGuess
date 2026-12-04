@@ -1,0 +1,22 @@
+{
+ "key": "petsmart-us-x1",
+ "id": "petsmart",
+ "rg": "us",
+ "title": "US-030",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/california/bakersfield/petsmart/289776/",
+ "boxes": [
+  [
+   550,
+   453,
+   1038,
+   566,
+   "PEISMART",
+   0.29
+  ]
+ ],
+ "src": "file"
+}

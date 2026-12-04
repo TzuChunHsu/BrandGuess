@@ -1,0 +1,38 @@
+{
+ "key": "thaitown-x1",
+ "id": "thaitown",
+ "rg": "tw",
+ "title": "TW-118",
+ "w": 1280,
+ "h": 853,
+ "artist": "knews.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.knews.com.tw/news/80EBE02B60A284DA03A6AE833FD50E51",
+ "boxes": [
+  [
+   788,
+   185,
+   870,
+   273,
+   "6",
+   0.89
+  ],
+  [
+   410,
+   296,
+   512,
+   328,
+   "山山",
+   0.21
+  ],
+  [
+   110,
+   385,
+   129,
+   417,
+   "2",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

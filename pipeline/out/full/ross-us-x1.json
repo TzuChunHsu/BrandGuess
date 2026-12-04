@@ -1,0 +1,22 @@
+{
+ "key": "ross-us-x1",
+ "id": "ross",
+ "rg": "us",
+ "title": "US-036",
+ "w": 1200,
+ "h": 675,
+ "artist": "merca20.com",
+ "license": "授權使用",
+ "desc": "https://www.merca20.com/ross-opens-40-new-stores-in-the-united-states-check-out-where/",
+ "boxes": [
+  [
+   422,
+   185,
+   782,
+   307,
+   "zoss",
+   0.56
+  ]
+ ],
+ "src": "file"
+}

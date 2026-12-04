@@ -1,0 +1,30 @@
+{
+ "key": "qdoba-us-x1",
+ "id": "qdoba",
+ "rg": "us",
+ "title": "US-066",
+ "w": 800,
+ "h": 600,
+ "artist": "linkedin.com",
+ "license": "授權使用",
+ "desc": "https://www.linkedin.com/posts/kurt-hales-22b38012_were-excited-to-celebrate-the-grand-opening-activity-7398899688864653313-P7G9",
+ "boxes": [
+  [
+   286,
+   176,
+   494,
+   228,
+   "QDOBA",
+   0.92
+  ],
+  [
+   335,
+   215,
+   495,
+   233,
+   "MEXIGAN Eats",
+   0.33
+  ]
+ ],
+ "src": "file"
+}

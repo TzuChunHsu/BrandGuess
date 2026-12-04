@@ -1,0 +1,30 @@
+{
+ "key": "uniqlo-x1",
+ "id": "uniqlo",
+ "rg": "tw",
+ "title": "TW-010",
+ "w": 960,
+ "h": 542,
+ "artist": "localking.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.localking.com.tw/poi/poi_detail.aspx?poiid=NTFIVXFxTU1kQlFibDNSaEp3VXkyUT09",
+ "boxes": [
+  [
+   58,
+   59,
+   185,
+   134,
+   "QLo",
+   0.79
+  ],
+  [
+   58,
+   12,
+   183,
+   93,
+   "UHI",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "karuizawa-x1",
+ "id": "karuizawa",
+ "rg": "tw",
+ "title": "TW-126",
+ "w": 1500,
+ "h": 2000,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/2871",
+ "boxes": [
+  [
+   -1,
+   1501,
+   81,
+   1546,
+   "Menu",
+   0.84
+  ],
+  [
+   1215,
+   1837,
+   1517,
+   2020,
+   "rhdlg;",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

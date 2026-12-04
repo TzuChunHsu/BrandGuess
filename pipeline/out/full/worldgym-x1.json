@@ -1,0 +1,38 @@
+{
+ "key": "worldgym-x1",
+ "id": "worldgym",
+ "rg": "tw",
+ "title": "TW-032",
+ "w": 392,
+ "h": 401,
+ "artist": "investor.worldgymtaiwan.com",
+ "license": "授權使用",
+ "desc": "https://investor.worldgymtaiwan.com/files/uploads/shareholders/Investor%20Meeting/World%20Gym%20company%20presentation_20250410_CHs.pdf#page=6",
+ "boxes": [
+  [
+   303,
+   163,
+   345,
+   223,
+   "6",
+   0.21
+  ],
+  [
+   162,
+   224,
+   256,
+   250,
+   "550-0011",
+   0.48
+  ],
+  [
+   201,
+   107,
+   245,
+   132,
+   "RLT",
+   0.18
+  ]
+ ],
+ "src": "file"
+}

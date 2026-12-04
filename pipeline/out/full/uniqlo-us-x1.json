@@ -1,0 +1,78 @@
+{
+ "key": "uniqlo-us-x1",
+ "id": "uniqlo",
+ "rg": "us",
+ "title": "US-006",
+ "w": 1536,
+ "h": 1024,
+ "artist": "syupopularculture.wordpress.com",
+ "license": "授權使用",
+ "desc": "https://syupopularculture.wordpress.com/uniqlo-opening/",
+ "boxes": [
+  [
+   800,
+   80,
+   1088,
+   236,
+   "UNI",
+   0.99
+  ],
+  [
+   705,
+   206,
+   811,
+   315,
+   "QN8",
+   0.38
+  ],
+  [
+   801,
+   222,
+   1115,
+   401,
+   "QLO",
+   0.96
+  ],
+  [
+   299,
+   465,
+   624,
+   592,
+   "MADE",
+   1.0
+  ],
+  [
+   662,
+   460,
+   1161,
+   585,
+   "FOR ALL",
+   1.0
+  ],
+  [
+   0,
+   726,
+   342,
+   777,
+   "AL FLAGSHE  STORE",
+   0.46
+  ],
+  [
+   0,
+   784,
+   60,
+   832,
+   "ING",
+   0.66
+  ],
+  [
+   124,
+   780,
+   201,
+   822,
+   "DBE",
+   0.23
+  ]
+ ],
+ "src": "file"
+}
