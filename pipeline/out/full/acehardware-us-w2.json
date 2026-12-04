@@ -1,0 +1,62 @@
+{
+ "key": "acehardware-us-w2",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "File:Ace Hardware in Villas.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "WhisperToMe",
+ "license": "CC0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Ace_Hardware_in_Villas.jpg",
+ "boxes": [
+  [
+   841,
+   521,
+   996,
+   625,
+   "AcE",
+   0.72
+  ],
+  [
+   220,
+   600,
+   320,
+   646,
+   "ACE",
+   0.8
+  ],
+  [
+   226,
+   636,
+   318,
+   666,
+   "Jordward",
+   0.44
+  ],
+  [
+   993,
+   666,
+   1051,
+   695,
+   "Docre",
+   0.21
+  ],
+  [
+   136,
+   730,
+   193,
+   743,
+   "UHAL",
+   0.33
+  ],
+  [
+   1210,
+   635,
+   1324,
+   672,
+   "Windows",
+   0.85
+  ]
+ ],
+ "src": "commons"
+}

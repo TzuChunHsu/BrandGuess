@@ -1,0 +1,38 @@
+{
+ "key": "wingstop-us-w2",
+ "id": "wingstop",
+ "rg": "us",
+ "title": "File:Wingstop Exterior Night.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "3HeadedMonster",
+ "license": "CC BY-SA 2.5",
+ "desc": "https://commons.wikimedia.org/wiki/File:Wingstop_Exterior_Night.jpg",
+ "boxes": [
+  [
+   508,
+   216,
+   748,
+   392,
+   "SJOP",
+   0.61
+  ],
+  [
+   378,
+   291,
+   560,
+   433,
+   "wing",
+   0.29
+  ],
+  [
+   1168,
+   383,
+   1436,
+   558,
+   "WNcstop",
+   0.54
+  ]
+ ],
+ "src": "commons"
+}

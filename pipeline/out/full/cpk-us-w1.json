@@ -1,0 +1,30 @@
+{
+ "key": "cpk-us-w1",
+ "id": "cpk",
+ "rg": "us",
+ "title": "File:California Pizza Kitchen, St Johns Town Center, Jacksonville.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Michael Rivera",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:California_Pizza_Kitchen,_St_Johns_Town_Center,_Jacksonville.jpg",
+ "boxes": [
+  [
+   623,
+   266,
+   696,
+   310,
+   "CPK",
+   1.0
+  ],
+  [
+   711,
+   160,
+   1166,
+   306,
+   "californiz",
+   0.6
+  ]
+ ],
+ "src": "commons"
+}

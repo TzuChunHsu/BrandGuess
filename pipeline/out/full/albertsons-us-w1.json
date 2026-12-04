@@ -1,0 +1,22 @@
+{
+ "key": "albertsons-us-w1",
+ "id": "albertsons",
+ "rg": "us",
+ "title": "File:Albertsons Grocery Store in Idaho Falls (52445974198).jpg",
+ "w": 1600,
+ "h": 1068,
+ "artist": "Tony Webster from Laramie, Wyoming, United States",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Albertsons_Grocery_Store_in_Idaho_Falls_(52445974198).jpg",
+ "boxes": [
+  [
+   575,
+   425,
+   1166,
+   555,
+   "Albertsons",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

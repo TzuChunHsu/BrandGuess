@@ -1,0 +1,22 @@
+{
+ "key": "familydollar-us-w2",
+ "id": "familydollar",
+ "rg": "us",
+ "title": "File:Family Dollar store.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Quintin Soloviev",
+ "license": "CC BY 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar_store.jpg",
+ "boxes": [
+  [
+   896,
+   366,
+   1093,
+   406,
+   "EAMIYODZLIAL",
+   0.2
+  ]
+ ],
+ "src": "commons"
+}

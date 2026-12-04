@@ -1,0 +1,46 @@
+{
+ "key": "hct-w1",
+ "id": "hct",
+ "rg": "tw",
+ "title": "File:Hi-Life Taipei Yuanjie Store and HCT Logistics 041-W8 20230818.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Solomon203",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Yuanjie_Store_and_HCT_Logistics_041-W8_20230818.jpg",
+ "boxes": [
+  [
+   1290,
+   380,
+   1526,
+   433,
+   "萊爾富便利商店",
+   0.91
+  ],
+  [
+   395,
+   700,
+   590,
+   790,
+   "流物竹新",
+   0.74
+  ],
+  [
+   403,
+   780,
+   583,
+   823,
+   "HT L06|ST|($",
+   0.22
+  ],
+  [
+   1,
+   968,
+   45,
+   995,
+   "55_",
+   0.59
+  ]
+ ],
+ "src": "commons"
+}

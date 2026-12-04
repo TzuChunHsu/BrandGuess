@@ -1,0 +1,30 @@
+{
+ "key": "texasroadhouse-us-w1",
+ "id": "texasroadhouse",
+ "rg": "us",
+ "title": "File:Texas Roadhouse, Tallahassee, Florida.jpg",
+ "w": 1600,
+ "h": 851,
+ "artist": "The Bushranger",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Tallahassee,_Florida.jpg",
+ "boxes": [
+  [
+   591,
+   211,
+   795,
+   278,
+   "TEXAS",
+   0.86
+  ],
+  [
+   855,
+   208,
+   1078,
+   278,
+   "7dad-otse",
+   0.3
+  ]
+ ],
+ "src": "commons"
+}

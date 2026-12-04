@@ -1,0 +1,38 @@
+{
+ "key": "firehouse-us-w2",
+ "id": "firehouse",
+ "rg": "us",
+ "title": "File:Firehouse Subs Franchise Brighton Michigan.JPG",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Dwight Burdette",
+ "license": "CC BY 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Firehouse_Subs_Franchise_Brighton_Michigan.JPG",
+ "boxes": [
+  [
+   778,
+   371,
+   1038,
+   453,
+   "FIREHOUSE",
+   0.98
+  ],
+  [
+   90,
+   545,
+   328,
+   640,
+   "FIREHOUSE",
+   1.0
+  ],
+  [
+   803,
+   611,
+   990,
+   716,
+   "101",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

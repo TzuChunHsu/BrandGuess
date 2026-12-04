@@ -1,0 +1,86 @@
+{
+ "key": "fiveguys-us-w2",
+ "id": "fiveguys",
+ "rg": "us",
+ "title": "File:Five Guys Bayside Miami Florida July 2016.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Phillip Pessar from Miami, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Five_Guys_Bayside_Miami_Florida_July_2016.jpg",
+ "boxes": [
+  [
+   361,
+   308,
+   713,
+   408,
+   "FIVE GUYS",
+   0.82
+  ],
+  [
+   503,
+   483,
+   593,
+   526,
+   "OPEN",
+   0.63
+  ],
+  [
+   508,
+   631,
+   545,
+   655,
+   "LVE",
+   0.56
+  ],
+  [
+   890,
+   743,
+   986,
+   793,
+   "FIE GuYS",
+   0.34
+  ],
+  [
+   1003,
+   760,
+   1063,
+   806,
+   "FIVE",
+   0.81
+  ],
+  [
+   733,
+   890,
+   815,
+   938,
+   "WM",
+   0.58
+  ],
+  [
+   67,
+   240,
+   172,
+   316,
+   "~EXIT )",
+   0.17
+  ],
+  [
+   1050,
+   761,
+   1146,
+   826,
+   "GUyS ",
+   0.4
+  ],
+  [
+   1260,
+   795,
+   1404,
+   878,
+   "GUYS",
+   0.88
+  ]
+ ],
+ "src": "commons"
+}

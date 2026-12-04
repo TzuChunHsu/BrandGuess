@@ -1,0 +1,22 @@
+{
+ "key": "lafitness-us-w1",
+ "id": "lafitness",
+ "rg": "us",
+ "title": "File:LA Fitness in Providence Town Center.jpg",
+ "w": 1600,
+ "h": 1064,
+ "artist": "Montgomery County Planning Commission",
+ "license": "CC BY-SA 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:LA_Fitness_in_Providence_Town_Center.jpg",
+ "boxes": [
+  [
+   570,
+   211,
+   1268,
+   479,
+   "LAIFITNESS",
+   0.96
+  ]
+ ],
+ "src": "commons"
+}

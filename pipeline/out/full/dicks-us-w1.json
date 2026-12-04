@@ -1,0 +1,38 @@
+{
+ "key": "dicks-us-w1",
+ "id": "dicks",
+ "rg": "us",
+ "title": "File:Dick's Sporting Goods (Newington, Connecticut) (51583901944).jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "JJBers from Willimantic, Connecticut, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Dick%27s_Sporting_Goods_(Newington,_Connecticut)_(51583901944).jpg",
+ "boxes": [
+  [
+   526,
+   488,
+   1031,
+   678,
+   "DICK $",
+   0.68
+  ],
+  [
+   543,
+   690,
+   1020,
+   743,
+   "SPORTING GOODS",
+   1.0
+  ],
+  [
+   140,
+   916,
+   273,
+   970,
+   "DICK $",
+   0.42
+  ]
+ ],
+ "src": "commons"
+}

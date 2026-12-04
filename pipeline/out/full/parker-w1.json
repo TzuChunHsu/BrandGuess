@@ -1,0 +1,38 @@
+{
+ "key": "parker-w1",
+ "id": "parker",
+ "rg": "tw",
+ "title": "File:McDonald's, KFC and FCB Jiancheng Branch 20190814.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Diamo Laung Bobpuao",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s,_KFC_and_FCB_Jiancheng_Branch_20190814.jpg",
+ "boxes": [
+  [
+   738,
+   681,
+   778,
+   708,
+   "39",
+   0.16
+  ],
+  [
+   711,
+   818,
+   758,
+   841,
+   "RaFC",
+   0.29
+  ],
+  [
+   270,
+   251,
+   328,
+   286,
+   "Tilo",
+   0.28
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "steaknshake-us-w1",
+ "id": "steaknshake",
+ "rg": "us",
+ "title": "File:Steak n Shake Restaurant (52930561989).jpg",
+ "w": 1600,
+ "h": 1090,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Steak_n_Shake_Restaurant_(52930561989).jpg",
+ "boxes": [
+  [
+   653,
+   478,
+   1091,
+   578,
+   "Sizaki Shake",
+   0.34
+  ]
+ ],
+ "src": "commons"
+}

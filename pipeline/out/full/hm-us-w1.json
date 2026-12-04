@@ -1,0 +1,38 @@
+{
+ "key": "hm-us-w1",
+ "id": "hm",
+ "rg": "us",
+ "title": "File:H&M closing before Hurricane Lane (30718125108).jpg",
+ "w": 1600,
+ "h": 2133,
+ "artist": "Daniel Ramirez from Honolulu, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:H%26M_closing_before_Hurricane_Lane_(30718125108).jpg",
+ "boxes": [
+  [
+   1008,
+   0,
+   1068,
+   68,
+   "A",
+   0.96
+  ],
+  [
+   610,
+   283,
+   1070,
+   566,
+   "JM",
+   0.47
+  ],
+  [
+   741,
+   1508,
+   805,
+   1668,
+   "\"",
+   0.16
+  ]
+ ],
+ "src": "commons"
+}

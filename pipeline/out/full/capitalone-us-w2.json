@@ -1,0 +1,22 @@
+{
+ "key": "capitalone-us-w2",
+ "id": "capitalone",
+ "rg": "us",
+ "title": "File:CapitalOne exterior.jpg",
+ "w": 1600,
+ "h": 1075,
+ "artist": "en:user:freakofnurture",
+ "license": "Public domain",
+ "desc": "https://commons.wikimedia.org/wiki/File:CapitalOne_exterior.jpg",
+ "boxes": [
+  [
+   788,
+   435,
+   1101,
+   535,
+   "Gappfial One",
+   0.39
+  ]
+ ],
+ "src": "commons"
+}

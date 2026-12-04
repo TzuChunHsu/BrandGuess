@@ -1,0 +1,38 @@
+{
+ "key": "teamagic-w1",
+ "id": "teamagic",
+ "rg": "tw",
+ "title": "File:Tea & Magic Hand Tainan Anzhong Store, Nov 2024.jpg",
+ "w": 1600,
+ "h": 1067,
+ "artist": "Mint2005",
+ "license": "CC BY-SA 4.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Tea_%26_Magic_Hand_Tainan_Anzhong_Store,_Nov_2024.jpg",
+ "boxes": [
+  [
+   195,
+   401,
+   281,
+   475,
+   "IEA",
+   0.41
+  ],
+  [
+   623,
+   383,
+   1015,
+   486,
+   "MAGIL",
+   0.31
+  ],
+  [
+   1056,
+   383,
+   1310,
+   476,
+   "TEA",
+   0.95
+  ]
+ ],
+ "src": "commons"
+}

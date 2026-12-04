@@ -1,0 +1,22 @@
+{
+ "key": "renai-w2",
+ "id": "renai",
+ "rg": "tw",
+ "title": "File:大甲 蔣公路 - panoramio.jpg",
+ "w": 1600,
+ "h": 1200,
+ "artist": "Foxy Who \\(^∀^)/",
+ "license": "CC BY-SA 3.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%94%B2_%E8%94%A3%E5%85%AC%E8%B7%AF_-_panoramio.jpg",
+ "boxes": [
+  [
+   411,
+   685,
+   435,
+   741,
+   "8",
+   0.75
+  ]
+ ],
+ "src": "commons"
+}

@@ -1,0 +1,30 @@
+{
+ "key": "sprouts-us-w2",
+ "id": "sprouts",
+ "rg": "us",
+ "title": "File:Sprouts Farmers Market - Grocery Store - Baseline Road - Boulder - Colorado.jpg",
+ "w": 1600,
+ "h": 1062,
+ "artist": "Tony Webster",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market_-_Grocery_Store_-_Baseline_Road_-_Boulder_-_Colorado.jpg",
+ "boxes": [
+  [
+   666,
+   141,
+   1493,
+   401,
+   "SPROUTS",
+   0.97
+  ],
+  [
+   826,
+   310,
+   1451,
+   398,
+   "FARMERS MARKET",
+   1.0
+  ]
+ ],
+ "src": "commons"
+}

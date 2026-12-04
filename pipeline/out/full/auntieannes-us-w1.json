@@ -1,0 +1,38 @@
+{
+ "key": "auntieannes-us-w1",
+ "id": "auntieannes",
+ "rg": "us",
+ "title": "File:Auntie Anne's Bayside Downtown Miami (28036959642).jpg",
+ "w": 1600,
+ "h": 1199,
+ "artist": "Phillip Pessar from Miami, USA",
+ "license": "CC BY 2.0",
+ "desc": "https://commons.wikimedia.org/wiki/File:Auntie_Anne%27s_Bayside_Downtown_Miami_(28036959642).jpg",
+ "boxes": [
+  [
+   556,
+   300,
+   1125,
+   400,
+   "AuutieAmmels",
+   0.43
+  ],
+  [
+   445,
+   465,
+   638,
+   498,
+   "Hudelds",
+   0.31
+  ],
+  [
+   1006,
+   460,
+   1203,
+   500,
+   "Audelnnds",
+   0.47
+  ]
+ ],
+ "src": "commons"
+}
