@@ -1,0 +1,110 @@
+[
+ {
+  "title": "File:Culver's - October 2025 - Sarah Stierch 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Culver%27s_-_October_2025_-_Sarah_Stierch_01.jpg/960px-Culver%27s_-_October_2025_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Missvain",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Culver%27s_-_October_2025_-_Sarah_Stierch_01.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.953,
+    0.056,
+    1.0,
+    0.115,
+    "DEL",
+    0.98,
+    0
+   ],
+   [
+    0.935,
+    0.187,
+    1.0,
+    0.235,
+    "CulVERS",
+    0.3,
+    1.0
+   ],
+   [
+    0.943,
+    0.228,
+    0.988,
+    0.257,
+    "0Q",
+    0.26,
+    0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 0
+ },
+ {
+  "title": "File:Culver's headquarters.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Culver%27s_headquarters.jpg/960px-Culver%27s_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 1992,
+  "artist": "Wikideas1",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Culver%27s_headquarters.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Culver's in Marion, Indiana - June 2022 - Sarah Stierch 06.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Culver%27s_in_Marion%2C_Indiana_-_June_2022_-_Sarah_Stierch_06.jpg/960px-Culver%27s_in_Marion%2C_Indiana_-_June_2022_-_Sarah_Stierch_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3573,
+  "h": 3024,
+  "artist": "Missvain",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Culver%27s_in_Marion,_Indiana_-_June_2022_-_Sarah_Stierch_06.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Culver's Frozen Custard ^ Butterburgers, 6500 Newburgh Road, Westland, Michigan - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Culver%27s_Frozen_Custard_%5E_Butterburgers%2C_6500_Newburgh_Road%2C_Westland%2C_Michigan_-_panoramio.jpg/960px-Culver%27s_Frozen_Custard_%5E_Butterburgers%2C_6500_Newburgh_Road%2C_Westland%2C_Michigan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4752,
+  "h": 3168,
+  "artist": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Culver%27s_Frozen_Custard_%5E_Butterburgers,_6500_Newburgh_Road,_Westland,_Michigan_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.071,
+    0.615,
+    0.14,
+    0.652,
+    "Cutuen",
+    0.29,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Banana Split from Culvers (168143558).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Banana_Split_from_Culvers_%28168143558%29.jpg/960px-Banana_Split_from_Culvers_%28168143558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1429,
+  "artist": "Purple Slog from West Allis Wisconsin, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Banana_Split_from_Culvers_(168143558).jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

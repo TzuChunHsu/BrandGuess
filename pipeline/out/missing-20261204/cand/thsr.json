@@ -1,0 +1,156 @@
+[
+ {
+  "title": "File:Entrance of Taiwan High Speed Rail Museum 20241228.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Entrance_of_Taiwan_High_Speed_Rail_Museum_20241228.jpg/960px-Entrance_of_Taiwan_High_Speed_Rail_Museum_20241228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "S8321414",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_of_Taiwan_High_Speed_Rail_Museum_20241228.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.308,
+    0.111,
+    0.483,
+    0.156,
+    "台灣高鐵探索館",
+    0.94,
+    1.0
+   ],
+   [
+    0.764,
+    0.493,
+    0.908,
+    0.552,
+    "展館入口",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.045,
+  "score": 17.5,
+  "i": 0
+ },
+ {
+  "title": "File:EMU900 and Taiwan High Speed Rail 700T near Fuzhou April 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/EMU900_and_Taiwan_High_Speed_Rail_700T_near_Fuzhou_April_2026.jpg/960px-EMU900_and_Taiwan_High_Speed_Rail_700T_near_Fuzhou_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8213,
+  "h": 5475,
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:EMU900_and_Taiwan_High_Speed_Rail_700T_near_Fuzhou_April_2026.jpg",
+  "pre": 3,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:7-Eleven Zhonggaotie Store 20190822.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/7-Eleven_Zhonggaotie_Store_20190822.jpg/960px-7-Eleven_Zhonggaotie_Store_20190822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tbatb",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Zhonggaotie_Store_20190822.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.1,
+    0.504,
+    0.214,
+    0.556,
+    "台鐵 TRA",
+    0.99,
+    0
+   ],
+   [
+    0.824,
+    0.643,
+    0.868,
+    0.669,
+    "CITY",
+    0.65,
+    0
+   ],
+   [
+    0.861,
+    0.633,
+    0.917,
+    0.678,
+    "CAE",
+    0.28,
+    0
+   ],
+   [
+    0.79,
+    0.232,
+    0.84,
+    0.284,
+    "6",
+    0.3,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:7-Eleven Zhonggaotie Store 20210217.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/7-Eleven_Zhonggaotie_Store_20210217.jpg/960px-7-Eleven_Zhonggaotie_Store_20210217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6016,
+  "h": 4016,
+  "artist": "WC-QHS",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Zhonggaotie_Store_20210217.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 3
+ },
+ {
+  "title": "File:7-Eleven Zhonggaotie Store 20240316.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/7-Eleven_Zhonggaotie_Store_20240316.jpg/960px-7-Eleven_Zhonggaotie_Store_20240316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5200,
+  "h": 3900,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:7-Eleven_Zhonggaotie_Store_20240316.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.956,
+    0.337,
+    1.0,
+    0.381,
+    "廁所",
+    0.29,
+    0
+   ],
+   [
+    0.96,
+    0.376,
+    0.999,
+    0.398,
+    "Tolles",
+    0.51,
+    0
+   ],
+   [
+    0.262,
+    0.591,
+    0.31,
+    0.628,
+    "捷延",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 4
+ }
+]

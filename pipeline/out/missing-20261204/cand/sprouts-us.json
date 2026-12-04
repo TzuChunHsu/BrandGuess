@@ -1,0 +1,138 @@
+[
+ {
+  "title": "File:Sprouts Farmers Market - Grocery Store - Baseline Road - Boulder - Colorado.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sprouts_Farmers_Market_-_Grocery_Store_-_Baseline_Road_-_Boulder_-_Colorado.jpg/960px-Sprouts_Farmers_Market_-_Grocery_Store_-_Baseline_Road_-_Boulder_-_Colorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5070,
+  "h": 3364,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market_-_Grocery_Store_-_Baseline_Road_-_Boulder_-_Colorado.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.418,
+    0.138,
+    0.938,
+    0.381,
+    "SPROUTS",
+    0.99,
+    1.0
+   ],
+   [
+    0.514,
+    0.293,
+    0.91,
+    0.372,
+    "FARMERS MARKET",
+    0.99,
+    1.0
+   ]
+  ],
+  "mh": 0.243,
+  "score": 38.3,
+  "i": 0
+ },
+ {
+  "title": "File:Sprouts Farmers Market Stockton, California.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sprouts_Farmers_Market_Stockton%2C_California.jpg/960px-Sprouts_Farmers_Market_Stockton%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4030,
+  "h": 2647,
+  "artist": "TaurusEmerald",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market_Stockton,_California.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.333,
+    0.254,
+    0.683,
+    0.368,
+    "SPROUTS",
+    1.0,
+    1.0
+   ],
+   [
+    0.353,
+    0.349,
+    0.667,
+    0.41,
+    "EAMMERS MARIZT",
+    0.39,
+    0
+   ],
+   [
+    0.0,
+    0.391,
+    0.062,
+    0.433,
+    "OCAL",
+    0.76,
+    0
+   ]
+  ],
+  "mh": 0.114,
+  "score": 25.4,
+  "i": 1
+ },
+ {
+  "title": "File:Sprouts supermarket Cinco Ranch 0.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sprouts_supermarket_Cinco_Ranch_0.jpg/960px-Sprouts_supermarket_Cinco_Ranch_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 3060,
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sprouts_supermarket_Cinco_Ranch_0.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.312,
+    0.524,
+    0.501,
+    0.591,
+    "SPROUZS",
+    0.7,
+    0.86
+   ],
+   [
+    0.318,
+    0.576,
+    0.488,
+    0.609,
+    "FA RMERS MARKE",
+    0.55,
+    1.0
+   ]
+  ],
+  "mh": 0.067,
+  "score": 20.699999999999996,
+  "i": 2
+ },
+ {
+  "title": "File:2020-05-15 20 51 24 Brussel sprouts before being cooked in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020-05-15_20_51_24_Brussel_sprouts_before_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2020-05-15_20_51_24_Brussel_sprouts_before_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2020-05-15_20_51_24_Brussel_sprouts_before_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:2020-05-15 21 25 54 Brussel sprouts after being cooked in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2020-05-15_21_25_54_Brussel_sprouts_after_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2020-05-15_21_25_54_Brussel_sprouts_after_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2020-05-15_21_25_54_Brussel_sprouts_after_being_cooked_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

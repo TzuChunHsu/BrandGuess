@@ -1,0 +1,129 @@
+[
+ {
+  "title": "File:Cartier’s Building.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cartier%E2%80%99s_Building.jpg/960px-Cartier%E2%80%99s_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Kidfly182",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cartier%E2%80%99s_Building.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.074,
+    0.18,
+    0.679,
+    0.391,
+    "Cartier' $",
+    0.81,
+    1.0
+   ],
+   [
+    0.488,
+    0.309,
+    0.959,
+    0.631,
+    "Juilding",
+    0.75,
+    0
+   ]
+  ],
+  "mh": 0.211,
+  "score": 35.1,
+  "i": 0
+ },
+ {
+  "title": "File:Cartier (1).JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cartier_%281%29.JPG/960px-Cartier_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 685,
+  "artist": "Elisa.rolle",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cartier_(1).JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.383,
+    0.241,
+    0.547,
+    0.303,
+    "tier",
+    0.28,
+    1.0
+   ],
+   [
+    0.135,
+    0.79,
+    0.214,
+    0.84,
+    "Cutier",
+    0.93,
+    0.77
+   ],
+   [
+    0.462,
+    0.811,
+    0.54,
+    0.849,
+    "Cartier",
+    0.8,
+    1.0
+   ]
+  ],
+  "mh": 0.062,
+  "score": 20.2,
+  "i": 1
+ },
+ {
+  "title": "File:Warren A. Cartier house.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Warren_A._Cartier_house.JPG/960px-Warren_A._Cartier_house.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Doug Coldwell",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Warren_A._Cartier_house.JPG",
+  "pre": 4,
+  "ocr": [
+   [
+    0.528,
+    0.326,
+    0.633,
+    0.43,
+    "0",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Antonine Cartier house 2010.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Antonine_Cartier_house_2010.JPG/960px-Antonine_Cartier_house_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1412,
+  "h": 1268,
+  "artist": "Doug Coldwell",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Antonine_Cartier_house_2010.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Cartier Martin against Hornets.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cartier_Martin_against_Hornets.jpg/960px-Cartier_Martin_against_Hornets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3806,
+  "h": 2343,
+  "artist": "Keith Allison",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cartier_Martin_against_Hornets.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

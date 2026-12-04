@@ -1,0 +1,49 @@
+[
+ {
+  "title": "File:Chengde Store, Two Peck Chicken Pie 20190814.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chengde_Store%2C_Two_Peck_Chicken_Pie_20190814.jpg/960px-Chengde_Store%2C_Two_Peck_Chicken_Pie_20190814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Diamo Laung Bobpuao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chengde_Store,_Two_Peck_Chicken_Pie_20190814.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.497,
+    0.642,
+    0.649,
+    0.731,
+    "脆皮雞排",
+    0.98,
+    0
+   ],
+   [
+    0.51,
+    0.725,
+    0.644,
+    0.777,
+    "11#;2552.2525",
+    0.44,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 0
+ },
+ {
+  "title": "File:McDonald's, KFC and FCB Jiancheng Branch 20190814.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/McDonald%27s%2C_KFC_and_FCB_Jiancheng_Branch_20190814.jpg/960px-McDonald%27s%2C_KFC_and_FCB_Jiancheng_Branch_20190814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2432,
+  "artist": "Diamo Laung Bobpuao",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:McDonald%27s,_KFC_and_FCB_Jiancheng_Branch_20190814.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ }
+]
