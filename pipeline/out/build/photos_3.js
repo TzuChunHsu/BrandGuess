@@ -1,0 +1,12 @@
+// 招牌照片（由 tools/build-photos.py 產生）：b 品牌、rg 地區、u 原圖、q 出題圖（招牌上的字抹成招牌底色）、w/h 尺寸
+// m 額外的遮色塊（編輯器用）、fx/fy 焦點、a 作者、l 授權、d 來源頁。照片來自 Wikimedia Commons 或經授權使用，出題圖是改作，揭曉時顯示原圖與出處
+export const PHOTOS = [
+  {"b": "dapu", "rg": "tw", "u": "img/tw/dapu-w1.jpg", "q": "img/tw/dapu-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Saimmx", "l": "CC0", "d": "https://commons.wikimedia.org/wiki/File:20251129_164854_Dapu_Teppanyaki_Nantun_Branch.jpg"},
+  {"b": "guiji", "rg": "tw", "u": "img/tw/guiji-w1.jpg", "q": "img/tw/guiji-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Solomon203", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Guiji_Guanghua_Syntrend_Store,_black_miniskirt_and_traffic_cone_20260920.jpg"},
+  {"b": "amc", "rg": "us", "u": "img/us/amc-us-w1.jpg", "q": "img/us/amc-us-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "Famartin", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:2025-06-11_09_44_29_Sign_at_the_entrance_to_the_AMC_Hamilton_24_in_Hamilton_Township,_Mercer_County,_New_Jersey.jpg"},
+  {"b": "baskin", "rg": "us", "u": "img/us/baskin-us-w1.jpg", "q": "img/us/baskin-us-w1-q.jpg", "w": 1100, "h": 825, "m": [], "fx": 0.5, "fy": 0.5, "a": "AragonChristopherR17Z", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Baskin_Robbins,_Maclay_Ave,_San_Fernando_20250611_174127.jpg"},
+  {"b": "lidl", "rg": "us", "u": "img/us/lidl-us-w2.jpg", "q": "img/us/lidl-us-w2-q.jpg", "w": 560, "h": 420, "m": [], "fx": 0.5, "fy": 0.5, "a": "Dr. Blazer", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Lidl_-_Lexington,_SC.jpg"},
+  {"b": "pnc", "rg": "us", "u": "img/us/pnc-us-w1.jpg", "q": "img/us/pnc-us-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Ed! (talk) (Hall of Fame)", "l": "CC BY-SA 3.0", "d": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Mariemont_OH_USA.JPG"},
+  {"b": "steaknshake", "rg": "us", "u": "img/us/steaknshake-us-w1.jpg", "q": "img/us/steaknshake-us-w1-q.jpg", "w": 731, "h": 548, "m": [], "fx": 0.5, "fy": 0.5, "a": "Tony Webster", "l": "CC BY 2.0", "d": "https://commons.wikimedia.org/wiki/File:Steak_n_Shake_Restaurant_(52930561989).jpg"},
+  {"b": "uniqlo", "rg": "us", "u": "img/us/uniqlo-us-w1.jpg", "q": "img/us/uniqlo-us-w1-q.jpg", "w": 640, "h": 480, "m": [], "fx": 0.5, "fy": 0.5, "a": "Farragutful", "l": "CC BY-SA 4.0", "d": "https://commons.wikimedia.org/wiki/File:Uniqlo_-_Silver_Spring.jpg"}
+];
