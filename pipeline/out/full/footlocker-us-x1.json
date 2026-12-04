@@ -1,0 +1,30 @@
+{
+ "key": "footlocker-us-x1",
+ "id": "footlocker",
+ "rg": "us",
+ "title": "US-063",
+ "w": 915,
+ "h": 632,
+ "artist": "mackavemall.com",
+ "license": "授權使用",
+ "desc": "https://www.mackavemall.com/creative-retail-and-general-services",
+ "boxes": [
+  [
+   112,
+   105,
+   369,
+   255,
+   "Foot",
+   0.99
+  ],
+  [
+   354,
+   143,
+   638,
+   281,
+   "Locker",
+   0.74
+  ]
+ ],
+ "src": "file"
+}

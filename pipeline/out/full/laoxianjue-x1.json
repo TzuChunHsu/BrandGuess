@@ -1,0 +1,22 @@
+{
+ "key": "laoxianjue-x1",
+ "id": "laoxianjue",
+ "rg": "tw",
+ "title": "TW-074",
+ "w": 800,
+ "h": 543,
+ "artist": "mirrormedia.mg",
+ "license": "授權使用",
+ "desc": "https://www.mirrormedia.mg/external/setn_1477021",
+ "boxes": [
+  [
+   563,
+   79,
+   681,
+   103,
+   "功夫窯燒鍋",
+   0.4
+  ]
+ ],
+ "src": "file"
+}

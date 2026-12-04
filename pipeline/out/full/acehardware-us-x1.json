@@ -1,0 +1,22 @@
+{
+ "key": "acehardware-us-x1",
+ "id": "acehardware",
+ "rg": "us",
+ "title": "US-021",
+ "w": 640,
+ "h": 528,
+ "artist": "empocorp.com",
+ "license": "授權使用",
+ "desc": "https://www.empocorp.com/business/ace-hardware-in-santa-paula-ca.html",
+ "boxes": [
+  [
+   291,
+   145,
+   420,
+   241,
+   "~E",
+   0.17
+  ]
+ ],
+ "src": "file"
+}

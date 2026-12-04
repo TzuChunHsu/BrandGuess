@@ -1,0 +1,22 @@
+{
+ "key": "outback-us-x1",
+ "id": "outback",
+ "rg": "us",
+ "title": "US-045",
+ "w": 1600,
+ "h": 889,
+ "artist": "tripadvisor.com",
+ "license": "授權使用",
+ "desc": "https://www.tripadvisor.com/Restaurant_Review-g32123-d364961-Reviews-Outback_Steakhouse-Burbank_California.html",
+ "boxes": [
+  [
+   586,
+   135,
+   1101,
+   255,
+   "@UTBACK",
+   0.44
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,22 @@
+{
+ "key": "benz-us-x1",
+ "id": "benz",
+ "rg": "us",
+ "title": "US-009",
+ "w": 1600,
+ "h": 1067,
+ "artist": "wwglass.com",
+ "license": "授權使用",
+ "desc": "https://www.wwglass.com/living-up-to-the-name-and-reputation-mercedes-benz-manhattan-s-first-class-exterior/",
+ "boxes": [
+  [
+   83,
+   255,
+   1303,
+   378,
+   "Mercedes-Benz Manhattan ",
+   0.76
+  ]
+ ],
+ "src": "file"
+}

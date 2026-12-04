@@ -1,0 +1,22 @@
+{
+ "key": "lambo-us-x1",
+ "id": "lambo",
+ "rg": "us",
+ "title": "US-051",
+ "w": 600,
+ "h": 385,
+ "artist": "mapquest.com",
+ "license": "授權使用",
+ "desc": "https://www.mapquest.com/us/california/lamborghini-of-beverly-hills-387872464",
+ "boxes": [
+  [
+   155,
+   120,
+   454,
+   150,
+   "LAMBORGHINI BEVERLY HILLS",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

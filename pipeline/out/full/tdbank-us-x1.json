@@ -1,0 +1,30 @@
+{
+ "key": "tdbank-us-x1",
+ "id": "tdbank",
+ "rg": "us",
+ "title": "US-057",
+ "w": 1600,
+ "h": 1200,
+ "artist": "wickfisherwhite.com",
+ "license": "授權使用",
+ "desc": "https://www.wickfisherwhite.com/commissioning/td-bank-new-branch-building-cx",
+ "boxes": [
+  [
+   41,
+   348,
+   188,
+   461,
+   "TD",
+   0.78
+  ],
+  [
+   1126,
+   486,
+   1330,
+   540,
+   "HD Bank",
+   0.58
+  ]
+ ],
+ "src": "file"
+}

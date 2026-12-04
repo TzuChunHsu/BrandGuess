@@ -1,0 +1,22 @@
+{
+ "key": "meijer-us-x1",
+ "id": "meijer",
+ "rg": "us",
+ "title": "US-081",
+ "w": 1600,
+ "h": 1200,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/michigan/brighton/meijer/448362/",
+ "boxes": [
+  [
+   187,
+   -34,
+   1324,
+   651,
+   "Lieijer",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

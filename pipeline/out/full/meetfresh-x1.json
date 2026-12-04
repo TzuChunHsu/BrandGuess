@@ -1,0 +1,62 @@
+{
+ "key": "meetfresh-x1",
+ "id": "meetfresh",
+ "rg": "tw",
+ "title": "TW-056",
+ "w": 1600,
+ "h": 1200,
+ "artist": "popdaily.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.popdaily.com.tw/forum/food/746563",
+ "boxes": [
+  [
+   26,
+   35,
+   896,
+   558,
+   "Cods",
+   0.19
+  ],
+  [
+   745,
+   330,
+   1276,
+   678,
+   "Feiy",
+   0.17
+  ],
+  [
+   611,
+   461,
+   878,
+   608,
+   "Exqoisife",
+   0.48
+  ],
+  [
+   845,
+   540,
+   979,
+   631,
+   "teos",
+   0.26
+  ],
+  [
+   961,
+   578,
+   1113,
+   663,
+   "Tredfs;",
+   0.75
+  ],
+  [
+   1086,
+   613,
+   1268,
+   723,
+   "dessety",
+   0.19
+  ]
+ ],
+ "src": "file"
+}

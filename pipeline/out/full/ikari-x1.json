@@ -1,0 +1,46 @@
+{
+ "key": "ikari-x1",
+ "id": "ikari",
+ "rg": "tw",
+ "title": "TW-081",
+ "w": 780,
+ "h": 585,
+ "artist": "foodnext.net",
+ "license": "授權使用",
+ "desc": "https://www.foodnext.net/news/industry/paper/5593641171",
+ "boxes": [
+  [
+   455,
+   185,
+   547,
+   249,
+   "咖 啡",
+   0.89
+  ],
+  [
+   356,
+   114,
+   455,
+   176,
+   "Ikari",
+   0.62
+  ],
+  [
+   438,
+   132,
+   559,
+   202,
+   "Coffee",
+   0.88
+  ],
+  [
+   351,
+   155,
+   470,
+   239,
+   "怡客",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

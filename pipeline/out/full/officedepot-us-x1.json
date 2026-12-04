@@ -1,0 +1,30 @@
+{
+ "key": "officedepot-us-x1",
+ "id": "officedepot",
+ "rg": "us",
+ "title": "US-039",
+ "w": 950,
+ "h": 588,
+ "artist": "loopnet.com",
+ "license": "授權使用",
+ "desc": "https://www.loopnet.com/Listing/550-E-Merritt-Island-Cswy-Merritt-Island-FL/39164288/",
+ "boxes": [
+  [
+   236,
+   205,
+   690,
+   322,
+   "OfficeDEPOT",
+   0.59
+  ],
+  [
+   205,
+   343,
+   235,
+   363,
+   "15505",
+   0.25
+  ]
+ ],
+ "src": "file"
+}

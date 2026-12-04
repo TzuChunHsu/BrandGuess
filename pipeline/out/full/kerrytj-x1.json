@@ -1,0 +1,22 @@
+{
+ "key": "kerrytj-x1",
+ "id": "kerrytj",
+ "rg": "tw",
+ "title": "TW-182",
+ "w": 640,
+ "h": 480,
+ "artist": "chuan-hsin.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.chuan-hsin.com.tw/motion.asp?menuid=30347&prodid=187837&siteid=1002080",
+ "boxes": [
+  [
+   141,
+   178,
+   289,
+   233,
+   "KERR",
+   0.73
+  ]
+ ],
+ "src": "file"
+}

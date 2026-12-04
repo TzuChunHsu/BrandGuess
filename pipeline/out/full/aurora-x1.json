@@ -1,0 +1,22 @@
+{
+ "key": "aurora-x1",
+ "id": "aurora",
+ "rg": "tw",
+ "title": "TW-189",
+ "w": 600,
+ "h": 336,
+ "artist": "aurora.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.aurora.com.tw/news-132-page448",
+ "boxes": [
+  [
+   249,
+   42,
+   377,
+   100,
+   "震旦通訊",
+   0.99
+  ]
+ ],
+ "src": "file"
+}

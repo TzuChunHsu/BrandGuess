@@ -1,0 +1,38 @@
+{
+ "key": "puma-x1",
+ "id": "puma",
+ "rg": "tw",
+ "title": "TW-023",
+ "w": 1108,
+ "h": 1478,
+ "artist": "linkedin.com",
+ "license": "授權使用",
+ "desc": "https://www.linkedin.com/posts/paul-yu-81014a13_our-new-store-at-ximending-taipei-activity-6532896778608574464-2xx6",
+ "boxes": [
+  [
+   1009,
+   416,
+   1108,
+   485,
+   "MA",
+   1.0
+  ],
+  [
+   144,
+   695,
+   399,
+   807,
+   "NEN",
+   0.96
+  ],
+  [
+   438,
+   701,
+   933,
+   835,
+   "OPENINC",
+   0.71
+  ]
+ ],
+ "src": "file"
+}

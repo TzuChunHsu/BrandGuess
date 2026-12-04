@@ -1,0 +1,38 @@
+{
+ "key": "abcmart-x1",
+ "id": "abcmart",
+ "rg": "tw",
+ "title": "TW-068",
+ "w": 600,
+ "h": 466,
+ "artist": "utravel.com.hk",
+ "license": "授權使用",
+ "desc": "https://utravel.com.hk/spot/detail/38633/abc-mart",
+ "boxes": [
+  [
+   417,
+   235,
+   441,
+   249,
+   "5",
+   0.73
+  ],
+  [
+   -1,
+   51,
+   213,
+   140,
+   "KBC NART",
+   0.47
+  ],
+  [
+   456,
+   172,
+   556,
+   228,
+   "'1?1",
+   0.34
+  ]
+ ],
+ "src": "file"
+}

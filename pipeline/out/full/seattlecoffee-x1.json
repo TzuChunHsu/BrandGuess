@@ -1,0 +1,38 @@
+{
+ "key": "seattlecoffee-x1",
+ "id": "seattlecoffee",
+ "rg": "tw",
+ "title": "TW-035",
+ "w": 800,
+ "h": 561,
+ "artist": "walkerland.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.walkerland.com.tw/article/view/99476",
+ "boxes": [
+  [
+   350,
+   382,
+   520,
+   410,
+   "EARISTA COFFEE",
+   0.39
+  ],
+  [
+   301,
+   529,
+   525,
+   561,
+   "海綿飽飽的鳳梨城堡",
+   0.6
+  ],
+  [
+   309,
+   65,
+   421,
+   107,
+   "GofFEE",
+   0.5
+  ]
+ ],
+ "src": "file"
+}

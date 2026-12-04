@@ -1,0 +1,30 @@
+{
+ "key": "stmary-x1",
+ "id": "stmary",
+ "rg": "tw",
+ "title": "TW-195",
+ "w": 960,
+ "h": 720,
+ "artist": "furuta.blog.jp",
+ "license": "授權使用",
+ "desc": "https://furuta.blog.jp/archives/3700531.html",
+ "boxes": [
+  [
+   46,
+   -15,
+   378,
+   272,
+   " SMMERR/",
+   0.34
+  ],
+  [
+   646,
+   202,
+   790,
+   282,
+   "SUNMRR",
+   0.88
+  ]
+ ],
+ "src": "file"
+}

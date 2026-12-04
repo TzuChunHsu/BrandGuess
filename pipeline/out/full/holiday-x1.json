@@ -1,0 +1,38 @@
+{
+ "key": "holiday-x1",
+ "id": "holiday",
+ "rg": "tw",
+ "title": "TW-029",
+ "w": 1179,
+ "h": 960,
+ "artist": "chickpt.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.chickpt.com.tw/company/Ma60dPMDl07A",
+ "boxes": [
+  [
+   422,
+   208,
+   486,
+   280,
+   "廿",
+   0.77
+  ],
+  [
+   499,
+   194,
+   858,
+   319,
+   "lidal KTV",
+   0.33
+  ],
+  [
+   690,
+   385,
+   744,
+   415,
+   "400",
+   1.0
+  ]
+ ],
+ "src": "file"
+}

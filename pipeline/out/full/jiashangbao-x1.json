@@ -1,0 +1,22 @@
+{
+ "key": "jiashangbao-x1",
+ "id": "jiashangbao",
+ "rg": "tw",
+ "title": "TW-113",
+ "w": 512,
+ "h": 384,
+ "artist": "footinder.com.tw",
+ "license": "授權使用",
+ "desc": "https://footinder.com.tw/%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80/24555/",
+ "boxes": [
+  [
+   33,
+   38,
+   132,
+   103,
+   "JSP",
+   0.7
+  ]
+ ],
+ "src": "file"
+}

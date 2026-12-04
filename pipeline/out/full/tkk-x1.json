@@ -1,0 +1,30 @@
+{
+ "key": "tkk-x1",
+ "id": "tkk",
+ "rg": "tw",
+ "title": "TW-062",
+ "w": 800,
+ "h": 450,
+ "artist": "mirrormedia.mg",
+ "license": "授權使用",
+ "desc": "https://www.mirrormedia.mg/external/setn_1781445",
+ "boxes": [
+  [
+   222,
+   87,
+   769,
+   304,
+   "頂叭瓜",
+   0.21
+  ],
+  [
+   233,
+   248,
+   771,
+   336,
+   "TKi. Fried Chicken",
+   0.21
+  ]
+ ],
+ "src": "file"
+}

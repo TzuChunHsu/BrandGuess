@@ -1,0 +1,38 @@
+{
+ "key": "heb-us-x1",
+ "id": "heb",
+ "rg": "us",
+ "title": "US-075",
+ "w": 1600,
+ "h": 883,
+ "artist": "loc8nearme.com",
+ "license": "授權使用",
+ "desc": "https://www.loc8nearme.com/texas/san-antonio/h-e-b/602633/",
+ "boxes": [
+  [
+   620,
+   148,
+   1185,
+   321,
+   "HEB",
+   0.95
+  ],
+  [
+   261,
+   451,
+   463,
+   523,
+   "Pharmacy",
+   1.0
+  ],
+  [
+   135,
+   481,
+   252,
+   544,
+   "(Foods -",
+   0.23
+  ]
+ ],
+ "src": "file"
+}

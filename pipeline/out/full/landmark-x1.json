@@ -1,0 +1,38 @@
+{
+ "key": "landmark-x1",
+ "id": "landmark",
+ "rg": "tw",
+ "title": "TW-149",
+ "w": 1109,
+ "h": 831,
+ "artist": "landtop.com.tw",
+ "license": "授權使用",
+ "desc": "https://www.landtop.com.tw/reviews/417",
+ "boxes": [
+  [
+   546,
+   710,
+   585,
+   726,
+   "ltl_",
+   0.19
+  ],
+  [
+   316,
+   151,
+   400,
+   196,
+   "Llipop",
+   0.16
+  ],
+  [
+   267,
+   173,
+   457,
+   277,
+   "地標綱通",
+   0.37
+  ]
+ ],
+ "src": "file"
+}

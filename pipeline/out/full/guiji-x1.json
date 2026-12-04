@@ -1,0 +1,22 @@
+{
+ "key": "guiji-x1",
+ "id": "guiji",
+ "rg": "tw",
+ "title": "TW-107",
+ "w": 653,
+ "h": 762,
+ "artist": "demo.bizlion.com.tw",
+ "license": "授權使用",
+ "desc": "https://demo.bizlion.com.tw/bizlion/Store/Detail?storeId=6455",
+ "boxes": [
+  [
+   259,
+   133,
+   343,
+   169,
+   "GUlJl",
+   0.44
+  ]
+ ],
+ "src": "file"
+}

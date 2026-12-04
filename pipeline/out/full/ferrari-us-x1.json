@@ -1,0 +1,22 @@
+{
+ "key": "ferrari-us-x1",
+ "id": "ferrari",
+ "rg": "us",
+ "title": "US-015",
+ "w": 1600,
+ "h": 718,
+ "artist": "ferraribeverlyhills.com",
+ "license": "授權使用",
+ "desc": "https://www.ferraribeverlyhills.com/contact?location=ferrari-westlake",
+ "boxes": [
+  [
+   150,
+   78,
+   745,
+   193,
+   "Ferrari Beverlly Hills",
+   0.59
+  ]
+ ],
+ "src": "file"
+}

@@ -1,0 +1,46 @@
+{
+ "key": "mobil-us-x1",
+ "id": "mobil",
+ "rg": "us",
+ "title": "US-027",
+ "w": 398,
+ "h": 430,
+ "artist": "billburmaster.com",
+ "license": "授權使用",
+ "desc": "https://www.billburmaster.com/lecentre/mobil.html",
+ "boxes": [
+  [
+   161,
+   253,
+   187,
+   269,
+   "1,95'",
+   0.74
+  ],
+  [
+   161,
+   267,
+   187,
+   283,
+   "205\"",
+   0.74
+  ],
+  [
+   85,
+   43,
+   252,
+   164,
+   "Mobil]",
+   0.56
+  ],
+  [
+   156,
+   278,
+   188,
+   300,
+   "\"215\"",
+   0.56
+  ]
+ ],
+ "src": "file"
+}
