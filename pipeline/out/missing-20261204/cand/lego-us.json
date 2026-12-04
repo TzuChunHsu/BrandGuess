@@ -1,0 +1,91 @@
+[
+ {
+  "title": "File:Lego Shop - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lego_Shop_-_panoramio.jpg/960px-Lego_Shop_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "wood26",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lego_Shop_-_panoramio.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.315,
+    0.22,
+    0.438,
+    0.302,
+    "CCGO",
+    0.48,
+    0
+   ],
+   [
+    0.219,
+    0.507,
+    0.275,
+    0.552,
+    "'LEGU",
+    0.73,
+    0.75
+   ]
+  ],
+  "mh": 0.045,
+  "score": 18.500000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:Legoland New York Lego City Statue Of Liberty.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Legoland_New_York_Lego_City_Statue_Of_Liberty.jpg/960px-Legoland_New_York_Lego_City_Statue_Of_Liberty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Treeditor",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Legoland_New_York_Lego_City_Statue_Of_Liberty.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Legoland New York Miniland New York City.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Legoland_New_York_Miniland_New_York_City.jpg/960px-Legoland_New_York_Miniland_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Treeditor",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Legoland_New_York_Miniland_New_York_City.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Legoland New York Overview.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Legoland_New_York_Overview.jpg/960px-Legoland_New_York_Overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "Treeditor",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Legoland_New_York_Overview.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:230204-N-TG517-042 - Naval Museum hosts 12th Annual Brick by Brick; LEGO Shipbuilding event in Norfolk.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/230204-N-TG517-042_-_Naval_Museum_hosts_12th_Annual_Brick_by_Brick%3B_LEGO_Shipbuilding_event_in_Norfolk.jpg/960px-230204-N-TG517-042_-_Naval_Museum_hosts_12th_Annual_Brick_by_Brick%3B_LEGO_Shipbuilding_event_in_Norfolk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6016,
+  "h": 4000,
+  "artist": "Max Lonzanida",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:230204-N-TG517-042_-_Naval_Museum_hosts_12th_Annual_Brick_by_Brick;_LEGO_Shipbuilding_event_in_Norfolk.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

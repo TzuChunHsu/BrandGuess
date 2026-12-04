@@ -1,0 +1,112 @@
+[
+ {
+  "title": "File:Family Dollar on Capital Circle Southwest, Tallahassee, Florida.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Family_Dollar_on_Capital_Circle_Southwest%2C_Tallahassee%2C_Florida.jpg/960px-Family_Dollar_on_Capital_Circle_Southwest%2C_Tallahassee%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3096,
+  "h": 1876,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar_on_Capital_Circle_Southwest,_Tallahassee,_Florida.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.422,
+    0.413,
+    0.531,
+    0.482,
+    "FAMIL",
+    0.6,
+    1.0
+   ]
+  ],
+  "mh": 0.069,
+  "score": 20.9,
+  "i": 0
+ },
+ {
+  "title": "File:Family Dollar Distribution Center, Marianna.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Family_Dollar_Distribution_Center%2C_Marianna.jpg/960px-Family_Dollar_Distribution_Center%2C_Marianna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar_Distribution_Center,_Marianna.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Union Tpke 149th St td (2019-10-07) 01 - Family Dollar (147-29 Union Turnpike).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Union_Tpke_149th_St_td_%282019-10-07%29_01_-_Family_Dollar_%28147-29_Union_Turnpike%29.jpg/960px-Union_Tpke_149th_St_td_%282019-10-07%29_01_-_Family_Dollar_%28147-29_Union_Turnpike%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Union_Tpke_149th_St_td_(2019-10-07)_01_-_Family_Dollar_(147-29_Union_Turnpike).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.508,
+    0.283,
+    0.894,
+    0.392,
+    "FAMIYODLIAQ",
+    0.34,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Family Dollar store.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Family_Dollar_store.jpg/960px-Family_Dollar_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7385,
+  "h": 4923,
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar_store.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.09,
+    0.578,
+    0.245,
+    0.738,
+    "DI",
+    0.61,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Family Dollar at Tallahassee Shopping Center.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Family_Dollar_at_Tallahassee_Shopping_Center.jpg/960px-Family_Dollar_at_Tallahassee_Shopping_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "The Bushranger",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Family_Dollar_at_Tallahassee_Shopping_Center.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.782,
+    0.635,
+    0.846,
+    0.665,
+    "Redayke",
+    0.53,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]
