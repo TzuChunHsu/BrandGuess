@@ -1,0 +1,116 @@
+[
+ {
+  "title": "File:Sesame Plaza and zebra crossings 20100928 T1535.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sesame_Plaza_and_zebra_crossings_20100928_T1535.jpg/960px-Sesame_Plaza_and_zebra_crossings_20100928_T1535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_and_zebra_crossings_20100928_T1535.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.692,
+    0.011,
+    0.736,
+    0.078,
+    "美",
+    0.49,
+    0
+   ],
+   [
+    0.422,
+    0.396,
+    0.639,
+    0.452,
+    "呈聚點KTV",
+    0.26,
+    0.67
+   ],
+   [
+    0.474,
+    0.491,
+    0.61,
+    0.565,
+    "53299.",
+    0.51,
+    0
+   ]
+  ],
+  "mh": 0.056,
+  "score": 17.6,
+  "i": 0
+ },
+ {
+  "title": "File:Sesame Plaza and Taipei Metro Neihu Line 20170813 T1122.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Sesame_Plaza_and_Taipei_Metro_Neihu_Line_20170813_T1122.jpg/960px-Sesame_Plaza_and_Taipei_Metro_Neihu_Line_20170813_T1122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2700,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_and_Taipei_Metro_Neihu_Line_20170813_T1122.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.762,
+    0.78,
+    0.804,
+    0.809,
+    "KTW",
+    0.24,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:Sesame Plaza view from Fuxing North Road 20170813.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sesame_Plaza_view_from_Fuxing_North_Road_20170813.jpg/960px-Sesame_Plaza_view_from_Fuxing_North_Road_20170813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_view_from_Fuxing_North_Road_20170813.jpg",
+  "pre": 2,
+  "ocr": [
+   [
+    0.515,
+    0.035,
+    0.532,
+    0.083,
+    "2",
+    0.22,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 2,
+  "i": 2
+ },
+ {
+  "title": "File:Sesame Plaza and Taipei Metro Neihu Line (4670921316).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sesame_Plaza_and_Taipei_Metro_Neihu_Line_%284670921316%29.jpg/960px-Sesame_Plaza_and_Taipei_Metro_Neihu_Line_%284670921316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5616,
+  "h": 3744,
+  "artist": "Masaru Kamikura",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sesame_Plaza_and_Taipei_Metro_Neihu_Line_(4670921316).jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.692,
+    0.758,
+    0.808,
+    0.812,
+    "唱包套4馴3",
+    0.25,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 3
+ }
+]

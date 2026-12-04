@@ -1,0 +1,257 @@
+[
+ {
+  "title": "File:Microsoft Atlanta.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Microsoft_Atlanta.jpg/960px-Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Tyler Lahti",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Microsoft_Atlanta.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.34,
+    0.245,
+    0.524,
+    0.35,
+    "Microsoft",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.105,
+  "score": 24.5,
+  "i": 0
+ },
+ {
+  "title": "File:Microsoft store (15404843039).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Microsoft_store_%2815404843039%29.jpg/960px-Microsoft_store_%2815404843039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Wagner Tamanaha from Sao Paulo, Brazil",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Microsoft_store_(15404843039).jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.149,
+    0.454,
+    0.326,
+    0.531,
+    "Microsolt",
+    0.89,
+    0.89
+   ],
+   [
+    0.435,
+    0.606,
+    0.493,
+    0.639,
+    "Get Siod",
+    0.69,
+    0
+   ],
+   [
+    0.432,
+    0.635,
+    0.512,
+    0.665,
+    "toward }pur",
+    0.29,
+    0
+   ],
+   [
+    0.431,
+    0.654,
+    0.493,
+    0.689,
+    "Furchase",
+    0.68,
+    0
+   ],
+   [
+    0.269,
+    0.896,
+    0.319,
+    0.944,
+    "com",
+    0.99,
+    0
+   ],
+   [
+    0.162,
+    0.902,
+    0.285,
+    1.005,
+    "microsoft c",
+    0.31,
+    1.0
+   ]
+  ],
+  "mh": 0.103,
+  "score": 24.299999999999986,
+  "i": 1
+ },
+ {
+  "title": "File:Microsoft Store front.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Microsoft_Store_front.jpg/960px-Microsoft_Store_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2591,
+  "h": 1702,
+  "artist": "Mike Mozart",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Microsoft_Store_front.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.15,
+    0.357,
+    0.34,
+    0.459,
+    "Microsoft",
+    0.99,
+    1.0
+   ],
+   [
+    0.939,
+    0.41,
+    0.999,
+    0.446,
+    "romected",
+    0.54,
+    0
+   ],
+   [
+    0.429,
+    0.446,
+    0.515,
+    0.531,
+    "GIVE ",
+    0.23,
+    0
+   ],
+   [
+    0.685,
+    0.624,
+    0.715,
+    0.658,
+    "3",
+    0.53,
+    0
+   ],
+   [
+    0.881,
+    0.651,
+    0.919,
+    0.71,
+    "0u",
+    0.24,
+    0
+   ],
+   [
+    0.279,
+    0.805,
+    0.326,
+    0.839,
+    "com",
+    0.92,
+    0
+   ],
+   [
+    0.171,
+    0.804,
+    0.282,
+    0.866,
+    "microsoft.",
+    0.54,
+    1.0
+   ]
+  ],
+  "mh": 0.102,
+  "score": 24.200000000000003,
+  "i": 2
+ },
+ {
+  "title": "File:Microsoft Store Honolulu.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Microsoft_Store_Honolulu.jpg/960px-Microsoft_Store_Honolulu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "TastyPoutine",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Microsoft_Store_Honolulu.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.715,
+    0.346,
+    0.844,
+    0.402,
+    "Microsoft",
+    1.0,
+    1.0
+   ],
+   [
+    0.429,
+    0.748,
+    0.469,
+    0.779,
+    "Orad",
+    0.62,
+    0
+   ]
+  ],
+  "mh": 0.056,
+  "score": 19.600000000000005,
+  "i": 3
+ },
+ {
+  "title": "File:Microsoft Store front 2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Microsoft_Store_front_2.jpg/960px-Microsoft_Store_front_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1936,
+  "artist": "Mike Mozart",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Microsoft_Store_front_2.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.081,
+    0.277,
+    0.146,
+    0.312,
+    "LDK",
+    0.29,
+    0
+   ],
+   [
+    0.232,
+    0.344,
+    0.288,
+    0.374,
+    "crosolit",
+    0.5,
+    0.71
+   ],
+   [
+    0.876,
+    0.344,
+    0.915,
+    0.374,
+    "Mict",
+    0.3,
+    0
+   ],
+   [
+    0.411,
+    0.361,
+    0.472,
+    0.405,
+    "GIVE",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 17.000000000000004,
+  "i": 4
+ }
+]

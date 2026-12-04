@@ -1,0 +1,137 @@
+[
+ {
+  "title": "File:Gillette Stadium entrance and lighthouse.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gillette_Stadium_entrance_and_lighthouse.jpg/960px-Gillette_Stadium_entrance_and_lighthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2480,
+  "artist": "Kenneth C. Zirkel",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium_entrance_and_lighthouse.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.283,
+    0.355,
+    0.383,
+    0.403,
+    "Gilkette",
+    0.39,
+    0.88
+   ],
+   [
+    0.608,
+    0.351,
+    0.708,
+    0.399,
+    "Gilkette",
+    0.98,
+    0.88
+   ],
+   [
+    0.274,
+    0.393,
+    0.396,
+    0.425,
+    "SADIUM",
+    0.37,
+    0
+   ],
+   [
+    0.596,
+    0.393,
+    0.718,
+    0.425,
+    "BADIUM",
+    0.29,
+    0
+   ],
+   [
+    0.799,
+    0.603,
+    0.86,
+    0.631,
+    "PAVILIDN",
+    0.92,
+    0
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.800000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:Gillette College main building entrance in Gillette, Wyoming.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gillette_College_main_building_entrance_in_Gillette%2C_Wyoming.jpg/960px-Gillette_College_main_building_entrance_in_Gillette%2C_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Mr. Satterly",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gillette_College_main_building_entrance_in_Gillette,_Wyoming.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:First Interstate Bank Building - Gillette - Wyoming.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/First_Interstate_Bank_Building_-_Gillette_-_Wyoming.jpg/960px-First_Interstate_Bank_Building_-_Gillette_-_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7174,
+  "h": 5084,
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:First_Interstate_Bank_Building_-_Gillette_-_Wyoming.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.057,
+    0.512,
+    0.107,
+    0.602,
+    "I",
+    0.24,
+    0
+   ],
+   [
+    0.132,
+    0.508,
+    0.71,
+    0.625,
+    "First Interstate",
+    0.74,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:First Interstate Bank in downtown Gillette, Wyoming.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/First_Interstate_Bank_in_downtown_Gillette%2C_Wyoming.jpg/960px-First_Interstate_Bank_in_downtown_Gillette%2C_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Mr. Satterly",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:First_Interstate_Bank_in_downtown_Gillette,_Wyoming.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Gillette House, Cherokee, IA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gillette_House%2C_Cherokee%2C_IA.jpg/960px-Gillette_House%2C_Cherokee%2C_IA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6000,
+  "h": 4000,
+  "artist": "TheCatalyst31",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gillette_House,_Cherokee,_IA.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

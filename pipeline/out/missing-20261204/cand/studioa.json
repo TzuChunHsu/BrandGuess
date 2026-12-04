@@ -1,0 +1,113 @@
+[
+ {
+  "title": "File:Studio A Daan Store 20170715.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Studio_A_Daan_Store_20170715.jpg/960px-Studio_A_Daan_Store_20170715.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3240,
+  "h": 2160,
+  "artist": "MiNe",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Studio_A_Daan_Store_20170715.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.515,
+    0.248,
+    0.604,
+    0.394,
+    "A",
+    0.36,
+    0
+   ],
+   [
+    0.356,
+    0.327,
+    0.528,
+    0.456,
+    "STUDl0",
+    0.59,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 0
+ },
+ {
+  "title": "File:MIU-2013-07-13.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MIU-2013-07-13.JPG/960px-MIU-2013-07-13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3168,
+  "h": 4752,
+  "artist": "Banana800908",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:MIU-2013-07-13.JPG",
+  "pre": 0,
+  "ocr": [
+   [
+    0.511,
+    0.048,
+    0.747,
+    0.3,
+    "A",
+    0.7,
+    0
+   ],
+   [
+    0.961,
+    0.183,
+    0.994,
+    0.213,
+    "$",
+    0.55,
+    0
+   ],
+   [
+    0.618,
+    0.342,
+    0.679,
+    0.403,
+    "A",
+    0.82,
+    0
+   ],
+   [
+    0.201,
+    0.397,
+    0.288,
+    0.477,
+    "A",
+    0.83,
+    0
+   ],
+   [
+    0.083,
+    0.757,
+    0.164,
+    0.807,
+    "$1",
+    0.62,
+    0
+   ],
+   [
+    0.006,
+    0.213,
+    0.27,
+    0.377,
+    "UD",
+    0.96,
+    0
+   ],
+   [
+    0.098,
+    0.435,
+    0.217,
+    0.498,
+    "0|0",
+    0.35,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 1
+ }
+]

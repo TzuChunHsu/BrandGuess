@@ -1,0 +1,82 @@
+[
+ {
+  "title": "File:Apple Store locations.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Apple_Store_locations.png/960px-Apple_Store_locations.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 12280,
+  "h": 6585,
+  "artist": "Wikideas1",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Apple_Store_locations.png",
+  "pre": 4,
+  "ocr": [
+   [
+    0.639,
+    0.018,
+    0.946,
+    0.093,
+    "Apple Store Locations",
+    0.94,
+    1.0
+   ]
+  ],
+  "mh": 0.075,
+  "score": 21.5,
+  "i": 0
+ },
+ {
+  "title": "File:Apple store , Brandon Florida.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Apple_store_%2C_Brandon_Florida.jpeg/960px-Apple_store_%2C_Brandon_Florida.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "User:proshob",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Apple_store_,_Brandon_Florida.jpeg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Apple Store Ardmore PA.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Apple_Store_Ardmore_PA.jpg/960px-Apple_Store_Ardmore_PA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Ii2nmd",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Apple_Store_Ardmore_PA.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Apple Store in Christiana Mall.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Apple_Store_in_Christiana_Mall.jpeg/960px-Apple_Store_in_Christiana_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5712,
+  "h": 4284,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Apple_Store_in_Christiana_Mall.jpeg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:Apple Store in King of Prussia Mall.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Apple_Store_in_King_of_Prussia_Mall.jpeg/960px-Apple_Store_in_King_of_Prussia_Mall.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Apple_Store_in_King_of_Prussia_Mall.jpeg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 4
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "title": "File:Under Armour, Disney Springs.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Under_Armour%2C_Disney_Springs.jpg/960px-Under_Armour%2C_Disney_Springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Under_Armour,_Disney_Springs.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.351,
+    0.617,
+    0.483,
+    0.671,
+    "ARMOUR",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.054,
+  "score": 19.400000000000006,
+  "i": 0
+ },
+ {
+  "title": "File:Under armour headq2.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Under_armour_headq2.jpg/960px-Under_armour_headq2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3285,
+  "h": 2040,
+  "artist": "Fredlyfish4",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Under_armour_headq2.jpg",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 1
+ },
+ {
+  "title": "File:Under Armour headquarters 1.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Under_Armour_headquarters_1.JPG/960px-Under_Armour_headquarters_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Fredlyfish4",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Under_Armour_headquarters_1.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 2
+ },
+ {
+  "title": "File:Under Armour headquarters 2.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Under_Armour_headquarters_2.JPG/960px-Under_Armour_headquarters_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Fredlyfish4",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Under_Armour_headquarters_2.JPG",
+  "pre": 4,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 4,
+  "i": 3
+ },
+ {
+  "title": "File:2017 Prudential Center entrance, Boylston Street, Boston, Massachusetts.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2017_Prudential_Center_entrance%2C_Boylston_Street%2C_Boston%2C_Massachusetts.jpg/960px-2017_Prudential_Center_entrance%2C_Boylston_Street%2C_Boston%2C_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3538,
+  "h": 3146,
+  "artist": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2017_Prudential_Center_entrance,_Boylston_Street,_Boston,_Massachusetts.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.394,
+    0.691,
+    0.483,
+    0.734,
+    "TIAL",
+    0.68,
+    0
+   ],
+   [
+    0.499,
+    0.689,
+    0.629,
+    0.745,
+    "CENTE",
+    0.46,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 4
+ }
+]

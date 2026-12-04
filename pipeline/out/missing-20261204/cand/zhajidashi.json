@@ -1,0 +1,86 @@
+[
+ {
+  "title": "File:Nangang Store, Fried Chicken Master 20190601.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Nangang_Store%2C_Fried_Chicken_Master_20190601.jpg/960px-Nangang_Store%2C_Fried_Chicken_Master_20190601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3200,
+  "h": 1800,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nangang_Store,_Fried_Chicken_Master_20190601.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.132,
+    0.733,
+    0.207,
+    0.783,
+    "歃迎至",
+    0.81,
+    0
+   ],
+   [
+    0.429,
+    0.817,
+    0.562,
+    0.886,
+    "MASTER",
+    0.74,
+    1.0
+   ]
+  ],
+  "mh": 0.069,
+  "score": 19.900000000000006,
+  "i": 0
+ },
+ {
+  "title": "File:Nangang Store, Fried Chicken Master 20181021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nangang_Store%2C_Fried_Chicken_Master_20181021.jpg/960px-Nangang_Store%2C_Fried_Chicken_Master_20181021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2250,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nangang_Store,_Fried_Chicken_Master_20181021.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.751,
+    0.209,
+    0.782,
+    0.235,
+    "10:00",
+    0.43,
+    0
+   ],
+   [
+    0.788,
+    0.202,
+    0.824,
+    0.228,
+    "21 00",
+    0.57,
+    0
+   ],
+   [
+    0.268,
+    0.324,
+    0.307,
+    0.354,
+    "F:tE",
+    0.24,
+    0
+   ],
+   [
+    0.347,
+    0.294,
+    0.414,
+    0.341,
+    "IHASTER",
+    0.73,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ }
+]
