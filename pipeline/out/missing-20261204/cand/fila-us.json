@@ -1,0 +1,91 @@
+[
+ {
+  "title": "File:Looking Down Abandoned East Wing; Playground Pier Shops; Atlantic City NJ.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Looking_Down_Abandoned_East_Wing%3B_Playground_Pier_Shops%3B_Atlantic_City_NJ.jpg/960px-Looking_Down_Abandoned_East_Wing%3B_Playground_Pier_Shops%3B_Atlantic_City_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Larry Hachucka",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Looking_Down_Abandoned_East_Wing;_Playground_Pier_Shops;_Atlantic_City_NJ.jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 0
+ },
+ {
+  "title": "File:Jerry Ortega (wrestler).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jerry_Ortega_%28wrestler%29.jpg/960px-Jerry_Ortega_%28wrestler%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Deafjerry24",
+  "license": "CC0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jerry_Ortega_(wrestler).jpg",
+  "pre": 2,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 2,
+  "i": 1
+ },
+ {
+  "title": "File:2014 US Open (Tennis) - Tournament - Julia Goerges (15089373105).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2014_US_Open_%28Tennis%29_-_Tournament_-_Julia_Goerges_%2815089373105%29.jpg/960px-2014_US_Open_%28Tennis%29_-_Tournament_-_Julia_Goerges_%2815089373105%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3600,
+  "h": 2553,
+  "artist": "Steven Pisano from Brooklyn, NY, USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2014_US_Open_(Tennis)_-_Tournament_-_Julia_Goerges_(15089373105).jpg",
+  "pre": 0,
+  "ocr": [
+   [
+    0.0,
+    0.354,
+    0.362,
+    0.613,
+    "OPEN",
+    1.0,
+    0
+   ],
+   [
+    0.858,
+    0.317,
+    1.0,
+    0.618,
+    "J",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 0,
+  "i": 2
+ },
+ {
+  "title": "File:171021-N-QR145-010 (37847394422).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/171021-N-QR145-010_%2837847394422%29.jpg/960px-171021-N-QR145-010_%2837847394422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3280,
+  "h": 4928,
+  "artist": "Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:171021-N-QR145-010_(37847394422).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 3
+ },
+ {
+  "title": "File:170919-N-QR145-153 (36511823784).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/170919-N-QR145-153_%2836511823784%29.jpg/960px-170919-N-QR145-153_%2836511823784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3280,
+  "h": 4928,
+  "artist": "Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:170919-N-QR145-153_(36511823784).jpg",
+  "pre": 0,
+  "ocr": [],
+  "mh": 0.0,
+  "score": 0,
+  "i": 4
+ }
+]

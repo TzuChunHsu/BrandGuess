@@ -1,0 +1,119 @@
+[
+ {
+  "title": "File:Flatbush Av E 48th St 06 - McDonald's.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flatbush_Av_E_48th_St_06_-_McDonald%27s.jpg/960px-Flatbush_Av_E_48th_St_06_-_McDonald%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Tdorante10",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Flatbush_Av_E_48th_St_06_-_McDonald%27s.jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.335,
+    0.636,
+    0.425,
+    0.67,
+    "\"UBER L",
+    0.26,
+    0
+   ],
+   [
+    0.25,
+    0.382,
+    0.628,
+    0.47,
+    "McDonalds",
+    1.0,
+    0
+   ],
+   [
+    0.318,
+    0.591,
+    0.497,
+    0.631,
+    "MCDELIVERY",
+    0.98,
+    0
+   ],
+   [
+    0.287,
+    0.61,
+    0.509,
+    0.652,
+    "NOWAVAILABLE",
+    0.89,
+    0
+   ],
+   [
+    0.413,
+    0.632,
+    0.494,
+    0.662,
+    "EATS",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.03,
+  "score": 16.000000000000004,
+  "i": 0
+ },
+ {
+  "title": "File:Shohei Ohtani and Ippei Mizuhara (48035187472).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Shohei_Ohtani_and_Ippei_Mizuhara_%2848035187472%29.jpg/960px-Shohei_Ohtani_and_Ippei_Mizuhara_%2848035187472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 1113,
+  "artist": "Moto \"Club4AG\" Miwa from USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_and_Ippei_Mizuhara_(48035187472).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.446,
+    0.312,
+    0.568,
+    0.412,
+    "ACGBLS",
+    0.35,
+    0
+   ],
+   [
+    0.499,
+    0.392,
+    0.56,
+    0.492,
+    "17",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 1
+ },
+ {
+  "title": "File:Shohei Ohtani June 8, 2019 (48035078391).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Shohei_Ohtani_June_8%2C_2019_%2848035078391%29.jpg/960px-Shohei_Ohtani_June_8%2C_2019_%2848035078391%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 1333,
+  "artist": "Moto \"Club4AG\" Miwa from USA",
+  "license": "CC BY 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_June_8,_2019_(48035078391).jpg",
+  "pre": 3,
+  "ocr": [
+   [
+    0.133,
+    0.788,
+    0.233,
+    0.854,
+    "MIELL",
+    0.48,
+    0
+   ]
+  ],
+  "mh": 0.0,
+  "score": 3,
+  "i": 2
+ }
+]

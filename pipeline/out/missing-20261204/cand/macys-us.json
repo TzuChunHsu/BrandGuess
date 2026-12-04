@@ -1,0 +1,140 @@
+[
+ {
+  "title": "File:Macy's Storefront.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Macy%27s_Storefront.jpg/960px-Macy%27s_Storefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 3096,
+  "artist": "Plana96",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Macy%27s_Storefront.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.31,
+    0.263,
+    0.486,
+    0.387,
+    "macys",
+    1.0,
+    1.0
+   ]
+  ],
+  "mh": 0.124,
+  "score": 26.4,
+  "i": 0
+ },
+ {
+  "title": "File:Macy's at the Kingsdale Shopping Center.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/Macy%27s_at_the_Kingsdale_Shopping_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 900,
+  "h": 693,
+  "artist": "Hope E. Moore",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Macy%27s_at_the_Kingsdale_Shopping_Center.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.764,
+    0.65,
+    0.869,
+    0.704,
+    "maCvs",
+    0.45,
+    0.8
+   ]
+  ],
+  "mh": 0.054,
+  "score": 19.39999999999999,
+  "i": 1
+ },
+ {
+  "title": "File:North at Macy's at the Shops at South Town, Sandy, Utah, Sep 16.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/North_at_Macy%27s_at_the_Shops_at_South_Town%2C_Sandy%2C_Utah%2C_Sep_16.jpg/960px-North_at_Macy%27s_at_the_Shops_at_South_Town%2C_Sandy%2C_Utah%2C_Sep_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "An Errant Knight",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:North_at_Macy%27s_at_the_Shops_at_South_Town,_Sandy,_Utah,_Sep_16.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.631,
+    0.426,
+    0.736,
+    0.474,
+    "mocys",
+    0.62,
+    0.8
+   ]
+  ],
+  "mh": 0.048,
+  "score": 18.799999999999997,
+  "i": 2
+ },
+ {
+  "title": "File:Macy's Building.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Macy%27s_Building.jpg/960px-Macy%27s_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3024,
+  "h": 4032,
+  "artist": "CurlingMan13",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Macy%27s_Building.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.0,
+    0.709,
+    0.144,
+    0.754,
+    "maCys",
+    0.89,
+    1.0
+   ],
+   [
+    0.511,
+    0.75,
+    0.644,
+    0.783,
+    "sunglasshut",
+    1.0,
+    0
+   ]
+  ],
+  "mh": 0.045,
+  "score": 18.500000000000004,
+  "i": 3
+ },
+ {
+  "title": "File:Macy's entrance Cherry Street Burlington Vermont.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg/960px-Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg",
+  "pre": 4,
+  "ocr": [
+   [
+    0.394,
+    0.174,
+    0.719,
+    0.315,
+    "acc $",
+    0.51,
+    0
+   ],
+   [
+    0.475,
+    0.719,
+    0.572,
+    0.763,
+    "maCvs",
+    0.75,
+    0.8
+   ]
+  ],
+  "mh": 0.044,
+  "score": 18.400000000000006,
+  "i": 4
+ }
+]

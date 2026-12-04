@@ -1,0 +1,44 @@
+[
+ {
+  "title": "File:Paolyta-B Liq 300cc.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Paolyta-B_Liq_300cc.jpg/960px-Paolyta-B_Liq_300cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Paolyta-B_Liq_300cc.jpg",
+  "pre": 1,
+  "ocr": [
+   [
+    0.426,
+    0.083,
+    0.471,
+    0.109,
+    "咄",
+    0.27,
+    0
+   ],
+   [
+    0.419,
+    0.224,
+    0.525,
+    0.276,
+    "POLYTA",
+    0.23,
+    0.86
+   ],
+   [
+    0.454,
+    0.776,
+    0.488,
+    0.813,
+    "呂",
+    0.47,
+    0
+   ]
+  ],
+  "mh": 0.052,
+  "score": 16.200000000000003,
+  "i": 0
+ }
+]
