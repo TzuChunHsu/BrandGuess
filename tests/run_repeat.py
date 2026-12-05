@@ -34,7 +34,8 @@ with sync_playwright() as p:
     # a real theme game is remembered
     pg.evaluate("__bg.prof.hist = {}; __bg.prof.qn = 0; __bg.prof.seen = {}")
     th = pg.evaluate("""(async () => { const D = await import('./js/data.js');
-      return D.regionThemes('tw').map(t => [t.id, D.poolFor('tw', 'sign', t.id, 'all').length]).filter(x => x[1] >= 20)[0] })()""")
+      return D.regionThemes('tw').map(t => [t.id, D.poolFor('tw', 'sign', t.id, 'all').length])
+        .sort((a, b) => b[1] - a[1])[0] })()""")
     pg.evaluate(f"__bg.startGame('theme', {{ mode: 'sign', theme: '{th[0]}' }})")
     first = []
     for i in range(10):
@@ -44,7 +45,9 @@ with sync_playwright() as p:
     pg.wait_for_selector("#s-result.active", timeout=8000)
     pg.evaluate(f"__bg.startGame('theme', {{ mode: 'sign', theme: '{th[0]}' }})")
     second = pg.evaluate("__bg.G.items.map(x => x.b)")
-    check(f"next game in the same theme ({th[1]} brands) repeats none", not set(first) & set(second), str(set(first) & set(second)))
+    repeated = set(first) & set(second)
+    expected = max(0, len(first) + len(second) - th[1])
+    check(f"next game in the same theme ({th[1]} brands) uses all remaining brands first", len(repeated) == expected, str(repeated))
     wait_live(pg)
     pg.evaluate("__bg.startGame('surv', { mode: 'sign' })"); wait_live(pg)
     sb = pg.evaluate("__bg.G.items.slice(0, 2).map(x => x.b)")

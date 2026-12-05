@@ -31,7 +31,7 @@
      也不會塗到招牌外面
 輸出 data/photos.js，tests/shots/masked/ 放出題圖的縮圖方便檢查
 """
-import json, os, sys
+import csv, json, os, sys
 import numpy as np
 import cv2
 from PIL import Image
@@ -421,17 +421,28 @@ def main():
             raise SystemExit('找不到指定照片的資料：' + ', '.join(missing))
     out, shots = [], os.path.join(ROOT, 'tests', 'shots', 'masked')
     os.makedirs(shots, exist_ok=True)
-    old = {}
+    held, curated = set(), set()
+    audit = os.path.join(ROOT, 'tools', 'photo-quality-audit-2026-12.csv')
+    if os.path.exists(audit):
+        with open(audit, encoding='utf-8', newline='') as f:
+            for row in csv.DictReader(f):
+                if row['status'] in ('withheld', 'replaced'):
+                    held.add(row['original'])
+                if row['status'] in ('fixed', 'replaced'):
+                    curated.add(row['active_original'])
     pj = os.path.join(ROOT, 'data', 'photos.js')
-    if ONLY and os.path.exists(pj):       # 只重做幾張：其他照片沿用原本的資料
-        txt = open(pj, encoding='utf-8').read()
-        for line in txt.splitlines():
-            line = line.strip().rstrip(',')
-            if line.startswith('{'):
+    # 全量重建也保留已審核的手工裁切與修圖，避免被舊 OCR 結果覆蓋。
+    if (ONLY or curated) and os.path.exists(pj):
+        with open(pj, encoding='utf-8') as f:
+            for line in f:
+                line = line.strip().rstrip(',')
+                if not line.startswith('{'):
+                    continue
                 p = json.loads(line)
-                old[p['u']] = p
-    if ONLY:
-        out.extend(p for p in old.values() if os.path.splitext(os.path.basename(p['u']))[0] not in ONLY)
+                path = p['u']
+                key = os.path.splitext(os.path.basename(path))[0]
+                if path not in held and (path in curated or (ONLY and key not in ONLY)):
+                    out.append(p)
     for f in metadata_files:
         meta = json.load(open(os.path.join(full, f), encoding='utf-8'))
         key, rv = meta['key'], review.get(meta['key'], {})
@@ -439,7 +450,7 @@ def main():
             continue
         rg = meta.get('rg') or 'tw'
         rel, relq = f'img/{rg}/{key}.jpg', f'img/{rg}/{key}-q.jpg'
-        if ONLY and key not in ONLY:
+        if rel in held or rel in curated or (ONLY and key not in ONLY):
             continue
         im = Image.open(os.path.join(SRC, 'full', key + '.jpg')).convert('RGB')
         W, H = im.size
