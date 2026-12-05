@@ -64,8 +64,9 @@ def image(route):
         bio = io.BytesIO(); im.save(bio, "PNG"); IMG_CACHE[key] = bio.getvalue()
     route.fulfill(status=200, content_type="image/png", body=IMG_CACHE[key], headers={"Access-Control-Allow-Origin": "*"})
 
-def new_page(b, w=390, h=844, url=URL, mobile=True):
+def new_page(b, w=390, h=844, url=URL, mobile=True, init=None):
     c = b.new_context(viewport={"width": w, "height": h}, device_scale_factor=2, is_mobile=mobile, has_touch=mobile)
+    if init: c.add_init_script(init)
     c.route(re.compile(r"https://commons\.wikimedia\.org/w/api\.php.*"), commons)
     c.route(re.compile(r"https://upload\.wikimedia\.org/.*"), image)
     pg = c.new_page()

@@ -11,6 +11,7 @@
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
 import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName } from './data.js';
 import { judge, leaks, norm } from './match.js';
+import { voiceOn } from './voice.js';
 import { prof, saveProf, pid, rid } from './store.js';
 import { resolveQ } from './questions.js';
 import { makeStage } from './stage.js';
@@ -436,7 +437,7 @@ function loop() {
     if (!isTV() && R.end == null) {
       UI.input.disabled = false; UI.hintBtn.disabled = S.myDone;
       if (S.myDone) UI.input.placeholder = '已答對！可以聊天（不能說答案）';
-      UI.input.focus({ preventScroll: true });
+      if (!voiceOn()) UI.input.focus({ preventScroll: true });
     }
   }
   const t = q.dur || (R.cfg && R.cfg.t) || 20;
@@ -489,6 +490,17 @@ export async function submit(text) {
   sfx.wrong(); vib(40); shake(UI.form);
   fb.post(roomPath('f/' + qk), { p: ME, x: text.slice(0, 40), k: 'w', ts: SV_TS }).catch(() => {});
 }
+/* 語音作答：還沒講完就先比對，對了直接送出；整句講完還不對，才送出聽到的第一個結果 */
+export function voiceGuess(alts, final) {
+  const R = S.room;
+  if (!R || S.myDone || R.st !== 'play') return;
+  const q = R.q && R.q['n' + (+R.cur || 0)];
+  if (!q) return;
+  const b = byId.get(q.b), hit = alts.find(a => judge(a, b, aliasIndex).ok);
+  if (hit) submit(hit);
+  else if (final) submit(alts[0]);
+}
+export function curRg() { const R = S.room; return R ? cfgOf(R).rg : null; }
 export function hint() {
   const R = S.room;
   if (!R || S.myDone || isTV() || !S.stage || S.hints >= 2 || R.at == null || srvNow() < R.at || R.end != null) return;

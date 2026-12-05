@@ -11,7 +11,7 @@ const DEF = () => ({
   stars: {}, best: {}, col: {}, seen: {},
   daily: {}, streak: { last: '', n: 0 },
   surv: 0, survScore: 0, sprint: 0, plays: 0, lv: 'all',
-  set: { sound: true, vib: true, easy: false }
+  set: { sound: true, vib: true, easy: false, vzh: false }
 });
 
 export const prof = Object.assign(DEF(), store.get('prof', {}));
