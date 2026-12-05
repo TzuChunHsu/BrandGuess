@@ -52,7 +52,12 @@ with sync_playwright() as p:
             time.sleep(1.2); shot(pg, "05-sign-reveal")
             time.sleep(1.2)
             check("original photo fades in on reveal", pg.evaluate("getComputedStyle(document.querySelector('#stage .orig')).opacity") == "1")
-            check("photo credit shown", "Wikimedia Commons" in pg.inner_text("#rv-credit"), pg.inner_text("#rv-credit"))
+            credit = pg.locator("#rv-credit")
+            photo = q["ph"]
+            check("photo credit shown",
+                  photo["a"] in credit.inner_text() and photo["l"] in credit.inner_text()
+                  and credit.locator("a").get_attribute("href") == photo["d"],
+                  credit.inner_text())
         pg.click("#rv-next")
     pg.wait_for_selector("#s-result.active", timeout=8000); time.sleep(1.3)
     shot(pg, "06-result")
