@@ -55,10 +55,12 @@ function photoBox(frame, ph) {
 
 export function makeStage(el, q, opts = {}) {
   const b = byId.get(q.b), rg = q.rg || 'tw';
+  if (el._ro) { el._ro.disconnect(); el._ro = null; }
   el.innerHTML = '';
   el.className = 'stage t-' + q.t + (q.ph ? ' photo' : ' txt');
   const wrap = el.parentElement;
-  if (wrap && wrap.classList.contains('stage-wrap')) wrap.classList.toggle('ph', !!q.ph);
+  const unzoom = () => { if (wrap) wrap.classList.remove('zoomed'); };   // 換題、公布答案時把放大的照片縮回去
+  if (wrap && wrap.classList.contains('stage-wrap')) { wrap.classList.toggle('ph', !!q.ph); unzoom(); }
   const r = rng(q.seed || 1);
   const onFlip = opts.onFlip || (() => {});
   const tcol = (themeById.get((b.th || [])[0]) || {}).col || '#FF8A3D';
@@ -120,12 +122,19 @@ export function makeStage(el, q, opts = {}) {
       };
       const redraw = () => draw(lv >= LV.length ? 0 : LV[Math.max(0, lv)], true);
       if (!img.complete) img.addEventListener('load', redraw, { once: true });
+      if (window.ResizeObserver) {                     // 放大、轉橫向時重畫，馬賽克才不會糊掉
+        let last = '';
+        el._ro = new ResizeObserver(() => { const k = box.clientWidth + 'x' + box.clientHeight; if (k !== last && lv >= 0 && lv < LV.length) { last = k; redraw(); } });
+        el._ro.observe(box);
+      }
       api = {
         set(p) { const n = Math.min(LV.length - 1, Math.floor(p / 0.9 * LV.length)); if (n !== lv) { lv = n; redraw(); if (n > 0) onFlip(); } auto(p); },
         reveal() { lv = LV.length; cv.style.transition = 'opacity .5s'; cv.style.opacity = '0'; pin.classList.remove('under'); frame.classList.add('revealed'); }
       };
     }
     api.hint = n => { if (n >= 1) H.count(); if (n >= 2) H.first(); };
+    const rv = api.reveal;
+    api.reveal = () => { unzoom(); rv(); };
     return api;
   }
 

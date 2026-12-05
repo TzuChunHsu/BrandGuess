@@ -383,7 +383,7 @@ function renderGame(R) {
     UI.combo.textContent = (+me.k || 0) >= 2 ? `🔥 ${me.k} 連對中` : '';
     UI.feed.className = 'g-feed chat'; UI.feed.innerHTML = '';
     UI.form.classList.toggle('ok', S.myDone);
-    UI.input.value = ''; UI.input.disabled = true;
+    UI.input.value = ''; X.lockInput();
     UI.input.placeholder = '打出品牌名稱…';
     UI.hintBtn.disabled = true;
     UI.bar.style.transform = 'scaleX(1)'; UI.bar.className = '';
@@ -435,7 +435,7 @@ function loop() {
   if (S.cd !== 0) {
     S.cd = 0; UI.ovl.hidden = true; sfx.go();
     if (!isTV() && R.end == null) {
-      UI.input.disabled = false; UI.hintBtn.disabled = S.myDone;
+      X.unlockInput(); UI.hintBtn.disabled = S.myDone;
       if (S.myDone) UI.input.placeholder = '已答對！可以聊天（不能說答案）';
       if (!voiceOn()) UI.input.focus({ preventScroll: true });
     }
@@ -448,7 +448,7 @@ function loop() {
     UI.bar.className = p > 0.8 ? 'low' : p > 0.55 ? 'mid' : '';
     const left = Math.ceil(t - el);
     if (left <= 5 && left > 0 && left !== S.lastTick) { S.lastTick = left; sfx.tick(); }
-    if (el >= t && !UI.input.disabled && !S.myDone) { UI.input.disabled = true; UI.hintBtn.disabled = true; }
+    if (el >= t && !UI.input.disabled && !UI.input.readOnly && !S.myDone) { X.lockInput(); UI.hintBtn.disabled = true; }
   }
 }
 
@@ -515,7 +515,7 @@ function showReveal(R, i, q) {
   const res = ((R.r || {})[qk] || {});
   const mine = res[ME];
   const ok = !!(mine && mine.p > 0);
-  UI.input.disabled = true; UI.hintBtn.disabled = true;
+  X.lockInput(); UI.hintBtn.disabled = true;
   UI.bar.style.transform = 'scaleX(0)';
   S.stage.reveal();
   UI.ovl.hidden = true;

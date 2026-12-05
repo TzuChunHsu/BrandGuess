@@ -1,0 +1,55 @@
+{
+  "rules": {
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[A-Z2-9]{4}$/)",
+        ".write": "$code.matches(/^[A-Z2-9]{4}$/)"
+      }
+    },
+    "board": {
+      ".read": true,
+      "$id": {
+        ".write": "!data.exists()",
+        ".validate": "newData.hasChildren(['n','s','ts']) && newData.child('n').isString() && newData.child('n').val().length <= 20 && newData.child('s').isNumber()"
+      }
+    },
+    "bg": {
+      "rooms": {
+        "$code": {
+          ".read": "$code.matches(/^[A-Z2-9]{4}$/)",
+          ".write": "$code.matches(/^[A-Z2-9]{4}$/)"
+        }
+      },
+      "board": {
+        ".read": true,
+        "$id": {
+          ".write": "!data.exists()",
+          ".validate": "newData.hasChildren(['n','s','ts']) && newData.child('n').isString() && newData.child('n').val().length <= 20 && newData.child('s').isNumber()"
+        }
+      },
+      "stats": {
+        ".read": true,
+        "$k": {
+          "$f": {
+            ".write": "$f === 'n' || $f === 'c'",
+            ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+          }
+        }
+      },
+      "bad": {
+        ".read": true,
+        "$k": {
+          ".write": true,
+          ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        }
+      },
+      "sub": {
+        ".read": true,
+        "$id": {
+          ".write": "!data.exists()",
+          ".validate": "newData.hasChildren(['b','u','ts']) && newData.child('u').isString() && newData.child('u').val().length < 500"
+        }
+      }
+    }
+  }
+}

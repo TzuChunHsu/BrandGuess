@@ -2,12 +2,13 @@
    按一下麥克風之後，念出品牌名稱就直接判斷，不用打字。
    - 還沒講完、字一出來就先比對，對了立刻算答對；整句講完還是不對，才算猜錯一次
    - 一題結束就停止收音，下一題開始自動再聽；Chrome 安靜幾秒會自己停，這裡會自動重開
-   - 不支援的瀏覽器（例如 Firefox）不會出現麥克風按鈕 */
+   - 按鈕一直都在；不支援的瀏覽器（LINE／FB 內建瀏覽器、Firefox…）按下去會說明要換哪個瀏覽器
+   - 開或關會記住（onChange），下一局自動照上次的設定 */
 const SR = typeof window !== 'undefined' ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
 export const voiceSupported = !!SR;
 
 const LISTEN_PH = '🎤 說出品牌名稱…';
-let O = null;            // { btn, input, lang(), canListen(), heard(alts, final), toast(msg, ms) }
+let O = null;            // { btn, input, lang(), canListen(), heard(alts, final), toast(msg, ms), onChange(on) }
 let on = false;          // 玩家打開了語音作答
 let rec = null;          // 目前這一段收音
 let running = false;     // 已呼叫 start()，還沒結束
@@ -18,16 +19,29 @@ let timer = 0, quick = 0, savedPh = '';
 
 export const voiceOn = () => on;
 
+/* 不支援時，告訴玩家換哪個瀏覽器 */
+export function voiceHelp() {
+  const ua = navigator.userAgent || '';
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const inApp = /Line\/|FBAN|FBAV|FB_IAB|Instagram|MicroMessenger|Threads/i.test(ua);
+  if (inApp) return `這是 App 裡的內建瀏覽器，不能用語音。請點右上角「⋯」選「用瀏覽器開啟」，改用 ${ios ? 'Safari' : 'Chrome'} 開這個網站。`;
+  if (ios) return '這個瀏覽器不能用語音，請改用 Safari 開這個網站（iPhone 還要在「設定」打開「聽寫」）。';
+  return '這個瀏覽器不能用語音，請改用 Chrome 或 Edge 開這個網站。';
+}
+
 export function initVoice(opts) {
   O = opts;
-  if (!SR) { O.btn.hidden = true; return; }
   O.btn.hidden = false;
+  O.btn.classList.toggle('na', !SR);
   O.btn.addEventListener('click', () => {
+    if (!SR) { O.toast(voiceHelp(), 4200); return; }
     if (on && needTap) { needTap = false; quick = 0; sync(); return; }
     setOn(!on);
+    if (O.onChange) O.onChange(on);
     if (on) O.toast('🎤 說出品牌名稱就能作答');
   });
   document.addEventListener('visibilitychange', sync);
+  paint();
 }
 
 export function setVoice(v) { if (SR && O && v !== on) setOn(v); }
@@ -73,7 +87,8 @@ function start() {
     if (err === 'not-allowed' || err === 'service-not-allowed') {
       if (everStarted) { needTap = true; stop(); paint(); return; }
       setOn(false);
-      O.toast(err === 'service-not-allowed' ? '這個瀏覽器不能用語音辨識（iPhone 要先在「設定」打開「聽寫」）' : '沒有麥克風權限，請在瀏覽器設定裡允許這個網站使用麥克風', 3600);
+      if (O.onChange) O.onChange(false);
+      O.toast(err === 'service-not-allowed' ? (navigator.standalone ? '從主畫面打開的版本不能用語音，請改用 Safari 開這個網站。' : '這個瀏覽器不能用語音（iPhone 要先在「設定」→「一般」→「鍵盤」打開「聽寫」）。') : '沒有麥克風權限：請在瀏覽器的網站設定裡允許使用麥克風，再按一次 🎤。', 4200);
       return;
     }
     setOn(false);
@@ -104,7 +119,9 @@ function paint() {
   b.classList.toggle('live', live);
   b.classList.toggle('tap', on && needTap);
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
-  b.setAttribute('aria-label', !on ? '語音作答' : needTap ? '點一下繼續收音' : '關閉語音作答');
+  b.setAttribute('aria-label', !on ? '開啟語音作答' : needTap ? '點一下繼續收音' : '關閉語音作答');
+  const lab = b.querySelector('.ml');
+  if (lab) lab.textContent = !on ? '語音' : needTap ? '點我' : live ? '聽中' : '語音';
   const inp = O.input;
   if (live && inp.placeholder !== LISTEN_PH) { savedPh = inp.placeholder; inp.placeholder = LISTEN_PH; }
   else if (!live && inp.placeholder === LISTEN_PH) inp.placeholder = savedPh || '打出品牌名稱…';

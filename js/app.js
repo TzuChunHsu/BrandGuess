@@ -8,7 +8,7 @@ import { sfx, vib, confetti, pop, shake, audioUnlock } from './fx.js';
 import { loadStats, bump, getStat, rarityText, reportBad, postDaily, dailyBoard, submitPhoto } from './stats.js';
 import { markBad } from './img.js';
 import * as MP from './mp.js';
-import { initVoice, voiceOn, voiceSupported } from './voice.js';
+import { initVoice, voiceOn, voiceSupported, setVoice } from './voice.js';
 
 export const $ = s => document.querySelector(s);
 export const $$ = s => [...document.querySelectorAll(s)];
@@ -18,10 +18,42 @@ const fmt = n => Math.round(n).toLocaleString('en-US');
 const RG = () => prof.rg === 'us' ? 'us' : 'tw';
 const regionOf = id => regions.find(r => r.id === id);
 
-/* ───────── 版面 ───────── */
-function setVh() { document.documentElement.style.setProperty('--vh', (window.visualViewport ? window.visualViewport.height : innerHeight) + 'px'); }
+/* ───────── 版面 ─────────
+   --vh：現在看得到的高度（手機鍵盤打開時變矮）；--vvt：鍵盤打開時 iPhone 把畫面往上推了多少，遊戲畫面跟著移，圖片才不會跑出畫面
+   --stage-h：題目區的高度，只看螢幕大小（不看鍵盤、不看題目、不看答錯幾次），所以每一題大小都一樣
+   body.kb：手機鍵盤打開中，收起次要的東西，把空間留給圖片 */
+let stableH = innerHeight;
+function setVh() {
+  const vv = window.visualViewport;
+  if (vv && (vv.scale || 1) > 1.05) return;              // 使用者自己放大畫面時不動版面
+  const h = vv ? vv.height : innerHeight, root = document.documentElement.style;
+  root.setProperty('--vh', h + 'px');
+  root.setProperty('--vvt', Math.max(0, vv ? vv.offsetTop : 0) + 'px');
+  const kb = !!vv && innerHeight - h > 140 && matchMedia('(pointer:coarse)').matches;
+  document.body.classList.toggle('kb', kb);
+  if (!kb) stableH = h;
+  sizeStage();
+}
+/* 題目區高度：直向手機用螢幕寬度的正方形，扣掉上下的按鈕放不下時再縮；橫向和電腦版由 CSS 排成左右兩欄 */
+function sizeStage() {
+  const g = $('#s-game'), wrap = $('#stage-wrap');
+  let other = 296;
+  if (g && g.classList.contains('active') && wrap && !wrap.classList.contains('zoomed') && !document.body.classList.contains('kb')) {
+    const cs = getComputedStyle(g), gap = parseFloat(cs.rowGap) || 8;
+    let sum = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom), n = 0;
+    for (const c of g.children) {
+      if (c === wrap || c.hidden || getComputedStyle(c).position === 'absolute' || getComputedStyle(c).display === 'none') continue;
+      sum += c.id === 'g-feed' ? 34 : c.offsetHeight; n++;
+    }
+    other = sum + gap * n;
+  }
+  const w = Math.min(innerWidth, 520) - 32;
+  document.documentElement.style.setProperty('--stage-h', Math.round(Math.max(170, Math.min(w, stableH - other, 640))) + 'px');
+}
 setVh();
 (window.visualViewport || window).addEventListener('resize', setVh);
+if (window.visualViewport) visualViewport.addEventListener('scroll', setVh);
+addEventListener('orientationchange', () => setTimeout(setVh, 300));
 document.addEventListener('pointerdown', audioUnlock, { passive: true });
 document.addEventListener('keydown', audioUnlock);
 
@@ -30,9 +62,11 @@ const backStack = [];
 export function show(id, push = true) {
   if (id === cur) return;
   if (push) backStack.push(cur);
+  if (cur === 's-game') { const inp = $('#g-in'); inp.blur(); inp.readOnly = false; }   // 離開遊戲畫面時收起鍵盤
   $$('.screen').forEach(s => s.classList.toggle('active', s.id === id));
   cur = id;
   window.scrollTo(0, 0);
+  if (id === 's-game') { requestAnimationFrame(sizeStage); if (prof.set.voice) setVoice(true); }
   if (id === 's-home') { backStack.length = 0; renderHome(); }
 }
 export const curScreen = () => cur;
@@ -259,6 +293,18 @@ function setProg() {
 }
 export function overlay(html, ms) { UI.ovl.innerHTML = html; UI.ovl.hidden = false; if (ms) setTimeout(() => { UI.ovl.hidden = true; }, ms); }
 
+/* 題目之間先鎖住輸入框：手機鍵盤開著的話改成唯讀、不移開焦點，鍵盤才不會每題收起來又彈出來（畫面跟著跳） */
+function lockInput() {
+  if (document.activeElement === UI.input && matchMedia('(pointer:coarse)').matches) UI.input.readOnly = true;
+  else UI.input.disabled = true;
+}
+function unlockInput() { UI.input.readOnly = false; UI.input.disabled = false; }
+/* 按提示、跳過、下一題時不要把焦點從輸入框搶走（手機鍵盤才不會收起來） */
+for (const id of ['g-hintbtn', 'g-skip', 'rv-next', 'g-mic']) {
+  const el = $('#' + id);
+  if (el) el.addEventListener('pointerdown', e => { if (document.activeElement === UI.input && e.pointerType !== 'mouse') e.preventDefault(); });
+}
+
 async function nextQ() {
   if (!G) return;
   G.i++;
@@ -266,7 +312,7 @@ async function nextQ() {
   if (G.play === 'sprint' && performance.now() >= G.endAt - 1500 && G.i > 0) return endGame();
   const tok = G.token = {};
   UI.reveal.hidden = true; UI.feed.innerHTML = ''; UI.sugg.innerHTML = '';
-  UI.input.value = ''; UI.input.disabled = true; UI.form.classList.remove('ok');
+  UI.input.value = ''; lockInput(); UI.form.classList.remove('ok');
   setProg();
   UI.bar.style.transform = 'scaleX(1)'; UI.bar.className = '';
   const p = prep(G.i);
@@ -293,7 +339,7 @@ async function nextQ() {
     await new Promise(r => setTimeout(r, Math.max(0, 650 - (performance.now() - t0))));
     if (!G || G.token !== tok) return;
   }
-  UI.ovl.hidden = true; UI.input.disabled = false;
+  UI.ovl.hidden = true; unlockInput();
   if (!voiceOn() && (!matchMedia('(pointer:coarse)').matches || G.i > 0 || document.activeElement === UI.input)) UI.input.focus({ preventScroll: true });
   G.qStart = performance.now(); G.live = true; G.lastTick = -1;
   requestAnimationFrame(loop);
@@ -351,11 +397,21 @@ function onGuess(text) {
   if (r.close) { addChip(text + '・差一點！', 'close'); sfx.close(); vib(20); pop('差一點！', UI.input, 'close'); }
   else { addChip(text, 'x'); sfx.wrong(); vib(40); shake(UI.form); }
 }
+/* 點照片放大（全螢幕），再點一下或按 Esc 縮回去 */
+const wrapEl = $('#stage-wrap');
+wrapEl.addEventListener('click', () => {
+  if (!wrapEl.classList.contains('ph')) return;
+  const on = !wrapEl.classList.contains('zoomed');
+  wrapEl.classList.toggle('zoomed', on);
+  if (on) UI.input.blur(); else requestAnimationFrame(sizeStage);
+});
+addEventListener('keydown', e => { if (e.key === 'Escape' && wrapEl.classList.contains('zoomed')) wrapEl.classList.remove('zoomed'); });
 /* 語音作答：聽到的字一出來就比對，對了直接算答對；整句講完還不對才算猜錯一次 */
 initVoice({
   btn: $('#g-mic'), input: UI.input, toast,
+  onChange: v => { prof.set.voice = v; saveProf(); },
   lang: () => ((MP.active() ? MP.curRg() : G && G.rg) || RG()) === 'us' && !prof.set.vzh ? 'en-US' : 'zh-TW',
-  canListen: () => cur === 's-game' && !UI.input.disabled && $('#modal').hidden && !document.body.classList.contains('tv') &&
+  canListen: () => cur === 's-game' && !UI.input.disabled && !UI.input.readOnly && $('#modal').hidden && !document.body.classList.contains('tv') &&
     (MP.active() ? !UI.form.classList.contains('ok') : !!(G && G.live)),
   heard: (alts, final) => {
     if (MP.active()) { if (!final) UI.input.value = alts[0]; MP.voiceGuess(alts, final); return; }
@@ -397,7 +453,7 @@ function finishQ(res) {
   const q = G.q, b = byId.get(q.b);
   const el = Math.min(q.dur, (performance.now() - G.qStart) / 1000);
   const before = getStat(q);
-  UI.input.disabled = true; UI.hintBtn.disabled = true; UI.skip.disabled = true;
+  lockInput(); UI.hintBtn.disabled = true; UI.skip.disabled = true;
   let pts = 0;
   if (res.ok) {
     G.combo++; G.bestCombo = Math.max(G.bestCombo, G.combo); G.correct++;
@@ -611,7 +667,7 @@ function sw(key, label) { return `<div class="set-row"><span>${label}</span><but
 function openSettings() {
   modal('⚙️ 設定', `<label class="lab">暱稱（排行榜、對戰用）</label><input id="st-name" maxlength="12" value="${esc(prof.name)}" placeholder="玩家">` +
     sw('sound', '🔊 音效') + sw('vib', '📳 震動（Android）') + sw('easy', '🧸 輕鬆模式：打字時跳出品牌候選（分數 ×0.8）') +
-    (voiceSupported ? sw('vzh', '🎤 美國題目也用中文語音作答（預設用英文辨識）') : '') +
+    (voiceSupported ? sw('voice', '🎤 語音作答：每題自動收音，念出品牌名稱就算作答') + sw('vzh', '🎤 美國題目也用中文語音（預設用英文辨識）') : '') +
     `<div class="set-row"><span>🗑️ 清除所有進度</span><button class="ghost small" id="st-reset">清除</button></div>`, [
     { label: '完成', primary: true, fn: () => { prof.name = $('#st-name').value.trim().slice(0, 12); saveProf(); renderHome(); } }
   ]);
@@ -633,11 +689,11 @@ function openHowto() {
 }
 
 /* ───────── 啟動 ───────── */
-MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen, RG });
+MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen, RG, lockInput, unlockInput });
 if (!prof.rg) { prof.rg = 'tw'; saveProf(); }
 renderHome();
 loadStats();
 const roomParam = new URLSearchParams(location.search).get('room');
 if (roomParam) MP.openEntry(roomParam.toUpperCase());
 else if (!store.get('howto', 0)) setTimeout(openHowto, 400);
-window.__bg = { get G() { return G; }, MP, prof, byId, openMode, startGame };
+window.__bg = { get G() { return G; }, MP, prof, saveProf, byId, openMode, startGame };

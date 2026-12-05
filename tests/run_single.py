@@ -99,7 +99,7 @@ with sync_playwright() as p:
     check("US sign photo from img/us", q["ph"]["u"].startswith("img/us/"), q["ph"]["u"])
     bid = q["b"]; rgs = pg.evaluate(f"__bg.byId.get('{bid}').rg")
     check("US game only uses US brands", "us" in rgs, str(rgs))
-    en = pg.evaluate(f"__bg.byId.get('{bid}').en")
+    en = pg.evaluate(f"__bg.byId.get('{bid}').en || __bg.byId.get('{bid}').n")
     guess(pg, en); pg.wait_for_selector("#reveal:not([hidden])")
     time.sleep(1); shot(pg, "13-us-reveal")
     nm = pg.evaluate(f"__bg.byId.get('{bid}').n")

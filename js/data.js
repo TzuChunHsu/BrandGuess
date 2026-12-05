@@ -118,12 +118,15 @@ const histOf = (b, rg) => (prof.hist && prof.hist[rg] && prof.hist[rg][b.id]) ||
 /* 上次出這個品牌是第幾題：沒出過是 -1；舊版只有次數紀錄的算很久以前（0） */
 export function lastAsked(b, rg) { const h = histOf(b, rg); return h ? +h[0] || 0 : (prof.seen && prof.seen[b.id] ? 0 : -1); }
 export function photoAge(ph) { const v = prof.phist && prof.phist[ph.u]; return v == null ? -1 : +v; }
-/* 排出「最該出」的順序：沒出過的在最前面（隨機），出過的照多久以前排；
-   差不多時候出過的稍微打散（約兩局內），沒收進圖鑑的稍微優先 */
+/* 排出「最該出」的順序：沒出過的在最前面（隨機），出過的照多久以前排（差不多時候出過的稍微打散，約兩局內）；
+   答對過、已收進圖鑑的要隔兩倍久才會再出現，答錯或跳過的比較早回來讓你再試 */
 export function freshOrder(list, rg, r) {
+  const now = +prof.qn || 0;
   return list.map(b => {
     const t = lastAsked(b, rg);
-    return [b, t < 0 ? -1e9 + r() : t + r() * 20 - (prof.col && prof.col[b.id] ? 0 : 8)];
+    if (t < 0) return [b, -1e9 + r()];
+    const age = Math.max(0, now - t), got = prof.col && prof.col[b.id];
+    return [b, -(got ? age / 2 : age) + r() * 20];
   }).sort((x, y) => x[1] - y[1]).map(x => x[0]);
 }
 
