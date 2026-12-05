@@ -1,27 +1,43 @@
-GET bg/rooms/ZZZZ.json 401 {   "error" : "Permission denied" } 
-GET bg/board.json?shallow=true 401 {   "error" : "Permission denied" } 
-GET bg/stats.json?shallow=true 401 {   "error" : "Permission denied" } 
-GET bg/sub.json?shallow=true 401 {   "error" : "Permission denied" } 
-GET rooms/ZZZZ.json 200 null
-GET board.json?shallow=true 200 {"20261129_d46n661grtn":true,"20261204_d5y4q5son24":true,"20261203_d74t0hal68c":true,"20261203_d599tfarc4k":true,"20261203_dukxrz6h7v7":true,"20261204_dukxrz6h7v7":true,"20261205_dv1oa38zzlt":true,"20261205_d1n05nkv73r":true}
-GET .json?shallow=true 401 {   "error" : "Permission denied" } 
-SSE 401 text/plain
-SSE> b'Permission denied'
-[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/bad.json
-[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
-[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/stats.json
-[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
-[guest 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/bad.json
-[guest console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
-[guest 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/stats.json
-[guest console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+GET bg/rooms/ZZZZ.json 200 null
+GET bg/board.json?shallow=true 200 null
+GET bg/stats.json?shallow=true 200 null
+GET bg/bad.json?shallow=true 200 null
+GET bg/sub.json?shallow=true 200 null
+SSE 200 text/event-stream; charset=utf-8
+SSE ERR HTTPSConnectionPool(host='brandguess-7f5c0-default-rtdb.firebaseio.com', port=443): Read timed out.
+[host 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/bad.json
+[host 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/stats.json
+[guest 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/bad.json
+[guest 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/stats.json
 host mp screen: ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入
-[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/rooms/P2PK.json
-[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
-create failed Page.wait_for_selector: Timeout 20000ms exceeded.
-Call log:
-  - waiting for locator("#s-lobby.active") to be visible
- ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入 |  | 線上資料庫拒絕存取：Firebase 規則還沒加上 bg/ 的設定（見 README）。 
+[host 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+[host 200] PUT https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+[host 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+room code STNN
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[guest 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+[guest 200] PUT https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
+guest joined
+[guest 200] GET https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
+host players 🐻 | 房主 | 🐸 | 阿明
+guest players 🐻 | 房主 | 🐸 | 阿明
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+game started on guest
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/q.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN.json
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/q.json
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
+guest stage ✕ | 第 1 / 10 題 | 0 | 九宮格翻牌 | ? | ? | ? | ? | ? | ? | ? | ? | ? | 🎤 | 語音 | 送出 | 💡 提示 (-20%) | 1. 🐻 房主 0 | 2. 🐸 阿明 0
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
 [phone] stage [16, 110, 358, 358] mic True zoomtip 1
 [sideways] stage [16, 76, 543, 298] mic True zoomtip 1
+[host 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/p32vrqwrhp.json
+[guest 200] PATCH https://brandguess-7f5c0-default-rtdb.firebaseio.com/bg/rooms/STNN/p/ibj2vnrdax.json
 [computer] stage [36, 76, 832, 708] mic True zoomtip 1
