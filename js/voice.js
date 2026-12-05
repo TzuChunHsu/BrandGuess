@@ -3,14 +3,14 @@
    - 還沒講完、字一出來就先比對，對了立刻算答對；整句講完還是不對，才算猜錯一次
    - 一題結束就停止收音，下一題開始自動再聽；Chrome 安靜幾秒會自己停，這裡會自動重開
    - 按鈕一直都在；不支援的瀏覽器（LINE／FB 內建瀏覽器、Firefox…）按下去會說明要換哪個瀏覽器
-   - 開或關會記住（onChange），下一局自動照上次的設定
+   - 每局預設關閉，玩家按麥克風才啟用。切回打字或離開遊戲就關掉
    - 切到別的 App、鎖螢幕再回來，會自動重新收音；瀏覽器不讓自動重開（iPhone）時，點一下畫面任何地方就恢復
    - 網路或麥克風一時中斷不會把語音關掉，只會等你點一下再繼續 */
 const SR = typeof window !== 'undefined' ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
 export const voiceSupported = !!SR;
 
 const LISTEN_PH = '🎤 說出品牌名稱…';
-let O = null;            // { btn, input, lang(), canListen(), heard(alts, final), toast(msg, ms), onChange(on) }
+let O = null;            // { btn, input, lang(), canListen(), heard(alts, final), toast(msg, ms) }
 let on = false;          // 玩家打開了語音作答
 let rec = null;          // 目前這一段收音
 let running = false;     // 已呼叫 start()，還沒結束
@@ -39,7 +39,6 @@ export function initVoice(opts) {
     if (!SR) { O.toast(voiceHelp(), 4200); return; }
     if (on && needTap) { needTap = false; quick = 0; sync(); return; }
     setOn(!on);
-    if (O.onChange) O.onChange(on);
     if (on) O.toast('🎤 說出品牌名稱就能作答');
   });
   // 回到這個頁面（切 App、鎖螢幕、切分頁回來）：清掉失敗紀錄，馬上重新收音
@@ -62,7 +61,7 @@ function waitTap(msg) {
   if (Date.now() - tapToastAt > 8000) { tapToastAt = Date.now(); O.toast(msg || '🎤 收音暫停了，點一下畫面就繼續', 2600); }
 }
 
-export function setVoice(v) { if (SR && O && v !== on) setOn(v); }
+export function stopVoice() { if (on) setOn(false); }
 
 function setOn(v) {
   on = v; needTap = false; everStarted = false; quick = 0;
@@ -107,7 +106,6 @@ function start() {
     if (err === 'not-allowed' || err === 'service-not-allowed') {
       if (everStarted) { waitTap(); return; }
       setOn(false);
-      if (O.onChange) O.onChange(false);
       O.toast(err === 'service-not-allowed' ? (navigator.standalone ? '從主畫面打開的版本不能用語音，請改用 Safari 開這個網站。' : '這個瀏覽器不能用語音（iPhone 要先在「設定」→「一般」→「鍵盤」打開「聽寫」）。') : '沒有麥克風權限：請在瀏覽器的網站設定裡允許使用麥克風，再按一次 🎤。', 4200);
       return;
     }

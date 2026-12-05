@@ -9,7 +9,7 @@ def room(pg): return pg.evaluate("__bg.MP.state.room")
 def cur_answer(pg): return pg.evaluate("(() => { const R = __bg.MP.state.room; const q = R.q['n' + R.cur]; return __bg.byId.get(q.b).n })()")
 def cur_q(pg): return pg.evaluate("(() => { const R = __bg.MP.state.room; return R.q['n' + R.cur] })()")
 def wait_q_live(pg, idx):
-    pg.wait_for_function(f"(() => {{ const R = __bg.MP.state.room; return R && R.st === 'play' && +R.cur === {idx} && R.at && R.end == null && Date.now() + 0 > 0 && !document.querySelector('#g-in').disabled }})()", timeout=30000)
+    pg.wait_for_function(f"(() => {{ const R = __bg.MP.state.room; return R && R.st === 'play' && +R.cur === {idx} && R.at && R.end == null && !document.querySelector('#g-send').disabled }})()", timeout=30000)
 
 with sync_playwright() as p:
     b = launch(p)
@@ -37,6 +37,15 @@ with sync_playwright() as p:
     a.wait_for_function("!/進階/.test(document.querySelector('#lb-cfg').textContent)", timeout=8000)
     check("settings sync to guests", True)
     shot(a, "20-lobby")
+    photo_brands = h.evaluate("""async () => Object.fromEntries((await import('./js/data.js')).photos
+      .filter(p => p.rg === 'tw').flatMap(p => [p.u, p.q].filter(Boolean).map(u => [new URL(u, location.href).pathname, p.b])))""")
+    blocked = []
+    def fail_first_photo_brand(route):
+        brand = photo_brands.get(urllib.parse.urlparse(route.request.url).path)
+        if brand and not blocked: blocked.append(brand)
+        if blocked and brand == blocked[0]: route.abort()
+        else: route.continue_()
+    h.route("**/img/tw/**", fail_first_photo_brand)
     h.click("#lb-start")
     for i in range(5):
         for pg in (h, a, z): wait_q_live(pg, i)
@@ -44,6 +53,10 @@ with sync_playwright() as p:
         if i == 0:
             q0 = cur_q(h)
             check("room plays masked storefront photos", q0["t"] == "sign" and q0["ph"]["u"].startswith("img/tw/") and q0["ph"]["q"].endswith("-q.jpg"), str(q0.get("ph", {}).get("u")))
+            check("missing photos in a photo-only room select a replacement shared by all players",
+                  blocked == [room(h)["plan"][0]["b"]] and q0["b"] != blocked[0] and cur_q(a) == q0 and cur_q(z) == q0,
+                  str(blocked))
+            h.unroute("**/img/tw/**", fail_first_photo_brand)
             time.sleep(3); shot(a, "21-mp-q")
         # host right fast; A wrong then close-ish then right; Z: wrong then nothing
         guess(h, ans); time.sleep(0.4)

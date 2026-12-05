@@ -9,11 +9,10 @@
    計分：和單人一樣（越快越高、連對加成、黃金題 ×2、提示扣分），每題最快答對的人 +200。
    房主的裝置負責出題、宣布開始和結算；房主斷線 20 秒，最早加入的人自動接手。 */
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
-import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName, markAsked, photoAge } from './data.js';
+import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, PHOTO_TYPES, dispName, markAsked, photoAge } from './data.js';
 import { judge, judgeVoice, leaks, norm } from './match.js';
-import { voiceOn } from './voice.js';
 import { prof, saveProf, pid, rid } from './store.js';
-import { resolveQ } from './questions.js';
+import { hasUsablePhoto, resolveQ } from './questions.js';
 import { makeStage } from './stage.js';
 import { sfx, vib, confetti, pop, shake, audioUnlock } from './fx.js';
 import { bump, getStat } from './stats.js';
@@ -235,8 +234,9 @@ $('#lb-start').addEventListener('click', async () => {
   const cfg = cfgOf(R);
   const gk = Date.now().toString(36) + rid(4);
   const r = rng(gk);
-  const pool = cfgPool(cfg);
-  if (pool.length < 3) { X.toast('這個組合的題目太少，換個主題或模式'); return; }
+  const photoOnly = PHOTO_TYPES.includes(cfg.mode);
+  const pool = cfgPool(cfg).filter(b => !photoOnly || hasUsablePhoto(b.id, cfg.rg));
+  if (pool.length < 3) { X.toast(photoOnly ? '這個範圍的可用招牌照不足，換個主題或難度' : '這個組合的題目太少，換個主題或模式'); return; }
   const plan = planGame(pool, Math.min(cfg.n, pool.length), r, { mode: cfg.mode, rg: cfg.rg });
   const upd = { st: 'play', gk, plan, cur: 0, at: null, end: null, q: null, a: null, f: null, r: null, tvId: cfg.tv ? ME : null };
   for (const p of playersOf(R)) Object.assign(upd, { [`p/${p.id}/s`]: 0, [`p/${p.id}/c`]: 0, [`p/${p.id}/k`]: 0, [`p/${p.id}/bk`]: 0, [`p/${p.id}/fs`]: 0, [`p/${p.id}/ld`]: -1 });
@@ -259,10 +259,12 @@ async function prepQ(R, i) {
     const goldSoFar = Object.values(R.q || {}).filter(q => q && q.gold).length;
     const gold = i > 0 && r() < 0.13 && goldSoFar < 2;
     const cfg = cfgOf(R);
-    const q = await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t, age: photoAge });
+    const photoPool = PHOTO_TYPES.includes(cfg.mode) ? cfgPool(cfg) : undefined;
+    const reserved = photoPool && new Set([...plan.map(it => it.b), ...Object.values(R.q || {}).map(q => q?.b)]);
+    const q = await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t, age: photoAge, photoPool, reserved });
     const now = S.room;
     if (!now || now.gk !== R.gk || now.host !== ME) return;
-    await retry(() => fb.patch(roomPath('q'), { ['n' + i]: q }));
+    await retry(() => fb.patch(roomPath('q'), { ['n' + i]: q || { unavailable: true } }));
     S.prepAt[i] = Date.now();
   } catch (e) { S.prepping.delete(key); }
 }
@@ -275,6 +277,11 @@ async function hostTick() {
     const cfg = cfgOf(R);
     const q = R.q && R.q[qk];
     if (!q) { await prepQ(R, i); return; }
+    if (q.unavailable) {
+      if (i + 1 >= plan.length) await fb.patch(roomPath(), { st: 'end' });
+      else await fb.patch(roomPath(), { cur: i + 1, at: null, end: null });
+      return;
+    }
     if (R.at == null) {
       if (!S.prepAt[i]) S.prepAt[i] = Date.now();
       const act = activePlayers(R);
@@ -344,13 +351,13 @@ function preloadAhead(R) {
   for (const idx of [i, i + 1]) {
     const q = R.q && R.q['n' + idx];
     const key = R.gk + ':' + idx;
-    if (!q || S.pre.has(key)) continue;
+    if (!q || q.unavailable || S.pre.has(key)) continue;
     S.pre.add(key);
     const done = () => {
       if (!S.on || !S.room || S.room.gk !== R.gk) return;
       if (idx > S.ld) { S.ld = idx; fb.patch(roomPath('p/' + ME), { ld: idx }).catch(() => {}); }
     };
-    if (q.img) preload(q.img.u).then(done); else done();
+    if (q.ph) preload(q.ph.q || q.ph.u).then(done); else done();
   }
 }
 
@@ -367,8 +374,14 @@ function renderGame(R) {
   UI.skip.hidden = true; UI.hintBtn.hidden = isTV();
   $('#mp-mini').hidden = false;
   renderMini(R);
-  if (!q) {
-    if (S.qKey !== R.gk + ':' + i + ':wait') { S.qKey = R.gk + ':' + i + ':wait'; S.stage = null; UI.stage.innerHTML = ''; UI.reveal.hidden = true; X.overlay('<div class="spin"></div><div class="t" style="margin-top:12px">房主出題中…</div>'); }
+  if (!q || q.unavailable) {
+    const key = R.gk + ':' + i + (q ? ':unavailable' : ':wait');
+    if (S.qKey !== key) {
+      S.qKey = key; S.stage = null; UI.stage.innerHTML = ''; UI.reveal.hidden = true;
+      $('#stage-wrap').classList.remove('ph', 'zoomed');
+      X.lockInput();
+      X.overlay(q ? '<div class="t">招牌照片載入失敗，跳到下一題…</div>' : '<div class="spin"></div><div class="t" style="margin-top:12px">房主出題中…</div>');
+    }
     return;
   }
   const key = R.gk + ':' + i;
@@ -437,7 +450,7 @@ function loop() {
     if (!isTV() && R.end == null) {
       X.unlockInput(); UI.hintBtn.disabled = S.myDone;
       if (S.myDone) UI.input.placeholder = '已答對！可以聊天（不能說答案）';
-      if (!voiceOn()) UI.input.focus({ preventScroll: true });
+      X.focusAnswer();
     }
   }
   const t = q.dur || (R.cfg && R.cfg.t) || 20;
@@ -448,7 +461,7 @@ function loop() {
     UI.bar.className = p > 0.8 ? 'low' : p > 0.55 ? 'mid' : '';
     const left = Math.ceil(t - el);
     if (left <= 5 && left > 0 && left !== S.lastTick) { S.lastTick = left; sfx.tick(); }
-    if (el >= t && !UI.input.disabled && !UI.input.readOnly && !S.myDone) { X.lockInput(); UI.hintBtn.disabled = true; }
+    if (el >= t && !S.myDone && !X.inputLocked()) { X.lockInput(); UI.hintBtn.disabled = true; }
   }
 }
 
@@ -546,7 +559,7 @@ function showReveal(R, i, q) {
   requestAnimationFrame(() => requestAnimationFrame(() => rows.forEach(rw => { rw.style.transition = ''; rw.style.transform = ''; })));
   const myD = rankB.get(ME) - after.findIndex(p => p.id === ME);
   if (myD > 0) setTimeout(() => sfx.rankUp(), 500);
-  $('#rv-bad').hidden = !q.img;
+  $('#rv-bad').hidden = !q.ph;
   const nb = $('#rv-next');
   nb.firstChild.textContent = i + 1 >= (R.plan || []).length ? '最終排名即將公布…' : '下一題即將開始…';
   nb.onclick = null;

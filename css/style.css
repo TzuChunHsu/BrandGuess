@@ -183,8 +183,8 @@ a { color: inherit; }
 .g-form { display: flex; gap: 8px; }
 .g-form input { flex: 1; min-width: 0; border: 3px solid var(--ink); border-radius: 16px; padding: 12px 14px; background: #fff; font-size: 18px; font-weight: 700; outline: none; }
 .g-form input:focus { border-color: var(--or); }
-.g-form input:disabled { background: #F1EAE0; border-color: #CFC6BA; }
 .g-form button { background: var(--ink); color: #fff; border-radius: 16px; padding: 0 18px; font-weight: 900; font-size: 17px; box-shadow: 0 4px 0 #000; }
+.g-form button:disabled { opacity: .5; }
 .g-form.ok input { border-color: #1E8F4E; background: #E9FBEF; }
 .g-form .g-mic { background: #fff; color: var(--ink); border: 3px solid var(--ink); padding: 0 8px; line-height: 1; box-shadow: 0 4px 0 var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 52px; }
 .g-form .g-mic .mi { font-size: 19px; }
@@ -418,9 +418,13 @@ body[data-rg="us"] .home-hd h1 { background: linear-gradient(90deg, #3D7BFF, #E8
 /* 手機鍵盤打開時：收起題型列和提示／跳過，答錯紀錄只留一排，空間留給圖片 */
 body.kb #s-game .g-meta, body.kb #s-game .g-tools { display: none; }
 body.kb #s-game { gap: 6px; padding-top: 6px; padding-bottom: 6px; }
+body.kb #s-game .stage-wrap:not(.zoomed) { min-height: 0; }
 body.kb #s-game .g-feed { flex: 0 0 28px; min-height: 28px; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; align-items: flex-start; }
 body.kb #s-game .g-feed.chat { flex-basis: 44px; }
 body.kb #s-game .g-feed > * { flex-shrink: 0; }
+body.kb #s-game .g-sugg { flex-wrap: nowrap; overflow-x: auto; }
+body.kb #s-game .g-sugg > * { flex-shrink: 0; }
+body.kb #s-game .rv-card { max-height: min(62vh, calc(var(--vh) - 20px)); }
 
 /* 橫向（手機橫拿、平板、電腦）：左邊大圖，右邊作答區；圖片區的大小只看視窗大小 */
 @media (orientation: landscape) and (min-width: 600px) {

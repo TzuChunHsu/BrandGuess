@@ -1,14 +1,14 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, PHOTO_TYPES, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
 import { judge, judgeVoice, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
-import { resolveQ } from './questions.js';
+import { hasUsablePhoto, resolveQ } from './questions.js';
 import { makeStage } from './stage.js';
 import { sfx, vib, confetti, pop, shake, audioUnlock } from './fx.js';
 import { loadStats, bump, getStat, rarityText, reportBad, postDaily, dailyBoard, submitPhoto } from './stats.js';
 import { markBad } from './img.js';
 import * as MP from './mp.js';
-import { initVoice, voiceOn, voiceSupported, setVoice, restartVoice } from './voice.js';
+import { initVoice, voiceOn, voiceSupported, stopVoice, restartVoice } from './voice.js';
 
 export const $ = s => document.querySelector(s);
 export const $$ = s => [...document.querySelectorAll(s)];
@@ -22,14 +22,17 @@ const regionOf = id => regions.find(r => r.id === id);
    --vh：現在看得到的高度（手機鍵盤打開時變矮）；--vvt：鍵盤打開時 iPhone 把畫面往上推了多少，遊戲畫面跟著移，圖片才不會跑出畫面
    --stage-h：題目區的高度，只看螢幕大小（不看鍵盤、不看題目、不看答錯幾次），所以每一題大小都一樣
    body.kb：手機鍵盤打開中，收起次要的東西，把空間留給圖片 */
-let stableH = innerHeight;
+const touch = matchMedia('(pointer:coarse)');
+let stableW = innerWidth, stableH = innerHeight;
 function setVh() {
   const vv = window.visualViewport;
   if (vv && (vv.scale || 1) > 1.05) return;              // 使用者自己放大畫面時不動版面
   const h = vv ? vv.height : innerHeight, root = document.documentElement.style;
   root.setProperty('--vh', h + 'px');
   root.setProperty('--vvt', Math.max(0, vv ? vv.offsetTop : 0) + 'px');
-  const kb = !!vv && innerHeight - h > 140 && matchMedia('(pointer:coarse)').matches;
+  if (stableW !== innerWidth) { stableW = innerWidth; stableH = innerHeight; }
+  const answering = document.activeElement?.id === 'g-in';
+  const kb = touch.matches && (innerHeight - h > 110 || (answering && stableH - h > 80));
   document.body.classList.toggle('kb', kb);
   if (!kb) stableH = h;
   sizeStage();
@@ -51,7 +54,8 @@ function sizeStage() {
   document.documentElement.style.setProperty('--stage-h', Math.round(Math.max(170, Math.min(w, stableH - other, 640))) + 'px');
 }
 setVh();
-(window.visualViewport || window).addEventListener('resize', setVh);
+addEventListener('resize', setVh);
+if (window.visualViewport) visualViewport.addEventListener('resize', setVh);
 if (window.visualViewport) visualViewport.addEventListener('scroll', setVh);
 addEventListener('orientationchange', () => setTimeout(setVh, 300));
 document.addEventListener('pointerdown', audioUnlock, { passive: true });
@@ -62,11 +66,11 @@ const backStack = [];
 export function show(id, push = true) {
   if (id === cur) return;
   if (push) backStack.push(cur);
-  if (cur === 's-game') { const inp = $('#g-in'); inp.blur(); inp.readOnly = false; }   // 離開遊戲畫面時收起鍵盤
+  if (cur === 's-game') { stopVoice(); UI.input.blur(); lockInput(); }
   $$('.screen').forEach(s => s.classList.toggle('active', s.id === id));
   cur = id;
   window.scrollTo(0, 0);
-  if (id === 's-game') { requestAnimationFrame(sizeStage); paintVLang(); if (prof.set.voice) setVoice(true); }
+  if (id === 's-game') { lockInput(); requestAnimationFrame(sizeStage); paintVLang(); }
   if (id === 's-home') { backStack.length = 0; renderHome(); }
 }
 export const curScreen = () => cur;
@@ -234,6 +238,7 @@ export function calcPoints(el, dur, combo, gold, hints, easy) {
 function startGame(play, opt = {}) {
   audioUnlock();
   if (MP.active()) return;
+  stopVoice();
   const rg = RG(), P = PLAY[play];
   const r = rng(play === 'daily' ? `daily-${rg}-${twDate()}` : null);
   G = {
@@ -241,9 +246,15 @@ function startGame(play, opt = {}) {
     lives: play === 'surv' ? 3 : 0, items: [], qs: [], res: [], newCol: [], used: new Set(),
     goldLeft: play === 'daily' ? 0 : 2, live: false, token: {}, times: [], starsBefore: regionStars(rg)
   };
+  if (PHOTO_TYPES.includes(G.mode)) {
+    G.photoPool = poolFor(rg, G.mode, G.theme, G.lv);
+    G.reserved = new Set();
+    if (!G.photoPool.some(b => hasUsablePhoto(b.id, rg))) return noPhotoGame();
+  }
   if (play === 'theme') {
-    const pool = poolFor(rg, G.mode, G.theme, G.lv);
+    const pool = G.photoPool ? G.photoPool.filter(b => hasUsablePhoto(b.id, rg)) : poolFor(rg, G.mode, G.theme, G.lv);
     G.items = planGame(pool, Math.min(P.n, pool.length), r, { mode: G.mode, rg });
+    if (G.reserved) for (const it of G.items) G.reserved.add(it.b);
   } else if (play === 'daily') {
     const pool = poolFor(rg, 'mix').filter(b => (b.d || 3) <= 3);
     const usedB = new Set();
@@ -268,8 +279,9 @@ function startGame(play, opt = {}) {
 }
 
 function genItem() {                                  // 生存、衝刺：邊玩邊出題，越後面越難
-  const pool = poolFor(G.rg, G.mode, null, G.lv);
-  const k = G.items.length, asked = new Set(G.items.map(x => x.b));
+  const pool = G.photoPool ? G.photoPool.filter(b => hasUsablePhoto(b.id, G.rg)) : poolFor(G.rg, G.mode, null, G.lv);
+  if (!pool.length) return null;
+  const k = G.items.length, asked = G.reserved || new Set(G.items.map(x => x.b));
   const want = G.play === 'surv' ? Math.min(5, 1 + Math.floor(k / 4)) : 2;
   let cands = pool.filter(b => !asked.has(b.id) && Math.abs(diffOf(b) - want) <= 1.2);
   if (cands.length < 3) cands = pool.filter(b => !asked.has(b.id));
@@ -279,10 +291,16 @@ function genItem() {                                  // 生存、衝刺：邊�
 }
 function prep(i) {
   if (G.qs[i]) return G.qs[i];
-  if (!G.items[i]) { if (G.P.n !== Infinity) return null; while (G.items.length <= i) G.items.push(genItem()); }
+  while (G.items.length <= i) {
+    if (G.P.n !== Infinity) return null;
+    const it = genItem();
+    if (!it) return null;
+    G.items.push(it);
+    G.reserved?.add(it.b);
+  }
   const gold = G.goldLeft > 0 && i > 0 && G.r() < 0.13;
   if (gold) G.goldLeft--;
-  G.qs[i] = resolveQ(G.items[i], G.r, { rg: G.rg, used: G.used, gold, dur: G.P.dur, maxDur: G.P.maxDur, age: G.play === 'daily' ? null : photoAge });
+  G.qs[i] = resolveQ(G.items[i], G.r, { rg: G.rg, used: G.used, gold, dur: G.P.dur, maxDur: G.P.maxDur, age: G.play === 'daily' ? null : photoAge, photoPool: G.photoPool, reserved: G.reserved });
   return G.qs[i];
 }
 function renderLives() { UI.lives.textContent = G && G.play === 'surv' ? '❤️'.repeat(G.lives) + '🤍'.repeat(Math.max(0, 3 - G.lives)) : ''; }
@@ -293,22 +311,33 @@ function setProg() {
 }
 export function overlay(html, ms) { UI.ovl.innerHTML = html; UI.ovl.hidden = false; if (ms) setTimeout(() => { UI.ovl.hidden = true; }, ms); }
 
-/* 題目之間先鎖住輸入框：手機鍵盤開著的話改成唯讀、不移開焦點，鍵盤才不會每題收起來又彈出來（畫面跟著跳） */
+/* 換題時只鎖送出，保留手機鍵盤及輸入法狀態。 */
+let inputLocked = true, composing = false;
+const sendBtn = $('#g-send');
 function lockInput() {
-  if (document.activeElement === UI.input && matchMedia('(pointer:coarse)').matches) UI.input.readOnly = true;
-  else UI.input.disabled = true;
+  inputLocked = true;
+  sendBtn.disabled = true;
 }
-function unlockInput() { UI.input.readOnly = false; UI.input.disabled = false; }
+function unlockInput() { inputLocked = false; sendBtn.disabled = false; }
+function focusAnswer() { if (!touch.matches && !voiceOn()) UI.input.focus({ preventScroll: true }); }
 /* 按提示、跳過、下一題時不要把焦點從輸入框搶走（手機鍵盤才不會收起來） */
 for (const id of ['g-hintbtn', 'g-skip', 'rv-next', 'g-mic', 'g-vlang']) {
   const el = $('#' + id);
   if (el) el.addEventListener('pointerdown', e => { if (document.activeElement === UI.input && e.pointerType !== 'mouse') e.preventDefault(); });
 }
 
+function noPhotoGame() {
+  UI.ovl.hidden = true;
+  toast('這個範圍暫時沒有可載入的招牌照');
+  if (G.res.length) return endGame();
+  G = null;
+  show('s-home', false);
+}
+
 async function nextQ() {
   if (!G) return;
   G.i++;
-  if (G.P.n !== Infinity && G.i >= G.items.length) return endGame();
+  if (G.P.n !== Infinity && G.i >= G.items.length) return G.res.length || !G.photoPool ? endGame() : noPhotoGame();
   if (G.play === 'sprint' && performance.now() >= G.endAt - 1500 && G.i > 0) return endGame();
   const tok = G.token = {};
   UI.reveal.hidden = true; UI.feed.innerHTML = ''; UI.sugg.innerHTML = '';
@@ -321,6 +350,13 @@ async function nextQ() {
   const q = await p;
   clearTimeout(spinT);
   if (!G || G.token !== tok) return;
+  if (!q) {
+    if (!p) return noPhotoGame();
+    G.items.splice(G.i, 1);
+    G.qs.splice(G.i, 1);
+    G.i--;
+    return nextQ();
+  }
   prep(G.i + 1); prep(G.i + 2);
   G.q = q; G.hints = 0; G.wrong = [];
   UI.stage.innerHTML = '';
@@ -339,8 +375,7 @@ async function nextQ() {
     await new Promise(r => setTimeout(r, Math.max(0, 650 - (performance.now() - t0))));
     if (!G || G.token !== tok) return;
   }
-  UI.ovl.hidden = true; unlockInput();
-  if (!voiceOn() && (!matchMedia('(pointer:coarse)').matches || G.i > 0 || document.activeElement === UI.input)) UI.input.focus({ preventScroll: true });
+  UI.ovl.hidden = true; unlockInput(); focusAnswer();
   G.qStart = performance.now(); G.live = true; G.lastTick = -1;
   requestAnimationFrame(loop);
 }
@@ -360,14 +395,14 @@ function loop() {
 }
 
 /* 送出答案（單人與對戰共用輸入框）。中文輸入法選字時按 Enter 不會誤送 */
-let composing = false, compEnd = 0;
+UI.input.addEventListener('focus', stopVoice);
+UI.input.addEventListener('blur', () => { composing = false; });
 UI.input.addEventListener('compositionstart', () => { composing = true; });
-UI.input.addEventListener('compositionend', () => { composing = false; compEnd = Date.now(); });
-UI.input.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.isComposing || e.keyCode === 229)) e.preventDefault(); });
+UI.input.addEventListener('compositionend', () => { composing = false; });
+UI.input.addEventListener('keydown', e => { if (e.key === 'Enter' && (composing || e.isComposing || e.keyCode === 229)) e.preventDefault(); });
 UI.form.addEventListener('submit', e => {
   e.preventDefault();
-  const viaButton = e.submitter && e.submitter.id === 'g-send';
-  if (!viaButton && (composing || Date.now() - compEnd < 80)) return;
+  if (inputLocked || composing || cur !== 's-game' || !$('#modal').hidden) return;
   const text = UI.input.value.trim();
   if (!text) return;
   if (MP.active()) { MP.submit(text); return; }
@@ -418,9 +453,8 @@ $('#g-vlang').addEventListener('click', () => {
 /* 語音作答：聽到的字一出來就比對，對了直接算答對；整句講完還不對才算猜錯一次 */
 initVoice({
   btn: $('#g-mic'), input: UI.input, toast,
-  onChange: v => { prof.set.voice = v; saveProf(); },
   lang: () => voiceLang() === 'en' ? 'en-US' : 'zh-TW',
-  canListen: () => cur === 's-game' && !UI.input.disabled && !UI.input.readOnly && $('#modal').hidden && !document.body.classList.contains('tv') &&
+  canListen: () => cur === 's-game' && !inputLocked && $('#modal').hidden && !document.body.classList.contains('tv') &&
     (MP.active() ? !UI.form.classList.contains('ok') : !!(G && G.live)),
   heard: (alts, final) => {
     if (MP.active()) { if (!final) UI.input.value = alts[0]; MP.voiceGuess(alts, final); return; }
@@ -436,7 +470,7 @@ UI.hintBtn.addEventListener('click', () => {
   if (!G || !G.live || G.hints >= 2) return;
   G.hints++; G.stage.hint(G.hints); sfx.hint();
   if (G.hints >= 2) UI.hintBtn.disabled = true;
-  if (!voiceOn()) UI.input.focus({ preventScroll: true });
+  focusAnswer();
 });
 UI.skip.addEventListener('click', () => { if (!MP.active() && G && G.live) finishQ({ ok: false, skip: true }); });
 $('#g-quit').addEventListener('click', () => {
@@ -676,7 +710,7 @@ function sw(key, label) { return `<div class="set-row"><span>${label}</span><but
 function openSettings() {
   modal('⚙️ 設定', `<label class="lab">暱稱（排行榜、對戰用）</label><input id="st-name" maxlength="12" value="${esc(prof.name)}" placeholder="玩家">` +
     sw('sound', '🔊 音效') + sw('vib', '📳 震動（Android）') + sw('easy', '🧸 輕鬆模式：打字時跳出品牌候選（分數 ×0.8）') +
-    (voiceSupported ? sw('voice', '🎤 語音作答：每題自動收音，念出品牌名稱就算作答') + sw('vzh', '🎤 美國題目也用中文語音（預設用英文辨識）') : '') +
+    (voiceSupported ? sw('vzh', '🎤 美國題目也用中文語音（預設用英文辨識）') : '') +
     `<div class="set-row"><span>🗑️ 清除所有進度</span><button class="ghost small" id="st-reset">清除</button></div>`, [
     { label: '完成', primary: true, fn: () => { prof.name = $('#st-name').value.trim().slice(0, 12); saveProf(); renderHome(); } }
   ]);
@@ -698,7 +732,7 @@ function openHowto() {
 }
 
 /* ───────── 啟動 ───────── */
-MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen, RG, lockInput, unlockInput });
+MP.init({ show, toast, modal, closeModal, overlay, addChip, fillReveal, calcPoints, comboMult, UI, esc, AVATARS, curScreen, RG, lockInput, unlockInput, focusAnswer, inputLocked: () => inputLocked });
 if (!prof.rg) { prof.rg = 'tw'; saveProf(); }
 renderHome();
 loadStats();
