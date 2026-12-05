@@ -12,6 +12,7 @@
 #  ["light"|"dark", x0,y0,x1,y1, thr, dilate]  white / dark lettering inpainted from its surroundings
 #  ["vinterp", x0,y0,x1,y1]        fill by blending the rows just above and below (smooth sign backgrounds)
 #  ["clone", sx,sy, x0,y0,x1,y1, "u"|"q"]  copy texture from (sx,sy) of the original or current image onto the rectangle
+#  ["samplep", [[x,y],...], dx,dy]   copy the same surface texture from another part of the original
 #  ["fill", x0,y0,x1,y1, "#hex"|"auto"]   flat fill (auto = median colour of the rectangle's border)
 #  ["inpaint", x0,y0,x1,y1, r]     OpenCV inpaint (small leftovers)
 #  ["inpaintp", [[x,y],...], r]
@@ -104,6 +105,15 @@ for op in ops:
         patch = base[sy:sy + (y1 - y0), sx:sx + (x1 - x0)].astype(float)
         m = np.zeros((y1 - y0, x1 - x0), np.float32); e = max(3, min(m.shape) // 10); m[e:-e, e:-e] = 1; m = cv2.GaussianBlur(m, (0, 0), e / 2)[..., None]
         q[y0:y1, x0:x1] = (q[y0:y1, x0:x1] * (1 - m) + patch * m).astype(np.uint8)
+    elif t == 'samplep':
+        mask = polymask(op[1])
+        dx, dy = round(op[2] / 100 * W), round(op[3] / 100 * H)
+        ys, xs = np.nonzero(mask)
+        if not len(ys) or min(xs) + dx < 0 or max(xs) + dx >= W or min(ys) + dy < 0 or max(ys) + dy >= H:
+            sys.exit(f'{k}: sample area outside original')
+        texture = np.roll(u, (-dy, -dx), axis=(0, 1))
+        a = cv2.GaussianBlur(mask, (5, 5), 0)[..., None] / 255.0
+        q = (q * (1 - a) + texture * a).astype(np.uint8)
     elif t == 'erasec':                                     # pixels near a colour inside the box get inpainted (leftover coloured letters)
         x0, y0, x1, y1 = box(op[1:5]); base = hexc(op[5]); tol = op[6] if len(op) > 6 else 70
         d = np.sqrt(((q[y0:y1, x0:x1].astype(int) - base) ** 2).sum(-1))
