@@ -1,6 +1,6 @@
 {
 "phase": "probe",
-"shards": 1, "try": 2,
+"shards": 1, "try": 3,
 "paths": ["bg/rooms/ZZZZ.json", "bg/board.json?shallow=true", "bg/stats.json?shallow=true", "bg/sub.json?shallow=true", "rooms/ZZZZ.json", "board.json?shallow=true", ".json?shallow=true"],
 "site": "https://brandguess.pages.dev/"
 }

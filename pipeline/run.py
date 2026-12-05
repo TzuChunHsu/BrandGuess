@@ -691,6 +691,18 @@ def probe():
                     L('guest stage', txt(a, '#s-game'))
                 except Exception as e:
                     L('start failed', e, txt(h, '#toast'), txt(a, '#toast')); shot(h, '4-host-fail'); shot(a, '4-guest-fail')
+            for nm, vw, vh in [('phone', 390, 844), ('sideways', 844, 390), ('computer', 1280, 800)]:
+                try:
+                    c = b.new_context(viewport={'width': vw, 'height': vh}, is_mobile=nm != 'computer', has_touch=nm != 'computer', locale='zh-TW')
+                    pg = c.new_page(); pg.goto(site + '?v=' + str(int(time.time())), wait_until='domcontentloaded'); time.sleep(2)
+                    if pg.is_visible('#modal'): pg.click('#m-acts .primary', timeout=2000)
+                    pg.locator('#mode-grid .mode-card').first.click(); time.sleep(0.5); pg.locator('#theme-grid .tile').first.click()
+                    pg.wait_for_function('window.__bg && __bg.G && __bg.G.live', timeout=20000); time.sleep(0.5)
+                    r = pg.evaluate("(() => { const r = document.querySelector('#stage-wrap').getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round) })()")
+                    L(f'[{nm}] stage', r, 'mic', pg.is_visible('#g-mic'), 'zoomtip', pg.locator('.zoom-tip').count())
+                    pg.screenshot(path=f'{P}/5-{nm}.png'); c.close()
+                except Exception as e:
+                    L(f'[{nm}] layout check failed', e)
             b.close()
     open(P + '/log.txt', 'w', encoding='utf-8').write('\n'.join(log))
 
