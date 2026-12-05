@@ -100,33 +100,51 @@ export function diffOf(b) {
   return b.d || 3;
 }
 
-/* 決定這題的題型 */
-export function chooseType(b, mode, rg, r) {
+/* 出題紀錄：每出一題就記下「這是第幾題」和題型（台灣、美國分開記），照片也記。
+   挑題時先出還沒出過的，都出過了再出最久以前出過的，盡量不重複 */
+export function markAsked(q) {
+  const rg = q.rg || 'tw';
+  prof.qn = (+prof.qn || 0) + 1;
+  const h = prof.hist || (prof.hist = {});
+  (h[rg] || (h[rg] = {}))[q.b] = [prof.qn, q.t];
+  if (q.ph && q.ph.u) {
+    const p = prof.phist || (prof.phist = {});
+    p[q.ph.u] = prof.qn;
+    const keys = Object.keys(p);
+    if (keys.length > 1500) keys.sort((a, b) => p[a] - p[b]).slice(0, keys.length - 1200).forEach(k => delete p[k]);
+  }
+}
+const histOf = (b, rg) => (prof.hist && prof.hist[rg] && prof.hist[rg][b.id]) || null;
+/* 上次出這個品牌是第幾題：沒出過是 -1；舊版只有次數紀錄的算很久以前（0） */
+export function lastAsked(b, rg) { const h = histOf(b, rg); return h ? +h[0] || 0 : (prof.seen && prof.seen[b.id] ? 0 : -1); }
+export function photoAge(ph) { const v = prof.phist && prof.phist[ph.u]; return v == null ? -1 : +v; }
+/* 排出「最該出」的順序：沒出過的在最前面（隨機），出過的照多久以前排；
+   差不多時候出過的稍微打散（約兩局內），沒收進圖鑑的稍微優先 */
+export function freshOrder(list, rg, r) {
+  return list.map(b => {
+    const t = lastAsked(b, rg);
+    return [b, t < 0 ? -1e9 + r() : t + r() * 20 - (prof.col && prof.col[b.id] ? 0 : 8)];
+  }).sort((x, y) => x[1] - y[1]).map(x => x[0]);
+}
+
+/* 決定這題的題型（綜合挑戰時，盡量不要跟這個品牌上次的題型一樣） */
+export function chooseType(b, mode, rg, r, avoid) {
   if (mode !== 'mix') return mode;
   const opts = [];
   if (canType(b, 'sign', rg)) opts.push(['sign', 3], ['tiles', 2], ['pixel', 2]);
   for (const t of ['pal', 'slogan', 'emoji']) if (canType(b, t, rg)) opts.push([t, 1.6]);
   opts.push(['clue', opts.length ? 0.5 : 1]);
+  if (avoid && opts.length > 1) for (const o of opts) if (o[0] === avoid) o[1] *= 0.15;
   return pickW(opts, r);
 }
+export const lastType = (b, rg) => { const h = histOf(b, rg); return h ? h[1] : null; };
 
-/* 出一局題目：挑品牌（優先還沒收進圖鑑的）→ 由簡單到難排好，中間插一題簡單的喘口氣 */
-export function planGame(pool, n, r, { mode = 'mix', rg = 'tw', daily = false } = {}) {
-  const scored = pool.map(b => {
-    const seen = prof.seen[b.id] || 0, got = prof.col[b.id] ? 1 : 0;
-    const w = (daily ? 1 : (1 + (got ? 0 : 1.2)) / (1 + seen * 0.35)) * (0.6 + r());
-    return [b, w];
-  });
-  const chosen = [], left = scored.slice();
-  while (chosen.length < n && left.length) {
-    const tot = left.reduce((s, x) => s + x[1], 0);
-    let v = r() * tot, i = 0;
-    for (; i < left.length - 1; i++) { if ((v -= left[i][1]) <= 0) break; }
-    chosen.push(left[i][0]); left.splice(i, 1);
-  }
+/* 出一局題目：挑品牌（先出沒出過的，都出過了才出最久以前出過的）→ 由簡單到難排好，中間插一題簡單的喘口氣 */
+export function planGame(pool, n, r, { mode = 'mix', rg = 'tw' } = {}) {
+  const chosen = freshOrder(pool, rg, r).slice(0, n);
   chosen.sort((a, b) => diffOf(a) - diffOf(b) + (r() - 0.5) * 0.8);
   if (chosen.length >= 6) { const easy = chosen.splice(1, 1)[0]; chosen.splice(Math.floor(chosen.length * 0.6), 0, easy); }
-  return chosen.map(b => ({ b: b.id, want: chooseType(b, mode, rg, r) }));
+  return chosen.map(b => ({ b: b.id, want: chooseType(b, mode, rg, r, lastType(b, rg)) }));
 }
 
 export function letterBoxes(name) {

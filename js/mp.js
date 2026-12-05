@@ -9,7 +9,7 @@
    計分：和單人一樣（越快越高、連對加成、黃金題 ×2、提示扣分），每題最快答對的人 +200。
    房主的裝置負責出題、宣布開始和結算；房主斷線 20 秒，最早加入的人自動接手。 */
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
-import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName } from './data.js';
+import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName, markAsked, photoAge } from './data.js';
 import { judge, leaks, norm } from './match.js';
 import { voiceOn } from './voice.js';
 import { prof, saveProf, pid, rid } from './store.js';
@@ -259,7 +259,7 @@ async function prepQ(R, i) {
     const goldSoFar = Object.values(R.q || {}).filter(q => q && q.gold).length;
     const gold = i > 0 && r() < 0.13 && goldSoFar < 2;
     const cfg = cfgOf(R);
-    const q = await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t });
+    const q = await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t, age: photoAge });
     const now = S.room;
     if (!now || now.gk !== R.gk || now.host !== ME) return;
     await retry(() => fb.patch(roomPath('q'), { ['n' + i]: q }));
@@ -511,6 +511,7 @@ export function hint() {
 /* 揭曉＋排名變化 */
 function showReveal(R, i, q) {
   const UI = X.UI, qk = 'n' + i;
+  if (!isTV()) { markAsked(q); saveProf(); }        // 對戰出過的題目也記下來，之後自己玩就先不出
   const res = ((R.r || {})[qk] || {});
   const mine = res[ME];
   const ok = !!(mine && mine.p > 0);

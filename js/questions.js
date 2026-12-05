@@ -10,13 +10,15 @@ function textFallback(b, rg, r) {
   return t.length ? t[Math.floor(r() * t.length)] : 'clue';
 }
 
-/* item: { b, want }；opt: { rg, used: Set, dur, gold, maxDur } */
+/* item: { b, want }；opt: { rg, used: Set, dur, gold, maxDur, age(photo) → 上次出這張是第幾題（沒出過 -1） }
+   同一個品牌有好幾張照片時，先用這局還沒用過的，再挑沒出過、或最久以前出過的那張 */
 export async function resolveQ(item, r, opt = {}) {
   const b = byId.get(item.b), rg = opt.rg || 'tw';
   const used = opt.used || new Set();
   let q = null;
   if (PHOTO_TYPES.includes(item.want)) {
-    const cands = shuffle(photosFor(b.id, rg), r).filter(p => !isBad(p) && !failed.has(p.u)).sort((x, y) => used.has(imgKey(x)) - used.has(imgKey(y)));
+    const age = opt.age || (() => -1);
+    const cands = shuffle(photosFor(b.id, rg), r).filter(p => !isBad(p) && !failed.has(p.u)).sort((x, y) => (used.has(imgKey(x)) - used.has(imgKey(y))) || (age(x) - age(y)));
     for (const ph of cands.slice(0, 3)) {
       const im = await preload(ph.q || ph.u);
       if (!im) { failed.add(ph.u); continue; }

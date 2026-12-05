@@ -1,5 +1,5 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
 import { judge, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { resolveQ } from './questions.js';
@@ -240,15 +240,15 @@ function genItem() {                                  // 生存、衝刺：邊�
   let cands = pool.filter(b => !asked.has(b.id) && Math.abs(diffOf(b) - want) <= 1.2);
   if (cands.length < 3) cands = pool.filter(b => !asked.has(b.id));
   if (!cands.length) cands = pool;
-  const b = cands[Math.floor(G.r() * cands.length)];
-  return { b: b.id, want: chooseType(b, G.mode, G.rg, G.r) };
+  const b = freshOrder(cands, G.rg, G.r)[0];                // 這個難度裡，先出沒出過、或最久以前出過的
+  return { b: b.id, want: chooseType(b, G.mode, G.rg, G.r, lastType(b, G.rg)) };
 }
 function prep(i) {
   if (G.qs[i]) return G.qs[i];
   if (!G.items[i]) { if (G.P.n !== Infinity) return null; while (G.items.length <= i) G.items.push(genItem()); }
   const gold = G.goldLeft > 0 && i > 0 && G.r() < 0.13;
   if (gold) G.goldLeft--;
-  G.qs[i] = resolveQ(G.items[i], G.r, { rg: G.rg, used: G.used, gold, dur: G.P.dur, maxDur: G.P.maxDur });
+  G.qs[i] = resolveQ(G.items[i], G.r, { rg: G.rg, used: G.used, gold, dur: G.P.dur, maxDur: G.P.maxDur, age: G.play === 'daily' ? null : photoAge });
   return G.qs[i];
 }
 function renderLives() { UI.lives.textContent = G && G.play === 'surv' ? '❤️'.repeat(G.lives) + '🤍'.repeat(Math.max(0, 3 - G.lives)) : ''; }
@@ -418,7 +418,7 @@ function finishQ(res) {
     vib(60);
     if (G.play === 'surv' && !res.sprintOver) { G.lives--; renderLives(); shake(UI.lives); }
   }
-  prof.seen[b.id] = (prof.seen[b.id] || 0) + 1; saveProf();
+  prof.seen[b.id] = (prof.seen[b.id] || 0) + 1; markAsked(q); saveProf();
   G.res.push({ ok: res.ok, pts, el, dur: q.dur, hints: G.hints, b: b.id, t: q.t });
   bump(q, res.ok);
   G.stage.reveal();
