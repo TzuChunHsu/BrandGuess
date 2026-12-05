@@ -1,0 +1,24 @@
+GET bg/rooms/ZZZZ.json 401 {   "error" : "Permission denied" } 
+GET bg/board.json?shallow=true 401 {   "error" : "Permission denied" } 
+GET bg/stats.json?shallow=true 401 {   "error" : "Permission denied" } 
+GET bg/sub.json?shallow=true 401 {   "error" : "Permission denied" } 
+GET rooms/ZZZZ.json 200 null
+GET board.json?shallow=true 200 {"20261129_d46n661grtn":true,"20261204_d5y4q5son24":true,"20261203_d74t0hal68c":true,"20261203_d599tfarc4k":true,"20261203_dukxrz6h7v7":true,"20261204_dukxrz6h7v7":true,"20261205_dv1oa38zzlt":true,"20261205_d1n05nkv73r":true}
+GET .json?shallow=true 401 {   "error" : "Permission denied" } 
+SSE 401 text/plain
+SSE> b'Permission denied'
+[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/bad.json
+[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/stats.json
+[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[guest 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/bad.json
+[guest console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[guest 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/stats.json
+[guest console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+host mp screen: ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入
+[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/rooms/7Z2T.json
+[host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+create failed Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator("#s-lobby.active") to be visible
+ ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入 |  | 線上資料庫拒絕存取：Firebase 規則還沒加上 bg/ 的設定（見 README）。 
