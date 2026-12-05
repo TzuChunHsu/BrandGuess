@@ -126,26 +126,13 @@
 
 ## 線上資料庫（Firebase Realtime Database）
 
-好友對戰、每日排行、答對率、壞圖回報和投稿，用的是免費的 Firebase Realtime Database，只走 REST API（不用 SDK、不用登入）。網址寫在 `js/fb.js` 的 `FB_DEFAULT`，目前先跟《耳熟能詳》共用同一個資料庫，所有資料都放在 `bg/` 底下，不會碰到猜歌的 `rooms` 和 `board`。
+好友對戰、每日排行、答對率、壞圖回報和投稿，用的是免費的 Firebase Realtime Database，只走 REST API（不用 SDK、不用登入）。猜品牌有自己的 Firebase 專案 `brandguess-7f5c0`（跟《耳熟能詳》分開），網址寫在 `js/fb.js` 的 `FB_DEFAULT`，資料都放在 `bg/` 底下。
 
-**要做的事：到 Firebase 主控台 → Realtime Database → 規則，換成下面這份再按「發布」**（前面兩段是猜歌原本的規則，保留不動；同一份也存在 `firebase-rules.json`）。沒做這一步，好友對戰、每日排行、答對率都會被資料庫拒絕（Permission denied）：
+**資料庫的「規則」要設成下面這份**（Firebase 主控台 → Realtime Database → 規則 → 貼上 → 發布；同一份存在 `firebase-rules.json`）。沒設的話，好友對戰、每日排行、答對率都會被資料庫拒絕（Permission denied），對戰頁面會直接提示：
 
 ```json
 {
   "rules": {
-    "rooms": {
-      "$code": {
-        ".read": "$code.matches(/^[A-Z2-9]{4}$/)",
-        ".write": "$code.matches(/^[A-Z2-9]{4}$/)"
-      }
-    },
-    "board": {
-      ".read": true,
-      "$id": {
-        ".write": "!data.exists()",
-        ".validate": "newData.hasChildren(['n','s','ts']) && newData.child('n').isString() && newData.child('n').val().length <= 20 && newData.child('s').isNumber()"
-      }
-    },
     "bg": {
       "rooms": {
         "$code": {
@@ -188,9 +175,7 @@
 }
 ```
 
-規則沒設好時，對戰頁面會直接提示。
-
-**之後想分開**：免費方案同時連線上限是 100 條，兩款遊戲共用。人多了以後，開一個新的 Firebase 專案、貼上面 `bg` 那段規則（放在最外層 `rules` 底下的 `bg` 裡），再把 `js/fb.js` 的 `FB_DEFAULT` 改成新網址就好。測試時也可以在網址後面加 `?fb=https://你的資料庫網址`。
+想換成別的 Firebase 專案：建立 Realtime Database、貼上這份規則，再把 `js/fb.js` 的 `FB_DEFAULT` 改成新網址就好。測試時也可以在網址後面加 `?fb=https://你的資料庫網址`。免費方案同時連線上限是 100 條。
 
 **流量**：單人模式不會建立長連線，只在每題結束時送一個小請求更新答對率。每日排行的 key 是 `日期_地區_玩家`，只讀當天、當地區的部分。對戰時每台裝置只監聽自己的房間；網路擋住即時串流時會改成每秒查詢一次。
 

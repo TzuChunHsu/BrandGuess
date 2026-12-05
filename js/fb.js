@@ -2,8 +2,8 @@
    單人模式不會建立長連線；只有好友對戰時才監聽自己的房間。
    資料都放在 bg/ 底下：bg/rooms/房號、bg/board（每日排行）、bg/stats（答對率）、bg/bad（回報壞圖）、bg/sub（投稿） */
 
-// 線上資料庫網址。想換成自己的 Firebase 專案，改這一行就好（規則見 README）
-export const FB_DEFAULT = 'https://guess-song-f9971-default-rtdb.firebaseio.com';
+// 線上資料庫網址：猜品牌自己的 Firebase 專案（brandguess-7f5c0），規則在 firebase-rules.json
+export const FB_DEFAULT = 'https://brandguess-7f5c0-default-rtdb.firebaseio.com';
 
 export const FB = (() => {
   const ok = u => /^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$/i.test(u) || /^http:\/\/(127\.0\.0\.1|localhost):\d+$/.test(u);

@@ -1,18 +1,5 @@
 {
   "rules": {
-    "rooms": {
-      "$code": {
-        ".read": "$code.matches(/^[A-Z2-9]{4}$/)",
-        ".write": "$code.matches(/^[A-Z2-9]{4}$/)"
-      }
-    },
-    "board": {
-      ".read": true,
-      "$id": {
-        ".write": "!data.exists()",
-        ".validate": "newData.hasChildren(['n','s','ts']) && newData.child('n').isString() && newData.child('n').val().length <= 20 && newData.child('s').isNumber()"
-      }
-    },
     "bg": {
       "rooms": {
         "$code": {
