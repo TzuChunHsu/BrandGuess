@@ -428,7 +428,7 @@ def main():
             for row in csv.DictReader(f):
                 if row['status'] in ('withheld', 'replaced'):
                     held.add(row['original'])
-                if row['status'] in ('fixed', 'replaced'):
+                if row['status'] in ('fixed', 'replaced', 'restored'):
                     curated.add(row['active_original'])
     pj = os.path.join(ROOT, 'data', 'photos.js')
     # 全量重建也保留已審核的手工裁切與修圖，避免被舊 OCR 結果覆蓋。
