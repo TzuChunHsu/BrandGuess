@@ -16,9 +16,12 @@ SSE> b'Permission denied'
 [guest 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/stats.json
 [guest console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
 host mp screen: ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入
-[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/rooms/7Z2T.json
+[host 401] GET https://guess-song-f9971-default-rtdb.firebaseio.com/bg/rooms/P2PK.json
 [host console.error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
 create failed Page.wait_for_selector: Timeout 20000ms exceeded.
 Call log:
   - waiting for locator("#s-lobby.active") to be visible
  ← | 好友對戰 | 你的暱稱 | 選個頭像 | 🐶 | 🐱 | 🦊 | 🐻 | 🐼 | 🐨 | 🐯 | 🦁 | 🐸 | 🐵 | 🐧 | 🐰 | 🏠 建立房間 | 或是輸入房號加入 | 加入 |  | 線上資料庫拒絕存取：Firebase 規則還沒加上 bg/ 的設定（見 README）。 
+[phone] stage [16, 110, 358, 358] mic True zoomtip 1
+[sideways] stage [16, 76, 543, 298] mic True zoomtip 1
+[computer] stage [36, 76, 832, 708] mic True zoomtip 1
