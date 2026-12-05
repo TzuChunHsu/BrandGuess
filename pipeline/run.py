@@ -612,7 +612,89 @@ def lama():
         shutil.copy(f'pipeline/lama/tests/shots/masked/{f}', f'{B}/shots/{f}')
 
 
+def probe():
+    """Live check of online play: raw Firebase REST reads, then two real browsers on the live site
+    (host on desktop, guest on a phone) create and join a room and start a game."""
+    P = OUT + '/probe'
+    os.makedirs(P, exist_ok=True)
+    log = []
+    def L(*a):
+        line = ' '.join(str(x) for x in a); print(line); log.append(line)
+    DB = REQ.get('db', 'https://guess-song-f9971-default-rtdb.firebaseio.com')
+    for path in REQ.get('paths', []):
+        try:
+            r = requests.get(f'{DB}/{path}', timeout=20)
+            L('GET', path, r.status_code, r.text[:300].replace('\n', ' '))
+        except Exception as e:
+            L('GET', path, 'ERR', e)
+    try:
+        r = requests.get(f'{DB}/bg/rooms/ZZZZ.json', headers={'Accept': 'text/event-stream'}, stream=True, timeout=10)
+        L('SSE', r.status_code, r.headers.get('content-type'))
+        n = 0
+        for chunk in r.iter_lines():
+            L('SSE>', chunk[:200]); n += 1
+            if n > 3: break
+        r.close()
+    except Exception as e:
+        L('SSE ERR', e)
+    site = REQ.get('site')
+    if site:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'playwright'], check=True)
+        subprocess.run([sys.executable, '-m', 'playwright', 'install', '--with-deps', 'chromium'], check=True, stdout=subprocess.DEVNULL)
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            b = pw.chromium.launch()
+            pages = []
+            def mk(name, mobile):
+                c = b.new_context(viewport={'width': 390, 'height': 844} if mobile else {'width': 1280, 'height': 800}, is_mobile=mobile, has_touch=mobile, locale='zh-TW')
+                pg = c.new_page()
+                pg.on('console', lambda m, n=name: L(f'[{n} console.{m.type}]', m.text[:300]))
+                pg.on('pageerror', lambda e, n=name: L(f'[{n} pageerror]', str(e)[:300]))
+                pg.on('requestfailed', lambda rq, n=name: L(f'[{n} reqfail]', rq.url[:160], rq.failure))
+                pg.on('response', lambda rs, n=name: L(f'[{n} {rs.status}]', rs.request.method, rs.url[:160]) if 'firebaseio' in rs.url else None)
+                pg.goto(site, wait_until='domcontentloaded'); time.sleep(2)
+                pages.append(pg); return pg
+            def shot(pg, n):
+                try: pg.screenshot(path=f'{P}/{n}.png')
+                except Exception as e: L('shot err', e)
+            def txt(pg, sel):
+                try: return pg.inner_text(sel, timeout=2000)[:300].replace('\n', ' | ')
+                except Exception as e: return f'<{e.__class__.__name__}>'
+            h = mk('host', False); a = mk('guest', True)
+            for pg, name in [(h, '房主'), (a, '阿明')]:
+                if pg.is_visible('#modal'):
+                    try: pg.click('#m-acts .primary', timeout=2000)
+                    except Exception: pass
+                pg.click('[data-go=mp]'); time.sleep(1); pg.fill('#mp-name', name)
+            shot(h, '1-host-mp'); shot(a, '1-guest-mp')
+            L('host mp screen:', txt(h, '#s-mp'))
+            h.click('#mp-create')
+            try:
+                h.wait_for_selector('#s-lobby.active', timeout=20000)
+                code = h.inner_text('#lb-code2'); L('room code', code)
+            except Exception as e:
+                L('create failed', e, txt(h, '#s-mp'), txt(h, '#toast')); shot(h, '2-host-fail'); code = None
+            if code:
+                a.fill('#mp-code', code); a.click('#mp-join')
+                try:
+                    a.wait_for_selector('#s-lobby.active', timeout=20000); L('guest joined')
+                except Exception as e:
+                    L('join failed', e, txt(a, '#s-mp'), txt(a, '#toast')); shot(a, '3-guest-fail')
+                time.sleep(4)
+                L('host players', txt(h, '#lb-players')); L('guest players', txt(a, '#lb-players'))
+                shot(h, '3-host-lobby'); shot(a, '3-guest-lobby')
+                try:
+                    h.click('#lb-start', timeout=5000)
+                    a.wait_for_selector('#s-game.active', timeout=30000); L('game started on guest')
+                    time.sleep(8); shot(h, '4-host-game'); shot(a, '4-guest-game')
+                    L('guest stage', txt(a, '#s-game'))
+                except Exception as e:
+                    L('start failed', e, txt(h, '#toast'), txt(a, '#toast')); shot(h, '4-host-fail'); shot(a, '4-guest-fail')
+            b.close()
+    open(P + '/log.txt', 'w', encoding='utf-8').write('\n'.join(log))
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    {'candidates': candidates, 'select': select, 'cand2': cand2, 'lama': lama}[REQ['phase']]()
+    {'candidates': candidates, 'select': select, 'cand2': cand2, 'lama': lama, 'probe': probe}[REQ['phase']]()
     print('done')
