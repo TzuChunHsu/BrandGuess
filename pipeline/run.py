@@ -615,6 +615,7 @@ def lama():
 def probe():
     """Live check of online play: raw Firebase REST reads, then two real browsers on the live site
     (host on desktop, guest on a phone) create and join a room and start a game."""
+    import subprocess
     P = OUT + '/probe'
     os.makedirs(P, exist_ok=True)
     log = []
