@@ -14,6 +14,7 @@
        "key": {"add": [[x0, y0, x1, y1, "#底色", {選項}], ...]}   另外的範圍（0～1），底色和選項可省略
        "key": {"add": [{"poly": [[x, y], ...]}]}  多邊形（畫在招牌底板裡面）：整塊塗成底板顏色（外圍一圈擬合的漸層），
                                                     可加 "col" 底板參考色、"tol" 色差、"fill": "inpaint" 改用補圖
+       多邊形也可加 "sample": [dx, dy]（相對原圖寬高）：從附近已確認無字的區域複製招牌材質。
        "key": {"color": {"1": "#底色"}}            指定某個 OCR 框的底色
        "key": {"opt": {"1": {...}}}                某個 OCR 框的選項
        "key": {"fx": 0.5, "fy": 0.3}               指定焦點
@@ -101,10 +102,13 @@ def erase(bgr, regions, key):
     fills = []
     pm = np.zeros((H, W), np.uint8)
     planes = []
+    samples = []
     for (x0, y0, x1, y1, col, opt) in regions:
         if opt.get('poly'):               # 多邊形：整塊用周圍（招牌底板／牆面）補起來。多邊形要畫在招牌裡面
             pts = np.array([[round(x * W), round(y * H)] for x, y in opt['poly']], np.int32)
-            if opt.get('fill') == 'inpaint':
+            if 'sample' in opt:
+                samples.append((pts, opt['sample']))
+            elif opt.get('fill') == 'inpaint':
                 cv2.fillPoly(pm, [pts], 1)
             else:
                 planes.append((pts, opt))
@@ -220,6 +224,19 @@ def erase(bgr, regions, key):
         total[y0:y1, x0:x1] |= keep
     if pm.any():
         total |= pm
+    # 先補人工選的同材質區域；沒有選取取樣的舊照片使用原流程。
+    for pts, (dx, dy) in samples:
+        offset = np.array([round(dx * W), round(dy * H)], dtype=np.int32)
+        donor = pts + offset
+        if donor.min() < 0 or donor[:, 0].max() >= W or donor[:, 1].max() >= H:
+            raise ValueError(f'{key}: sample outside source photo')
+        m = np.zeros((H, W), np.uint8)
+        cv2.fillPoly(m, [pts], 1)
+        ys, xs = np.nonzero(m)
+        patch = bgr.copy()
+        patch[ys, xs] = bgr[ys + offset[1], xs + offset[0]]
+        a = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 1.0)[..., None]
+        bgr = np.clip(bgr * (1 - a) + patch * a, 0, 255).astype(np.uint8)
     if LAMA and METHOD != 'cv':           # 範圍都決定好了：一次用 LaMa 補（多邊形、指定顏色的範圍也一起）
         for pts, opt in planes:
             cv2.fillPoly(total, [pts], 1)
@@ -396,6 +413,12 @@ def cmp_sheet(im, qi, total, regs, path, key, cb=None):
 
 
 def main():
+    full = os.path.join(SRC, 'full')
+    metadata_files = sorted(f for f in os.listdir(full) if f.endswith('.json'))
+    if ONLY:
+        missing = sorted(key for key in ONLY if not os.path.isfile(os.path.join(full, key + '.json')))
+        if missing:
+            raise SystemExit('找不到指定照片的資料：' + ', '.join(missing))
     out, shots = [], os.path.join(ROOT, 'tests', 'shots', 'masked')
     os.makedirs(shots, exist_ok=True)
     old = {}
@@ -407,18 +430,16 @@ def main():
             if line.startswith('{'):
                 p = json.loads(line)
                 old[p['u']] = p
-    for f in sorted(os.listdir(os.path.join(SRC, 'full'))):
-        if not f.endswith('.json'):
-            continue
-        meta = json.load(open(os.path.join(SRC, 'full', f), encoding='utf-8'))
+    if ONLY:
+        out.extend(p for p in old.values() if os.path.splitext(os.path.basename(p['u']))[0] not in ONLY)
+    for f in metadata_files:
+        meta = json.load(open(os.path.join(full, f), encoding='utf-8'))
         key, rv = meta['key'], review.get(meta['key'], {})
         if rv.get('skip'):
             continue
         rg = meta.get('rg') or 'tw'
         rel, relq = f'img/{rg}/{key}.jpg', f'img/{rg}/{key}-q.jpg'
         if ONLY and key not in ONLY:
-            if rel in old:
-                out.append(old[rel])
             continue
         im = Image.open(os.path.join(SRC, 'full', key + '.jpg')).convert('RGB')
         W, H = im.size

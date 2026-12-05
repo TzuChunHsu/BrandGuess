@@ -198,6 +198,7 @@ export const BRANDS = [
   {"id": "grazie", "n": "古拉爵", "en": "Grazie", "a": ["古拉爵", "grazie"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "義式餐廳", "cty": "台灣"},
   {"id": "bite2eat", "n": "薄多義", "en": "Bite 2 Eat", "a": ["薄多義", "bite 2 eat"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "義式餐廳", "cty": "台灣"},
   {"id": "chamonix", "n": "夏慕尼", "en": "Chamonix", "a": ["夏慕尼", "夏慕尼鐵板燒", "夏慕尼新香榭鐵板燒"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "鐵板燒", "cty": "台灣", "k": "王品集團的新香榭鐵板燒"},
+  {"id": "stmary", "n": "聖瑪莉", "en": "St. Mary", "a": ["聖瑪莉", "聖瑪莉麵包", "st mary", "st. mary"], "rg": ["tw"], "th": ["food"], "d": 4, "cat": "麵包店", "cty": "台灣", "k": "連鎖麵包蛋糕店"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・咖啡・甜點 ─────────
   {"id": "starbucks", "n": "星巴克", "en": "Starbucks", "a": ["starbucks", "starbuck", "星巴克咖啡", "星爸爸"], "rg": ["tw", "us"], "th": ["cafe"], "d": 1, "cat": "咖啡", "cty": "美國", "c": [["#00704A", 4], ["#FFFFFF", 2]], "e": "⭐🚌⚖️", "ex": "星（⭐）巴（巴士 🚌）克（公克 ⚖️）", "eu": "⭐🦌", "exu": "Star（⭐）＋bucks（公鹿 🦌）", "k": "星冰樂、雙尾美人魚", "f": "名字來自小說《白鯨記》裡的大副 Starbuck。"},
@@ -411,6 +412,8 @@ export const BRANDS = [
   {"id": "chb", "n": "彰化銀行", "en": "Chang Hwa Bank", "a": ["彰化銀行", "彰銀"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "銀行", "cty": "台灣", "k": "銀行，名字是一個縣"},
   {"id": "hct", "n": "新竹物流", "en": "HCT", "a": ["新竹物流", "hct"], "rg": ["tw"], "th": ["bank"], "d": 2, "cat": "物流", "cty": "台灣", "k": "物流，名字是一個縣市"},
   {"id": "obank", "n": "王道銀行", "en": "O-Bank", "a": ["王道銀行", "o-bank", "王道"], "rg": ["tw"], "th": ["bank"], "d": 5, "cat": "銀行", "cty": "台灣"},
+  {"id": "kerrytj", "n": "嘉里大榮", "en": "Kerry TJ", "a": ["嘉里大榮", "kerry tj", "嘉里大榮物流", "大榮貨運"], "rg": ["tw"], "th": ["bank"], "d": 4, "cat": "物流", "cty": "台灣"},
+  {"id": "hwatai", "n": "華泰銀行", "en": "Hwatai Bank", "a": ["華泰銀行", "hwatai bank", "華泰"], "rg": ["tw"], "th": ["bank"], "d": 5, "cat": "銀行", "cty": "台灣"},
 
   // ───────── 台灣常見（含在台灣也很常見的國際品牌）・交通・加油 ─────────
   {"id": "gogoro", "n": "Gogoro", "en": "Gogoro", "a": ["gogoro", "狗狗肉"], "rg": ["tw"], "th": ["move"], "d": 1, "cat": "電動機車", "cty": "台灣", "e": "🟢🟢🔋", "ex": "Go（綠燈 🟢）Go（🟢）＋換電池（🔋）", "k": "換電站 GoStation"},
@@ -578,6 +581,7 @@ export const BRANDS = [
   {"id": "quiktrip", "n": "QuikTrip", "a": ["quiktrip"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "加油站超商", "cty": "美國"},
   {"id": "foodlion", "n": "Food Lion", "a": ["food lion"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "超市", "cty": "美國"},
   {"id": "stopandshop", "n": "Stop & Shop", "a": ["stop & shop", "stop and shop"], "rg": ["us"], "th": ["cvs"], "d": 4, "cat": "超市", "cty": "美國"},
+  {"id": "quickchek", "n": "QuickChek", "a": ["quickchek"], "rg": ["us"], "th": ["cvs"], "d": 5, "cat": "超商", "cty": "美國"},
 
   // ───────── 美國限定・速食・餐廳 ─────────
   {"id": "wendys", "n": "Wendy's", "en": "Wendy's", "a": ["wendy's", "wendys", "溫蒂", "溫蒂漢堡"], "rg": ["us"], "th": ["food"], "d": 1, "cat": "速食", "cty": "美國", "c": [["#E2203D", 4], ["#FFFFFF", 2]], "e": "🌬️👧", "ex": "Wendy 念起來像 windy（🌬️）", "k": "方形肉餅、Frosty 冰淇淋", "f": "店名來自創辦人的女兒 Wendy。"},
@@ -658,6 +662,7 @@ export const BRANDS = [
   {"id": "bobevans", "n": "Bob Evans", "a": ["bob evans"], "rg": ["us"], "th": ["food"], "d": 4, "cat": "家庭餐廳", "cty": "美國"},
   {"id": "perkins", "n": "Perkins", "a": ["perkins"], "rg": ["us"], "th": ["food"], "d": 4, "cat": "家庭餐廳", "cty": "美國"},
   {"id": "bonchon", "n": "Bonchon", "a": ["bonchon"], "rg": ["us"], "th": ["food"], "d": 4, "cat": "韓式炸雞", "cty": "韓國"},
+  {"id": "qdoba", "n": "Qdoba", "a": ["qdoba"], "rg": ["us"], "th": ["food"], "d": 4, "cat": "墨西哥捲餅", "cty": "美國"},
 
   // ───────── 美國限定・咖啡・甜點 ─────────
   {"id": "dunkin", "n": "Dunkin'", "en": "Dunkin'", "a": ["dunkin", "dunkin donuts", "dunkindonuts", "唐恩都樂"], "rg": ["us"], "th": ["cafe"], "d": 1, "cat": "甜甜圈", "cty": "美國", "c": [["#FF671F", 3], ["#DA1884", 3]], "pal": 1, "s": "America Runs on {}", "e": "🏀☕", "ex": "Dunk（灌籃 🏀）＋咖啡", "k": "甜甜圈和冰咖啡"},
@@ -692,6 +697,7 @@ export const BRANDS = [
   {"id": "biggby", "n": "Biggby Coffee", "en": "Biggby", "a": ["biggby coffee", "biggby"], "rg": ["us"], "th": ["cafe"], "d": 5, "cat": "咖啡", "cty": "美國"},
   {"id": "swig", "n": "Swig", "a": ["swig"], "rg": ["us"], "th": ["cafe"], "d": 5, "cat": "飲料", "cty": "美國"},
   {"id": "mochinut", "n": "Mochinut", "a": ["mochinut"], "rg": ["us"], "th": ["cafe"], "d": 4, "cat": "甜甜圈", "cty": "美國"},
+  {"id": "duckdonuts", "n": "Duck Donuts", "a": ["duck donuts"], "rg": ["us"], "th": ["cafe"], "d": 5, "cat": "甜甜圈", "cty": "美國"},
 
   // ───────── 美國限定・藥妝・生活 ─────────
   {"id": "cvs", "n": "CVS", "en": "CVS Pharmacy", "a": ["cvs", "cvs pharmacy", "cvs藥局"], "rg": ["us"], "th": ["life"], "d": 1, "cat": "藥局", "cty": "美國", "c": [["#CC0000", 4], ["#FFFFFF", 3]], "k": "超長的收據", "f": "名字原本是 Consumer Value Stores 的縮寫。"},
@@ -788,6 +794,7 @@ export const BRANDS = [
   {"id": "clubpilates", "n": "Club Pilates", "a": ["club pilates"], "rg": ["us"], "th": ["life"], "d": 4, "cat": "皮拉提斯", "cty": "美國"},
   {"id": "cyclebar", "n": "CycleBar", "a": ["cyclebar"], "rg": ["us"], "th": ["life"], "d": 5, "cat": "飛輪", "cty": "美國"},
   {"id": "f45", "n": "F45 Training", "en": "F45", "a": ["f45 training", "f45"], "rg": ["us"], "th": ["life"], "d": 5, "cat": "健身房", "cty": "澳洲"},
+  {"id": "roomstogo", "n": "Rooms To Go", "a": ["rooms to go"], "rg": ["us"], "th": ["life"], "d": 4, "cat": "家具", "cty": "美國"},
 
   // ───────── 美國限定・3C・App ─────────
   {"id": "bestbuy", "n": "Best Buy", "en": "Best Buy", "a": ["best buy", "bestbuy", "百思買"], "rg": ["us"], "th": ["tech"], "d": 1, "cat": "3C 賣場", "cty": "美國", "c": [["#0046BE", 4], ["#FFE000", 2]], "pal": 1, "e": "🥇🛍️", "ex": "Best（🥇）＋Buy（🛍️）", "k": "黃色價格標籤 logo"},
@@ -872,4 +879,6 @@ export const BRANDS = [
   {"id": "conoco", "n": "Conoco", "a": ["conoco"], "rg": ["us"], "th": ["move"], "d": 4, "cat": "加油站", "cty": "美國"},
   {"id": "sinclair", "n": "Sinclair", "a": ["sinclair"], "rg": ["us"], "th": ["move"], "d": 4, "cat": "加油站", "cty": "美國", "k": "恐龍 logo"},
   {"id": "discounttire", "n": "Discount Tire", "a": ["discount tire"], "rg": ["us"], "th": ["move"], "d": 4, "cat": "輪胎", "cty": "美國"},
+  {"id": "embassysuites", "n": "Embassy Suites", "a": ["embassy suites"], "rg": ["us"], "th": ["move"], "d": 4, "cat": "飯店", "cty": "美國"},
+  {"id": "sleepinn", "n": "Sleep Inn", "a": ["sleep inn"], "rg": ["us"], "th": ["move"], "d": 5, "cat": "汽車旅館", "cty": "美國"},
 ];
