@@ -25,7 +25,7 @@ tw,atunas,img/tw/atunas-x1.jpg,img/tw/atunas-x1-q.jpg,withheld,招牌、門窗�
 tw,bac,img/tw/bac-v1.jpg,img/tw/bac-v1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://blog.footinder.app/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80-2/2024-%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80-%E8%87%BA%E5%8C%97%E8%BB%8A%E7%AB%99%E9%87%8D%E6%85%B6-%E5%85%AC%E8%BB%8A%E7%AB%99-%E8%9B%8B%E7%B3%95-%E7%BE%8E%E9%A3%9F-top-10/
 tw,bafang,img/tw/bafang-p4.jpg,img/tw/bafang-p4-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://commons.wikimedia.org/wiki/File:Bafang_Yunji_Keelung_Baifu_Store_20161022_night.jpg
 tw,bayao,img/tw/bayao-v1.jpg,img/tw/bayao-v1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://www.walkerland.com.tw/subject/view/380276
-tw,bbq,img/tw/bbq-v1.jpg,img/tw/bbq-v1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/bbq-v1.jpg,https://footinder.com.tw/%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80/147781/
+tw,bbq,img/tw/bbq-v1.jpg,img/tw/bbq-v1-q.jpg,fixed,清掉門邊海報與招牌下方的小字，保留雞頭圓形圖案,img/tw/bbq-v1.jpg,https://footinder.com.tw/%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80/147781/
 tw,benz,img/tw/benz-x1.jpg,img/tw/benz-x1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://lijin.com.tw/Projects/Detail/A78F255E-DF5E-482F-BB88-F56C14F24CE6
 tw,bidehao,img/tw/bidehao-v1.jpg,img/tw/bidehao-v1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://footinder.app/places/642c2f28143668aff9d974c3
 tw,birkenstock,img/tw/birkenstock-v1.jpg,img/tw/birkenstock-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://www.mobile01.com/topicdetail.php?f=195&t=130612
@@ -92,7 +92,7 @@ tw,dominos,img/tw/dominos-n1.jpg,img/tw/dominos-n1-q.jpg,withheld,招牌、門�
 tw,dominos,img/tw/dominos.jpg,img/tw/dominos-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://commons.wikimedia.org/wiki/File:%E9%81%94%E7%BE%8E%E6%A8%82%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%E5%BA%97.JPG
 tw,donki,img/tw/donki-m1.jpg,img/tw/donki-m1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://commons.wikimedia.org/wiki/File:2021-01-23_DON_DON_DONKI_Ximen_Store.jpg
 tw,edwin,img/tw/edwin-v1.jpg,img/tw/edwin-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://www.edwin.com.tw/Shop/StoreDetail/41309/35329
-tw,elife,img/tw/elife.jpg,img/tw/elife-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/elife.jpg,https://commons.wikimedia.org/wiki/File:E-Life_Mall_Keelung_Qidu_Store_and_910-E7_20170107.jpg
+tw,elife,img/tw/elife.jpg,img/tw/elife-q.jpg,fixed,清掉騎樓下方殘留的品牌小字，保留紅黃斜條招牌,img/tw/elife.jpg,https://commons.wikimedia.org/wiki/File:E-Life_Mall_Keelung_Qidu_Store_and_910-E7_20170107.jpg
 tw,entie,img/tw/entie-p3.jpg,img/tw/entie-p3-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,"https://commons.wikimedia.org/wiki/File:Lu_Chou_Branch,_EnTie_Commercial_Bank_20191124a.jpg"
 tw,eslite,img/tw/eslite.jpg,img/tw/eslite-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/eslite.jpg,https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E5%8C%97_Taipei_%E4%BF%A1%E7%BE%A9%E5%8D%80_Xinyi_District_%E6%9D%BE%E6%99%BA%E8%B7%AF_Songzhi_Road_%E8%AA%A0%E5%93%81%E5%BA%97_Eslite_Store_name_sign_entrance_Feb-2013.JPG
 tw,esun,img/tw/esun-n1.jpg,img/tw/esun-n1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,"https://commons.wikimedia.org/wiki/File:Penghu_Branch,_E.SUN_Commercial_Bank_03.jpg"
@@ -293,7 +293,7 @@ tw,samsung,img/tw/samsung-u1.jpg,img/tw/samsung-u1-q.jpg,withheld,去字後缺�
 tw,sanrio,img/tw/sanrio-v1.jpg,img/tw/sanrio-v1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://x.com/sanrioshop_info/status/1042937171349368833
 tw,sanshang,img/tw/sanshang-m2.jpg,img/tw/sanshang-m2-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/sanshang-m2.jpg,https://commons.wikimedia.org/wiki/File:3375_E-Mei_Store_20160723a.jpg
 tw,santouka,img/tw/santouka-v1.jpg,img/tw/santouka-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://funtory.tw/santouka/
-tw,sapporodrug,img/tw/sapporodrug-x1.jpg,img/tw/sapporodrug-x1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/sapporodrug-x1.jpg,https://satudora-hd.co.jp/uploads/2019/04/20190404_newsreleasetaiwan6.pdf#page=1
+tw,sapporodrug,img/tw/sapporodrug-x1.jpg,img/tw/sapporodrug-x1-q.jpg,fixed,清掉招牌上殘留的一小塊字，保留黃白十字,img/tw/sapporodrug-x1.jpg,https://satudora-hd.co.jp/uploads/2019/04/20190404_newsreleasetaiwan6.pdf#page=1
 tw,scbtw,img/tw/scbtw-q1.jpg,img/tw/scbtw-q1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://commons.wikimedia.org/wiki/File:%E6%B8%A3%E6%89%93%E9%8A%80%E8%A1%8C%E4%B8%89%E5%A4%9A%E5%88%86%E8%A1%8C.JPG
 tw,seattlecoffee,img/tw/seattlecoffee-x1.jpg,img/tw/seattlecoffee-x1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/seattlecoffee-x1.jpg,https://www.walkerland.com.tw/article/view/99476
 tw,shanlong,img/tw/shanlong-x1.jpg,img/tw/shanlong-x1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://w3.slc.com.tw/fuel-location?page=2
@@ -356,7 +356,7 @@ tw,tombear,img/tw/tombear-v1.jpg,img/tw/tombear-v1-q.jpg,withheld,招牌、門�
 tw,tonkin,img/tw/tonkin-v1.jpg,img/tw/tonkin-v1-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://home.gamer.com.tw/artwork.php?sn=4421045
 tw,toyota,img/tw/toyota-x1.jpg,img/tw/toyota-x1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/toyota-x1.jpg,https://www.chungcin.com/project/toyota-banqiao-branch/
 tw,toysrus,img/tw/toysrus-v1.jpg,img/tw/toysrus-v1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/tw/toysrus-v1.jpg,https://www.hotelamenitiesking.com/en/taipei-toysrus-toy-store/
-tw,tra,img/tw/tra-u1.jpg,img/tw/tra-u1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-02.jpg
+tw,taipeistation,img/tw/tra-u1.jpg,img/tw/tra-u1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-02.jpg
 tw,tsannkuen,img/tw/tsannkuen.jpg,img/tw/tsannkuen-q.jpg,replaced,招牌、門窗或次要標示殘留品牌文字,img/tw/tk3c-taipei-front.jpg,https://commons.wikimedia.org/wiki/File:TK3C_Taipei_Zhanqian_Store_20120618.jpg
 tw,twhouse,img/tw/twhouse-x1.jpg,img/tw/twhouse-x1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://about.me/twte79
 tw,twm,img/tw/twm-n2.jpg,img/tw/twm-n2-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,https://commons.wikimedia.org/wiki/File:TWM_Taipei_Bade_Store_closed_20260130.jpg
@@ -408,7 +408,7 @@ us,aerie,img/us/aerie-us-v1.jpg,img/us/aerie-us-v1-q.jpg,withheld,去字後缺�
 us,aeropostale,img/us/aeropostale-us-v1.jpg,img/us/aeropostale-us-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://4urspace.com/location/aeropostale/de/rehoboth_beach/36470_seaside_outlet_drive/19971/95352
 us,aesop,img/us/aesop-us-v1.jpg,img/us/aesop-us-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://settingmind.com/aesop-nolita/
 us,alamo,img/us/alamo-us-v1.jpg,img/us/alamo-us-v1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/us/alamo-us-v1.jpg,https://www.springfieldsign.com/in-the-news/alamo-drafthouse-sbj
-us,albertsons,img/us/albertsons-us-w1.jpg,img/us/albertsons-us-w1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/us/albertsons-us-w1.jpg,https://commons.wikimedia.org/wiki/File:Albertsons_Grocery_Store_in_Idaho_Falls_(52445974198).jpg
+us,albertsons,img/us/albertsons-us-w1.jpg,img/us/albertsons-us-w1-q.jpg,fixed,清掉招牌上殘留的淡淡字影，保留藍色 A 字葉子圖形,img/us/albertsons-us-w1.jpg,https://commons.wikimedia.org/wiki/File:Albertsons_Grocery_Store_in_Idaho_Falls_(52445974198).jpg
 us,albertsons,img/us/albertsons-us-x1.jpg,img/us/albertsons-us-x1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://www.thestreet.com/retail/food-drug-retailer-eyes-ai-after-25b-merger-with-kroger-flops
 us,aldi,img/us/aldi-m2.jpg,img/us/aldi-m2-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,"https://commons.wikimedia.org/wiki/File:Exterior_of_an_Aldi_S%C3%BCd_supermarket_in_Franklin,_North_Carolina,_US_03.jpg"
 us,aldi,img/us/aldi-m3.jpg,img/us/aldi-m3-q.jpg,withheld,招牌、門窗或次要標示殘留品牌文字,,"https://commons.wikimedia.org/wiki/File:Exterior_of_an_Aldi_S%C3%BCd_supermarket_in_Franklin,_North_Carolina,_US_01.jpg"
@@ -672,7 +672,7 @@ us,petco,img/us/petco-m3.jpg,img/us/petco-m3-q.jpg,keep,正門或對外服務入
 us,petsuppliesplus,img/us/petsuppliesplus-us-v1.jpg,img/us/petsuppliesplus-us-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://frommfamily.com/r/9945
 us,pfchangs,img/us/pfchangs-us-v1.jpg,img/us/pfchangs-us-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://parade.com/food/pf-changs-launches-new-value-menu
 us,phillips66,img/us/phillips66-m1.jpg,img/us/phillips66-m1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,"https://commons.wikimedia.org/wiki/File:Union_76_gas_station_in_Martinez,_California.jpg"
-us,pigglywiggly,img/us/pigglywiggly-us-v1.jpg,img/us/pigglywiggly-us-v1-q.jpg,keep,正門或對外服務入口清楚，去字後保留可辨識元素,img/us/pigglywiggly-us-v1.jpg,https://www.pigglywiggly.net/locations
+us,pigglywiggly,img/us/pigglywiggly-us-v1.jpg,img/us/pigglywiggly-us-v1-q.jpg,fixed,重補整面紅牆（去掉凸字與陰影），保留小豬吉祥物,img/us/pigglywiggly-us-v1.jpg,https://www.pigglywiggly.net/locations
 us,pinkberry,img/us/pinkberry-us-v1.jpg,img/us/pinkberry-us-v1-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,https://sacramentogateway.com/directory/pinkberry
 us,pizzahut,img/us/pizzahut-us-n1.jpg,img/us/pizzahut-us-n1-q.jpg,withheld,補色與附近材質、光影或招牌邊緣不一致,,https://commons.wikimedia.org/wiki/File:7-Eleven_Pizza_Hut_Fairland_MD_2024-06-19_08-50-01.jpg
 us,pizzahut,img/us/pizzahut-us.jpg,img/us/pizzahut-us-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://commons.wikimedia.org/wiki/File:Pizza_Hut_in_Oklahoma_City.jpg

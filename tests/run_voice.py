@@ -82,6 +82,36 @@ with sync_playwright() as p:
     n0 = pg.evaluate("__srStarts")
     pg.evaluate("__srSilence()"); listening(pg)
     check("restarts after the browser stops on silence", pg.evaluate("__srStarts") == n0 + 1)
+    # sound-alike characters (none the same) still count by voice
+    pg.click("#rv-next") if pg.is_visible("#reveal:not([hidden])") else None
+    wait_live(pg); listening(pg)
+    alike = pg.evaluate("""(async () => {
+      const { PY } = await import('./js/pinyin-map.js');
+      const name = __bg.byId.get(__bg.G.q.b).n, groups = PY.split('|').map(p => p.slice(p.indexOf(':') + 1));
+      let out = '', changed = 0;
+      for (const ch of name) { const g = groups.find(x => x.includes(ch)); const o = g && [...g].find(c => c !== ch && !name.includes(c)); if (o) { out += o; changed++; } else out += ch; }
+      return [name, out, changed];
+    })()""")
+    if alike[2] >= 1 and len(alike[0]) >= 2:
+        say(pg, [alike[1]], True); pg.wait_for_selector("#reveal:not([hidden])", timeout=4000)
+        check("voice: sound-alike characters count", "答對了" in pg.inner_text("#rv-head"), f"{alike[0]} said as {alike[1]}")
+        pg.click("#rv-next"); wait_live(pg); listening(pg)
+    # 中文／English switch
+    check("language switch shown while voice is on", pg.is_visible("#g-vlang") and "中文" in pg.inner_text("#g-vlang"))
+    pg.click("#g-vlang"); listening(pg); time.sleep(0.2)
+    check("switch to English restarts listening in English", sr(pg)["lang"] == "en-US" and "English" in pg.inner_text("#g-vlang"), sr(pg)["lang"])
+    pg.click("#g-vlang"); listening(pg); time.sleep(0.2)
+    check("and back to Chinese", sr(pg)["lang"] == "zh-TW")
+    # a hiccup (network) doesn't switch voice off; tapping anywhere resumes
+    pg.evaluate("__sr.onerror({ error: 'network' })"); time.sleep(0.3)
+    check("network hiccup: voice stays on, asks for a tap", pg.evaluate("document.querySelector('#g-mic').classList.contains('on') && document.querySelector('#g-mic').classList.contains('tap')") and "點一下" in pg.inner_text("#toast"), pg.inner_text("#toast"))
+    pg.mouse.click(200, 30); listening(pg)
+    check("tap anywhere: listening again", True)
+    # coming back to the page (switched apps) after the browser blocked restarts
+    pg.evaluate("__sr.onerror({ error: 'not-allowed' })"); time.sleep(0.3)
+    check("blocked after switching away: waits for a tap", pg.evaluate("document.querySelector('#g-mic').classList.contains('tap')"))
+    pg.evaluate("window.dispatchEvent(new Event('pageshow'))"); listening(pg)
+    check("back on the page: listening again by itself", True)
     pg.click("#g-quit"); pg.wait_for_selector("#modal:not([hidden])"); stopped(pg)
     check("quit dialog pauses listening", True)
     pg.click("#m-acts button:not(.primary)"); listening(pg)

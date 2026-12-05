@@ -1,6 +1,6 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
 import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
-import { judge, suggest } from './match.js';
+import { judge, judgeVoice, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { resolveQ } from './questions.js';
 import { makeStage } from './stage.js';
@@ -8,7 +8,7 @@ import { sfx, vib, confetti, pop, shake, audioUnlock } from './fx.js';
 import { loadStats, bump, getStat, rarityText, reportBad, postDaily, dailyBoard, submitPhoto } from './stats.js';
 import { markBad } from './img.js';
 import * as MP from './mp.js';
-import { initVoice, voiceOn, voiceSupported, setVoice } from './voice.js';
+import { initVoice, voiceOn, voiceSupported, setVoice, restartVoice } from './voice.js';
 
 export const $ = s => document.querySelector(s);
 export const $$ = s => [...document.querySelectorAll(s)];
@@ -66,7 +66,7 @@ export function show(id, push = true) {
   $$('.screen').forEach(s => s.classList.toggle('active', s.id === id));
   cur = id;
   window.scrollTo(0, 0);
-  if (id === 's-game') { requestAnimationFrame(sizeStage); if (prof.set.voice) setVoice(true); }
+  if (id === 's-game') { requestAnimationFrame(sizeStage); paintVLang(); if (prof.set.voice) setVoice(true); }
   if (id === 's-home') { backStack.length = 0; renderHome(); }
 }
 export const curScreen = () => cur;
@@ -300,7 +300,7 @@ function lockInput() {
 }
 function unlockInput() { UI.input.readOnly = false; UI.input.disabled = false; }
 /* 按提示、跳過、下一題時不要把焦點從輸入框搶走（手機鍵盤才不會收起來） */
-for (const id of ['g-hintbtn', 'g-skip', 'rv-next', 'g-mic']) {
+for (const id of ['g-hintbtn', 'g-skip', 'rv-next', 'g-mic', 'g-vlang']) {
   const el = $('#' + id);
   if (el) el.addEventListener('pointerdown', e => { if (document.activeElement === UI.input && e.pointerType !== 'mouse') e.preventDefault(); });
 }
@@ -387,9 +387,9 @@ export function addChip(text, cls) {
   const c = document.createElement('span'); c.className = 'chip ' + cls; c.textContent = text;
   UI.feed.appendChild(c); UI.feed.scrollTop = UI.feed.scrollHeight;
 }
-function onGuess(text) {
+function onGuess(text, voiceOk = false) {
   if (!G || !G.live) return;
-  const r = judge(text, byId.get(G.q.b), aliasIndex);
+  const r = voiceOk ? { ok: true } : judge(text, byId.get(G.q.b), aliasIndex);
   UI.input.value = ''; UI.sugg.innerHTML = '';
   if (r.empty) return;
   if (r.ok) return finishQ({ ok: true });
@@ -406,18 +406,27 @@ wrapEl.addEventListener('click', () => {
   if (on) UI.input.blur(); else requestAnimationFrame(sizeStage);
 });
 addEventListener('keydown', e => { if (e.key === 'Escape' && wrapEl.classList.contains('zoomed')) wrapEl.classList.remove('zoomed'); });
+/* 語音辨識語言：台灣題目預設中文、美國題目預設英文；按「🗣️」可以切換（各地區分開記住） */
+const curRegion = () => (MP.active() ? MP.curRg() : G && G.rg) || RG();
+function voiceLang() { return curRegion() === 'us' ? (prof.set.vzh ? 'zh' : 'en') : (prof.set.ven ? 'en' : 'zh'); }
+function paintVLang() { $('#g-vlang').textContent = voiceLang() === 'en' ? '🗣️ English' : '🗣️ 中文'; }
+$('#g-vlang').addEventListener('click', () => {
+  if (curRegion() === 'us') prof.set.vzh = !prof.set.vzh; else prof.set.ven = !prof.set.ven;
+  saveProf(); paintVLang(); restartVoice();
+  toast(voiceLang() === 'en' ? '🗣️ 改用英文辨識：念英文品牌名' : '🗣️ 改用中文辨識：念中文品牌名');
+});
 /* 語音作答：聽到的字一出來就比對，對了直接算答對；整句講完還不對才算猜錯一次 */
 initVoice({
   btn: $('#g-mic'), input: UI.input, toast,
   onChange: v => { prof.set.voice = v; saveProf(); },
-  lang: () => ((MP.active() ? MP.curRg() : G && G.rg) || RG()) === 'us' && !prof.set.vzh ? 'en-US' : 'zh-TW',
+  lang: () => voiceLang() === 'en' ? 'en-US' : 'zh-TW',
   canListen: () => cur === 's-game' && !UI.input.disabled && !UI.input.readOnly && $('#modal').hidden && !document.body.classList.contains('tv') &&
     (MP.active() ? !UI.form.classList.contains('ok') : !!(G && G.live)),
   heard: (alts, final) => {
     if (MP.active()) { if (!final) UI.input.value = alts[0]; MP.voiceGuess(alts, final); return; }
     if (!G || !G.live) return;
-    const b = byId.get(G.q.b), hit = alts.find(a => judge(a, b, aliasIndex).ok);
-    if (hit) onGuess(hit);
+    const v = judgeVoice(alts, byId.get(G.q.b), aliasIndex);   // 語音比較寬鬆：聽起來對就算對
+    if (v.ok) onGuess(v.text, true);
     else if (final) onGuess(alts[0]);
     else UI.input.value = alts[0];
   }

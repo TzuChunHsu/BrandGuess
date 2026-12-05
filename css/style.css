@@ -199,6 +199,8 @@ a { color: inherit; }
 .g-tools { display: flex; justify-content: space-between; }
 .g-tools button { font-weight: 800; color: var(--ink2); font-size: 14px; padding: 6px 4px; }
 .g-tools button:disabled { opacity: .35; }
+.g-tools .g-vlang { display: none; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 99px; padding: 4px 12px; }
+body.voice-on .g-tools .g-vlang { display: inline-block; }
 .shake { animation: shake .4s; }
 @keyframes shake { 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
 .flash-ok { animation: flashOk .5s; }

@@ -10,7 +10,7 @@
    房主的裝置負責出題、宣布開始和結算；房主斷線 20 秒，最早加入的人自動接手。 */
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
 import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, dispName, markAsked, photoAge } from './data.js';
-import { judge, leaks, norm } from './match.js';
+import { judge, judgeVoice, leaks, norm } from './match.js';
 import { voiceOn } from './voice.js';
 import { prof, saveProf, pid, rid } from './store.js';
 import { resolveQ } from './questions.js';
@@ -453,7 +453,7 @@ function loop() {
 }
 
 /* 作答（從 app.js 的輸入框轉過來） */
-export async function submit(text) {
+export async function submit(text, voiceOk = false) {
   const R = S.room, UI = X.UI;
   if (!R || R.st !== 'play' || isTV()) return;
   const i = +R.cur || 0, qk = 'n' + i, q = R.q && R.q[qk];
@@ -467,7 +467,7 @@ export async function submit(text) {
     return;
   }
   if (el > t) return;
-  const r = judge(text, b, aliasIndex);
+  const r = voiceOk ? { ok: true } : judge(text, b, aliasIndex);
   if (r.empty) return;
   if (r.ok) {
     S.myDone = true;
@@ -496,8 +496,8 @@ export function voiceGuess(alts, final) {
   if (!R || S.myDone || R.st !== 'play') return;
   const q = R.q && R.q['n' + (+R.cur || 0)];
   if (!q) return;
-  const b = byId.get(q.b), hit = alts.find(a => judge(a, b, aliasIndex).ok);
-  if (hit) submit(hit);
+  const v = judgeVoice(alts, byId.get(q.b), aliasIndex);
+  if (v.ok) submit(v.text, true);
   else if (final) submit(alts[0]);
 }
 export function curRg() { const R = S.room; return R ? cfgOf(R).rg : null; }
