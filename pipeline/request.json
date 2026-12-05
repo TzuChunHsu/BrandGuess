@@ -1,6 +1,7 @@
 {
 "phase": "probe",
-"shards": 1, "try": 3,
-"paths": ["bg/rooms/ZZZZ.json", "bg/board.json?shallow=true", "bg/stats.json?shallow=true", "bg/sub.json?shallow=true", "rooms/ZZZZ.json", "board.json?shallow=true", ".json?shallow=true"],
+"shards": 1, "try": 4,
+"db": "https://brandguess-7f5c0-default-rtdb.firebaseio.com",
+"paths": ["bg/rooms/ZZZZ.json", "bg/board.json?shallow=true", "bg/stats.json?shallow=true", "bg/bad.json?shallow=true", "bg/sub.json?shallow=true"],
 "site": "https://brandguess.pages.dev/"
 }
