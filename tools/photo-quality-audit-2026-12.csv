@@ -101,7 +101,8 @@ tw,esun,img/tw/esun.jpg,img/tw/esun-q.jpg,keep,正門或對外服務入口清楚
 tw,etpet,img/tw/etpet-v1.jpg,img/tw/etpet-v1-q.jpg,restored,複審後上架，招牌造型、配色、店面設計或商品陳列可作為辨識線索,img/tw/etpet-v1.jpg,https://www.etipets.com/store
 tw,fafa,img/tw/fafa-v1.jpg,img/tw/fafa-v1-q.jpg,withheld,去字後缺少足以辨識品牌的經典元素,,https://www.thefarfarfarm.com/pages/contact
 tw,fami,img/tw/fami-n2.jpg,img/tw/fami-n2-q.jpg,fixed,保留綠白藍橫條與門面，清除主招牌、側招牌、玻璃上的品牌字,img/tw/fami-n2.jpg,https://commons.wikimedia.org/wiki/File:7-Eleven_Minyou_Store_and_FamilyMart_Fubei_Store_20240323.jpg
-tw,fami,img/tw/fami.jpg,img/tw/fami-q.jpg,restored,複審後上架，確認題圖的主招牌及門店周邊無可辨讀的品牌全名，保留門面線索,img/tw/fami.jpg,https://commons.wikimedia.org/wiki/File:%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97_%E4%B9%9D%E4%BB%BD%E8%A7%80%E6%99%AF%E5%BA%97_20170223.jpg
+tw,fami,img/tw/fami.jpg,img/tw/fami-q.jpg,replaced,九份觀景店使用木質特裝門面，去字後缺少台灣全家代表性的綠白藍色帶；改用富泰店正門,img/tw/fami-c129696220.jpg,https://commons.wikimedia.org/wiki/File:%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97_%E4%B9%9D%E4%BB%BD%E8%A7%80%E6%99%AF%E5%BA%97_20170223.jpg
+tw,fami,img/tw/fami-c129696220.jpg,img/tw/fami-c129696220-q.jpg,fixed,富泰店標準綠白藍門面；保留雙色圖形與正門，移除主招牌和玻璃品牌字,img/tw/fami-c129696220.jpg,https://commons.wikimedia.org/wiki/File:FamilyMart_Futai_Store_front_view_20210907.jpg
 tw,fatdaddy,img/tw/fatdaddy-m2.jpg,img/tw/fatdaddy-m2-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,"https://commons.wikimedia.org/wiki/File:Tianmu_Store,_Fat_Daddy_American_Fried_Chicken_closed_20221106.jpg"
 tw,fatdaddy,img/tw/fatdaddy-m3.jpg,img/tw/fatdaddy-m3-q.jpg,restored,複審後上架，確認題圖的主招牌及門店周邊無可辨讀的品牌全名，保留門面線索,img/tw/fatdaddy-m3.jpg,"https://commons.wikimedia.org/wiki/File:Jixiang_Store,_Fat_Daddy_American_Fried_Chicken_20211016.jpg"
 tw,fatdaddy,img/tw/fatdaddy-p2.jpg,img/tw/fatdaddy-p2-q.jpg,withheld,畫面缺少可辨識的正門或對外門面,,"https://commons.wikimedia.org/wiki/File:Keelung_Ren-ai_Store,_Fat_Daddy_American_Fried_Chicken_20230304.jpg"
