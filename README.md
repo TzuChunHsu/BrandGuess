@@ -1,6 +1,6 @@
 # 眼熟能詳 · 看招牌猜品牌
 
-看店面招牌、品牌配色、廣告詞和 Emoji，打字猜出品牌。分成 **🇹🇼 台灣** 和 **🇺🇸 美國** 兩個地區（台灣 529 個品牌、美國 461 個，在兩地都常見的品牌兩邊都有）。可以自己闖關、每天挑戰同一份題目，也能開房間跟朋友對戰。
+看店面招牌、品牌配色、廣告詞和 Emoji，打字猜出品牌。分成 **🇹🇼 台灣** 和 **🇺🇸 美國** 兩個地區（台灣 546 個品牌、美國 476 個，在兩地都常見的品牌兩邊都有）。可以自己闖關、每天挑戰同一份題目，也能開房間跟朋友對戰。
 
 《耳熟能詳》用耳朵猜歌，這款是它的姊妹作，用眼睛猜品牌。由 **codegi** 製作（small games, big fun.）。遊戲永遠免費，喜歡的話可以到 [codegi 的贊助頁](https://portaly.cc/codegi/support) 自由贊助。意見回饋：[hello@codegi.org](mailto:hello@codegi.org)
 
@@ -8,16 +8,15 @@
 
 **① 選地區 → ② 選模式 → ③ 選玩法**
 
-### 8 種模式
+### 7 種模式
 
 | 模式 | 玩法 |
 | --- | --- |
 | 🏪 招牌猜猜 | 真的店面照片，**招牌上的字被抹掉、補成招牌底色**（招牌的形狀、光影都還在），照片裁到招牌夠大，一開始就看得清楚。提示照時間出現，揭曉時原圖淡入，字才出現 |
 | 🧩 九宮格翻牌 | 同一批去字照片蓋成 9 格，一格一格翻開 |
-| 🌫️ 馬賽克招牌 | 去字照片從超粗的馬賽克慢慢變清楚 |
-| 🎨 品牌配色 | 只看品牌的顏色組合 |
-| 📺 廣告台詞 | 依地區出經典廣告詞。台灣 58 題、美國 75 題。台詞中的品牌名會挖空。 |
-| 😂 Emoji 謎題 | 用名字的字面意思或諧音出題：✅❌✅🍵 → 可不可、🔝🐸🐸🍗 → 頂呱呱、🙈🍣 → 藏壽司；美國：⭐🦌☕ → Starbucks（Star＋bucks 公鹿）。揭曉時會拆解給你看（題庫在 `tools/emoji-bank.py`） |
+| 🎨 品牌配色 | 從經典招牌、標誌或包裝的配色猜品牌。台灣 47 題、美國 55 題。 |
+| 📺 廣告台詞 | 依地區出經典廣告詞。台灣 72 題、美國 97 題。台詞中的品牌名會挖空。 |
+| 😂 Emoji 謎題 | 從品牌名稱、標誌或代表商品猜，例如 🙈🍣 → 藏壽司、⭐🦌☕ → Starbucks。台灣 100 題、美國 88 題。揭曉時顯示線索解說。 |
 | 🕵️ 線索推理 | 類別、國家、招牌商品、配色、字數，一條一條出現 |
 | 🎲 綜合挑戰 | 全部混在一起 |
 
@@ -123,11 +122,13 @@
 1. 左邊選品牌，選照片的地區（台灣／美國）
 2. 搜尋 Commons，或貼上自己的照片網址（照片放進 repo 的 `img/` 資料夾，寫 `img/檔名.jpg`）
 3. **在照片上拖曳，框住招牌上的字**，會自動塗成旁邊的底色；切到「🎯 焦點」點一下招牌位置
-4. 按預覽看三種照片模式的效果，再「＋ 加入題庫」；也可以「＋ 新增品牌」
+4. 按預覽看兩種照片模式的效果，再「＋ 加入題庫」；也可以「＋ 新增品牌」
 5. 「玩家投稿」分頁可以看玩家從圖鑑送來的照片
 6. 到「匯出」複製內容，取代 `data/custom.js`，commit 後網站就更新
 
-## 廣告台詞題庫
+## 文字題庫
+
+Emoji 題逐題核對名稱、標誌或代表商品的關聯，也參考 [Museum of Brands 的 Emoji 測驗](https://museumofbrands.com/wp-content/uploads/2023/07/Guess-the-Brand-Emoji-Quiz.pdf) 的出題方式。清單和解說放在 [tools/emoji-bank.py](tools/emoji-bank.py)。配色取自各品牌的招牌、標誌或經典包裝，有官方色碼時採用官方值，其餘以參考圖片取近似色。新增配色的識別版本記在[配色來源表](tools/palette-sources-2026-12.csv)。
 
 從 [PTT](https://www.ptt.cc/bbs/joke/M.1641023891.A.673.html)、[Dcard](https://www.dcard.tw/f/funny/p/233944291) 和 [Reddit](https://www.reddit.com/r/advertising/comments/1sowa0d/most_memorable_ad_questions/) 找經典候選，再用品牌官網、廣告獎紀錄或原始廣告核對品牌和台詞。這次增加與更新的題目可查[逐題來源](tools/slogan-sources-2026-12.csv)。
 
@@ -197,7 +198,7 @@ repo 的 Settings → Pages → Source 選 `main` 分支、根目錄。純靜態
 | `index.html`、`css/style.css` | 遊戲畫面 |
 | `js/app.js` | 畫面切換、單人模式、結算、圖鑑、設定 |
 | `js/mp.js` | 好友對戰（房間、同步倒數、聊天式作答、計分、頒獎、房主交接） |
-| `js/stage.js` | 每種模式怎麼慢慢揭露（照片＋塗字遮罩、九宮格、馬賽克、文字題） |
+| `js/stage.js` | 每種模式怎麼慢慢揭露（照片＋塗字遮罩、九宮格、文字題） |
 | `js/questions.js`、`js/img.js` | 出題、預先載入照片、壞圖名單 |
 | `js/match.js` | 答案判定（同音字、簡繁、拼錯、別的品牌） |
 | `js/voice.js` | 語音作答（瀏覽器語音辨識、自動開關收音） |
@@ -205,7 +206,7 @@ repo 的 Settings → Pages → Source 選 `main` 分支、根目錄。純靜態
 | `js/fx.js` | 音效（Web Audio 即時合成）、震動、彩帶、跳分數 |
 | `js/fb.js`、`js/stats.js` | Firebase REST、伺服器時鐘、答對率、排行、投稿 |
 | `data/brands.js` | 品牌資料庫（地區、別名、配色、台灣版／美國版廣告詞、Emoji、冷知識） |
-| `data/themes.js` | 地區、主題（解鎖條件）、8 種模式 |
+| `data/themes.js` | 地區、主題（解鎖條件）、7 種模式 |
 | `data/photos.js`、`img/` | 招牌照片和塗字範圍（tools/build-photos.py 產生） |
 | `data/custom.js` | 自訂照片和品牌（editor.html 匯出） |
 | `editor.html`、`js/editor.js` | 題目編輯器 |
@@ -224,7 +225,7 @@ repo 的 Settings → Pages → Source 選 `main` 分支、根目錄。純靜態
 
 ```bash
 pip install playwright pillow
-python3 tests/run_single.py   # 單人：地區切換、8 種模式、塗字照片、提示、跳過、星星、解鎖、每日一招、生存、衝刺
+python3 tests/run_single.py   # 單人：地區切換、7 種模式、塗字照片、提示、跳過、星星、解鎖、每日一招、生存、衝刺
 python3 tests/run_mp.py       # 對戰：三人開房、地區和模式設定、同步、計分、聊天防洩題、頒獎、大螢幕、房主交接
 python3 tests/run_editor.py   # 編輯器：載入照片、拖曳塗字、取色、匯出，遊戲讀得到自訂照片
 python3 tests/run_voice.py    # 語音作答：按鈕只在支援的瀏覽器出現、中英文辨識、講到一半就判對、候選結果、題目之間自動停和重開、權限被拒、對戰

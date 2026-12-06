@@ -1,8 +1,8 @@
 /* 把「這題出哪個品牌、什麼題型」變成一題可以直接顯示的題目（招牌照片會先載好） */
-import { byId, canType, photosFor, shuffle, PHOTO_TYPES } from './data.js';
+import { byId, canType, photosFor, shuffle, PHOTO_TYPES, currentType } from './data.js';
 import { preload, imgKey, isBad } from './img.js';
 
-export const DUR = { sign: 20, tiles: 20, pixel: 20, pal: 15, slogan: 15, emoji: 15, clue: 22 };
+export const DUR = { sign: 20, tiles: 20, pal: 15, slogan: 15, emoji: 15, clue: 22 };
 const failed = new Set();
 const usablePhotos = (b, rg) => photosFor(b, rg).filter(p => !isBad(p) && !failed.has(p.u));
 export const hasUsablePhoto = (b, rg) => usablePhotos(b, rg).length > 0;
@@ -28,25 +28,25 @@ async function resolvePhoto(b, type, r, { rg, age, used, deadline }) {
 
 /* 有 photoPool 時只能出照片：同品牌的候選用完後，改從同一個主題與難度找替補。 */
 export async function resolveQ(item, r, opt = {}) {
-  const b = byId.get(item.b), rg = opt.rg || 'tw';
-  if (!b || (opt.photoPool && !PHOTO_TYPES.includes(item.want))) return null;
+  const b = byId.get(item.b), rg = opt.rg || 'tw', want = currentType(item.want);
+  if (!b || (opt.photoPool && !PHOTO_TYPES.includes(want))) return null;
   let q = null;
-  if (PHOTO_TYPES.includes(item.want)) {
+  if (PHOTO_TYPES.includes(want)) {
     const ctx = { rg, age: opt.age || (() => -1), used: opt.used || new Set(), deadline: opt.photoPool ? performance.now() + 6000 : Infinity };
-    q = await resolvePhoto(b.id, item.want, r, ctx);
+    q = await resolvePhoto(b.id, want, r, ctx);
     if (!q && opt.photoPool) {
       const reserved = opt.reserved || new Set([b.id]);
       for (const other of shuffle(opt.photoPool, r)) {
         if (performance.now() >= ctx.deadline) break;
         if (reserved.has(other.id) || !hasUsablePhoto(other.id, rg)) continue;
         reserved.add(other.id);
-        q = await resolvePhoto(other.id, item.want, r, ctx);
+        q = await resolvePhoto(other.id, want, r, ctx);
         if (q) break;
       }
       if (!q) return null;
     }
   }
-  if (!q) q = { b: b.id, t: !PHOTO_TYPES.includes(item.want) && canType(b, item.want, rg) ? item.want : textFallback(b, rg, r) };
+  if (!q) q = { b: b.id, t: !PHOTO_TYPES.includes(want) && canType(b, want, rg) ? want : textFallback(b, rg, r) };
   q.rg = rg;
   q.dur = Math.min(opt.maxDur || 99, opt.dur || DUR[q.t]);
   q.gold = !!opt.gold;

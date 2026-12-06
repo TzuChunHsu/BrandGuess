@@ -22,7 +22,6 @@ export const REGIONS = [
 export const MODES = [
   { id: 'sign',   n: '招牌猜猜',   i: '🏪', col: '#FF8A3D', d: '路邊店面，招牌上的字被抹掉了', photo: true },
   { id: 'tiles',  n: '九宮格翻牌', i: '🧩', col: '#3D7BFF', d: '招牌照片蓋起來，一格一格翻開', photo: true },
-  { id: 'pixel',  n: '馬賽克招牌', i: '🌫️', col: '#7A5CFF', d: '從超糊的馬賽克慢慢變清楚', photo: true },
   { id: 'pal',    n: '品牌配色',   i: '🎨', col: '#E255A1', d: '只看顏色猜品牌' },
   { id: 'slogan', n: '廣告台詞',   i: '📺', col: '#8E44AD', d: '這句廣告詞是誰的？' },
   { id: 'emoji',  n: 'Emoji 謎題', i: '😂', col: '#E0A100', d: '每個 emoji 代表一個字或一個音，拼出品牌' },

@@ -50,12 +50,11 @@ function photoBox(frame, ph) {
   }
   box.appendChild(pin);
   frame.appendChild(box);
-  return { box, pin, img };
+  return { box, pin };
 }
 
 export function makeStage(el, q, opts = {}) {
   const b = byId.get(q.b), rg = q.rg || 'tw';
-  if (el._ro) { el._ro.disconnect(); el._ro = null; }
   el.innerHTML = '';
   el.className = 'stage t-' + q.t + (q.ph ? ' photo' : ' txt');
   const wrap = el.parentElement;
@@ -69,7 +68,7 @@ export function makeStage(el, q, opts = {}) {
   if (q.ph) {
     const frame = document.createElement('div'); frame.className = 'frame';
     el.appendChild(frame);
-    const { box, pin, img } = photoBox(frame, q.ph);
+    const { box, pin } = photoBox(frame, q.ph);
     const H = hintBar(el, b, rg);
     const auto = p => { if (p > 0.55) H.cat(); if (p > 0.8) H.count(); };
     pin.style.transformOrigin = `${(q.fx != null ? q.fx : 0.5) * 100}% ${(q.fy != null ? q.fy : 0.4) * 100}%`;
@@ -78,7 +77,7 @@ export function makeStage(el, q, opts = {}) {
         set(p) { auto(p); },
         reveal() { frame.classList.add('revealed'); }
       };
-    } else if (q.t === 'tiles') {
+    } else {                                           // 九宮格翻牌
       const grid = document.createElement('div'); grid.className = 'tiles';
       const order = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8], r);
       const tiles = [];
@@ -91,45 +90,6 @@ export function makeStage(el, q, opts = {}) {
       api = {
         set(p) { const n = Math.min(8, 1 + Math.floor(p / 0.9 * 7.999)); while (opened < n) { tiles[order[opened]].classList.add('open'); opened++; onFlip(); } auto(p); },
         reveal() { tiles.forEach(t => t.classList.add('open')); frame.classList.add('revealed'); }
-      };
-    } else {                                           // pixel：先畫照片和遮罩，再縮小放大變馬賽克
-      const cv = document.createElement('canvas'); cv.className = 'pix';
-      box.appendChild(cv);
-      pin.classList.add('under');
-      const small = document.createElement('canvas');
-      const LV = [5, 7, 10, 14, 20, 28, 40, 58, 84];
-      let lv = -1;
-      const draw = (blocks, masks) => {
-        const W = box.clientWidth || 320, Hh = box.clientHeight || 240;
-        const dpr = Math.min(2, window.devicePixelRatio || 1);
-        if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(Hh * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(Hh * dpr); }
-        const ctx = cv.getContext('2d');
-        ctx.clearRect(0, 0, cv.width, cv.height);
-        const iw = img.naturalWidth || q.ph.w || 4, ih = img.naturalHeight || q.ph.h || 3;
-        const s = Math.min(cv.width / iw, cv.height / ih);
-        const dw = iw * s, dh = ih * s, dx = (cv.width - dw) / 2, dy = (cv.height - dh) / 2;
-        const off = document.createElement('canvas'); off.width = Math.max(1, Math.round(dw)); off.height = Math.max(1, Math.round(dh));
-        const oc = off.getContext('2d');
-        try {
-          oc.drawImage(img, 0, 0, off.width, off.height);
-          if (masks) for (const [x0, y0, x1, y1, c] of masksOf(q.ph)) { oc.fillStyle = c; oc.fillRect(x0 * off.width, y0 * off.height, (x1 - x0) * off.width, (y1 - y0) * off.height); }
-          if (!blocks) { ctx.drawImage(off, dx, dy); return; }
-          const sw = blocks, sh = Math.max(1, Math.round(blocks * dh / dw));
-          small.width = sw; small.height = sh;
-          const sc = small.getContext('2d'); sc.imageSmoothingEnabled = true; sc.drawImage(off, 0, 0, sw, sh);
-          ctx.imageSmoothingEnabled = false; ctx.drawImage(small, 0, 0, sw, sh, dx, dy, dw, dh);
-        } catch (e) {}
-      };
-      const redraw = () => draw(lv >= LV.length ? 0 : LV[Math.max(0, lv)], true);
-      if (!img.complete) img.addEventListener('load', redraw, { once: true });
-      if (window.ResizeObserver) {                     // 放大、轉橫向時重畫，馬賽克才不會糊掉
-        let last = '';
-        el._ro = new ResizeObserver(() => { const k = box.clientWidth + 'x' + box.clientHeight; if (k !== last && lv >= 0 && lv < LV.length) { last = k; redraw(); } });
-        el._ro.observe(box);
-      }
-      api = {
-        set(p) { const n = Math.min(LV.length - 1, Math.floor(p / 0.9 * LV.length)); if (n !== lv) { lv = n; redraw(); if (n > 0) onFlip(); } auto(p); },
-        reveal() { lv = LV.length; cv.style.transition = 'opacity .5s'; cv.style.opacity = '0'; pin.classList.remove('under'); frame.classList.add('revealed'); }
       };
     }
     api.hint = n => { if (n >= 1) H.count(); if (n >= 2) H.first(); };
@@ -155,7 +115,7 @@ export function makeStage(el, q, opts = {}) {
     card.innerHTML = '<div class="q-lab">📺 這句廣告詞是哪個品牌？</div><div class="quote">「' + parts.map(esc).join('<b class="blank">＿＿＿</b>') + '」</div>';
     marks = [[0.4, () => H.cat()], [0.7, () => H.count()]];
   } else if (q.t === 'emoji') {
-    card.innerHTML = '<div class="q-lab">😂 Emoji 猜品牌</div><div class="emo">' + esc(emojiFor(b, rg)) + '</div><div class="emo-tip">' + (rg === 'us' ? '每個 emoji 是一個音節或一個字' : '每個 emoji 代表一個字：看字義，或用諧音') + '</div>';
+    card.innerHTML = '<div class="q-lab">😂 Emoji 猜品牌</div><div class="emo">' + esc(emojiFor(b, rg)) + '</div><div class="emo-tip">想想品牌的名字、標誌或代表商品</div>';
     marks = [[0.35, () => H.cat()], [0.65, () => H.count()], [0.85, () => H.first()]];
   } else {                                             // clue
     const lines = [`🏷️ ${esc(b.cat || '品牌')}・來自${esc(b.cty || '某個地方')}`];

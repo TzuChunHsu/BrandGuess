@@ -9,7 +9,7 @@
    計分：和單人一樣（越快越高、連對加成、黃金題 ×2、提示扣分），每題最快答對的人 +200。
    房主的裝置負責出題、宣布開始和結算；房主斷線 20 秒，最早加入的人自動接手。 */
 import { fb, FB, listen, srvNow, clockSample, SV_TS, sleep, retry } from './fb.js';
-import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, PHOTO_TYPES, dispName, markAsked, photoAge } from './data.js';
+import { brands, byId, regions, modes, modeById, themeById, regionThemes, themeName, poolFor, LEVELS, levelOf, planGame, rng, aliasIndex, TYPE_NAME, PHOTO_TYPES, currentType, emojiFor, dispName, markAsked, photoAge } from './data.js';
 import { judge, judgeVoice, leaks, norm } from './match.js';
 import { prof, saveProf, pid, rid } from './store.js';
 import { hasUsablePhoto, resolveQ } from './questions.js';
@@ -64,7 +64,15 @@ function myName() {
 }
 const newPlayer = () => ({ n: prof.name || '玩家', e: +prof.av || 0, j: SV_TS, hb: SV_TS, s: 0, c: 0, k: 0, bk: 0, fs: 0, ld: -1 });
 const DEF_CFG = () => ({ rg: (X && X.RG()) || 'tw', mode: 'mix', th: ['all'], lv: 'all', n: 10, t: 20, tv: false });
-const cfgOf = R => { const c = Object.assign(DEF_CFG(), (R && R.cfg) || {}); if (!Array.isArray(c.th) || !c.th.length) c.th = ['all']; return c; };
+function cfgOf(R) {
+  const cfg = { ...DEF_CFG(), ...R?.cfg };
+  cfg.mode = currentType(cfg.mode);
+  if (!modeById.has(cfg.mode)) cfg.mode = 'mix';
+  if (!Array.isArray(cfg.th) || !cfg.th.length) cfg.th = ['all'];
+  return cfg;
+}
+const canPlayEmoji = (bid, rg) => byId.has(bid) && !!emojiFor(byId.get(bid), rg);
+const unavailable = q => q.unavailable || (q.t === 'emoji' && !canPlayEmoji(q.b, q.rg));
 const cfgPool = c => { const set = new Set(); for (const t of c.th) for (const b of poolFor(c.rg, c.mode, t, c.lv)) set.add(b); return [...set]; };
 
 $('#mp-create').addEventListener('click', async () => {
@@ -82,7 +90,7 @@ $('#mp-create').addEventListener('click', async () => {
     }
     if (!code) throw new Error('no code');
     const t0 = Date.now();
-    const v = await fb.put('rooms/' + code, { v: 1, host: ME, st: 'lobby', ts: SV_TS, cfg: (() => { const c = Object.assign(DEF_CFG(), prof.mpCfg || {}, { rg: X.RG() }); if (poolFor(c.rg, c.mode).length < 4) c.mode = 'mix'; c.th = (c.th || []).filter(t => t === 'all' || poolFor(c.rg, c.mode, t).length >= 5); if (!c.th.length) c.th = ['all']; return c; })(), p: { [ME]: newPlayer() } });
+    const v = await fb.put('rooms/' + code, { v: 1, host: ME, st: 'lobby', ts: SV_TS, cfg: (() => { const c = cfgOf({ cfg: { ...prof.mpCfg, rg: X.RG() } }); if (poolFor(c.rg, c.mode).length < 4) c.mode = 'mix'; c.th = (c.th || []).filter(t => t === 'all' || poolFor(c.rg, c.mode, t).length >= 5); if (!c.th.length) c.th = ['all']; return c; })(), p: { [ME]: newPlayer() } });
     clockSample(t0, Date.now(), v && v.ts);
     enter(code);
   } catch (e) { msg(e.status === 401 || e.status === 403 ? '線上資料庫拒絕存取：Firebase 規則還沒加上 bg/ 的設定（見 README）。' : '建立失敗，請檢查網路後再試一次。'); }
@@ -238,7 +246,7 @@ $('#lb-start').addEventListener('click', async () => {
   const pool = cfgPool(cfg).filter(b => !photoOnly || hasUsablePhoto(b.id, cfg.rg));
   if (pool.length < 3) { X.toast(photoOnly ? '這個範圍的可用招牌照不足，換個主題或難度' : '這個組合的題目太少，換個主題或模式'); return; }
   const plan = planGame(pool, Math.min(cfg.n, pool.length), r, { mode: cfg.mode, rg: cfg.rg });
-  const upd = { st: 'play', gk, plan, cur: 0, at: null, end: null, q: null, a: null, f: null, r: null, tvId: cfg.tv ? ME : null };
+  const upd = { st: 'play', cfg, gk, plan, cur: 0, at: null, end: null, q: null, a: null, f: null, r: null, tvId: cfg.tv ? ME : null };
   for (const p of playersOf(R)) Object.assign(upd, { [`p/${p.id}/s`]: 0, [`p/${p.id}/c`]: 0, [`p/${p.id}/k`]: 0, [`p/${p.id}/bk`]: 0, [`p/${p.id}/fs`]: 0, [`p/${p.id}/ld`]: -1 });
   S.used = new Set(); S.prepAt = {}; S.prepping = new Set();
   $('#lb-start').disabled = true;
@@ -261,7 +269,8 @@ async function prepQ(R, i) {
     const cfg = cfgOf(R);
     const photoPool = PHOTO_TYPES.includes(cfg.mode) ? cfgPool(cfg) : undefined;
     const reserved = photoPool && new Set([...plan.map(it => it.b), ...Object.values(R.q || {}).map(q => q?.b)]);
-    const q = await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t, age: photoAge, photoPool, reserved });
+    const q = cfg.mode === 'emoji' && !canPlayEmoji(plan[i].b, cfg.rg) ? null :
+      await resolveQ(plan[i], r, { rg: cfg.rg, used: S.used, gold, dur: cfg.t, age: photoAge, photoPool, reserved });
     const now = S.room;
     if (!now || now.gk !== R.gk || now.host !== ME) return;
     await retry(() => fb.patch(roomPath('q'), { ['n' + i]: q || { unavailable: true } }));
@@ -277,7 +286,7 @@ async function hostTick() {
     const cfg = cfgOf(R);
     const q = R.q && R.q[qk];
     if (!q) { await prepQ(R, i); return; }
-    if (q.unavailable) {
+    if (unavailable(q)) {
       if (i + 1 >= plan.length) await fb.patch(roomPath(), { st: 'end' });
       else await fb.patch(roomPath(), { cur: i + 1, at: null, end: null });
       return;
@@ -351,7 +360,7 @@ function preloadAhead(R) {
   for (const idx of [i, i + 1]) {
     const q = R.q && R.q['n' + idx];
     const key = R.gk + ':' + idx;
-    if (!q || q.unavailable || S.pre.has(key)) continue;
+    if (!q || unavailable(q) || S.pre.has(key)) continue;
     S.pre.add(key);
     const done = () => {
       if (!S.on || !S.room || S.room.gk !== R.gk) return;
@@ -374,13 +383,13 @@ function renderGame(R) {
   UI.skip.hidden = true; UI.hintBtn.hidden = isTV();
   $('#mp-mini').hidden = false;
   renderMini(R);
-  if (!q || q.unavailable) {
+  if (!q || unavailable(q)) {
     const key = R.gk + ':' + i + (q ? ':unavailable' : ':wait');
     if (S.qKey !== key) {
       S.qKey = key; S.stage = null; UI.stage.innerHTML = ''; UI.reveal.hidden = true;
       $('#stage-wrap').classList.remove('ph', 'zoomed');
       X.lockInput();
-      X.overlay(q ? '<div class="t">招牌照片載入失敗，跳到下一題…</div>' : '<div class="spin"></div><div class="t" style="margin-top:12px">房主出題中…</div>');
+      X.overlay(q ? '<div class="t">這題暫時無法使用，跳到下一題…</div>' : '<div class="spin"></div><div class="t" style="margin-top:12px">房主出題中…</div>');
     }
     return;
   }
@@ -389,9 +398,10 @@ function renderGame(R) {
     S.qKey = key; S.cd = -1; S.myDone = !!(R.a && R.a[qk] && R.a[qk][ME]); S.hints = 0; S.feedN = -1; S.lastTick = -1; S.estPts = 0;
     UI.reveal.hidden = true;
     UI.stage.innerHTML = '';
-    S.stage = makeStage(UI.stage, q, { onFlip: () => sfx.flip() });
+    const type = currentType(q.t);
+    S.stage = makeStage(UI.stage, { ...q, t: type }, { onFlip: () => sfx.flip() });
     S.stage.set(0);
-    UI.type.textContent = q.gold ? '✨ 黃金題 ×2 ✨' : TYPE_NAME[q.t];
+    UI.type.textContent = q.gold ? '✨ 黃金題 ×2 ✨' : TYPE_NAME[type];
     UI.type.className = 'g-type' + (q.gold ? ' gold' : '');
     UI.combo.textContent = (+me.k || 0) >= 2 ? `🔥 ${me.k} 連對中` : '';
     UI.feed.className = 'g-feed chat'; UI.feed.innerHTML = '';

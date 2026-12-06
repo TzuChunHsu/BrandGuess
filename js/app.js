@@ -1,5 +1,5 @@
 /* 眼熟能詳：畫面切換、地區與模式、單人玩法（主題闖關／每日一招／生存／60 秒衝刺）、圖鑑、設定 */
-import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, PHOTO_TYPES, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
+import { brands, byId, themes, regions, modes, themeById, modeById, regionThemes, poolFor, LEVELS, levelOf, planGame, chooseType, freshOrder, lastType, markAsked, photoAge, rng, shuffle, aliasIndex, TYPE_NAME, PHOTO_TYPES, currentType, diffOf, dispName, subName, themeName, sloganFor, emojiFor, emojiEx } from './data.js';
 import { judge, judgeVoice, suggest } from './match.js';
 import { prof, saveProf, resetProf, twDate, pid, store } from './store.js';
 import { hasUsablePhoto, resolveQ } from './questions.js';
@@ -154,7 +154,7 @@ $('#howto-link').addEventListener('click', e => { e.preventDefault(); openHowto(
 
 /* ───────── 模式頁 ───────── */
 let curMode = 'sign';
-function openMode(id) { curMode = id; renderMode(); show('s-mode'); }
+function openMode(id) { curMode = currentType(id); renderMode(); show('s-mode'); }
 function renderMode() {
   const m = modeById.get(curMode), rg = RG(), R = regionOf(rg);
   $('#md-title').textContent = m.i + ' ' + m.n;
@@ -242,7 +242,7 @@ function startGame(play, opt = {}) {
   const rg = RG(), P = PLAY[play];
   const r = rng(play === 'daily' ? `daily-${rg}-${twDate()}` : null);
   G = {
-    play, rg, mode: opt.mode || 'mix', theme: opt.theme || 'all', lv: play === 'daily' ? 'all' : levelOf(opt.lv || prof.lv).id, P, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0,
+    play, rg, mode: currentType(opt.mode) || 'mix', theme: opt.theme || 'all', lv: play === 'daily' ? 'all' : levelOf(opt.lv || prof.lv).id, P, r, i: -1, score: 0, combo: 0, bestCombo: 0, correct: 0,
     lives: play === 'surv' ? 3 : 0, items: [], qs: [], res: [], newCol: [], used: new Set(),
     goldLeft: play === 'daily' ? 0 : 2, live: false, token: {}, times: [], starsBefore: regionStars(rg)
   };
@@ -726,7 +726,7 @@ function openAbout() {
 }
 function openHowto() {
   modal('👀 怎麼玩', `<p><b>1. 先選地區</b>：🇹🇼 台灣或 🇺🇸 美國，兩邊的品牌完全分開。</p>
-    <p><b>2. 再選模式</b>：招牌猜猜（招牌上的字被塗掉了）、九宮格翻牌、馬賽克招牌、品牌配色、廣告台詞、Emoji 謎題、線索推理，或全部混在一起的綜合挑戰。</p>
+    <p><b>2. 再選模式</b>：招牌猜猜（招牌上的字被塗掉了）、九宮格翻牌、品牌配色、廣告台詞、Emoji 謎題、線索推理，或全部混在一起的綜合挑戰。</p>
     <p><b>3. 打字作答</b>：中文、英文、簡稱都可以，打錯一兩個字或同音字也算對。看到 🎤 按鈕的話，也可以直接念出品牌名稱。越快答對分數越高，連續答對還有加成。</p>
     <p>每個模式都有主題闖關（集星星解鎖新主題）、生存模式、60 秒衝刺。每天還有一份「每日一招」，也能開房間跟朋友對戰。</p>`, [{ label: '開始玩！', primary: true, fn: () => store.set('howto', 1) }]);
 }

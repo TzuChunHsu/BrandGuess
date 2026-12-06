@@ -27,6 +27,14 @@ with sync_playwright() as p:
     h.wait_for_function("document.querySelectorAll('#lb-players .pl').length === 3", timeout=10000)
     check("3 players in lobby", True)
     check("guest sees host settings, no start button", a.is_hidden("#lb-start") and "題" in a.inner_text("#lb-cfg"))
+    with FF.LOCK:
+        cfg_mode = ["bg", "rooms", code, "cfg", "mode"]
+        FF.set_at(cfg_mode, "pixel")
+        FF.notify(cfg_mode)
+    h.wait_for_selector("#lb-cfg [data-k=mode] [data-v='tiles'].on")
+    a.wait_for_function("/九宮格/.test(document.querySelector('#lb-cfg').textContent)")
+    check("legacy room selects tiles and retired mode is absent",
+          h.locator("#lb-cfg [data-k=mode] [data-v='pixel']").count() == 0)
     h.click("#lb-cfg [data-k=mode] [data-v='sign']"); time.sleep(0.4)
     h.click("#lb-cfg [data-k=n] [data-v='5']"); time.sleep(0.3); h.click("#lb-cfg [data-k=t] [data-v='10']")
     a.wait_for_function("/5 題/.test(document.querySelector('#lb-cfg').textContent) && /招牌猜猜/.test(document.querySelector('#lb-cfg').textContent)", timeout=8000)

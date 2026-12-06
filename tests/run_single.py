@@ -1,5 +1,5 @@
 """Single player: home with region switch and mode cards, every mode (storefront photos with the sign text erased,
-tiles, pixel, palette, slogan, emoji, clue, mix), wrong / close / correct answers, hints, skip,
+tiles, palette, slogan, emoji, clue, mix), wrong / close / correct answers, hints, skip,
 reveal (original photo fades in) + credits, results with stars, collection, unlocks, daily challenge per
 region with share grid and leaderboard, survival, sprint, settings and easy-mode suggestions."""
 import os, sys, time, re
@@ -22,7 +22,7 @@ with sync_playwright() as p:
     dismiss(pg)
     shot(pg, "01-home")
     cards = pg.locator("#mode-grid .mode-card").count()
-    check("8 mode cards", cards == 8, str(cards))
+    check("7 mode cards", cards == 7, str(cards))
     soon = pg.locator("#mode-grid .mode-card.soon").count()
     check("all TW modes playable (have photos)", soon == 0, str(soon))
     # sign mode, all themes
@@ -66,10 +66,10 @@ with sync_playwright() as p:
     stats = FF.get_at(["bg", "stats"]) or {}
     check("stats bumped to db", sum(int(v.get("n", 0)) for v in stats.values()) == 10)
     # every other mode: one question each
-    for mode in ["tiles", "pixel", "pal", "slogan", "emoji", "clue", "mix"]:
+    for mode in ["tiles", "pal", "slogan", "emoji", "clue", "mix"]:
         pg.click("#res-home") if pg.is_visible("#res-home") else None
         pg.evaluate(f"__bg.startGame('theme', {{ mode: '{mode}', theme: 'all' }})")
-        wait_live(pg); time.sleep(4 if mode in ("tiles", "pixel") else 2.5)
+        wait_live(pg); time.sleep(4 if mode == "tiles" else 2.5)
         shot(pg, f"10-mode-{mode}")
         t = pg.evaluate("__bg.G.q.t")
         check(f"{mode} mode question type", t == mode or mode == "mix", t)

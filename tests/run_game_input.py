@@ -12,7 +12,7 @@ with sync_playwright() as p:
       const pool = D.poolFor('tw', 'sign', 'all');
       const [first, next] = pool.filter(brand => D.photosFor(brand.id, 'tw').length > 0);
       for (const photo of D.photosFor(first.id, 'tw')) I.markBad(photo);
-      return await Promise.all(['sign', 'tiles', 'pixel'].map(async type => {
+      return await Promise.all(['sign', 'tiles'].map(async type => {
         const q = await Q.resolveQ({ b: first.id, want: type }, D.rng(type), { photoPool: [next] });
         const empty = await Q.resolveQ({ b: first.id, want: type }, D.rng(type), { photoPool: [] });
         const mixed = await Q.resolveQ({ b: first.id, want: type }, D.rng(type));
@@ -22,6 +22,24 @@ with sync_playwright() as p:
     check("reported photos are replaced with the same photo mode or skipped when exhausted",
           all(r['b'] == r['expected'] and r['t'] == r['type'] and r['hasPhoto'] and
               r['empty'] is None and not r['mixedPhoto'] for r in report), str(report))
+
+    modes = page.evaluate("""async () => {
+      const D = await import('./js/data.js'), Q = await import('./js/questions.js');
+      const mix = new Set();
+      const random = D.rng('active-question-types');
+      for (const rg of ['tw', 'us']) {
+        for (const b of D.regionBrands(rg)) {
+          for (let i = 0; i < 8; i++) mix.add(D.chooseType(b, 'mix', rg, random));
+        }
+      }
+      const b = D.poolFor('tw', 'tiles').find(b => Q.hasUsablePhoto(b.id, 'tw'));
+      const legacy = await Q.resolveQ({ b: b.id, want: 'pixel' }, random, { photoPool: [b] });
+      return { photo: D.PHOTO_TYPES, mix: [...mix].sort(), legacy: legacy?.t };
+    }""")
+    check("mixed games use only active modes and an old photo plan resolves as tiles",
+          modes == {'photo': ['sign', 'tiles'],
+                    'mix': ['clue', 'emoji', 'pal', 'sign', 'slogan', 'tiles'],
+                    'legacy': 'tiles'}, str(modes))
 
     page.evaluate("__bg.startGame('theme', { mode: 'sign', theme: 'all' })")
     wait_live(page)

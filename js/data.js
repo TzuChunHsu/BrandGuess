@@ -37,7 +37,9 @@ export const regionThemes = rg => THEMES.filter(t => !t.rg || t.rg.includes(rg))
 export function photosFor(bid, rg) { return photos.filter(p => p.b === bid && (p.rg || 'tw') === rg); }
 
 /* 這個品牌在這個模式能不能出題 */
-export const PHOTO_TYPES = ['sign', 'tiles', 'pixel'];
+export const PHOTO_TYPES = ['sign', 'tiles'];
+// 舊房間暫存的馬賽克題改成九宮格，保留同一張照片和答案。
+export const currentType = type => type === 'pixel' ? 'tiles' : type;
 export function canType(b, t, rg) {
   if (PHOTO_TYPES.includes(t)) return photosFor(b.id, rg).length > 0;
   if (t === 'pal') return !!(b.pal && b.c && b.c.length >= 2);
@@ -88,7 +90,7 @@ function pickW(items, r) {
   return items[items.length - 1][0];
 }
 
-export const TYPE_NAME = { sign: '招牌猜猜', tiles: '九宮格翻牌', pixel: '馬賽克招牌', pal: '品牌配色', slogan: '廣告台詞', emoji: 'Emoji 謎題', clue: '線索推理' };
+export const TYPE_NAME = { sign: '招牌猜猜', tiles: '九宮格翻牌', pal: '品牌配色', slogan: '廣告台詞', emoji: 'Emoji 謎題', clue: '線索推理' };
 
 /* 依據全站答對率修正難度（有足夠資料時） */
 let STATS = {};
@@ -132,9 +134,9 @@ export function freshOrder(list, rg, r) {
 
 /* 決定這題的題型（綜合挑戰時，盡量不要跟這個品牌上次的題型一樣） */
 export function chooseType(b, mode, rg, r, avoid) {
-  if (mode !== 'mix') return mode;
+  if (mode !== 'mix') return currentType(mode);
   const opts = [];
-  if (canType(b, 'sign', rg)) opts.push(['sign', 3], ['tiles', 2], ['pixel', 2]);
+  if (canType(b, 'sign', rg)) opts.push(['sign', 3], ['tiles', 2]);
   for (const t of ['pal', 'slogan', 'emoji']) if (canType(b, t, rg)) opts.push([t, 1.6]);
   opts.push(['clue', opts.length ? 0.5 : 1]);
   if (avoid && opts.length > 1) for (const o of opts) if (o[0] === avoid) o[1] *= 0.15;
