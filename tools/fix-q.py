@@ -14,6 +14,7 @@
 #  ["clone", sx,sy, x0,y0,x1,y1, "u"|"q"]  copy texture from (sx,sy) of the original or current image onto the rectangle
 #  ["samplep", [[x,y],...], dx,dy]   copy the same surface texture from another part of the original
 #  ["fill", x0,y0,x1,y1, "#hex"|"auto"]   flat fill (auto = median colour of the rectangle's border)
+#  ["erasecp", [[x,y],...], "#hex", tol, dilate]  inpaint strokes near the given color inside a polygon
 #  ["inpaint", x0,y0,x1,y1, r]     OpenCV inpaint (small leftovers)
 #  ["inpaintp", [[x,y],...], r]
 import sys, json, os, shutil, glob, subprocess
@@ -114,11 +115,22 @@ for op in ops:
         texture = np.roll(u, (-dy, -dx), axis=(0, 1))
         a = cv2.GaussianBlur(mask, (5, 5), 0)[..., None] / 255.0
         q = (q * (1 - a) + texture * a).astype(np.uint8)
-    elif t == 'erasec':                                     # pixels near a colour inside the box get inpainted (leftover coloured letters)
-        x0, y0, x1, y1 = box(op[1:5]); base = hexc(op[5]); tol = op[6] if len(op) > 6 else 70
-        d = np.sqrt(((q[y0:y1, x0:x1].astype(int) - base) ** 2).sum(-1))
-        m = np.zeros((H, W), np.uint8); m[y0:y1, x0:x1] = (d < tol).astype(np.uint8) * 255
-        m = cv2.dilate(m, np.ones((3, 3), np.uint8), iterations=2)
+    elif t in ('erasec', 'erasecp'):                         # inpaint strokes near a colour while keeping adjacent symbols
+        if t == 'erasecp':
+            region = polymask(op[1])
+            x0, y0, w, h = cv2.boundingRect(region)
+            x1, y1 = x0 + w, y0 + h
+            color, tol, grow = op[2:5]
+        else:
+            region = None
+            x0, y0, x1, y1 = box(op[1:5])
+            color, tol, grow = op[5], op[6] if len(op) > 6 else 70, 2
+        d = np.sqrt(((q[y0:y1, x0:x1].astype(int) - hexc(color)) ** 2).sum(-1))
+        m = np.zeros((H, W), np.uint8)
+        m[y0:y1, x0:x1] = (d < tol).astype(np.uint8) * 255
+        if region is not None:
+            m = cv2.bitwise_and(m, region)
+        m = cv2.dilate(m, np.ones((3, 3), np.uint8), iterations=grow)
         q = cv2.inpaint(q, m, 5, cv2.INPAINT_TELEA)
     elif t == 'fill':
         x0, y0, x1, y1 = box(op[1:5])
