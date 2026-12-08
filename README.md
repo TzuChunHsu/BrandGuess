@@ -2,6 +2,8 @@
 
 看店面招牌、品牌配色、廣告詞和 Emoji，打字猜出品牌。分成 **🇹🇼 台灣** 和 **🇺🇸 美國** 兩個地區（台灣 546 個品牌、美國 476 個，在兩地都常見的品牌兩邊都有）。可以自己闖關、每天挑戰同一份題目，也能開房間跟朋友對戰。
 
+網址：<https://brandguess.codegi.org/>，官網介紹頁：<https://codegi.org/games/brandguess/>。
+
 《耳熟能詳》用耳朵猜歌，這款是它的姊妹作，用眼睛猜品牌。由 **codegi** 製作（small games, big fun.）。遊戲永遠免費，喜歡的話可以到 [codegi 的贊助頁](https://portaly.cc/codegi/support) 自由贊助。意見回饋：[hello@codegi.org](mailto:hello@codegi.org)
 
 ## 怎麼玩
